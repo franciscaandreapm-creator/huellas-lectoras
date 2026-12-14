@@ -1,0 +1,185 @@
+@nivel L05
+@texto 1 | El mapa de la abuela Elena | Cuento | narrativo | continuo
+P: Cuando la abuela Elena se cambió a vivir con nosotros, trajo una maleta de cuero, una planta de cardenal y una caja de lata cerrada con una cinta roja. Nadie sabía qué había en la caja, y ella no parecía apurada por contarlo.
+P: Una tarde de lluvia, mientras mis papás trabajaban, la abuela me llamó a su pieza. Desató la cinta con mucho cuidado y sacó un papel doblado en ocho partes, amarillo y frágil como una hoja seca.
+P: —Es el mapa de mi pueblo —dijo—. Lo dibujé a los once años, la misma edad que tienes tú.
+P: En el mapa había casas pintadas con lápices de colores, un río con peces sonrientes y una cruz roja al lado de un sauce. —¿Un tesoro? —pregunté. La abuela se rió. —Algo mejor: ahí enterré una carta para mí misma, para leerla cuando fuera grande. Nunca volví a buscarla.
+P: Me quedé mirando la cruz roja mucho rato. Esa noche, en vez de jugar en el celular, saqué una hoja y empecé a dibujar el mapa de mi barrio. Le puse una cruz al lado del almendro de la plaza.
+P: Todavía no sé qué voy a escribir en mi carta. Pero ya sé dónde la voy a guardar.
+GLOS: frágil = que se rompe con facilidad
+GLOS: sauce = árbol de ramas largas que cuelgan hacia el agua
+?: L | dato_explicito | 1 | ¿Qué trajo la abuela cuando llegó a vivir con la familia?
++ Una maleta de cuero, una planta de cardenal y una caja de lata.
+- Un mapa enmarcado y una maleta. :: El mapa estaba dentro de la caja, doblado.
+- Una caja de madera llena de cartas. :: La caja era de lata y tenía un mapa.
+- Un sauce pequeño en un macetero. :: El sauce está dibujado en el mapa.
+= El párrafo 1 enumera: maleta de cuero, planta de cardenal y caja de lata.
+?: L | info_compite | 4 | Según la abuela, ¿qué marca la cruz roja del mapa?
++ El lugar donde enterró una carta para sí misma.
+- El lugar donde había un tesoro de oro. :: La narradora pregunta por un tesoro, pero la abuela dice que es «algo mejor».
+- La casa donde nació la abuela. :: Las casas están pintadas, pero la cruz marca otra cosa.
+- El río donde pescaba con su familia. :: El río aparece en el mapa, pero no es lo que marca la cruz.
+= La abuela explica: «ahí enterré una carta para mí misma».
+?: I | personaje | | ¿Quién cuenta la historia?
++ La nieta o nieto de la abuela Elena, que participa en los hechos.
+- La abuela Elena, contando su infancia. :: La abuela habla en los diálogos, pero no narra.
+- Un narrador que no participa en la historia. :: El narrador dice «me llamó», «pregunté»: participa.
+- El papá de la familia. :: Los papás estaban trabajando.
+= El narrador usa primera persona («me llamó a su pieza», «pregunté»): es la nieta o el nieto.
+?: I | inferencia_local | 2 | ¿Qué muestra que la abuela cuidaba mucho la caja?
++ Que desató la cinta «con mucho cuidado».
+- Que la caja era de lata. :: El material no muestra cuidado.
+- Que estaba lloviendo esa tarde. :: Es un detalle del ambiente.
+- Que los papás estaban trabajando. :: No tiene relación con la caja.
+= La forma en que la abre («con mucho cuidado») muestra que era valiosa para ella.
+?: I | motivacion | 5 | ¿Por qué la narradora o narrador dibuja el mapa de su barrio?
++ Porque la historia de la abuela le inspiró a guardar su propia carta.
+- Porque se aburrió del celular sin motivo. :: Lo hace justo después de escuchar a la abuela.
+- Porque su profesora le dio una tarea. :: El cuento no menciona una tarea.
+- Porque quería encontrar la carta de la abuela. :: Dibuja su barrio, no el pueblo de la abuela.
+= Imita a la abuela: dibuja su mapa y marca dónde guardará su carta.
+?: E | recursos | 2 | ¿Qué efecto produce comparar el papel con «una hoja seca»?
++ Ayuda a imaginar que el mapa es muy viejo y delicado.
+- Muestra que el mapa era verde. :: Las hojas secas no son verdes.
+- Indica que el mapa era de un árbol. :: Es una comparación, no un hecho.
+- Hace pensar que el mapa estaba mojado. :: Una hoja seca es lo contrario.
+= La comparación transmite antigüedad y fragilidad.
+@texto 2 | Oda al lápiz | Poema | lírico | continuo
+V: Pequeño lápiz amarillo, / soldado de mi mochila, / marchas sobre el cuaderno / dejando huellas en fila.
+V: Contigo escribí mi nombre / cuando apenas sabía hablar, / y dibujé un sol con lentes / y una ballena en el mar.
+V: Te mordí en las pruebas difíciles, / te perdí bajo el sillón, / te sacaste punta a ti mismo / hasta quedar de botón.
+V: Pequeño lápiz amarillo, / cada día más chiquito: / tú te vas haciendo corto / y yo me hago más grandecito.
+?: L | dato_explicito | 2 | ¿Qué dibujó el hablante con el lápiz?
++ Un sol con lentes y una ballena.
+- Su casa y su familia. :: No aparecen en el poema.
+- Un soldado marchando. :: «Soldado» es como llama al lápiz.
+- Un mapa del mar. :: El mar aparece, pero con una ballena.
+= La estrofa 2: «dibujé un sol con lentes / y una ballena en el mar».
+?: I | hablante_lirico | | ¿Quién es el hablante del poema?
++ Alguien que ha usado el lápiz desde pequeño.
+- El propio lápiz amarillo. :: El hablante le habla al lápiz («Contigo escribí»).
+- Una profesora que regala lápices. :: Nada lo indica.
+- Un soldado en una marcha. :: «Soldado» es una metáfora del lápiz.
+= El hablante recuerda lo que ha hecho con su lápiz desde que «apenas sabía hablar».
+?: I | lenguaje_figurado | 1 | ¿Por qué se llama al lápiz «soldado de mi mochila»?
++ Porque acompaña y sirve fielmente a su dueño, como un soldado.
+- Porque el lápiz es de color verde militar. :: Es amarillo.
+- Porque el lápiz pelea con otros lápices. :: No hay pelea.
+- Porque la mochila es un cuartel. :: La metáfora es sobre el lápiz.
+= Es una metáfora: el lápiz es leal y «marcha» por el cuaderno como un soldado.
+?: I | inferencia_local | 3 | ¿Qué muestra el verso «te mordí en las pruebas difíciles»?
++ Que el hablante se ponía nervioso en las pruebas.
+- Que el lápiz tenía sabor rico. :: Morder el lápiz es una señal de nervios.
+- Que el lápiz se rompió. :: No lo dice.
+- Que el hablante tenía hambre. :: No se relaciona con comer.
+= Morder el lápiz es un gesto típico de nerviosismo o concentración.
+?: I | idea_principal | 4 | ¿Qué idea expresa la última estrofa?
++ Mientras el lápiz se gasta, el hablante va creciendo.
+- El hablante quiere comprar un lápiz nuevo. :: No lo dice.
+- El lápiz está enojado por ser pequeño. :: El lápiz no expresa emociones.
+- Los lápices amarillos son los mejores. :: No compara lápices.
+= El contraste «tú te vas haciendo corto / y yo me hago más grandecito» resume el poema.
+?: E | valoracion | | ¿Qué actitud muestra el hablante hacia el lápiz?
++ Cariño y agradecimiento.
+- Rabia porque se acaba. :: El tono es tierno, no enojado.
+- Indiferencia. :: Le dedica un poema completo.
+- Miedo. :: No hay nada que temer.
+= Le habla con ternura («pequeño lápiz») y recuerda todo lo que vivieron juntos.
+@texto 3 | ¿Tareas para la casa? Sí, pero pocas | Texto de opinión | no literario | continuo
+P: En Chile, muchos estudiantes de básica pasan más de una hora diaria haciendo tareas después de clases. Algunos papás opinan que eso es demasiado; otros, que es necesario para aprender.
+P: Yo creo que las tareas son útiles, pero deberían ser cortas. Una tarea breve permite repasar lo que aprendimos en la mañana sin quitarnos el tiempo para jugar, leer por gusto o ayudar en la casa.
+P: Además, cuando las tareas son muy largas, muchos niños terminan pidiendo ayuda a los adultos para todo. Así, el profesor ya no sabe qué aprendió realmente el estudiante.
+P: Por eso, propongo que las tareas no duren más de veinte minutos y que siempre se puedan hacer sin ayuda. Aprender también es descansar.
+P: Tomás Aravena, 11 años, estudiante de quinto básico.
+?: L | dato_explicito | 4 | ¿Cuánto tiempo propone el autor que duren las tareas?
++ No más de veinte minutos.
+- Más de una hora. :: Es lo que hacen muchos estudiantes hoy, no la propuesta.
+- Media hora exacta. :: No dice eso.
+- Lo que el profesor decida. :: Él hace una propuesta concreta.
+= El párrafo 4: «propongo que las tareas no duren más de veinte minutos».
+?: I | hecho_opinion | | ¿Cuál de estas oraciones es una OPINIÓN?
++ «Las tareas son útiles, pero deberían ser cortas».
+- «Muchos estudiantes pasan más de una hora haciendo tareas». :: Es un hecho que se puede comprobar.
+- «Tomás Aravena tiene 11 años». :: Es un dato.
+- «Tomás es estudiante de quinto básico». :: Es un dato.
+= «Yo creo que…» y «deberían» muestran una idea personal: es una opinión.
+?: I | argumentos | 2 | ¿Qué razón da el autor para que las tareas sean cortas?
++ Que así queda tiempo para jugar, leer por gusto y ayudar en la casa.
+- Que los profesores no tienen tiempo de corregir. :: No lo menciona.
+- Que las tareas largas son más fáciles. :: Dice lo contrario.
+- Que los papás no saben ayudar. :: Dice que los niños piden mucha ayuda, no que los papás no sepan.
+= El párrafo 2 explica que una tarea breve no quita tiempo para otras actividades.
+?: I | funcion_parrafo | 3 | ¿Qué función cumple el párrafo 3?
++ Agrega otro argumento a favor de su postura.
+- Presenta la opinión contraria. :: Sigue defendiendo su idea.
+- Cuenta una historia de su vida. :: No es un relato.
+- Entrega la propuesta final. :: Eso está en el párrafo 4.
+= Empieza con «Además», conector que suma una nueva razón.
+?: E | postura | | ¿Cuál es la postura del autor sobre las tareas?
++ Está a favor de las tareas, siempre que sean cortas.
+- Está en contra de cualquier tarea. :: Dice que «son útiles».
+- Quiere que las tareas sean más largas. :: Pide lo contrario.
+- No da su opinión. :: La da claramente con «Yo creo».
+= Él dice: «las tareas son útiles, pero deberían ser cortas».
+?: E | recursos | 4 | ¿Qué efecto busca la frase final «Aprender también es descansar»?
++ Dejar una idea fácil de recordar que resume su postura.
+- Contradecir todo lo que dijo antes. :: Al contrario, lo resume.
+- Explicar cómo se hace una tarea. :: No da instrucciones.
+- Presentar un dato numérico. :: No es un dato.
+= Cerrar con una frase breve y llamativa ayuda a convencer y a recordar.
+@vocab
+frágil | Que se rompe con facilidad. | delicado | El vaso de cristal es frágil.
+enterrar | Poner algo bajo tierra. | sepultar | El perro enterró su hueso.
+inspirar | Dar una idea o ganas de hacer algo. | motivar | El viaje me inspiró a escribir.
+oda | Poema que alaba algo o a alguien. | himno | Neruda escribió odas a cosas simples.
+marchar | Caminar con paso ordenado. | desfilar | Los scouts marchan en la plaza.
+opinión | Lo que alguien piensa sobre un tema. | parecer | Respeto tu opinión aunque no la comparta.
+argumento | Razón que se da para convencer. | razón | Dio un buen argumento para defender su idea.
+proponer | Presentar una idea para que otros la acepten. | plantear | Propuso hacer una feria.
+repasar | Volver a estudiar algo. | revisar | Repasé las tablas antes de la prueba.
+postura | Forma de pensar sobre un tema. | posición | Su postura es clara.
+recuerdo | Imagen de algo que pasó. | memoria | Guardo un lindo recuerdo de ese viaje.
+desatar | Soltar un nudo. | desanudar | Desató los cordones de sus zapatos.
+@orto
+cardenal | cardenál ; kardenal | Cardenal es aguda terminada en l: no lleva tilde. | ¿Cuál palabra está bien escrita?
+pieza | pìeza ; piesa | Pieza se escribe con z. | ¿Cuál palabra está bien escrita?
+Escribí mi nombre, dibujé un sol y pinté una ballena. | Escribí mi nombre dibujé un sol y pinté una ballena. ; Escribí, mi nombre, dibujé un sol, y pinté una ballena. | Las acciones que se enumeran se separan con comas, sin coma antes de «y». | ¿Qué oración está bien puntuada?
+tuvo | tubo ; tuvó | «Tuvo» (del verbo tener) se escribe con v; «tubo» es un cilindro hueco. | Martina ___ una idea. ¿Qué palabra va?
+ahí | hay ; ay | «Ahí» indica lugar; «hay» es del verbo haber; «ay» es una exclamación. | La carta está ___, junto al sauce. ¿Qué palabra va?
+veinte | beinte ; veintes | Veinte se escribe con v. | ¿Cuál palabra está bien escrita?
+cuidado | cuidádo ; kuidado | Cuidado es grave terminada en vocal: no lleva tilde. | ¿Cuál palabra está bien escrita?
+además | ademas ; adémas | Además es aguda terminada en s: lleva tilde. | ¿Cuál palabra está bien escrita?
+@vocab
+apurado | Que tiene prisa. | presuroso | Iba apurado al colegio. | calmado
+antiguo | De hace mucho tiempo. | remoto | Un mapa antiguo. | actual
+valioso | Que tiene mucho valor. | preciado | La carta era muy valiosa. | insignificante
+ternura | Cariño suave. | dulzura | Miró a su perro con ternura. | dureza
+nostalgia | Tristeza por algo que ya pasó. | añoranza | Sintió nostalgia de su pueblo. |
+útil | Que sirve para algo. | provechoso | Un lápiz es útil. | inútil
+breve | De poca duración. | corto | Una tarea breve. | extenso
+necesario | Que hace falta. | indispensable | El agua es necesaria. | innecesario
+ventaja | Algo que favorece. | beneficio | Leer tiene muchas ventajas. | desventaja
+acuerdo | Opinión igual entre personas. | consenso | Llegamos a un acuerdo. | desacuerdo
+argumentar | Dar razones para convencer. | fundamentar | Argumentó su opinión con datos. |
+apoyar | Estar a favor de algo. | respaldar | Apoyo tu idea. | oponerse
+ignorar | No saber o no hacer caso. | desconocer | Ignoraba la respuesta. | saber
+descansar | Dejar de trabajar para recuperar fuerzas. | reposar | Hay que descansar. | trabajar
+esconder | Poner algo donde no se vea. | ocultar | Escondió la caja. | mostrar
+alabar | Decir cosas buenas de algo. | elogiar | La oda alaba al lápiz. | criticar
+chiquito | Muy pequeño. | pequeñito | Un lápiz chiquito. | grandote
+real | Que existe de verdad. | verdadero | Una historia real. | imaginario
+crecer | Hacerse más grande. | desarrollarse | Las plantas crecen con sol. | encoger
+recordar | Traer a la memoria. | rememorar | Recuerdo mi primer día. | olvidar
+interesante | Que llama la atención. | atractivo | Un libro interesante. | aburrido
+cuero | Piel curtida de un animal. | piel | Una maleta de cuero. |
+@orto
+lápiz | lapiz ; lápis | Lápiz es grave terminada en z: lleva tilde. | ¿Cuál palabra está bien escrita?
+lápices | lapices ; lápizes | Lápices es esdrújula; el plural de z cambia a c. | ¿Cuál palabra está bien escrita?
+peces | pezes ; pecez | El plural de pez es peces (z cambia a c). | ¿Cuál palabra está bien escrita?
+ballena | vallena ; balena | Ballena se escribe con b y ll. | ¿Cuál palabra está bien escrita?
+hacer | aser ; hacér | Hacer lleva h y c. | ¿Cuál palabra está bien escrita?
+a ver | haber ; aver | «A ver» se usa para mirar o probar: «a ver qué hay». | ___ qué hay en la caja. ¿Qué va?
+vez | ves ; bez | «Vez» (ocasión) con z; «ves» (de ver) con s. | Otra ___ perdí el lápiz. ¿Qué palabra va?
+echo | hecho ; echó | «Echo» es del verbo echar; «hecho» es del verbo hacer. | Yo ___ agua a la planta. ¿Qué palabra va?
+hecho | echo ; hesho | «Hecho» viene de hacer: «Ya está hecho». | El mapa está ___ a mano. ¿Qué palabra va?
+Yo creo que las tareas, si son cortas, ayudan. | Yo creo que las tareas si son cortas, ayudan. ; Yo creo, que las tareas si son cortas ayudan. | Las frases que se intercalan van entre comas. | ¿Qué oración está bien puntuada?

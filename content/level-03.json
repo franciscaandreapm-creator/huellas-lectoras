@@ -1,0 +1,832 @@
+{
+ "level": "L03",
+ "texts": [
+  {
+   "id": "L03-T001",
+   "n": 1,
+   "title": "El picaflor y el fuego",
+   "type": "Leyenda",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Cuentan que hace mucho tiempo los animales del bosque no conocían el fuego. Las noches eran frías y oscuras, y todos temblaban hasta que salía el sol.",
+    "Un día vieron humo detrás del volcán. Los animales grandes dijeron que era muy peligroso ir hasta allá. Entonces un picaflor pequeñito levantó la voz: —Yo iré.",
+    "Voló durante horas, tomó una ramita encendida con su pico y regresó. El fuego le quemó las plumas del cuello, que quedaron de color rojo brillante.",
+    "Desde ese día, los animales tuvieron fuego para calentarse, y los picaflores llevan en el cuello la marca de su valentía."
+   ],
+   "glossary": [
+    [
+     "valentía",
+     "valor para hacer algo difícil o peligroso"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L03-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Dónde vieron humo los animales?",
+     "why": "El párrafo 2 dice: «vieron humo detrás del volcán».",
+     "options": [
+      "En la orilla del río",
+      "En el centro del bosque",
+      "Sobre el nido del picaflor",
+      "Detrás del volcán"
+     ],
+     "answer": 3,
+     "distractors": [
+      "El río no aparece en la leyenda.",
+      "El humo estaba lejos, detrás del volcán.",
+      "No se habla de un nido.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T001-Q2",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Quién se ofreció para ir a buscar el fuego?",
+     "why": "En el párrafo 2 el picaflor dice: «Yo iré».",
+     "options": [
+      "Un zorro astuto",
+      "Un picaflor pequeñito",
+      "El volcán",
+      "Los animales grandes"
+     ],
+     "answer": 1,
+     "distractors": [
+      "No hay un zorro en esta leyenda.",
+      "",
+      "El volcán es un lugar, no un personaje que se ofrece.",
+      "Ellos dijeron que era peligroso y no fueron."
+     ]
+    },
+    {
+     "id": "L03-T001-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué los picaflores tienen el cuello rojo, según la leyenda?",
+     "why": "El párrafo 3 explica que el fuego quemó las plumas del cuello y quedaron rojas.",
+     "options": [
+      "Porque comen frutos rojos.",
+      "Porque nacieron cerca del volcán.",
+      "Porque se pintaron para una fiesta.",
+      "Porque el fuego les quemó las plumas cuando trajeron la ramita."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Puede ser una idea, pero la leyenda da otra explicación.",
+      "El texto no dice dónde nacieron.",
+      "Eso no aparece en el texto.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T001-Q4",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿Qué explica esta leyenda?",
+     "why": "Las leyendas suelen explicar el origen de algo: aquí, el fuego de los animales y el color del picaflor.",
+     "options": [
+      "Cómo los animales consiguieron el fuego y por qué el picaflor tiene el cuello rojo.",
+      "Cómo se construye un nido.",
+      "Por qué las noches son frías.",
+      "Cómo se forman los volcanes."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se habla de nidos.",
+      "Es un detalle del inicio, no lo que se explica.",
+      "El volcán solo es el lugar donde estaba el fuego."
+     ]
+    },
+    {
+     "id": "L03-T001-Q5",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 4,
+     "stem": "¿Qué cualidad del picaflor destaca más la leyenda?",
+     "why": "El párrafo 4 habla de «la marca de su valentía».",
+     "options": [
+      "Su timidez",
+      "Su velocidad para correr",
+      "Su valentía",
+      "Su tamaño grande"
+     ],
+     "answer": 2,
+     "distractors": [
+      "Fue el único que se atrevió: no era tímido.",
+      "El picaflor vuela, no corre.",
+      "",
+      "El picaflor es «pequeñito»."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03-T002",
+   "n": 2,
+   "title": "Los pingüinos de Humboldt",
+   "type": "Artículo informativo",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "image",
+     "emoji": "🐧🌊",
+     "caption": "Un pingüino de Humboldt parado sobre una roca junto al mar."
+    },
+    {
+     "type": "heading",
+     "text": "¿Dónde viven?"
+    },
+    "El pingüino de Humboldt vive en las costas de Chile y Perú. Le gusta el agua fría del océano Pacífico y hace sus nidos en rocas, cuevas y acantilados.",
+    {
+     "type": "heading",
+     "text": "¿Cómo es?"
+    },
+    "Mide unos 65 centímetros, más o menos lo que mide una silla. Tiene el lomo negro, el pecho blanco y una franja negra en forma de herradura sobre el pecho.",
+    {
+     "type": "heading",
+     "text": "¿Qué come?"
+    },
+    "Se alimenta de peces pequeños como la anchoveta y la sardina. Es un gran nadador: puede bucear muy rápido para atraparlos.",
+    {
+     "type": "heading",
+     "text": "¿Por qué hay que cuidarlo?"
+    },
+    "Hoy quedan pocos pingüinos de Humboldt. La pesca excesiva y la basura en el mar ponen en peligro a esta especie."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L03-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿En qué países vive el pingüino de Humboldt?",
+     "why": "El primer párrafo dice: «vive en las costas de Chile y Perú».",
+     "options": [
+      "Solo en Perú",
+      "En Chile y Argentina",
+      "En el Polo Sur",
+      "En Chile y Perú"
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto nombra dos países.",
+      "Argentina no aparece en el texto.",
+      "El texto habla de las costas del Pacífico.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T002-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué forma tiene la franja negra de su pecho?",
+     "why": "El texto dice: «una franja negra en forma de herradura».",
+     "options": [
+      "De herradura",
+      "De estrella",
+      "De círculo",
+      "De corazón"
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona una estrella.",
+      "El texto dice otra forma.",
+      "El texto dice otra forma."
+     ]
+    },
+    {
+     "id": "L03-T002-Q3",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Para qué sirven los subtítulos como «¿Qué come?»?",
+     "why": "Los subtítulos ordenan la información: cada uno anuncia el tema del párrafo que sigue.",
+     "options": [
+      "Para que el texto rime.",
+      "Para contar un cuento.",
+      "Para avisar de qué tema trata cada parte del texto.",
+      "Para hacerle preguntas al pingüino."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es un poema.",
+      "Es un texto informativo.",
+      "",
+      "Son títulos para organizar, no preguntas a un personaje."
+     ]
+    },
+    {
+     "id": "L03-T002-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "Según el texto, ¿por qué el pingüino necesita bucear rápido?",
+     "why": "El texto dice que bucea muy rápido «para atraparlos», es decir, a los peces.",
+     "options": [
+      "Para escapar del frío.",
+      "Para buscar rocas donde hacer su nido.",
+      "Para atrapar a los peces de los que se alimenta.",
+      "Para jugar con otros pingüinos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Al pingüino le gusta el agua fría.",
+      "Los nidos están en tierra.",
+      "",
+      "El texto no habla de juegos."
+     ]
+    },
+    {
+     "id": "L03-T002-Q5",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 5,
+     "stem": "¿Con qué propósito se incluyó el último párrafo?",
+     "why": "Su subtítulo lo anuncia: «¿Por qué hay que cuidarlo?».",
+     "options": [
+      "Para contar dónde nacen los pingüinos.",
+      "Para describir el color de sus plumas.",
+      "Para explicar cómo se pesca la anchoveta.",
+      "Para mostrar que el pingüino está en peligro y hay que cuidarlo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No habla de eso.",
+      "Eso está en la parte «¿Cómo es?».",
+      "Menciona la pesca, pero como un peligro.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03-T003",
+   "n": 3,
+   "title": "Gabriela, la niña que escribía",
+   "type": "Biografía breve",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Lucila Godoy Alcayaga nació en Vicuña, en el valle de Elqui, en 1889. Desde niña le gustaba mirar los cerros y escuchar historias.",
+    "Fue profesora en escuelas de pueblos pequeños. Le preocupaba que todos los niños pudieran estudiar.",
+    "Escribió poemas con el nombre de Gabriela Mistral. En ellos habló de la infancia, de la naturaleza y del amor.",
+    "En 1945 recibió el Premio Nobel de Literatura. Fue la primera persona de América Latina en ganarlo."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L03-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde nació Lucila Godoy?",
+     "why": "El párrafo 1 dice: «nació en Vicuña, en el valle de Elqui».",
+     "options": [
+      "En Vicuña, en el valle de Elqui",
+      "En Punta Arenas",
+      "En un pueblo de Perú",
+      "En Santiago"
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Punta Arenas no se menciona.",
+      "Nació en Chile.",
+      "Santiago no se menciona."
+     ]
+    },
+    {
+     "id": "L03-T003-Q2",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 3,
+     "stem": "¿Con qué nombre firmó sus poemas?",
+     "why": "El párrafo 3 dice que escribió poemas «con el nombre de Gabriela Mistral».",
+     "options": [
+      "Lucila Elqui",
+      "Gabriela Mistral",
+      "Gabriela Vicuña",
+      "Lucila Godoy"
+     ],
+     "answer": 1,
+     "distractors": [
+      "Mezcla su nombre con el valle.",
+      "",
+      "Mezcla con el nombre de su ciudad.",
+      "Ese era su nombre real, no el que usó para escribir."
+     ]
+    },
+    {
+     "id": "L03-T003-Q3",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué se puede inferir de que le preocupara que todos los niños pudieran estudiar?",
+     "why": "Una persona que se preocupa de que todos estudien valora la educación.",
+     "options": [
+      "Que quería ser doctora.",
+      "Que le importaba mucho la educación.",
+      "Que solo enseñaba en ciudades grandes.",
+      "Que no le gustaba enseñar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "Enseñó en pueblos pequeños.",
+      "Fue profesora y se preocupaba por los niños."
+     ]
+    },
+    {
+     "id": "L03-T003-Q4",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "stem": "¿Qué pasó primero en la vida de Gabriela Mistral?",
+     "why": "El texto sigue un orden: nacimiento, profesora, poemas y al final el Nobel.",
+     "options": [
+      "Recibió el Premio Nobel.",
+      "Fue profesora en escuelas de pueblos.",
+      "Fue famosa en toda América.",
+      "Viajó a recibir un premio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Eso ocurrió en 1945, al final del texto.",
+      "",
+      "Eso pasó después del premio.",
+      "El premio llegó después."
+     ]
+    },
+    {
+     "id": "L03-T003-Q5",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Para qué se escribió este texto?",
+     "why": "Una biografía cuenta los hechos importantes de la vida de una persona real.",
+     "options": [
+      "Para dar a conocer la vida de Gabriela Mistral.",
+      "Para contar un cuento inventado.",
+      "Para enseñar a escribir poemas.",
+      "Para invitar a visitar el valle de Elqui."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Habla de una persona real.",
+      "No da instrucciones.",
+      "Lo menciona, pero no invita."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "valentía",
+   "Valor para hacer algo difícil.",
+   "coraje",
+   "Con valentía, el bombero entró a la casa.",
+   ""
+  ],
+  [
+   "acantilado",
+   "Costa alta y de roca, casi vertical.",
+   "barranco",
+   "Las gaviotas anidan en el acantilado.",
+   ""
+  ],
+  [
+   "bucear",
+   "Nadar bajo el agua.",
+   "sumergirse",
+   "Los pingüinos bucean para pescar.",
+   ""
+  ],
+  [
+   "especie",
+   "Grupo de seres vivos de la misma clase.",
+   "variedad",
+   "El huemul es una especie chilena.",
+   ""
+  ],
+  [
+   "excesivo",
+   "Que es demasiado.",
+   "exagerado",
+   "El ruido excesivo molesta a los animales.",
+   ""
+  ],
+  [
+   "leyenda",
+   "Relato antiguo que explica el origen de algo.",
+   "mito",
+   "La leyenda cuenta cómo nació el lago.",
+   ""
+  ],
+  [
+   "encendida",
+   "Que tiene fuego.",
+   "prendida",
+   "Dejó la vela encendida.",
+   ""
+  ],
+  [
+   "temblar",
+   "Moverse por frío o miedo.",
+   "tiritar",
+   "Temblaba de frío en la noche.",
+   ""
+  ],
+  [
+   "preocupar",
+   "Hacer pensar con interés o inquietud.",
+   "inquietar",
+   "Le preocupa el cuidado del agua.",
+   ""
+  ],
+  [
+   "premio",
+   "Lo que se recibe por un logro.",
+   "galardón",
+   "Ganó un premio por su poema.",
+   ""
+  ],
+  [
+   "valle",
+   "Tierra baja entre montañas.",
+   "quebrada",
+   "El valle de Elqui es muy soleado.",
+   ""
+  ],
+  [
+   "alimentarse",
+   "Comer para vivir.",
+   "nutrirse",
+   "Las abejas se alimentan de néctar.",
+   ""
+  ],
+  [
+   "abundante",
+   "Que hay en gran cantidad.",
+   "copioso",
+   "Este año la cosecha fue abundante.",
+   "escaso"
+  ],
+  [
+   "peligroso",
+   "Que puede causar daño.",
+   "riesgoso",
+   "Cruzar sin mirar es peligroso.",
+   "seguro"
+  ],
+  [
+   "silencioso",
+   "Que no hace ruido.",
+   "callado",
+   "El búho es un ave silenciosa.",
+   "ruidoso"
+  ],
+  [
+   "famoso",
+   "Conocido por mucha gente.",
+   "célebre",
+   "Gabriela Mistral es una poeta famosa.",
+   "desconocido"
+  ],
+  [
+   "curioso",
+   "Que quiere saber o conocer.",
+   "interesado",
+   "El gato curioso abrió la caja.",
+   "indiferente"
+  ],
+  [
+   "ofrecer",
+   "Dar o poner algo a disposición.",
+   "brindar",
+   "Te ofrezco mi ayuda.",
+   "negar"
+  ],
+  [
+   "aceptar",
+   "Recibir lo que se ofrece.",
+   "admitir",
+   "Aceptó la invitación.",
+   "rechazar"
+  ],
+  [
+   "cálido",
+   "Que da calor.",
+   "caluroso",
+   "El norte tiene un clima cálido.",
+   "frío"
+  ],
+  [
+   "profundo",
+   "Que llega muy abajo.",
+   "hondo",
+   "El océano es profundo.",
+   "superficial"
+  ],
+  [
+   "tímido",
+   "Que siente vergüenza al hablar con otros.",
+   "vergonzoso",
+   "El niño tímido no quería cantar.",
+   "extrovertido"
+  ],
+  [
+   "mojar",
+   "Echar agua sobre algo.",
+   "empapar",
+   "La lluvia va a mojar la ropa.",
+   "secar"
+  ],
+  [
+   "ocultar",
+   "Esconder algo.",
+   "esconder",
+   "La nube ocultó el sol.",
+   "mostrar"
+  ],
+  [
+   "reunir",
+   "Juntar personas o cosas.",
+   "agrupar",
+   "Vamos a reunir a la familia.",
+   "separar"
+  ],
+  [
+   "alejarse",
+   "Irse a un lugar más lejano.",
+   "apartarse",
+   "El barco se alejó de la costa.",
+   "acercarse"
+  ],
+  [
+   "oscurecer",
+   "Hacerse de noche.",
+   "anochecer",
+   "En invierno oscurece temprano.",
+   "amanecer"
+  ],
+  [
+   "fácil",
+   "Que cuesta poco hacerlo.",
+   "sencillo",
+   "La tarea fue fácil.",
+   "difícil"
+  ],
+  [
+   "último",
+   "Que va al final.",
+   "final",
+   "Fui el último en llegar.",
+   "primero"
+  ],
+  [
+   "salvaje",
+   "Que vive libre en la naturaleza.",
+   "silvestre",
+   "El puma es un animal salvaje.",
+   "doméstico"
+  ],
+  [
+   "habitante",
+   "Persona o animal que vive en un lugar.",
+   "residente",
+   "Los habitantes del bosque.",
+   ""
+  ],
+  [
+   "costumbre",
+   "Algo que se hace siempre.",
+   "hábito",
+   "Leer antes de dormir es mi costumbre.",
+   ""
+  ],
+  [
+   "nido",
+   "Lugar que hacen las aves para sus huevos.",
+   "refugio",
+   "El zorzal hizo un nido.",
+   ""
+  ],
+  [
+   "cosecha",
+   "Frutos que se recogen del campo.",
+   "recolección",
+   "La cosecha de uvas es en otoño.",
+   "siembra"
+  ],
+  [
+   "ruta",
+   "Camino para ir de un lugar a otro.",
+   "trayecto",
+   "Tomamos la ruta de la costa.",
+   ""
+  ],
+  [
+   "respirar",
+   "Tomar y botar aire.",
+   "inspirar",
+   "Los peces respiran con branquias.",
+   ""
+  ]
+ ],
+ "ortho": [
+  [
+   "pingüino",
+   [
+    "pinguino",
+    "pingüíno"
+   ],
+   "La diéresis (ü) indica que la u se pronuncia: güe, güi.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "volcán",
+   [
+    "volcan",
+    "bolcán"
+   ],
+   "Volcán es aguda terminada en n: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Vicuña",
+   [
+    "vicuña",
+    "Vicuna"
+   ],
+   "Los nombres de ciudades empiezan con mayúscula.",
+   "¿Cómo se escribe el nombre de la ciudad?"
+  ],
+  [
+   "hizo",
+   [
+    "izo",
+    "hiso"
+   ],
+   "Hizo lleva h y z.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "bucear",
+   [
+    "vucear",
+    "busear"
+   ],
+   "Bucear se escribe con b y c.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Los pingüinos comen peces, anchovetas y sardinas.",
+   [
+    "Los pingüinos comen peces anchovetas y sardinas.",
+    "Los pingüinos, comen peces anchovetas, y sardinas."
+   ],
+   "En una enumeración se usan comas antes del último elemento unido con «y».",
+   "¿Qué oración usa bien la coma?"
+  ],
+  [
+   "árbol",
+   [
+    "arbol",
+    "árvol"
+   ],
+   "Árbol es grave terminada en l: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "caballo",
+   [
+    "cabayo",
+    "cavallo"
+   ],
+   "Caballo se escribe con b y ll.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hábito",
+   [
+    "habito",
+    "ábito"
+   ],
+   "Hábito es esdrújula: siempre lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "música",
+   [
+    "musica",
+    "múzica"
+   ],
+   "Música es esdrújula: siempre lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "pájaro",
+   [
+    "pajaro",
+    "pájarro"
+   ],
+   "Pájaro es esdrújula: siempre lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "cigüeña",
+   [
+    "ciguéña",
+    "ciguena"
+   ],
+   "La diéresis hace sonar la u en güe.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "vergüenza",
+   [
+    "verguenza",
+    "bergüenza"
+   ],
+   "La diéresis hace sonar la u en güe.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "bosque",
+   [
+    "vosque",
+    "bosqe"
+   ],
+   "Bosque se escribe con b y que.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "nubes",
+   [
+    "nuves",
+    "nubez"
+   ],
+   "Nube se escribe con b; el plural termina en s.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Pedro, Ana y Luis fueron al cerro.",
+   [
+    "Pedro Ana y Luis fueron al cerro.",
+    "Pedro, Ana, y Luis, fueron al cerro."
+   ],
+   "En una enumeración se separan los nombres con coma, sin coma antes de «y».",
+   "¿Qué oración está bien puntuada?"
+  ],
+  [
+   "cazar",
+   [
+    "casar",
+    "kazar"
+   ],
+   "Cazar (atrapar animales) se escribe con z; casar es unir en matrimonio.",
+   "El puma sale a ___ de noche. ¿Qué palabra va?"
+  ],
+  [
+   "nieve",
+   [
+    "nive",
+    "niebe"
+   ],
+   "Nieve se escribe con v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "lechuza",
+   [
+    "lechusa",
+    "lechuzza"
+   ],
+   "Lechuza se escribe con z.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "aves",
+   [
+    "abes",
+    "avez"
+   ],
+   "Ave se escribe con v.",
+   "¿Cuál palabra está bien escrita?"
+  ]
+ ]
+}

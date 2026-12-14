@@ -1,0 +1,900 @@
+{
+ "level": "L10",
+ "texts": [
+  {
+   "id": "L10-T001",
+   "n": 1,
+   "title": "Inventario de mi abuela",
+   "type": "Poema",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "Mi abuela dejó en herencia\nun delantal con olor a membrillo,\ntres botones que no son de nada\ny una radio que solo sintoniza la lluvia."
+    },
+    {
+     "type": "verse",
+     "text": "Dejó también un modo de doblar la ropa\ncomo quien dobla un secreto,\ny un silencio largo, de domingo,\nque todavía se sienta a la mesa."
+    },
+    {
+     "type": "verse",
+     "text": "Los abogados no saben qué hacer\ncon estas pertenencias sin precio.\nNo caben en un testamento,\nno se pueden vender en la feria."
+    },
+    {
+     "type": "verse",
+     "text": "Yo las guardo en el bolsillo izquierdo,\nel del pecho, el que late.\nA veces, cuando nadie me ve,\nsaco el olor a membrillo y lo respiro."
+    },
+    {
+     "type": "verse",
+     "text": "Mi madre dice que estoy grande\npara hablar con una radio apagada.\nPero ella no sabe\nque la lluvia siempre contesta."
+    }
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L10-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A qué huele el delantal de la abuela?",
+     "why": "Estrofa 1: «un delantal con olor a membrillo».",
+     "options": [
+      "A domingo.",
+      "A pan.",
+      "A lluvia.",
+      "A membrillo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El domingo se asocia al silencio.",
+      "No se menciona.",
+      "La lluvia aparece en la radio.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T001-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿Dónde guarda el hablante las cosas que heredó?",
+     "why": "Estrofa 4: «Yo las guardo en el bolsillo izquierdo, / el del pecho».",
+     "options": [
+      "En la feria.",
+      "En el bolsillo izquierdo, el del pecho.",
+      "En un testamento.",
+      "En la radio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se pueden vender en la feria.",
+      "",
+      "Dice que no caben en un testamento.",
+      "La radio es parte de la herencia."
+     ]
+    },
+    {
+     "id": "L10-T001-Q3",
+     "skill": "interpretar",
+     "task": "hablante",
+     "stem": "¿Quién es el hablante lírico del poema?",
+     "why": "Habla de «mi abuela» y de lo que heredó: es un nieto o nieta.",
+     "options": [
+      "La abuela que hace su testamento.",
+      "Un nieto o nieta que recuerda a su abuela fallecida.",
+      "Un abogado que revisa una herencia.",
+      "La madre del hablante."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Se habla de ella en tercera persona.",
+      "",
+      "Los abogados se mencionan, pero no hablan.",
+      "La madre aparece en la última estrofa."
+     ]
+    },
+    {
+     "id": "L10-T001-Q4",
+     "skill": "interpretar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema del poema?",
+     "why": "Lo heredado no tiene precio, pero se guarda en el corazón.",
+     "options": [
+      "El miedo a la lluvia.",
+      "Los problemas legales de una herencia.",
+      "La importancia de ahorrar dinero.",
+      "El valor afectivo de los recuerdos que deja un ser querido."
+     ],
+     "answer": 3,
+     "distractors": [
+      "La lluvia es una imagen de compañía.",
+      "Los abogados son solo un contraste.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T001-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué sugiere el verso «una radio que solo sintoniza la lluvia»?",
+     "why": "La estática de una radio vieja suena como lluvia: imagen de algo antiguo y querido.",
+     "options": [
+      "Que siempre llueve en la casa.",
+      "Que la abuela odiaba la radio.",
+      "Que la radio informa el pronóstico del tiempo.",
+      "Que la radio ya no funciona bien y solo emite ruido, como de lluvia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es literal.",
+      "No se dice.",
+      "Es una imagen poética.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T001-Q6",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué significa doblar la ropa «como quien dobla un secreto»?",
+     "why": "La comparación destaca el cuidado de un gesto cotidiano.",
+     "options": [
+      "Que escondía cosas entre la ropa.",
+      "Que la abuela lo hacía con cuidado, delicadeza e intimidad.",
+      "Que nadie sabía doblar ropa.",
+      "Que doblaba mal la ropa."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es una comparación.",
+      "",
+      "No es el sentido.",
+      "No se critica."
+     ]
+    },
+    {
+     "id": "L10-T001-Q7",
+     "skill": "interpretar",
+     "task": "personificacion",
+     "para": 2,
+     "stem": "¿Qué figura literaria aparece en «un silencio largo… que todavía se sienta a la mesa»?",
+     "why": "El silencio realiza una acción humana: sentarse a la mesa.",
+     "options": [
+      "Personificación.",
+      "Enumeración.",
+      "Onomatopeya.",
+      "Hipérbole."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Hay enumeración en la estrofa 1, no aquí.",
+      "No imita un sonido.",
+      "No hay exageración principal."
+     ]
+    },
+    {
+     "id": "L10-T001-Q8",
+     "skill": "interpretar",
+     "task": "interpretacion",
+     "para": 2,
+     "stem": "¿Qué expresa que el silencio «todavía se sienta a la mesa»?",
+     "why": "Su ausencia ocupa un lugar en la mesa familiar.",
+     "options": [
+      "Que la mesa está vieja.",
+      "Que la familia ya no conversa porque está enojada.",
+      "Que la ausencia de la abuela se nota en los momentos familiares.",
+      "Que la abuela sigue viva."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se refiere a la mesa.",
+      "No hay enojo.",
+      "",
+      "Se habla de herencia: ha muerto."
+     ]
+    },
+    {
+     "id": "L10-T001-Q9",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 3,
+     "stem": "¿Qué contraste se plantea en la estrofa 3?",
+     "why": "Los abogados y la feria representan el precio; las pertenencias son «sin precio».",
+     "options": [
+      "Entre el valor económico y el valor afectivo de los objetos.",
+      "Entre el pasado y el futuro.",
+      "Entre la abuela y la madre.",
+      "Entre la ciudad y el campo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es lo central.",
+      "No es el foco de esa estrofa.",
+      "No aparece."
+     ]
+    },
+    {
+     "id": "L10-T001-Q10",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 4,
+     "stem": "¿A qué se refiere «el que late»?",
+     "why": "El bolsillo del pecho, «el que late», alude al corazón.",
+     "options": [
+      "Al corazón.",
+      "A un animal.",
+      "A la radio.",
+      "A un reloj."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "La radio no late.",
+      "No hay reloj en el poema."
+     ]
+    },
+    {
+     "id": "L10-T001-Q11",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 5,
+     "stem": "¿Qué sentido tiene el último verso «la lluvia siempre contesta»?",
+     "why": "La lluvia (asociada a la radio de la abuela) responde: el recuerdo sigue vivo.",
+     "options": [
+      "Que la radio fue reparada.",
+      "Que el hablante siente que mantiene un vínculo con su abuela a través de los recuerdos.",
+      "Que siempre llueve cuando habla.",
+      "Que su madre tiene razón."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Está apagada.",
+      "",
+      "No es literal.",
+      "Dice que su madre «no sabe»."
+     ]
+    },
+    {
+     "id": "L10-T001-Q12",
+     "skill": "evaluar",
+     "task": "estructura",
+     "stem": "¿Por qué el título es «Inventario»?",
+     "why": "Un inventario es una lista de bienes: el poema enumera objetos y gestos.",
+     "options": [
+      "Porque el hablante quiere vender las cosas.",
+      "Porque la abuela tenía una tienda.",
+      "Porque el poema es un documento legal.",
+      "Porque el poema enumera lo que dejó la abuela, como una lista de bienes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se pueden vender.",
+      "No se menciona.",
+      "Imita esa forma, pero es lírico.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10-T002",
+   "n": 2,
+   "title": "Glaciares: el agua que se está yendo",
+   "type": "Artículo de divulgación",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Chile alberga cerca del 80 % de la superficie de glaciares de Sudamérica. Estas enormes masas de hielo no son solo paisajes postales: funcionan como reservas de agua dulce que se liberan lentamente durante los meses secos, alimentando ríos, cultivos y ciudades. En la zona central, en años de sequía, el deshielo de los glaciares puede aportar una parte importante del caudal de algunos ríos durante el verano.",
+    "Sin embargo, la gran mayoría de los glaciares chilenos está retrocediendo. El aumento de las temperaturas y la disminución de las precipitaciones hacen que pierdan más hielo del que acumulan cada invierno. A ello se suma el polvo y el hollín que se deposita sobre su superficie: al oscurecer el hielo, este absorbe más radiación solar y se derrite más rápido.",
+    {
+     "type": "table",
+     "caption": "Factores que afectan a los glaciares",
+     "headers": [
+      "Factor",
+      "Efecto sobre el glaciar"
+     ],
+     "rows": [
+      [
+       "Aumento de temperatura",
+       "Más derretimiento en verano"
+      ],
+      [
+       "Menos precipitación",
+       "Menos nieve que se transforme en hielo"
+      ],
+      [
+       "Polvo y hollín",
+       "El hielo absorbe más calor"
+      ],
+      [
+       "Actividad humana cercana",
+       "Puede dañar glaciares pequeños"
+      ]
+     ],
+     "source": ""
+    },
+    "Los científicos distinguen entre glaciares descubiertos, de hielo visible, y glaciares rocosos, cubiertos por detritos. Estos últimos son menos conocidos, pero en la zona norte y central pueden almacenar volúmenes de agua significativos, y su derretimiento es más lento gracias a la capa de rocas que los protege del sol.",
+    "¿Qué se puede hacer? Las soluciones combinan escalas: a nivel global, reducir las emisiones que calientan el planeta; a nivel local, proteger los glaciares de actividades que los dañen directamente y monitorear su evolución. Cada glaciar que desaparece es un embalse natural que no volverá a llenarse en escala humana."
+   ],
+   "glossary": [
+    [
+     "detritos",
+     "restos de rocas y material suelto"
+    ],
+    [
+     "hollín",
+     "polvo negro que deja el humo"
+    ],
+    [
+     "caudal",
+     "cantidad de agua que lleva un río"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué porcentaje de la superficie de glaciares de Sudamérica está en Chile, según el texto?",
+     "why": "Párrafo 1: «cerca del 80 % de la superficie de glaciares de Sudamérica».",
+     "options": [
+      "Cerca del 50 %.",
+      "Cerca del 80 %.",
+      "Cerca del 20 %.",
+      "El 100 %."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No se menciona.",
+      "No es la cifra del texto."
+     ]
+    },
+    {
+     "id": "L10-T002-Q2",
+     "skill": "localizar",
+     "task": "tabla",
+     "para": 3,
+     "stem": "Según la tabla, ¿qué efecto produce el polvo y el hollín?",
+     "why": "La fila «Polvo y hollín» indica: «El hielo absorbe más calor».",
+     "options": [
+      "Puede dañar glaciares pequeños.",
+      "Más derretimiento en verano.",
+      "El hielo absorbe más calor.",
+      "Menos nieve que se transforme en hielo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Corresponde a la actividad humana cercana.",
+      "Corresponde al aumento de temperatura.",
+      "",
+      "Corresponde a la menor precipitación."
+     ]
+    },
+    {
+     "id": "L10-T002-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Por qué los glaciares rocosos se derriten más lentamente?",
+     "why": "Párrafo 4: «su derretimiento es más lento gracias a la capa de rocas».",
+     "options": [
+      "Porque están en el sur.",
+      "Porque tienen más hielo visible.",
+      "Porque reciben más nieve.",
+      "Porque una capa de rocas los protege del sol."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto dice que están en el norte y centro.",
+      "Esos son los descubiertos.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T002-Q4",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cuáles son dos causas del retroceso de los glaciares mencionadas en el párrafo 2?",
+     "why": "«El aumento de las temperaturas y la disminución de las precipitaciones».",
+     "options": [
+      "Aumento de las temperaturas y disminución de las precipitaciones.",
+      "Turismo y pesca.",
+      "Volcanes y vientos.",
+      "Exceso de lluvias y terremotos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se mencionan.",
+      "No se mencionan.",
+      "No se mencionan."
+     ]
+    },
+    {
+     "id": "L10-T002-Q5",
+     "skill": "interpretar",
+     "task": "funcion_glaciar",
+     "para": 1,
+     "stem": "¿Por qué el texto afirma que los glaciares «no son solo paisajes postales»?",
+     "why": "A continuación explica que «funcionan como reservas de agua dulce».",
+     "options": [
+      "Para destacar su función como reservas de agua dulce.",
+      "Para decir que son feos.",
+      "Para criticar a los turistas.",
+      "Para promocionar el turismo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Dice que son paisajes postales, es decir, hermosos.",
+      "No hay crítica.",
+      "No es su propósito."
+     ]
+    },
+    {
+     "id": "L10-T002-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Por qué el hielo oscurecido se derrite más rápido?",
+     "why": "«al oscurecer el hielo, este absorbe más radiación solar y se derrite más rápido».",
+     "options": [
+      "Porque se rompe con el polvo.",
+      "Porque recibe más lluvia.",
+      "Porque pesa más.",
+      "Porque absorbe más radiación solar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El problema es el calor absorbido.",
+      "No se dice.",
+      "No se dice.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T002-Q7",
+     "skill": "interpretar",
+     "task": "funcion_tabla",
+     "para": 3,
+     "stem": "¿Qué función cumple la tabla en el texto?",
+     "why": "Ordena de forma breve la información causa-efecto del párrafo 2 y agrega un factor.",
+     "options": [
+      "Explicar cómo se forman los glaciares.",
+      "Presentar la opinión del autor.",
+      "Sintetizar los factores que afectan a los glaciares y sus efectos.",
+      "Mostrar cifras de cuántos glaciares hay."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Muestra amenazas, no su formación.",
+      "Es informativa.",
+      "",
+      "No hay cifras."
+     ]
+    },
+    {
+     "id": "L10-T002-Q8",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 4,
+     "stem": "¿En qué se diferencian los glaciares descubiertos y los rocosos?",
+     "why": "Párrafo 4: «descubiertos, de hielo visible, y glaciares rocosos, cubiertos por detritos».",
+     "options": [
+      "Los descubiertos tienen hielo visible; los rocosos están cubiertos por detritos.",
+      "Los descubiertos solo existen en el norte.",
+      "Los rocosos no tienen agua.",
+      "Los rocosos son más conocidos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se dice.",
+      "Pueden almacenar volúmenes significativos.",
+      "El texto dice que son menos conocidos."
+     ]
+    },
+    {
+     "id": "L10-T002-Q9",
+     "skill": "interpretar",
+     "task": "vocabulario_contexto",
+     "para": 4,
+     "stem": "En el párrafo 4, ¿qué significa «significativos»?",
+     "why": "Volúmenes «significativos» de agua son cantidades importantes.",
+     "options": [
+      "Importantes, considerables.",
+      "Pequeños.",
+      "Que tienen un significado oculto.",
+      "Contaminados."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es lo contrario.",
+      "No es el sentido en este contexto.",
+      "No se relaciona."
+     ]
+    },
+    {
+     "id": "L10-T002-Q10",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué quiere decir que un glaciar es «un embalse natural que no volverá a llenarse en escala humana»?",
+     "why": "Compara el glaciar con un embalse; formarse otra vez tardaría muchísimo más que una vida humana.",
+     "options": [
+      "Que el agua vuelve cada invierno.",
+      "Que los embalses artificiales son mejores.",
+      "Que su pérdida es prácticamente irreversible para nuestras generaciones.",
+      "Que los glaciares se pueden reconstruir fácilmente."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Pierden más de lo que acumulan.",
+      "No compara eso.",
+      "",
+      "Dice lo contrario."
+     ]
+    },
+    {
+     "id": "L10-T002-Q11",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal del texto?",
+     "why": "Es un artículo de divulgación: explica funciones, amenazas y posibles acciones.",
+     "options": [
+      "Narrar una expedición a un glaciar.",
+      "Vender viajes a la Patagonia.",
+      "Criticar a los científicos.",
+      "Informar sobre la importancia de los glaciares y los riesgos que enfrentan."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hay narración.",
+      "No hay publicidad.",
+      "Se apoya en ellos.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T002-Q12",
+     "skill": "evaluar",
+     "task": "estructura",
+     "para": 5,
+     "stem": "¿Por qué el texto termina con una pregunta y propuestas?",
+     "why": "Estructura problema-solución: la pregunta introduce las medidas globales y locales.",
+     "options": [
+      "Para presentar un nuevo problema.",
+      "Para pasar del problema a las posibles soluciones.",
+      "Para cambiar de tema.",
+      "Para dejar al lector sin respuesta."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Presenta soluciones.",
+      "",
+      "Sigue con los glaciares.",
+      "Sí responde."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "herencia",
+   "Bienes que se reciben de alguien que murió.",
+   "legado",
+   "Mi abuela dejó en herencia un delantal.",
+   ""
+  ],
+  [
+   "pertenencia",
+   "Objeto que es de alguien.",
+   "posesión",
+   "Pertenencias sin precio.",
+   ""
+  ],
+  [
+   "testamento",
+   "Documento con la voluntad de alguien sobre sus bienes.",
+   "legado",
+   "No caben en un testamento.",
+   ""
+  ],
+  [
+   "sintonizar",
+   "Captar una emisora en la radio.",
+   "captar",
+   "Una radio que solo sintoniza la lluvia.",
+   ""
+  ],
+  [
+   "inventario",
+   "Lista ordenada de bienes.",
+   "registro",
+   "Inventario de mi abuela.",
+   ""
+  ],
+  [
+   "albergar",
+   "Contener o dar refugio.",
+   "acoger",
+   "Chile alberga muchos glaciares.",
+   "expulsar"
+  ],
+  [
+   "retroceder",
+   "Ir hacia atrás.",
+   "replegarse",
+   "Los glaciares retroceden.",
+   "avanzar"
+  ],
+  [
+   "precipitación",
+   "Agua que cae de la atmósfera.",
+   "lluvia",
+   "Disminución de las precipitaciones.",
+   ""
+  ],
+  [
+   "depositar",
+   "Dejar algo sobre una superficie.",
+   "posar",
+   "El hollín se deposita.",
+   "retirar"
+  ],
+  [
+   "absorber",
+   "Atraer y retener.",
+   "captar",
+   "Absorbe radiación.",
+   "reflejar"
+  ],
+  [
+   "monitorear",
+   "Observar y medir algo de forma continua.",
+   "vigilar",
+   "Monitorear su evolución.",
+   "descuidar"
+  ],
+  [
+   "irreversible",
+   "Que no se puede revertir.",
+   "definitivo",
+   "Una pérdida irreversible.",
+   "reversible"
+  ],
+  [
+   "significativo",
+   "Importante o considerable.",
+   "relevante",
+   "Volúmenes significativos.",
+   "insignificante"
+  ],
+  [
+   "reserva",
+   "Cantidad guardada para el futuro.",
+   "depósito",
+   "Reservas de agua dulce.",
+   ""
+  ],
+  [
+   "emisión",
+   "Gas o sustancia expulsada.",
+   "expulsión",
+   "Reducir las emisiones.",
+   ""
+  ],
+  [
+   "liberar",
+   "Dejar salir.",
+   "soltar",
+   "El agua se libera lentamente.",
+   "retener"
+  ],
+  [
+   "escaso",
+   "Poco abundante.",
+   "insuficiente",
+   "Agua escasa.",
+   "abundante"
+  ]
+ ],
+ "ortho": [
+  [
+   "herencia",
+   [
+    "erencia",
+    "herensia"
+   ],
+   "Herencia lleva h inicial y c.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "membrillo",
+   [
+    "menbrillo",
+    "membriyo"
+   ],
+   "Antes de b se escribe m.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "glaciar",
+   [
+    "glasiar",
+    "glaciár"
+   ],
+   "Glaciar se escribe con c y es aguda terminada en r: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hollín",
+   [
+    "ollín",
+    "hoyín"
+   ],
+   "Hollín lleva h inicial, ll y tilde (aguda en n).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "absorbe",
+   [
+    "absorve",
+    "avsorbe"
+   ],
+   "Absorber se escribe con b.",
+   "El hielo oscuro ___ más calor. ¿Qué palabra va?"
+  ],
+  [
+   "detritos",
+   [
+    "detrítos",
+    "detritoz"
+   ],
+   "Grave terminada en s: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "porque",
+   [
+    "por que",
+    "porqué"
+   ],
+   "«Porque» une causa y efecto.",
+   "Se derrite ___ absorbe más radiación. ¿Qué palabra va?"
+  ],
+  [
+   "evolución",
+   [
+    "evolusión",
+    "ebolución"
+   ],
+   "Evolución: v y tilde (aguda en n).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "vaya",
+   [
+    "valla",
+    "baya"
+   ],
+   "Vaya (ir); valla (cerca); baya (fruto).",
+   "Ojalá que el glaciar no se ___ para siempre."
+  ],
+  [
+   "reflexión",
+   [
+    "reflección",
+    "reflexion"
+   ],
+   "Reflexión con x y tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "desierto",
+   [
+    "desiérto",
+    "dezierto"
+   ],
+   "Grave en vocal: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "sequía",
+   [
+    "sequia",
+    "sekía"
+   ],
+   "Sequía: tilde en el hiato.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "océano",
+   [
+    "oceano",
+    "océanno"
+   ],
+   "Esdrújula: siempre lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "atmósfera",
+   [
+    "atmosfera",
+    "atmózfera"
+   ],
+   "Esdrújula: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hielo",
+   [
+    "yelo",
+    "ielo"
+   ],
+   "Las palabras que empiezan con hie llevan h.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hemisferio",
+   [
+    "emisferio",
+    "hemisfério"
+   ],
+   "Hemisferio lleva h inicial y no lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "estrofa",
+   [
+    "extrofa",
+    "estrófa"
+   ],
+   "Estrofa con s, grave sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "metáfora",
+   [
+    "metafora",
+    "metáfra"
+   ],
+   "Esdrújula: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Chile alberga, según los científicos, muchos glaciares.",
+   [
+    "Chile alberga según los científicos, muchos glaciares.",
+    "Chile, alberga según los científicos muchos glaciares."
+   ],
+   "Los incisos van entre dos comas.",
+   "¿Cuál oración está bien puntuada?"
+  ],
+  [
+   "proteger",
+   [
+    "protejer",
+    "proteguer"
+   ],
+   "Los verbos en -ger se escriben con g.",
+   "¿Cuál palabra está bien escrita?"
+  ]
+ ]
+}

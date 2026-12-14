@@ -1,0 +1,784 @@
+{
+ "level": "L02",
+ "texts": [
+  {
+   "id": "L02-T001",
+   "n": 1,
+   "title": "La semilla de Amanda",
+   "type": "Cuento",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Amanda encontró una semilla café en el patio de su abuela. Era pequeña como una lenteja.",
+    "La plantó en un macetero y la regó todas las mañanas. Pasaron muchos días y no salía nada.",
+    "—Ten paciencia —le dijo su abuela—. Las semillas trabajan escondidas.",
+    "Una mañana, Amanda vio una hojita verde asomándose en la tierra. Saltó de alegría y corrió a mostrársela a su abuela."
+   ],
+   "glossary": [
+    [
+     "macetero",
+     "recipiente donde se ponen plantas"
+    ],
+    [
+     "paciencia",
+     "capacidad de esperar con calma"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde encontró Amanda la semilla?",
+     "why": "El párrafo 1 dice: «Amanda encontró una semilla café en el patio de su abuela».",
+     "options": [
+      "En el patio de su abuela",
+      "En la sala de clases",
+      "En una tienda de plantas"
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El cuento no menciona una sala de clases.",
+      "No la compró: la encontró."
+     ]
+    },
+    {
+     "id": "L02-T001-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 2,
+     "stem": "¿Qué hizo Amanda después de plantar la semilla?",
+     "why": "El párrafo 2 dice que «la regó todas las mañanas».",
+     "options": [
+      "Se la regaló a su abuela.",
+      "La regó todas las mañanas.",
+      "La guardó en su mochila."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La abuela le da un consejo, pero Amanda no le regala la semilla.",
+      "",
+      "Eso no ocurre en el cuento."
+     ]
+    },
+    {
+     "id": "L02-T001-Q3",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué quiere decir la abuela con «Las semillas trabajan escondidas»?",
+     "why": "La abuela explica que la semilla crece bajo tierra antes de que veamos la hojita.",
+     "options": [
+      "Que hay que esconder las semillas.",
+      "Que la semilla se perdió.",
+      "Que la semilla está creciendo bajo la tierra, aunque no se vea."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La abuela no da ese consejo.",
+      "La abuela pide paciencia porque la semilla sí está creciendo.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T001-Q4",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 4,
+     "stem": "¿Por qué Amanda saltó de alegría?",
+     "why": "Amanda esperó muchos días y por fin vio una hojita verde: por eso salta de alegría.",
+     "options": [
+      "Porque por fin vio salir una hojita de su semilla.",
+      "Porque su abuela le regaló un juguete.",
+      "Porque terminó de regar."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No hay ningún juguete en el cuento.",
+      "Regar era lo de todos los días; la alegría fue por la hojita."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02-T002",
+   "n": 2,
+   "title": "Cómo hacer una brocheta de frutas",
+   "type": "Receta",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Ingredientes"
+    },
+    {
+     "type": "boxes",
+     "caption": "Necesitas",
+     "items": [
+      {
+       "icon": "🍓",
+       "title": "Frutas",
+       "text": "Frutillas, plátano y uva."
+      },
+      {
+       "icon": "🍢",
+       "title": "Palitos",
+       "text": "Dos palitos de brocheta."
+      },
+      {
+       "icon": "🥣",
+       "title": "Un plato",
+       "text": "Para servir."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Preparación"
+    },
+    "1. Pide a un adulto que pele el plátano y lo corte en rodajas.",
+    "2. Lava las frutillas y las uvas.",
+    "3. Ensarta las frutas en el palito: una frutilla, una rodaja de plátano y una uva. Repite hasta llenar el palito.",
+    "4. Sirve en el plato y ¡a disfrutar!"
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L02-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué frutas se usan en la brocheta?",
+     "why": "El recuadro «Frutas» dice: «Frutillas, plátano y uva».",
+     "options": [
+      "Naranja, plátano y melón",
+      "Manzana, pera y kiwi",
+      "Frutillas, plátano y uva"
+     ],
+     "answer": 2,
+     "distractors": [
+      "Solo el plátano aparece en la receta.",
+      "Esas frutas no aparecen en la receta.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T002-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 4,
+     "stem": "¿Qué se hace justo después de lavar las frutillas y las uvas?",
+     "why": "El paso 3, que sigue al lavado, es ensartar las frutas en el palito.",
+     "options": [
+      "Pelar el plátano.",
+      "Servir en el plato.",
+      "Ensartar las frutas en el palito."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso es el paso 1, antes de lavar.",
+      "Eso es el último paso.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T002-Q3",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Para qué sirven los números 1, 2, 3 y 4?",
+     "why": "En una receta, los números indican en qué orden se hacen los pasos.",
+     "options": [
+      "Para mostrar el orden de los pasos.",
+      "Para decir cuántos palitos hay.",
+      "Para contar las frutas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Los palitos aparecen en el recuadro de ingredientes.",
+      "Los números no cuentan frutas, ordenan las acciones."
+     ]
+    },
+    {
+     "id": "L02-T002-Q4",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Para qué se escribió este texto?",
+     "why": "Las recetas son instructivos: enseñan a hacer algo paso a paso.",
+     "options": [
+      "Para invitar a una fiesta.",
+      "Para enseñar a preparar una brocheta de frutas.",
+      "Para contar la historia de un plátano."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No dice cuándo ni dónde hay una fiesta.",
+      "",
+      "No es un cuento: no tiene personajes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02-T003",
+   "n": 3,
+   "title": "El zorro y la gaviota",
+   "type": "Fábula",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Un zorro muy presumido vivía cerca del mar. Siempre decía que era el animal más rápido de la costa.",
+    "Un día desafió a una gaviota: —Te apuesto a que llego primero a la roca grande.",
+    "La gaviota aceptó. El zorro corrió por la arena, pero la roca estaba en medio del agua. La gaviota voló sobre las olas y llegó en un momento.",
+    "El zorro, mojado y cansado, aprendió que cada uno tiene sus propios talentos."
+   ],
+   "glossary": [
+    [
+     "presumido",
+     "que se cree mejor que los demás"
+    ],
+    [
+     "desafiar",
+     "invitar a alguien a competir"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T003-Q1",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 1,
+     "stem": "¿Cómo era el zorro?",
+     "why": "El párrafo 1 dice: «Un zorro muy presumido».",
+     "options": [
+      "Generoso",
+      "Tímido",
+      "Presumido"
+     ],
+     "answer": 2,
+     "distractors": [
+      "El texto no muestra que compartiera algo.",
+      "El zorro hablaba de sí mismo todo el tiempo: no era tímido.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T003-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Dónde estaba la roca grande?",
+     "why": "El párrafo 3 dice: «la roca estaba en medio del agua».",
+     "options": [
+      "Sobre una montaña",
+      "En medio del agua",
+      "En la arena"
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona una montaña.",
+      "",
+      "El zorro corrió por la arena, pero la roca no estaba ahí."
+     ]
+    },
+    {
+     "id": "L02-T003-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué ganó la gaviota?",
+     "why": "La roca estaba en el agua y la gaviota pudo llegar volando.",
+     "options": [
+      "Porque el zorro se quedó dormido.",
+      "Porque podía volar sobre el agua.",
+      "Porque la gaviota hizo trampa."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El zorro no se durmió: corrió y se mojó.",
+      "",
+      "La gaviota usó su talento, no hizo trampa."
+     ]
+    },
+    {
+     "id": "L02-T003-Q4",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 4,
+     "stem": "¿Qué enseñanza deja la fábula?",
+     "why": "El párrafo 4 lo dice: el zorro «aprendió que cada uno tiene sus propios talentos».",
+     "options": [
+      "Las gaviotas no deben competir.",
+      "Cada uno tiene sus propios talentos.",
+      "Hay que correr siempre por la arena."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La fábula no dice eso.",
+      "",
+      "Es un detalle de la historia, no la enseñanza."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "macetero",
+   "Recipiente donde se ponen plantas.",
+   "maceta",
+   "El cactus vive en un macetero.",
+   ""
+  ],
+  [
+   "paciencia",
+   "Capacidad de esperar con calma.",
+   "calma",
+   "Ten paciencia, ya viene el bus.",
+   ""
+  ],
+  [
+   "asomarse",
+   "Mostrarse un poco.",
+   "aparecer",
+   "El sol se asoma entre las nubes.",
+   ""
+  ],
+  [
+   "ingrediente",
+   "Lo que se usa para preparar una comida.",
+   "componente",
+   "La harina es un ingrediente del pan.",
+   ""
+  ],
+  [
+   "ensartar",
+   "Pasar algo por un hilo o palito.",
+   "atravesar",
+   "Ensarté las cuentas en un hilo.",
+   ""
+  ],
+  [
+   "rodaja",
+   "Trozo redondo y delgado.",
+   "tajada",
+   "Corté el plátano en rodajas.",
+   ""
+  ],
+  [
+   "presumido",
+   "Que se cree mejor que los demás.",
+   "vanidoso",
+   "El gallo presumido cantaba muy fuerte.",
+   ""
+  ],
+  [
+   "desafiar",
+   "Invitar a alguien a competir.",
+   "retar",
+   "Mi hermano me desafió a una carrera.",
+   ""
+  ],
+  [
+   "talento",
+   "Algo que una persona hace muy bien.",
+   "habilidad",
+   "Pintar es su talento.",
+   ""
+  ],
+  [
+   "costa",
+   "Tierra que está junto al mar.",
+   "orilla",
+   "Chile tiene una costa muy larga.",
+   ""
+  ],
+  [
+   "alegría",
+   "Sentimiento de estar feliz.",
+   "felicidad",
+   "Gritó de alegría al ver a su perro.",
+   ""
+  ],
+  [
+   "servir",
+   "Poner la comida en el plato.",
+   "presentar",
+   "Mamá va a servir la once.",
+   ""
+  ],
+  [
+   "valiente",
+   "Que no tiene miedo ante el peligro.",
+   "valeroso",
+   "El bombero valiente apagó el fuego.",
+   "cobarde"
+  ],
+  [
+   "alegre",
+   "Que siente o da alegría.",
+   "contento",
+   "La fiesta fue muy alegre.",
+   "triste"
+  ],
+  [
+   "rápido",
+   "Que se mueve con mucha velocidad.",
+   "veloz",
+   "El guepardo es muy rápido.",
+   "lento"
+  ],
+  [
+   "generoso",
+   "Que comparte con los demás.",
+   "dadivoso",
+   "Mi vecino es generoso con sus frutas.",
+   "egoísta"
+  ],
+  [
+   "tranquilo",
+   "Que está en calma.",
+   "sereno",
+   "El lago estaba tranquilo.",
+   "inquieto"
+  ],
+  [
+   "ordenado",
+   "Que tiene cada cosa en su lugar.",
+   "organizado",
+   "Mi estante está ordenado.",
+   "desordenado"
+  ],
+  [
+   "antiguo",
+   "De hace mucho tiempo.",
+   "viejo",
+   "Mi abuelo tiene un reloj antiguo.",
+   "moderno"
+  ],
+  [
+   "ancho",
+   "Que tiene mucho espacio de lado a lado.",
+   "amplio",
+   "El río es muy ancho.",
+   "angosto"
+  ],
+  [
+   "pesado",
+   "Que pesa mucho.",
+   "macizo",
+   "La mochila está pesada.",
+   "liviano"
+  ],
+  [
+   "divertido",
+   "Que hace pasarlo bien.",
+   "entretenido",
+   "El juego fue divertido.",
+   "aburrido"
+  ],
+  [
+   "amable",
+   "Que trata bien a los demás.",
+   "cortés",
+   "La señora fue amable conmigo.",
+   "grosero"
+  ],
+  [
+   "húmedo",
+   "Un poco mojado.",
+   "mojado",
+   "El pasto está húmedo.",
+   "seco"
+  ],
+  [
+   "cansado",
+   "Que necesita descansar.",
+   "agotado",
+   "Llegué cansado del paseo.",
+   "descansado"
+  ],
+  [
+   "encender",
+   "Hacer que algo funcione o dé luz.",
+   "prender",
+   "Voy a encender la lámpara.",
+   "apagar"
+  ],
+  [
+   "olvidar",
+   "Dejar de recordar algo.",
+   "descuidar",
+   "No olvides tu colación.",
+   "recordar"
+  ],
+  [
+   "llegar",
+   "Alcanzar un lugar.",
+   "arribar",
+   "El bus va a llegar pronto.",
+   "partir"
+  ],
+  [
+   "ganar",
+   "Obtener la victoria.",
+   "vencer",
+   "Mi equipo quiere ganar.",
+   "perder"
+  ],
+  [
+   "empezar",
+   "Dar inicio a algo.",
+   "comenzar",
+   "Vamos a empezar la clase.",
+   "terminar"
+  ],
+  [
+   "dentro",
+   "En la parte de adentro.",
+   "adentro",
+   "El gato está dentro de la caja.",
+   "fuera"
+  ],
+  [
+   "mucho",
+   "En gran cantidad.",
+   "bastante",
+   "Tengo mucho sueño.",
+   "poco"
+  ],
+  [
+   "blando",
+   "Que se hunde al tocarlo.",
+   "suave",
+   "El cojín es blando.",
+   "duro"
+  ],
+  [
+   "hermoso",
+   "Muy bonito.",
+   "bello",
+   "El atardecer es hermoso.",
+   "feo"
+  ],
+  [
+   "recoger",
+   "Juntar lo que está en el suelo.",
+   "levantar",
+   "Hay que recoger los juguetes.",
+   "botar"
+  ],
+  [
+   "nervioso",
+   "Inquieto por algo que va a pasar.",
+   "ansioso",
+   "Estaba nervioso antes de la prueba.",
+   "calmado"
+  ],
+  [
+   "cuidar",
+   "Proteger a alguien o algo.",
+   "proteger",
+   "Hay que cuidar a las mascotas.",
+   "descuidar"
+  ]
+ ],
+ "ortho": [
+  [
+   "Amanda",
+   [
+    "amanda",
+    "AManda"
+   ],
+   "Los nombres de personas empiezan con mayúscula.",
+   "¿Cómo se escribe el nombre?"
+  ],
+  [
+   "gaviota",
+   [
+    "gabiota",
+    "gaviyota"
+   ],
+   "Gaviota se escribe con v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "zorro",
+   [
+    "sorro",
+    "zoro"
+   ],
+   "Zorro se escribe con z y rr.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "guinda",
+   [
+    "ginda",
+    "quinda"
+   ],
+   "Para el sonido /gin/ suave escribimos «guin».",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hoja",
+   [
+    "oja",
+    "hojja"
+   ],
+   "Hoja lleva h al comienzo.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "¿Dónde está la roca?",
+   [
+    "Dónde está la roca?",
+    "¿Dónde está la roca"
+   ],
+   "Las preguntas llevan signo al inicio (¿) y al final (?).",
+   "¿Qué pregunta está bien escrita?"
+  ],
+  [
+   "plátano",
+   [
+    "platano",
+    "plátanno"
+   ],
+   "Plátano lleva tilde en la primera a.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "embudo",
+   [
+    "enbudo",
+    "embuto"
+   ],
+   "Antes de b se escribe m.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hielo",
+   [
+    "yelo",
+    "ielo"
+   ],
+   "Hielo empieza con hie.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "huevo",
+   [
+    "güevo",
+    "uevo"
+   ],
+   "Las palabras que empiezan con hue se escriben con h.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "jirafa",
+   [
+    "girafa",
+    "jiraffa"
+   ],
+   "Jirafa se escribe con j.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "gente",
+   [
+    "jente",
+    "guente"
+   ],
+   "Gente se escribe con g.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "lluvia",
+   [
+    "yuvia",
+    "lluvía"
+   ],
+   "Lluvia se escribe con ll y v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "bombero",
+   [
+    "vombero",
+    "bonbero"
+   ],
+   "Antes de b se escribe m.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Los niños juegan en el patio.",
+   [
+    "los niños juegan en el patio.",
+    "Los niños juegan en el patio"
+   ],
+   "Mayúscula al inicio, punto al final.",
+   "¿Qué oración está bien escrita?"
+  ],
+  [
+   "¡Qué lindo día!",
+   [
+    "Qué lindo día!",
+    "¡Qué lindo día"
+   ],
+   "Las exclamaciones llevan ¡ al inicio y ! al final.",
+   "¿Qué exclamación está bien escrita?"
+  ],
+  [
+   "cielo",
+   [
+    "sielo",
+    "zielo"
+   ],
+   "Cielo se escribe con c.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "taza",
+   [
+    "tasa",
+    "tazza"
+   ],
+   "Taza (para tomar té) se escribe con z.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "yema",
+   [
+    "llema",
+    "iema"
+   ],
+   "Yema se escribe con y.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hormiga",
+   [
+    "ormiga",
+    "hormija"
+   ],
+   "Hormiga lleva h.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "cumpleaños",
+   [
+    "cunpleaños",
+    "cumpleanos"
+   ],
+   "Antes de p se escribe m.",
+   "¿Cuál palabra está bien escrita?"
+  ]
+ ]
+}

@@ -1,0 +1,891 @@
+{
+ "level": "L04",
+ "texts": [
+  {
+   "id": "L04-T001",
+   "n": 1,
+   "title": "La bicicleta de dos dueños",
+   "type": "Cuento",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Benja y Martina eran vecinos y siempre peleaban por todo: por la pelota, por el columpio y hasta por el último pan de la once.",
+    "Un sábado, la tía Rosa les regaló una bicicleta azul. —Es para los dos —les dijo—. Ustedes deciden cómo usarla.",
+    "Al principio fue un desastre. Benja quería andar en la mañana y Martina también. Los dos tironeaban el manubrio y ninguno avanzaba.",
+    "Entonces Martina tuvo una idea: —¿Y si yo pedaleo y tú vas en el asiento de atrás tocando la bocina? Después cambiamos.",
+    "Benja aceptó, aunque no muy convencido. Pero cuando bajaron la cuesta riendo y tocando la bocina, se dio cuenta de que era mucho más divertido andar juntos que pelear.",
+    "Desde ese día, la bicicleta azul se convirtió en la nave de dos capitanes."
+   ],
+   "glossary": [
+    [
+     "tironear",
+     "tirar con fuerza varias veces"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T001-Q1",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 1,
+     "stem": "¿Quiénes son los personajes principales?",
+     "why": "Toda la historia gira en torno al problema y la solución de Benja y Martina.",
+     "options": [
+      "Los vecinos del barrio",
+      "La tía Rosa y Benja",
+      "Benja y Martina",
+      "Martina y la tía Rosa"
+     ],
+     "answer": 2,
+     "distractors": [
+      "No hay otros vecinos en el cuento.",
+      "La tía Rosa aparece poco: solo entrega el regalo.",
+      "",
+      "La historia se centra en los dos niños."
+     ]
+    },
+    {
+     "id": "L04-T001-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Quién regaló la bicicleta?",
+     "why": "El párrafo 2 dice: «la tía Rosa les regaló una bicicleta azul».",
+     "options": [
+      "Un vecino",
+      "La mamá de Martina",
+      "Benja",
+      "La tía Rosa"
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto nombra a la tía Rosa.",
+      "No aparece en el cuento.",
+      "Benja recibe el regalo, no lo da.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T001-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué «ninguno avanzaba» al principio?",
+     "why": "El párrafo 3: «Los dos tironeaban el manubrio y ninguno avanzaba».",
+     "options": [
+      "Porque estaba lloviendo.",
+      "Porque los dos tiraban el manubrio al mismo tiempo.",
+      "Porque la bicicleta estaba rota.",
+      "Porque no sabían andar en bicicleta."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona la lluvia.",
+      "",
+      "El texto no dice que estuviera rota.",
+      "El problema era otro: los dos querían usarla."
+     ]
+    },
+    {
+     "id": "L04-T001-Q4",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 4,
+     "stem": "¿Para qué Martina propone su idea?",
+     "why": "Su idea permite turnarse y andar juntos: resuelve el conflicto.",
+     "options": [
+      "Para que Benja aprendiera a pedalear.",
+      "Para que los dos pudieran usar la bicicleta sin pelear.",
+      "Para devolverle la bicicleta a la tía.",
+      "Para quedarse ella con la bicicleta."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El texto no dice que Benja no supiera.",
+      "",
+      "No quiere devolverla.",
+      "Propone cambiar de puesto, así que comparte."
+     ]
+    },
+    {
+     "id": "L04-T001-Q5",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿Cuál es el tema principal del cuento?",
+     "why": "El cuento muestra cómo dos niños que peleaban descubren que es mejor andar juntos.",
+     "options": [
+      "Hay que obedecer siempre a las tías.",
+      "Bajar cuestas es peligroso.",
+      "Compartir y colaborar es mejor que pelear.",
+      "Las bicicletas azules son las más rápidas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la idea central.",
+      "El cuento no trata del peligro.",
+      "",
+      "Es un detalle, no el tema."
+     ]
+    },
+    {
+     "id": "L04-T001-Q6",
+     "skill": "evaluar",
+     "task": "lenguaje_figurado",
+     "para": 6,
+     "stem": "¿Qué quiere decir «la nave de dos capitanes»?",
+     "why": "Es lenguaje figurado: «dos capitanes» significa que ambos mandan y comparten.",
+     "options": [
+      "Que contrataron a dos capitanes.",
+      "Que la bicicleta ahora vuela.",
+      "Que la bicicleta se transformó en un barco.",
+      "Que la bicicleta pasó a ser de los dos por igual."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una expresión figurada.",
+      "No se dice literalmente.",
+      "Es una forma de hablar, no un cambio real.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04-T002",
+   "n": 2,
+   "title": "El remedio del rey",
+   "type": "Texto dramático breve",
+   "genre": "dramático",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "(Un salón del palacio. El REY está sentado con cara de aburrimiento. Entra la COCINERA con una bandeja.)",
+    "REY.— (Suspirando.) Nada me alegra. Ni los payasos, ni la música, ni los fuegos artificiales.",
+    "COCINERA.— Majestad, le traigo un remedio: una sopa de letras.",
+    "REY.— (Sorprendido.) ¿Una sopa? ¿Y cómo va a curarme una sopa?",
+    "COCINERA.— Es que no es para comer, majestad. Es para leer. (Le entrega un libro con tapas de colores.)",
+    "REY.— (Abre el libro, lee en silencio y de pronto se ríe a carcajadas.) ¡Un dragón que le tiene miedo a los ratones! ¡Cocinera, tráigame otro plato de estos mañana!",
+    "(La COCINERA sonríe y hace una reverencia. Se apagan las luces.)"
+   ],
+   "glossary": [
+    [
+     "reverencia",
+     "inclinación del cuerpo en señal de respeto"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T002-Q1",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Cómo se siente el rey al comienzo?",
+     "why": "La primera acotación dice «cara de aburrimiento» y él dice «Nada me alegra».",
+     "options": [
+      "Muy contento",
+      "Furioso con la cocinera",
+      "Aburrido y sin alegría",
+      "Asustado por un dragón"
+     ],
+     "answer": 2,
+     "distractors": [
+      "Dice que nada lo alegra.",
+      "No está enojado con ella.",
+      "",
+      "El dragón aparece en el libro, después."
+     ]
+    },
+    {
+     "id": "L04-T002-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué remedio le trae la cocinera?",
+     "why": "La cocinera aclara: «no es para comer… Es para leer» y le entrega un libro.",
+     "options": [
+      "Una «sopa de letras», que en realidad es un libro.",
+      "Fuegos artificiales.",
+      "Un payaso nuevo.",
+      "Una sopa de verduras caliente."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Ya los había probado.",
+      "El rey dice que los payasos no lo alegran.",
+      "El rey lo cree, pero no es para comer."
+     ]
+    },
+    {
+     "id": "L04-T002-Q3",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 1,
+     "stem": "¿Para qué sirve el texto entre paréntesis del comienzo?",
+     "why": "Son acotaciones: dan indicaciones sobre el escenario y las acciones.",
+     "options": [
+      "Para indicar el lugar y lo que hacen los personajes.",
+      "Para presentar al autor.",
+      "Para que el rey lo diga en voz alta.",
+      "Para contar el final de la obra."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No nombra a ningún autor.",
+      "Las acotaciones no se dicen: se actúan.",
+      "Describe el inicio."
+     ]
+    },
+    {
+     "id": "L04-T002-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 6,
+     "stem": "¿Por qué el rey se ríe a carcajadas?",
+     "why": "Lee sobre un dragón que le teme a los ratones y eso le da risa.",
+     "options": [
+      "Porque la cocinera hizo una broma.",
+      "Porque vio un ratón en el salón.",
+      "Porque leyó una historia graciosa en el libro.",
+      "Porque la sopa estaba rica."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Ella no hace bromas.",
+      "El ratón está en la historia que lee.",
+      "",
+      "No toma ninguna sopa."
+     ]
+    },
+    {
+     "id": "L04-T002-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 6,
+     "stem": "¿Qué quiere decir el rey con «tráigame otro plato de estos mañana»?",
+     "why": "El rey sigue el juego de la cocinera: llama «plato» al libro.",
+     "options": [
+      "Que tiene mucha hambre.",
+      "Que despedirá a la cocinera.",
+      "Que quiere una sopa de verdad.",
+      "Que quiere leer otro libro."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Habla del libro como si fuera comida, en broma.",
+      "Al contrario, está feliz con ella.",
+      "Ya entendió que era un libro.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T002-Q6",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Qué idea quiere transmitir esta obra?",
+     "why": "Lo único que alegra al rey es leer: la obra muestra el poder de la lectura.",
+     "options": [
+      "Que los reyes no deben comer sopa.",
+      "Que la lectura puede alegrar y entretener.",
+      "Que los dragones son peligrosos.",
+      "Que las cocineras deben hacer reverencias."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el mensaje.",
+      "",
+      "El dragón es un detalle del libro.",
+      "Es una acción del final, no el mensaje."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04-T003",
+   "n": 3,
+   "title": "Niños de Coquimbo limpian su playa",
+   "type": "Noticia",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Más de 200 kilos de basura retiraron en una mañana"
+    },
+    "COQUIMBO. El sábado, 45 estudiantes de cuarto básico de la Escuela Los Delfines limpiaron la playa La Herradura, acompañados por sus profesores y apoderados.",
+    "La actividad comenzó a las 9 de la mañana y terminó al mediodía. Los niños usaron guantes y bolsas de colores para separar la basura.",
+    {
+     "type": "table",
+     "caption": "Basura recolectada",
+     "headers": [
+      "Tipo de basura",
+      "Kilos"
+     ],
+     "rows": [
+      [
+       "Plásticos",
+       "95"
+      ],
+      [
+       "Latas",
+       "40"
+      ],
+      [
+       "Vidrios",
+       "35"
+      ],
+      [
+       "Colillas y otros",
+       "32"
+      ]
+     ],
+     "source": ""
+    },
+    "«Encontramos muchas tapitas de botella. Los pájaros pueden comérselas y enfermarse», contó Josefa, de 9 años.",
+    "El municipio felicitó a la escuela y anunció que instalará nuevos basureros en la playa."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L04-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Quiénes limpiaron la playa?",
+     "why": "El primer párrafo lo dice: 45 estudiantes con sus profesores y apoderados.",
+     "options": [
+      "Pescadores de Coquimbo.",
+      "Estudiantes de cuarto básico, con profesores y apoderados.",
+      "Trabajadores del municipio.",
+      "Turistas de vacaciones."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se mencionan pescadores.",
+      "",
+      "El municipio felicitó, pero no limpió.",
+      "No se mencionan turistas."
+     ]
+    },
+    {
+     "id": "L04-T003-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según la tabla, ¿qué tipo de basura se recolectó más?",
+     "why": "La tabla muestra 95 kilos de plásticos, el número mayor.",
+     "options": [
+      "Colillas y otros",
+      "Latas",
+      "Plásticos",
+      "Vidrios"
+     ],
+     "answer": 2,
+     "distractors": [
+      "32 kilos, lo menos.",
+      "40 kilos, menos que los plásticos.",
+      "",
+      "35 kilos, menos que los plásticos."
+     ]
+    },
+    {
+     "id": "L04-T003-Q3",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué información entrega la frase que está bajo el título?",
+     "why": "En las noticias, la bajada destaca el dato más llamativo del hecho.",
+     "options": [
+      "La hora en que terminó la limpieza.",
+      "El dato más importante: cuánta basura se retiró.",
+      "El nombre de la niña entrevistada.",
+      "La opinión del municipio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Eso está en el párrafo 2.",
+      "",
+      "Eso aparece más abajo.",
+      "Aparece al final."
+     ]
+    },
+    {
+     "id": "L04-T003-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 5,
+     "stem": "Según Josefa, ¿por qué es un problema que haya tapitas en la playa?",
+     "why": "Josefa dice: «Los pájaros pueden comérselas y enfermarse».",
+     "options": [
+      "Porque pesan mucho.",
+      "Porque son de colores.",
+      "Porque cortan los pies de los bañistas.",
+      "Porque los pájaros pueden comérselas y enfermarse."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Josefa no habla del peso.",
+      "El color no es el problema.",
+      "Eso podría pasar con vidrios, no lo dice Josefa.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T003-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "stem": "¿Qué se puede concluir de la noticia?",
+     "why": "La acción de los estudiantes muestra que los niños sí pueden cuidar el entorno.",
+     "options": [
+      "Los niños pueden ayudar a cuidar el medioambiente.",
+      "Solo los adultos pueden limpiar playas.",
+      "La playa La Herradura está cerrada.",
+      "Las latas son la basura más común."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Los protagonistas son niños.",
+      "El texto no dice eso.",
+      "La tabla dice que son los plásticos."
+     ]
+    },
+    {
+     "id": "L04-T003-Q6",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Con qué propósito se incluyó la tabla?",
+     "why": "Las tablas organizan datos numéricos para compararlos fácilmente.",
+     "options": [
+      "Para contar qué sintió Josefa.",
+      "Para enseñar a reciclar en casa.",
+      "Para mostrar ordenadamente cuánta basura de cada tipo se recogió.",
+      "Para decir a qué hora empezó la actividad."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso va en la cita.",
+      "No da instrucciones.",
+      "",
+      "Eso está en el párrafo 2."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "manubrio",
+   "Parte de la bicicleta que se toma con las manos para dirigirla.",
+   "volante",
+   "Sujeta bien el manubrio.",
+   ""
+  ],
+  [
+   "convencido",
+   "Seguro de algo.",
+   "persuadido",
+   "No estaba muy convencido del plan.",
+   ""
+  ],
+  [
+   "cuesta",
+   "Terreno en bajada o subida.",
+   "pendiente",
+   "Bajamos la cuesta en bicicleta.",
+   ""
+  ],
+  [
+   "acotación",
+   "Indicación en una obra de teatro sobre lo que hacen los personajes.",
+   "indicación",
+   "La acotación dice que el rey suspira.",
+   ""
+  ],
+  [
+   "carcajada",
+   "Risa fuerte.",
+   "risotada",
+   "Soltó una carcajada con el chiste.",
+   ""
+  ],
+  [
+   "reverencia",
+   "Inclinación del cuerpo en señal de respeto.",
+   "saludo",
+   "El actor hizo una reverencia al público.",
+   ""
+  ],
+  [
+   "apoderado",
+   "Adulto responsable de un estudiante.",
+   "tutor",
+   "Los apoderados ayudaron en la feria.",
+   ""
+  ],
+  [
+   "municipio",
+   "Gobierno de una comuna.",
+   "municipalidad",
+   "El municipio arregló la plaza.",
+   ""
+  ],
+  [
+   "recolectar",
+   "Juntar cosas.",
+   "reunir",
+   "Recolectamos hojas para el herbario.",
+   ""
+  ],
+  [
+   "colilla",
+   "Resto de un cigarro.",
+   "pucho",
+   "Las colillas contaminan el mar.",
+   ""
+  ],
+  [
+   "anunciar",
+   "Dar a conocer algo.",
+   "informar",
+   "El director anunció las vacaciones.",
+   ""
+  ],
+  [
+   "majestad",
+   "Forma de tratar a un rey o reina.",
+   "alteza",
+   "Su majestad entró al salón.",
+   ""
+  ],
+  [
+   "convencer",
+   "Hacer que alguien piense o haga algo.",
+   "persuadir",
+   "Logró convencer a su hermano.",
+   "disuadir"
+  ],
+  [
+   "aburrimiento",
+   "Falta de entretención.",
+   "tedio",
+   "El aburrimiento lo hacía bostezar.",
+   "diversión"
+  ],
+  [
+   "sorprendido",
+   "Que siente sorpresa.",
+   "asombrado",
+   "Quedó sorprendido con el regalo.",
+   "indiferente"
+  ],
+  [
+   "entregar",
+   "Dar algo a alguien.",
+   "dar",
+   "Hay que entregar la tarea.",
+   "recibir"
+  ],
+  [
+   "instalar",
+   "Poner algo en su lugar para que funcione.",
+   "colocar",
+   "Van a instalar basureros.",
+   "retirar"
+  ],
+  [
+   "contaminar",
+   "Ensuciar el agua, aire o tierra.",
+   "ensuciar",
+   "El plástico contamina el mar.",
+   "limpiar"
+  ],
+  [
+   "proteger",
+   "Cuidar de un peligro.",
+   "resguardar",
+   "El casco protege la cabeza.",
+   "exponer"
+  ],
+  [
+   "felicitar",
+   "Decir a alguien que hizo algo bien.",
+   "elogiar",
+   "La directora felicitó al curso.",
+   "criticar"
+  ],
+  [
+   "aumentar",
+   "Hacer algo más grande.",
+   "incrementar",
+   "La basura aumentó en verano.",
+   "disminuir"
+  ],
+  [
+   "reunión",
+   "Encuentro de varias personas.",
+   "junta",
+   "Hay reunión de apoderados.",
+   ""
+  ],
+  [
+   "voluntario",
+   "Que hace algo porque quiere.",
+   "espontáneo",
+   "Fue voluntario para limpiar.",
+   "obligatorio"
+  ],
+  [
+   "juntos",
+   "Uno con otro.",
+   "unidos",
+   "Trabajamos juntos.",
+   "separados"
+  ],
+  [
+   "solución",
+   "Respuesta a un problema.",
+   "remedio",
+   "Encontró una solución al conflicto.",
+   "problema"
+  ],
+  [
+   "desastre",
+   "Algo que sale muy mal.",
+   "catástrofe",
+   "La fiesta fue un desastre.",
+   "éxito"
+  ],
+  [
+   "compañero",
+   "Persona con quien se comparte algo.",
+   "camarada",
+   "Mi compañero de banco.",
+   "rival"
+  ],
+  [
+   "ordenar",
+   "Poner las cosas en su lugar.",
+   "organizar",
+   "Hay que ordenar la sala.",
+   "desordenar"
+  ],
+  [
+   "honesto",
+   "Que dice la verdad.",
+   "sincero",
+   "Fue honesto al reconocer su error.",
+   "mentiroso"
+  ],
+  [
+   "escaso",
+   "Que hay poco.",
+   "insuficiente",
+   "El agua es escasa en el desierto.",
+   "abundante"
+  ],
+  [
+   "cobarde",
+   "Que tiene miedo de todo.",
+   "miedoso",
+   "El león cobarde huyó.",
+   "valiente"
+  ],
+  [
+   "enorme",
+   "Muy grande.",
+   "gigantesco",
+   "La ballena es enorme.",
+   "diminuto"
+  ],
+  [
+   "diminuto",
+   "Muy pequeño.",
+   "minúsculo",
+   "Una hormiga diminuta.",
+   "enorme"
+  ],
+  [
+   "famoso",
+   "Conocido por muchos.",
+   "célebre",
+   "Un cantante famoso.",
+   "anónimo"
+  ]
+ ],
+ "ortho": [
+  [
+   "bicicleta",
+   [
+    "bisicleta",
+    "bicileta"
+   ],
+   "Bicicleta se escribe con c antes de i y e.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "rey",
+   [
+    "rei",
+    "ray"
+   ],
+   "Las palabras que terminan en sonido /i/ después de vocal se escriben con y: rey, ley, hoy.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "basurero",
+   [
+    "vasurero",
+    "basurrero"
+   ],
+   "Basura y basurero se escriben con b.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "—¿Y cómo va a curarme? —preguntó el rey.",
+   [
+    "¿Y cómo va a curarme? preguntó el rey.",
+    "—¿Y cómo va a curarme?, preguntó el rey"
+   ],
+   "En los diálogos, la raya separa lo que dice el personaje de lo que dice el narrador.",
+   "¿Qué diálogo está bien puntuado?"
+  ],
+  [
+   "también",
+   [
+    "tambien",
+    "tanbién"
+   ],
+   "También es aguda terminada en n: lleva tilde; antes de b va m.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "recogieron",
+   [
+    "recojieron",
+    "recogieran"
+   ],
+   "Los verbos terminados en -ger se escriben con g antes de e e i.",
+   "Los niños ___ basura. ¿Qué palabra va?"
+  ],
+  [
+   "lápiz",
+   [
+    "lapiz",
+    "lápis"
+   ],
+   "Lápiz es grave terminada en z: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "haber",
+   [
+    "aber",
+    "a ver"
+   ],
+   "«Haber» con h es un verbo: «Va a haber una fiesta».",
+   "Mañana va a ___ una limpieza de playa. ¿Qué palabra va?"
+  ],
+  [
+   "mañana",
+   [
+    "manana",
+    "mañána"
+   ],
+   "Mañana es grave terminada en vocal: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "canción",
+   [
+    "cancion",
+    "canzión"
+   ],
+   "Canción es aguda terminada en n: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "ratón",
+   [
+    "raton",
+    "rratón"
+   ],
+   "Ratón es aguda terminada en n: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "difícil",
+   [
+    "dificil",
+    "difísil"
+   ],
+   "Difícil es grave terminada en l: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "fácil",
+   [
+    "facil",
+    "fásil"
+   ],
+   "Fácil es grave terminada en l: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "papá",
+   [
+    "papa",
+    "pápa"
+   ],
+   "Papá (padre) es aguda terminada en vocal: lleva tilde.",
+   "Mi ___ me lleva al colegio. ¿Qué palabra va?"
+  ],
+  [
+   "escribió",
+   [
+    "escribio",
+    "escrivió"
+   ],
+   "Escribió lleva b y tilde (aguda en vocal).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hay",
+   [
+    "ahí",
+    "ay"
+   ],
+   "«Hay» es del verbo haber: «hay basura en la playa».",
+   "En la playa ___ mucha basura. ¿Qué palabra va?"
+  ],
+  [
+   "iba",
+   [
+    "iva",
+    "íba"
+   ],
+   "Las formas del verbo ir terminadas en -aba se escriben con b: iba, íbamos.",
+   "Martina ___ en bicicleta. ¿Qué palabra va?"
+  ],
+  [
+   "cantaba",
+   [
+    "cantava",
+    "cantába"
+   ],
+   "Los verbos en -aba se escriben con b.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Josefa, ven a ver las tapitas.",
+   [
+    "Josefa ven a ver las tapitas.",
+    "Josefa ven, a ver las tapitas."
+   ],
+   "Cuando llamamos a alguien por su nombre, va coma (vocativo).",
+   "¿Qué oración está bien puntuada?"
+  ]
+ ]
+}

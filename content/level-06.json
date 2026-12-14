@@ -1,0 +1,940 @@
+{
+ "level": "L06",
+ "texts": [
+  {
+   "id": "L06-T001",
+   "n": 1,
+   "title": "El último faro de la isla",
+   "type": "Cuento",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En la isla de Quenchi, donde el viento sopla tan fuerte que los árboles crecen inclinados, vivía don Aurelio, el último farero del sur. Todas las noches subía los ciento doce escalones de la torre para encender la luz que guiaba a los barcos entre las rocas.",
+    "Un invierno llegó una carta de la Armada: el faro sería automático. Una máquina se encendería sola al anochecer y ya no harían falta fareros. Don Aurelio dobló la carta en cuatro, la guardó en el bolsillo de su chaleco y no le dijo nada a nadie.",
+    "Su nieta Catalina, que pasaba las vacaciones con él, notó que el abuelo subía los escalones más lento que antes y que se quedaba mirando el mar mucho después de encender la luz.",
+    "—¿Qué te pasa, tata? —le preguntó una noche.",
+    "Él le mostró la carta. Catalina la leyó dos veces y luego dijo algo que el abuelo no esperaba: —Entonces vas a tener tiempo para enseñarme todo lo que sabes del mar.",
+    "Esa misma noche empezaron un cuaderno. Don Aurelio le dictó los nombres de las corrientes, las señales de tormenta en las nubes y la historia de cada naufragio que recordaba. Catalina dibujaba los barcos al margen.",
+    "Cuando llegaron los técnicos a instalar la máquina, el cuaderno ya tenía cien páginas. Y aunque la luz del faro ahora se encendía sola, en la casa del farero seguía habiendo alguien que sabía leer el mar."
+   ],
+   "glossary": [
+    [
+     "farero",
+     "persona encargada de un faro"
+    ],
+    [
+     "Armada",
+     "marina de guerra de un país, que también cuida las costas"
+    ],
+    [
+     "naufragio",
+     "hundimiento de un barco"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L06-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuántos escalones tenía la torre del faro?",
+     "why": "El párrafo 1 dice: «subía los ciento doce escalones de la torre».",
+     "options": [
+      "Cuatro",
+      "Doce",
+      "Ciento doce",
+      "Cien"
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es el número de dobleces de la carta.",
+      "Falta el «ciento»: eran ciento doce.",
+      "",
+      "Cien son las páginas del cuaderno al final."
+     ]
+    },
+    {
+     "id": "L06-T001-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Qué decía la carta de la Armada?",
+     "why": "El párrafo 2: «el faro sería automático. Una máquina se encendería sola».",
+     "options": [
+      "Que el faro funcionaría con una máquina automática.",
+      "Que el faro se cerraría para siempre.",
+      "Que don Aurelio debía enseñar a otros fareros.",
+      "Que llegaría una tormenta muy fuerte."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El faro sigue funcionando, solo que en forma automática.",
+      "La carta dice que ya no harán falta fareros.",
+      "Las tormentas aparecen en el cuaderno, no en la carta."
+     ]
+    },
+    {
+     "id": "L06-T001-Q3",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 2,
+     "stem": "¿Por qué don Aurelio no le dijo nada a nadie sobre la carta?",
+     "why": "Su silencio, su lentitud y su mirada perdida muestran que la noticia lo entristeció.",
+     "options": [
+      "Porque no sabía leer.",
+      "Porque la noticia le dolía y no sabía cómo compartirla.",
+      "Porque la carta era para Catalina.",
+      "Porque estaba contento y quería dar una sorpresa."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La leyó y la dobló; no hay señales de que no supiera leer.",
+      "",
+      "Era para él, el farero.",
+      "Los párrafos siguientes muestran tristeza."
+     ]
+    },
+    {
+     "id": "L06-T001-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué revela que el abuelo se quedara «mirando el mar mucho después de encender la luz»?",
+     "why": "Catalina lo nota justo después de la carta: es una señal de su pena.",
+     "options": [
+      "Que esperaba a los técnicos.",
+      "Que le gustaba contar las olas.",
+      "Que estaba preocupado o triste pensando en la noticia.",
+      "Que estaba vigilando a un barco perdido."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Los técnicos llegan mucho después.",
+      "No se dice; es una inferencia sin apoyo.",
+      "",
+      "El texto no menciona ningún barco esa noche."
+     ]
+    },
+    {
+     "id": "L06-T001-Q5",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 5,
+     "stem": "¿Qué característica de Catalina muestra su respuesta en el párrafo 5?",
+     "why": "Ella ve el lado positivo: el abuelo tendrá tiempo para enseñarle.",
+     "options": [
+      "Es desconfiada: no cree lo que dice la carta.",
+      "Es egoísta: solo piensa en sus vacaciones.",
+      "Es tímida: no se atreve a hablar.",
+      "Es optimista: transforma la mala noticia en una oportunidad."
+     ],
+     "answer": 3,
+     "distractors": [
+      "La lee dos veces y la acepta.",
+      "Su propuesta ayuda a su abuelo.",
+      "Ella pregunta y propone.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T001-Q6",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 6,
+     "stem": "¿Qué función cumple el párrafo 6 en el cuento?",
+     "why": "El cuaderno es la respuesta al conflicto: el saber del abuelo no se pierde.",
+     "options": [
+      "Muestra cómo abuelo y nieta empiezan a resolver el conflicto.",
+      "Presenta el problema principal.",
+      "Describe la isla donde ocurre la historia.",
+      "Cuenta el final del cuento."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El problema aparece en el párrafo 2.",
+      "Eso ocurre en el párrafo 1.",
+      "El final está en el párrafo 7."
+     ]
+    },
+    {
+     "id": "L06-T001-Q7",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿Cuál es el tema central del cuento?",
+     "why": "La última oración lo dice: sigue habiendo «alguien que sabía leer el mar».",
+     "options": [
+      "El conocimiento de las personas mayores puede seguir vivo al compartirlo.",
+      "Los faros son peligrosos para los barcos.",
+      "Las vacaciones en el sur son aburridas.",
+      "Las máquinas son mejores que las personas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Los faros ayudan a los barcos.",
+      "No es un tema del cuento.",
+      "El cuento valora lo que la máquina no sabe hacer."
+     ]
+    },
+    {
+     "id": "L06-T001-Q8",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 7,
+     "stem": "¿Qué sentido tiene la expresión «saber leer el mar»?",
+     "why": "Leer aquí es interpretar: lo que aprendió Catalina en el cuaderno.",
+     "options": [
+      "Saber nadar muy bien.",
+      "Escribir cartas a la Armada.",
+      "Leer libros sobre el mar en la playa.",
+      "Entender las señales del mar, como corrientes, nubes y tormentas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Leer el mar es interpretarlo, no nadar.",
+      "No se relaciona con la expresión.",
+      "Es una expresión figurada.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06-T002",
+   "n": 2,
+   "title": "Reseña: «Mi planta de naranja lima»",
+   "type": "Reseña",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Hay libros que uno lee y olvida, y otros que se quedan viviendo dentro de uno. «Mi planta de naranja lima», del escritor brasileño José Mauro de Vasconcelos, es de los segundos.",
+    "La novela cuenta la historia de Zezé, un niño de cinco años muy travieso que vive en un barrio pobre de Río de Janeiro. Su familia pasa por momentos difíciles y él busca refugio en su imaginación: conversa con un pequeño árbol de naranja lima al que llama Minguito.",
+    "Lo mejor del libro es la voz de Zezé, que narra con humor incluso las situaciones más tristes. El lector se ríe con sus travesuras en una página y se emociona en la siguiente. También destaca la amistad entre Zezé y el Portugués, un adulto que le enseña que la ternura existe.",
+    "Lo único que podría ser una dificultad es que algunos capítulos tienen momentos duros, por lo que conviene leerlo acompañado o conversar sobre él en familia o en el curso.",
+    "En resumen, es una novela inolvidable que nos recuerda que los niños sienten profundamente. La recomiendo para lectores desde sexto básico. Calificación: ★★★★★"
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L06-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cómo se llama el árbol con el que conversa Zezé?",
+     "why": "El párrafo 2: «un pequeño árbol de naranja lima al que llama Minguito».",
+     "options": [
+      "Portugués",
+      "Minguito",
+      "Naranja lima",
+      "Río de Janeiro"
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es el adulto que se hace amigo de Zezé.",
+      "",
+      "Es el tipo de árbol, no su nombre.",
+      "Es la ciudad donde vive Zezé."
+     ]
+    },
+    {
+     "id": "L06-T002-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "¿Para qué lectores recomienda el libro el autor de la reseña?",
+     "why": "El último párrafo: «La recomiendo para lectores desde sexto básico».",
+     "options": [
+      "Para niños de cinco años",
+      "Desde sexto básico",
+      "Desde primero medio",
+      "Solo para adultos"
+     ],
+     "answer": 1,
+     "distractors": [
+      "Cinco años tiene Zezé, el personaje.",
+      "",
+      "No dice eso.",
+      "Recomienda el libro para estudiantes."
+     ]
+    },
+    {
+     "id": "L06-T002-Q3",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Cómo es Zezé, según la reseña?",
+     "why": "El párrafo 2 lo describe como «muy travieso» y dice que se refugia en su imaginación.",
+     "options": [
+      "Tímido y callado.",
+      "Travieso e imaginativo.",
+      "Serio y aburrido.",
+      "Rico y mimado."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es travieso y narra con humor.",
+      "",
+      "Narra con humor.",
+      "Vive en un barrio pobre."
+     ]
+    },
+    {
+     "id": "L06-T002-Q4",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 3,
+     "stem": "¿Qué hace el autor de la reseña en el párrafo 3?",
+     "why": "Comienza con «Lo mejor del libro…»: valora sus virtudes.",
+     "options": [
+      "Resume el argumento de la novela.",
+      "Señala una dificultad del libro.",
+      "Presenta datos del escritor.",
+      "Destaca los aspectos positivos del libro."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Eso lo hizo en el párrafo 2.",
+      "Eso ocurre en el párrafo 4.",
+      "Eso aparece brevemente en el párrafo 1.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T002-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué significa que un libro «se queda viviendo dentro de uno»?",
+     "why": "Es una metáfora: el libro deja recuerdos y emociones duraderas.",
+     "options": [
+      "Que se recuerda por mucho tiempo y deja huella.",
+      "Que el libro se pierde fácilmente.",
+      "Que hay que leerlo en la casa.",
+      "Que el libro es muy pequeño."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Significa lo contrario.",
+      "No habla de un lugar.",
+      "Es una expresión figurada."
+     ]
+    },
+    {
+     "id": "L06-T002-Q6",
+     "skill": "interpretar",
+     "task": "hecho_opinion",
+     "stem": "¿Cuál de estas afirmaciones es un HECHO y no una opinión?",
+     "why": "El nombre del autor es un dato que se puede comprobar.",
+     "options": [
+      "El autor de la novela es José Mauro de Vasconcelos.",
+      "Lo mejor del libro es la voz de Zezé.",
+      "El libro merece cinco estrellas.",
+      "Es una novela inolvidable."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "«Lo mejor» es una valoración.",
+      "La calificación es una opinión.",
+      "«Inolvidable» es un juicio personal."
+     ]
+    },
+    {
+     "id": "L06-T002-Q7",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal de una reseña como esta?",
+     "why": "Una reseña informa sobre una obra y entrega una opinión fundamentada.",
+     "options": [
+      "Describir y valorar un libro para orientar a posibles lectores.",
+      "Vender el libro en una librería.",
+      "Enseñar a escribir novelas.",
+      "Contar el final de la novela."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Recomienda, pero no vende.",
+      "No da instrucciones.",
+      "Una reseña evita contar el final."
+     ]
+    },
+    {
+     "id": "L06-T002-Q8",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 4,
+     "stem": "¿Por qué el autor incluye el párrafo 4?",
+     "why": "Una buena reseña también señala aspectos a considerar, lo que la hace más confiable.",
+     "options": [
+      "Para contar un chiste de Zezé.",
+      "Para resumir la novela.",
+      "Para convencer de que nadie lea el libro.",
+      "Para ser honesto y advertir que hay partes difíciles."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Habla de momentos duros.",
+      "El resumen está en el párrafo 2.",
+      "Igual lo recomienda.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06-T003",
+   "n": 3,
+   "title": "¿Cuánta agua usamos en un día?",
+   "type": "Infografía",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "image",
+     "emoji": "💧🚿🚽🍽️",
+     "caption": "Una gota de agua sonriente rodeada de una ducha, un baño y un lavaplatos."
+    },
+    "El agua dulce es apenas una pequeña parte del agua del planeta, y en muchas zonas de Chile hay sequía. Por eso es importante saber cuánta usamos.",
+    {
+     "type": "table",
+     "caption": "Litros aproximados por actividad",
+     "headers": [
+      "Actividad",
+      "Litros",
+      "Consejo"
+     ],
+     "rows": [
+      [
+       "Ducha de 10 minutos",
+       "100",
+       "Dúchate en 5 minutos: ahorras 50 litros"
+      ],
+      [
+       "Tirar la cadena",
+       "10",
+       "No uses el baño como basurero"
+      ],
+      [
+       "Lavar los platos con la llave abierta",
+       "60",
+       "Llena un lavatorio: usas 20 litros"
+      ],
+      [
+       "Lavarse los dientes con la llave abierta",
+       "12",
+       "Usa un vaso: solo 1 litro"
+      ],
+      [
+       "Regar el jardín a mediodía",
+       "80",
+       "Riega de noche: se evapora menos"
+      ]
+     ],
+     "source": "Fuente: datos aproximados con fines educativos"
+    },
+    {
+     "type": "boxes",
+     "caption": "¿Sabías que…?",
+     "items": [
+      {
+       "icon": "🌍",
+       "title": "Planeta azul",
+       "text": "De toda el agua del planeta, menos del 3 % es dulce."
+      },
+      {
+       "icon": "🇨🇱",
+       "title": "Chile",
+       "text": "Varias regiones del país viven una sequía de más de diez años."
+      },
+      {
+       "icon": "🧒",
+       "title": "Tú puedes",
+       "text": "Una familia que sigue estos consejos puede ahorrar más de 150 litros al día."
+      }
+     ]
+    }
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L06-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "Según la tabla, ¿cuántos litros se usan en una ducha de 10 minutos?",
+     "why": "La primera fila de la tabla: ducha de 10 minutos, 100 litros.",
+     "options": [
+      "80 litros",
+      "100 litros",
+      "50 litros",
+      "60 litros"
+     ],
+     "answer": 1,
+     "distractors": [
+      "Corresponde a regar el jardín.",
+      "",
+      "Son los litros que se ahorran duchándose en 5 minutos.",
+      "Corresponde a lavar los platos con la llave abierta."
+     ]
+    },
+    {
+     "id": "L06-T003-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Cuántos litros se usan al lavarse los dientes con un vaso?",
+     "why": "El consejo de esa fila dice: «Usa un vaso: solo 1 litro».",
+     "options": [
+      "12 litros",
+      "10 litros",
+      "1 litro",
+      "20 litros"
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es lo que se gasta con la llave abierta.",
+      "Es lo que se usa al tirar la cadena.",
+      "",
+      "Es el consejo para lavar platos."
+     ]
+    },
+    {
+     "id": "L06-T003-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué porcentaje del agua del planeta es dulce?",
+     "why": "El recuadro «Planeta azul» dice: «menos del 3 % es dulce».",
+     "options": [
+      "Exactamente el 50 %",
+      "El 10 %",
+      "Más de la mitad",
+      "Menos del 3 %"
+     ],
+     "answer": 3,
+     "distractors": [
+      "No aparece ese dato.",
+      "No aparece ese dato.",
+      "El recuadro dice lo contrario.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T003-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Por qué se recomienda regar de noche?",
+     "why": "La tabla dice: «Riega de noche: se evapora menos».",
+     "options": [
+      "Porque el agua es más barata de noche.",
+      "Porque se evapora menos agua.",
+      "Porque las plantas duermen de día.",
+      "Porque hay menos ruido."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona el precio.",
+      "",
+      "No es la razón que da el texto.",
+      "No tiene relación con el agua."
+     ]
+    },
+    {
+     "id": "L06-T003-Q5",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "para": 1,
+     "stem": "¿Qué función cumple la imagen de la gota sonriente y los objetos de la casa?",
+     "why": "La imagen resume visualmente el tema: el agua que usamos en la casa.",
+     "options": [
+      "Contar la historia de una gota.",
+      "Anticipar que el texto trata del uso del agua en el hogar.",
+      "Indicar el precio del agua.",
+      "Mostrar cómo se construye un baño."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es un relato.",
+      "",
+      "No muestra precios.",
+      "Es una ilustración, no instrucciones."
+     ]
+    },
+    {
+     "id": "L06-T003-Q6",
+     "skill": "interpretar",
+     "task": "sintesis",
+     "stem": "¿Cuál es la idea principal de la infografía?",
+     "why": "Los datos y consejos apuntan a cuidar el agua con pequeños cambios.",
+     "options": [
+      "En Chile no hay problemas de agua.",
+      "Podemos ahorrar mucha agua cambiando hábitos diarios.",
+      "La ducha es la única actividad que gasta agua.",
+      "Hay que dejar de regar los jardines."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Dice que hay sequía.",
+      "",
+      "Hay varias actividades en la tabla.",
+      "Recomienda regar de noche, no dejar de regar."
+     ]
+    },
+    {
+     "id": "L06-T003-Q7",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 4,
+     "stem": "Si una familia sigue el consejo de la ducha y el de lavar platos, ¿cuántos litros ahorra, aproximadamente, por cada vez?",
+     "why": "Ducha: 100−50 = 50 litros. Platos: 60−20 = 40 litros. Total: 90 litros.",
+     "options": [
+      "150 litros",
+      "50 litros",
+      "90 litros",
+      "40 litros"
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es el total de todos los consejos según el recuadro.",
+      "Es solo el ahorro de la ducha.",
+      "",
+      "Es solo el ahorro de los platos."
+     ]
+    },
+    {
+     "id": "L06-T003-Q8",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito de esta infografía?",
+     "why": "Combina datos (informar) con consejos (motivar a actuar).",
+     "options": [
+      "Informar sobre el consumo de agua y motivar a ahorrarla.",
+      "Criticar a quienes riegan.",
+      "Narrar la historia de la sequía.",
+      "Vender lavatorios y vasos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Da consejos, no críticas.",
+      "No es un relato.",
+      "No promociona productos."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "inclinado",
+   "Que no está derecho, sino ladeado.",
+   "ladeado",
+   "Los árboles crecen inclinados por el viento.",
+   "recto"
+  ],
+  [
+   "automático",
+   "Que funciona solo, sin ayuda de personas.",
+   "mecánico",
+   "La puerta automática se abrió.",
+   "manual"
+  ],
+  [
+   "naufragio",
+   "Hundimiento de un barco.",
+   "hundimiento",
+   "El naufragio ocurrió en 1890.",
+   ""
+  ],
+  [
+   "dictar",
+   "Decir algo para que otro lo escriba.",
+   "leer en voz alta",
+   "Me dictó su receta.",
+   ""
+  ],
+  [
+   "margen",
+   "Espacio en blanco al borde de la página.",
+   "borde",
+   "Escribió notas al margen.",
+   "centro"
+  ],
+  [
+   "refugio",
+   "Lugar donde uno se protege.",
+   "amparo",
+   "La cueva fue su refugio.",
+   "intemperie"
+  ],
+  [
+   "travieso",
+   "Que hace travesuras.",
+   "pícaro",
+   "El cachorro travieso rompió el cojín.",
+   "tranquilo"
+  ],
+  [
+   "inolvidable",
+   "Que no se puede olvidar.",
+   "memorable",
+   "Fue un viaje inolvidable.",
+   "olvidable"
+  ],
+  [
+   "recomendar",
+   "Aconsejar algo a alguien.",
+   "sugerir",
+   "Te recomiendo este libro.",
+   "desaconsejar"
+  ],
+  [
+   "calificación",
+   "Nota o puntaje que valora algo.",
+   "evaluación",
+   "La película tuvo buena calificación.",
+   ""
+  ],
+  [
+   "sequía",
+   "Falta de lluvia por mucho tiempo.",
+   "aridez",
+   "La sequía secó el río.",
+   "inundación"
+  ],
+  [
+   "evaporar",
+   "Convertir un líquido en vapor.",
+   "vaporizar",
+   "El sol evapora el agua.",
+   "condensar"
+  ],
+  [
+   "ahorrar",
+   "Gastar menos de algo.",
+   "economizar",
+   "Hay que ahorrar agua.",
+   "derrochar"
+  ],
+  [
+   "derrochar",
+   "Gastar sin cuidado.",
+   "malgastar",
+   "No derroches la luz.",
+   "ahorrar"
+  ],
+  [
+   "consumo",
+   "Cantidad que se gasta de algo.",
+   "gasto",
+   "El consumo de agua sube en verano.",
+   "ahorro"
+  ],
+  [
+   "optimista",
+   "Que ve el lado bueno de las cosas.",
+   "positivo",
+   "Catalina es optimista.",
+   "pesimista"
+  ],
+  [
+   "honesto",
+   "Que dice la verdad.",
+   "sincero",
+   "Una reseña honesta.",
+   "engañoso"
+  ],
+  [
+   "advertir",
+   "Avisar de un peligro o dificultad.",
+   "prevenir",
+   "Te advierto que hay hielo.",
+   ""
+  ],
+  [
+   "profundamente",
+   "De manera muy intensa.",
+   "intensamente",
+   "Sintió profundamente la pérdida.",
+   "superficialmente"
+  ],
+  [
+   "técnico",
+   "Persona experta en una máquina u oficio.",
+   "especialista",
+   "El técnico arregló la máquina.",
+   ""
+  ],
+  [
+   "señal",
+   "Algo que indica o anuncia otra cosa.",
+   "indicio",
+   "Las nubes negras son señal de lluvia.",
+   ""
+  ],
+  [
+   "corriente",
+   "Movimiento del agua en una dirección.",
+   "flujo",
+   "La corriente arrastró el bote.",
+   ""
+  ],
+  [
+   "dulce (agua)",
+   "Agua sin sal, como la de ríos y lagos.",
+   "potable",
+   "El agua dulce es escasa.",
+   "salada"
+  ],
+  [
+   "travesura",
+   "Acción traviesa sin mala intención.",
+   "diablura",
+   "Su travesura hizo reír a todos.",
+   ""
+  ],
+  [
+   "destacar",
+   "Hacer notar algo entre otros.",
+   "resaltar",
+   "Destacó la voz del narrador.",
+   "ocultar"
+  ]
+ ],
+ "ortho": [
+  [
+   "escalones",
+   [
+    "escalónes",
+    "ezcalones"
+   ],
+   "Escalones es grave terminada en s: no lleva tilde (escalón sí).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "automático",
+   [
+    "automatico",
+    "automátiko"
+   ],
+   "Automático es esdrújula: siempre lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "técnicos",
+   [
+    "tecnicos",
+    "técnicoz"
+   ],
+   "Técnicos es esdrújula: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "sequía",
+   [
+    "sequia",
+    "sekía"
+   ],
+   "Sequía lleva tilde para romper el diptongo (hiato).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "país",
+   [
+    "pais",
+    "paiz"
+   ],
+   "País lleva tilde en la í por hiato.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "porque",
+   [
+    "por que",
+    "porqué"
+   ],
+   "«Porque» (junto, sin tilde) introduce una causa.",
+   "Ahorro agua ___ hay sequía. ¿Qué palabra va?"
+  ],
+  [
+   "por qué",
+   [
+    "porque",
+    "porqué"
+   ],
+   "«Por qué» (separado y con tilde) se usa para preguntar.",
+   "¿___ el abuelo estaba triste? ¿Qué palabra va?"
+  ],
+  [
+   "tuvo",
+   [
+    "tubo",
+    "tuvó"
+   ],
+   "«Tuvo» viene de tener; «tubo» es un cilindro hueco.",
+   "Zezé ___ una infancia difícil. ¿Qué palabra va?"
+  ],
+  [
+   "haya",
+   [
+    "halla",
+    "aya"
+   ],
+   "«Haya» viene de haber; «halla» viene de hallar (encontrar).",
+   "Ojalá ___ lluvia este invierno. ¿Qué palabra va?"
+  ],
+  [
+   "halla",
+   [
+    "haya",
+    "aya"
+   ],
+   "«Halla» viene de hallar (encontrar).",
+   "Catalina ___ el cuaderno del abuelo. ¿Qué palabra va?"
+  ],
+  [
+   "Don Aurelio, el farero, subía cada noche.",
+   [
+    "Don Aurelio el farero, subía cada noche.",
+    "Don Aurelio, el farero subía cada noche."
+   ],
+   "La aposición (el farero) va entre comas.",
+   "¿Qué oración está bien puntuada?"
+  ],
+  [
+   "reseña",
+   [
+    "reséña",
+    "rezeña"
+   ],
+   "Reseña es grave terminada en vocal: no lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Vasconcelos",
+   [
+    "Basconcelos",
+    "Vasconselos"
+   ],
+   "Los apellidos se escriben como su dueño los escribe.",
+   "¿Cómo se escribe el apellido del autor?"
+  ],
+  [
+   "lavatorio",
+   [
+    "labatorio",
+    "lavatório"
+   ],
+   "Lavatorio se escribe con v y sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ]
+ ]
+}

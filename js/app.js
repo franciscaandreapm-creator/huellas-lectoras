@@ -1,0 +1,520 @@
+// ============================================================
+//  Huellas Lectoras · aplicación principal
+//  Creado por Francisca Piñeira
+// ============================================================
+import { CONFIG } from './config.js';
+import { backend } from './backend.js';
+import { store, BADGES } from './store.js';
+import { audio } from './audio.js';
+import { BASES, PLAYABLE, ITEMS, ITEM_COLORS, itemById, avatarSVG, avatarBox, onaAvatar } from './avatar.js';
+import { LEVELS, levelById, levelIndex, specFor, pointsFor, stepLabel, SKILLS, TEXTS_PER_LEVEL, TEXTS_PER_STEP, STEPS_PER_LEVEL, DISTRACTOR_INFO } from './progression.js';
+import { $, $$, esc, toast, modal, confirmBox, fmtDate } from './ui.js';
+import { textHTML, metaHTML, enableHighlighter, askQuestion, textWords } from './reader.js';
+import { PLAYERS, FORMATS, challengeFormat, stars as starsFor } from './games/games.js';
+import { groupLobby, GROUP_NAMES } from './games/group.js';
+import { renderDashboard } from './dashboard.js';
+import { GYM_GAMES, gymGameInfo, buildGym, playGym } from './games/wordgym.js';
+
+const app = document.getElementById('app');
+let user = null;
+let mascotExpr = 'neutral';
+
+// ---------------- utilidades de pantalla ----------------
+function cleanup() { if (window.__hlCleanup) { try { window.__hlCleanup(); } catch { } window.__hlCleanup = null; } }
+function screen(html, { bar = true } = {}) {
+  cleanup();
+  app.innerHTML = (bar ? topbarHTML() : '') + `<main class="wrap">${html}</main>` + footerHTML();
+  if (bar) bindTopbar();
+  window.scrollTo(0, 0);
+  return $('main', app);
+}
+function footerHTML() {
+  return `<footer class="credit"><div class="paws">🐾 🐾 🐾</div>${esc(CONFIG.APP_NAME)} · Creado por <b>${esc(CONFIG.CREATOR)}</b> · con Ona como guía 🐶<br><span class="small">Versión ${CONFIG.VERSION} · ${backend.mode === 'local' ? 'Modo local (este dispositivo)' : 'Modo en línea'}</span></footer>`;
+}
+const av = () => store.state.avatar || { base: 'mafalda' };
+const titleOf = () => { const t = store.state.avatar?.equipped?.title; return t && itemById(t) ? itemById(t).title : roleName(user.role); };
+const roleName = (r) => ({ admin: 'Creadora', teacher: 'Docente', student: 'Detective lector' }[r] || '');
+
+export function react(expr) {
+  mascotExpr = expr;
+  $$('[data-mascot]').forEach((m) => { m.innerHTML = avatarSVG(av(), expr, +m.dataset.size || 90); });
+  if (expr !== 'neutral') setTimeout(() => react('neutral'), 2200);
+}
+
+// ---------------- barra superior ----------------
+// Orden pedido: avatar · instrucciones · nivel · progreso · tienda · música · salir
+function topbarHTML() {
+  const s = store.state; const L = levelById(s.level);
+  return `<header class="topbar">
+    <button class="who" data-nav="avatar" title="Mi avatar">${avatarBox(av(), 'neutral', 46)}<span><b>${esc(user.display_name)}</b><small>${esc(titleOf())}</small></span></button>
+    ${user.role !== 'student' ? `<button class="icon-btn gestion" data-nav="panel" title="Gestión: ordenar, organizar y revisar cursos, estudiantes y resultados">${user.role === 'admin' ? '👑' : '🛠️'} <span>Gestión</span></button>` : ''}
+    <button class="icon-btn" data-nav="instrucciones" title="Instrucciones">📖 <span class="lbl">Instrucciones</span></button>
+    <button class="icon-btn" data-nav="nivel" title="Cambiar nivel">🎓 <span>${esc(L.short)}</span></button>
+    <button class="icon-btn" data-nav="progreso" title="Mapa de progreso">🗺️ <span class="lbl">Progreso</span> ⭐${s.points} 🔥${s.streak.count}</button>
+    <button class="icon-btn" data-nav="tienda" title="Tienda de premios">🎁 <span class="lbl">Tienda</span></button>
+    <button class="icon-btn" data-nav="musica" title="Música">${s.settings.music ? '🎵' : '🔇'}</button>
+    <span class="sep"></span>
+    <button class="icon-btn" data-nav="inicio" title="Inicio">🏠</button>
+    <span class="sync-dot" data-sync title="Estado de guardado"></span>
+    <button class="icon-btn" data-nav="salir" title="Cerrar sesión">🚪 <span class="lbl">Salir</span></button>
+  </header>`;
+}
+function bindTopbar() {
+  $$('[data-nav]').forEach((b) => (b.onclick = () => nav(b.dataset.nav)));
+  setSync(navigator.onLine ? 'ok' : 'offline');
+}
+function setSync(st) { const d = $('[data-sync]'); if (d) { d.className = 'sync-dot ' + st; d.title = { ok: 'Todo guardado en línea', pending: 'Guardado en el dispositivo; se sincroniza al volver internet', offline: 'Sin internet: guardando en el dispositivo' }[st] || ''; } }
+
+async function nav(to) {
+  if (to === 'avatar') return avatarScreen();
+  if (to === 'instrucciones') return onboarding(true);
+  if (to === 'nivel') return levelPicker();
+  if (to === 'progreso') return progressModal();
+  if (to === 'tienda') return shopScreen();
+  if (to === 'musica') { store.state.settings.music = !store.state.settings.music; store.state.settings.music ? audio.start(store.state.settings.theme) : audio.stop(); store.persist(); $('[data-nav="musica"]').textContent = store.state.settings.music ? '🎵' : '🔇'; return; }
+  if (to === 'panel') return dashboardScreen();
+  if (to === 'inicio') return home();
+  if (to === 'salir') { if (await confirmBox('¿Cerrar sesión? Tu avance queda guardado.')) { audio.stop(); await store.flush(); await backend.signOut(); store.logout(); user = null; authScreen(); } }
+}
+
+// ---------------- ingreso ----------------
+function authScreen(tab = 'entrar') {
+  const main = screen(`<div class="hero"><div class="float" style="display:inline-block">${avatarBox(onaAvatar(), 'feliz', 150)}</div>
+    <h1 class="logo">${esc(CONFIG.APP_NAME)}</h1><div class="logo-sub">${esc(CONFIG.APP_SUBTITLE)}</div></div>
+    <div class="card" style="max-width:480px;margin:16px auto">
+      <div class="tabs"><button data-tab="entrar">Entrar</button><button data-tab="estudiante">Soy jugador/a</button><button data-tab="docente">Soy docente</button>${backend.mode === 'local' ? '<button data-tab="creadora">Creadora</button>' : ''}</div>
+      <form data-form class="stack" autocomplete="on"></form>
+    </div>`, { bar: false });
+  const form = $('[data-form]', main);
+  const draw = (t) => {
+    $$('[data-tab]', main).forEach((b) => b.classList.toggle('on', b.dataset.tab === t));
+    const common = `<div><label>Nombre de usuario</label><input name="u" required minlength="3" autocomplete="username" placeholder="ej: sofia.r o profe.lenguaje"></div>
+      <div><label>Clave</label><input name="p" type="password" required minlength="6" autocomplete="${t === 'entrar' ? 'current-password' : 'new-password'}" placeholder="mínimo 6 caracteres"></div>`;
+    const name = `<div><label>¿Cómo te llamas? (lo verá tu docente)</label><input name="n" required placeholder="Nombre y apellido"></div>`;
+    form.innerHTML = t === 'entrar' ? common + '<button class="btn verde">Entrar 🐾</button>'
+      : t === 'estudiante' ? name + common + `<div><label>Código de curso (opcional, te lo da tu docente)</label><input name="c" placeholder="ej: 7BAS-4821" style="text-transform:uppercase"></div><button class="btn verde">Crear mi cuenta</button>`
+      : t === 'docente' ? name + common + `<div><label>Código docente (te lo entrega la creadora del juego)</label><input name="k" required></div><button class="btn azul">Crear cuenta docente</button>`
+      : name + common + `<div><label>Código de creadora</label><input name="k" required></div><button class="btn rosa">Crear cuenta de creadora</button>`;
+    form.innerHTML += '<div class="err" data-err></div>';
+    form.dataset.t = t;
+  };
+  $$('[data-tab]', main).forEach((b) => (b.onclick = () => draw(b.dataset.tab)));
+  form.onsubmit = async (e) => {
+    e.preventDefault();
+    const f = new FormData(form); const t = form.dataset.t; const err = $('[data-err]', form);
+    const btn = $('button.btn', form); btn.disabled = true; err.textContent = '';
+    try {
+      const u = t === 'entrar' ? await backend.signIn(f.get('u'), f.get('p'))
+        : await backend.signUp({ username: f.get('u'), password: f.get('p'), displayName: f.get('n'), role: t === 'docente' ? 'teacher' : t === 'creadora' ? 'admin' : 'student', classCode: (f.get('c') || '').trim(), roleCode: (f.get('k') || '').trim() });
+      await afterLogin(u);
+    } catch (ex) { err.textContent = ex.message; btn.disabled = false; }
+  };
+  draw(tab);
+}
+
+async function afterLogin(u) {
+  user = u;
+  await store.login(u);
+  if (store.state.settings.music) { const go = () => { audio.start(store.state.settings.theme); window.removeEventListener('pointerdown', go); }; window.addEventListener('pointerdown', go); }
+  if (!store.state.onboarded) return onboarding(false);
+  if (!store.state.avatar) return avatarScreen(true);
+  home();
+}
+
+// ---------------- bienvenida e instrucciones (Ona) ----------------
+function onboarding(again) {
+  const teacher = user.role !== 'student';
+  const slides = [
+    { e: 'celebra', t: `¡Hola, ${esc(user.display_name.split(' ')[0])}! Soy Ona 🐾`, b: `<p>Bienvenido/a a <b>${esc(CONFIG.APP_NAME)}</b>, un juego para convertirte en detective de la lectura. Yo seré tu guía. ${teacher ? 'Como docente, podrás jugar todo lo que juegan tus estudiantes y además ver sus avances.' : ''}</p><p>Aquí cada texto deja una huella en tu mapa. ¡Mientras más lees, más lejos llegas!</p>` },
+    { e: 'feliz', t: '¿Para qué sirve este juego?', b: `<ul><li>📏 <b>Evaluar</b> tu comprensión lectora.</li><li>🚀 <b>Mejorar</b> tu comprensión jugando.</li><li>🧠 Practicar preguntas de comprensión en <b>muchos formatos</b>.</li><li>📚 <b>Ampliar tu vocabulario</b>.</li><li>🎯 Desarrollar las habilidades que miden los estándares actuales, como <b>SIMCE</b> y <b>PAES</b>.</li></ul>` },
+    { e: 'pensando', t: 'Las tres grandes habilidades', b: `<p>Junto a cada pregunta verás entre paréntesis la habilidad que pone a prueba:</p>
+      <div class="grid"><div class="card celeste"><b>🔎 (Localizar)</b><br><span class="small">Encontrar información que está escrita, aunque esté dicha con otras palabras. <i>Bloom: Recordar.</i></span></div>
+      <div class="card lila"><b>🧩 (Interpretar y relacionar)</b><br><span class="small">Descubrir lo que no está escrito: inferir, relacionar ideas, idea principal, motivaciones. <i>Bloom: Comprender, Aplicar, Analizar.</i></span></div>
+      <div class="card verde"><b>⚖️ (Reflexionar y evaluar)</b><br><span class="small">Juzgar el texto: propósito, postura del autor, efecto de los recursos. <i>Bloom: Evaluar.</i></span></div></div>
+      <p class="small">También practicarás <b>(Vocabulario)</b> y <b>(Ortografía)</b> en los desafíos.</p>` },
+    { e: 'sorpresa', t: 'Cómo está organizado', b: `<p>Hay <b>14 niveles</b>: de 1° básico a IV° medio, nivel universitario y adultos.</p>
+      <p>Cada nivel tiene <b>365 textos</b> (¡uno para cada día del año!): cuentos, poemas, noticias, infografías, obras dramáticas, artículos y más. Cada texto trae <b>entre 4 y 65 preguntas</b>.</p>
+      <p>📈 La dificultad sube <b>cada 10 textos</b> (eso es un <i>tramo</i>). Con los tramos crecen el largo de los textos, la cantidad de preguntas y lo difícil de las alternativas. Y el último tramo de un nivel se conecta con el primero del siguiente: todo el recorrido es una gran escalera de <b>${LEVELS.length * STEPS_PER_LEVEL} escalones</b>.</p>` },
+    { e: 'pensando', t: 'El truco del detective: ¡tacha lo malo! ✂️', b: `<p>En las preguntas con alternativas, antes de elegir, <b>tacha</b> con el botón ✗ las alternativas que <b>sabes que están mal</b>:</p>
+      <ol><li>Lee la pregunta y piensa tu respuesta <b>antes</b> de mirar las alternativas.</li><li>Lee cada alternativa y <b>compárala con el texto</b>: vuelve al párrafo.</li><li>Tacha las que el texto <b>contradice</b>, las que <b>no aparecen</b> en el texto y las que son verdad pero <b>no responden</b> lo que se pregunta.</li><li>Elige entre las que quedan la que <b>mejor y más exactamente</b> responde.</li></ol>
+      <p>Las alternativas incorrectas se llaman <b>distractores</b>: están hechos para parecer correctos. Tacharlos te ayuda a no caer en la trampa. ¡Pruébalo aquí abajo!</p><div class="card amarillo" data-demo></div>` },
+    { e: 'feliz', t: 'Tus herramientas de lectura', b: `<ul><li>🔢 <b>Párrafos numerados</b>: así es fácil decir “está en el párrafo 3”.</li><li>🖍️ <b>Destacador</b>: selecciona palabras o frases y píntalas de colores. Destaca ideas importantes, personajes o palabras difíciles.</li><li>📝 <b>Contador de palabras</b> en cada texto.</li><li>🎵 <b>Música para concentrarte</b> (botón en la barra de arriba).</li></ul>` },
+    { e: 'celebra', t: 'Desafíos para jugar', b: `<p>En cada nivel hay <b>10 desafíos individuales</b>, cada vez más complejos, en tres formatos:</p>
+      <ul><li>🗝️ <b>Sala de escape</b>: abre 9 candados con retos lectores.</li><li>🎲 <b>Tablero lector</b>: resuelve retos para lanzar el dado y avanzar.</li><li>🥕 <b>Laberinto de zanahorias</b>: guía a tu mascota y resuelve retos en las zanahorias doradas.</li></ul>
+      <p>Los retos incluyen idea principal, personajes, motivaciones, función de párrafos, función de títulos e imágenes, vocabulario, ortografía y <b>sopas de letras</b>.</p>
+      <p>🏋️ En el <b>Gimnasio de palabras</b> hay <b>100 juegos de vocabulario</b> (sinónimos, antónimos, palabras en contexto…) y <b>100 de ortografía</b> por nivel.</p><p>Y hay <b>10 desafíos en equipo</b> por nivel para jugar <b>al mismo tiempo entre 2 y 10 personas</b>: cada uno tiene un rol, conversan con sus avatares y votan las respuestas.</p>` },
+    { e: 'amor', t: 'Puntos, premios y rachas', b: `<p>Cada respuesta correcta te da <b>puntos ⭐</b>. Las preguntas más difíciles dan más.</p><p>Puedes <b>canjear tus puntos en la Tienda 🎁</b> por objetos para tu avatar: gorros, lentes, bufandas, fondos, marcos, títulos y más.</p><p>Si lees un poquito cada día, tu <b>racha 🔥</b> crece y ganas <b>insignias</b>. ${teacher ? 'Tus estudiantes verán tus felicitaciones cuando las envíes desde 🛠️ Gestión: ¡su avatar se pondrá feliz!' : 'Tu docente puede enviarte felicitaciones: ¡tu avatar se pondrá muy feliz!'}</p>` },
+  ];
+  if (teacher) slides.push({ e: 'feliz', t: user.role === 'admin' ? 'Tu panel de creadora' : 'Tu panel docente', b: user.role === 'admin' ? `<p>Como creadora ves <b>todo</b>: docentes, cursos, estudiantes, resultados por habilidad y cada actividad. Entra con el botón 👑 Gestión de la barra de arriba.</p>` : `<p>En 🛠️ <b>Gestión</b> (barra de arriba) crea tus cursos: cada curso tiene un <b>código</b> que entregas a tus estudiantes. Solo verás a quienes se inscriban con tus códigos: sus puntajes, textos leídos, avance por habilidad y cada actividad.</p>` });
+  let i = 0;
+  const main = screen('<div class="slides" data-s></div>', { bar: again });
+  const draw = () => {
+    const s = slides[i];
+    $('[data-s]', main).innerHTML = `<div class="ona-talk"><div class="float">${avatarBox(onaAvatar(), s.e, 120)}</div><div class="bubble"><h2>${s.t}</h2>${s.b}</div></div>
+      <div class="dots">${slides.map((_, j) => `<i class="${j === i ? 'on' : ''}"></i>`).join('')}</div>
+      <div class="row" style="justify-content:center">${i > 0 ? '<button class="btn suave" data-prev>⬅ Atrás</button>' : ''}<button class="btn verde" data-next>${i < slides.length - 1 ? 'Siguiente ➜' : again ? 'Volver al juego' : '¡Crear mi avatar! 🐾'}</button></div>`;
+    if ($('[data-demo]', main)) demoTachar($('[data-demo]', main));
+    $('[data-next]', main).onclick = () => { if (i < slides.length - 1) { i++; draw(); } else if (again) home(); else { store.state.onboarded = true; store.persist(); avatarScreen(true); } };
+    const p = $('[data-prev]', main); if (p) p.onclick = () => { i--; draw(); };
+  };
+  draw();
+}
+
+function demoTachar(el) {
+  const q = { skill: 'localizar', task: 'info_compite', stem: 'Texto: «Lucía tiene un gato gris y un perro café. El gato duerme en la ventana.» ¿Dónde duerme el gato de Lucía?', options: ['En la cama de Lucía', 'En la ventana', 'Junto al perro café'], answer: 1, why: 'El texto dice: «El gato duerme en la ventana».', distractors: ['No aparece en el texto: se tacha.', '', 'El perro aparece en el texto, pero no se dice que el gato duerma con él: información que compite.'] };
+  askQuestion(el, q, { onReact: () => { } }).then(() => { el.innerHTML = '<b>¡Así se hace! ✂️ Tachar primero te ayuda a pensar.</b>'; });
+}
+
+// ---------------- avatar ----------------
+function avatarScreen(first = false) {
+  const cur = JSON.parse(JSON.stringify(store.state.avatar || { base: user.role === 'admin' ? 'ona' : 'mafalda', equipped: {}, colors: {} }));
+  const bases = user.role === 'admin' ? ['ona', ...PLAYABLE] : PLAYABLE;
+  const main = screen(`<div class="card lila"><div class="ona-talk">${avatarBox(onaAvatar(), 'feliz', 80)}<div class="bubble"><b>${first ? '¡Elige a tu compañero/a de lectura!' : 'Personaliza tu avatar'}</b><br><span class="small">Todos están inspirados en las mascotas de la creadora del juego, más un gato y un gorrión chileno. Después podrás vestirlos con premios de la tienda.</span></div></div></div>
+    <div class="row" style="align-items:flex-start;margin-top:14px;gap:16px">
+      <div class="card center" style="min-width:240px"><div data-prev></div><h3 data-name></h3><p class="small muted" data-desc></p>
+        <div class="row" style="justify-content:center">${['feliz', 'pensando', 'sorpresa', 'celebra'].map((e) => `<button class="icon-btn" data-e="${e}">${{ feliz: '😊', pensando: '🤔', sorpresa: '😮', celebra: '🥳' }[e]}</button>`).join('')}</div></div>
+      <div class="grow stack">
+        <div class="pick">${bases.map((b) => `<button data-b="${b}">${avatarSVG({ base: b }, 'neutral', 90)}${BASES[b].photo ? `<img class="foto" src="${BASES[b].photo}" alt="Foto de ${BASES[b].name}">` : ''}${BASES[b].name}</button>`).join('')}</div>
+        <div class="card" data-fur></div>
+        <div class="card"><h3>Lo que tienes puesto</h3><div data-eq></div><p class="small muted">Consigue más cosas en la 🎁 Tienda con tus puntos.</p></div>
+        <button class="btn verde" data-save>${first ? '¡Listo, a leer! 🐾' : 'Guardar'}</button>
+      </div></div>`, { bar: !first });
+  const draw = (expr = 'feliz') => {
+    $('[data-prev]', main).innerHTML = avatarBox(cur, expr, 200);
+    $('[data-name]', main).textContent = BASES[cur.base].name;
+    $('[data-desc]', main).textContent = BASES[cur.base].desc;
+    $$('[data-b]', main).forEach((b) => b.classList.toggle('on', b.dataset.b === cur.base));
+    const fo = BASES[cur.base].furOptions;
+    $('[data-fur]', main).innerHTML = fo ? `<h3>Color del pelaje</h3><div class="swatches">${fo.map((c) => `<button style="background:${c}" data-f="${c}" class="${(cur.fur || BASES[cur.base].fur) === c ? 'on' : ''}"></button>`).join('')}</div>` : `<h3>Color del collar</h3><div class="swatches">${ITEM_COLORS.map((c) => `<button style="background:${c}" data-col="${c}"></button>`).join('')}</div>`;
+    $$('[data-f]', main).forEach((b) => (b.onclick = () => { cur.fur = b.dataset.f; draw(); }));
+    $$('[data-col]', main).forEach((b) => (b.onclick = () => { cur.colors = { ...cur.colors, collar: b.dataset.col, sweater: b.dataset.col }; draw(); }));
+    const owned = store.state.inventory.map(itemById).filter(Boolean);
+    const slots = { head: 'Cabeza', eyes: 'Ojos', neck: 'Cuello', fx: 'Efecto', bg: 'Fondo', frame: 'Marco', title: 'Título' };
+    $('[data-eq]', main).innerHTML = owned.length ? Object.entries(slots).map(([s, n]) => {
+      const its = owned.filter((x) => x.slot === s); if (!its.length) return '';
+      return `<div style="margin-bottom:6px"><b>${n}:</b> <select data-slot="${s}" style="width:auto"><option value="">(nada)</option>${its.map((x) => `<option value="${x.id}" ${cur.equipped?.[s] === x.id ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select>
+        ${['head', 'eyes', 'neck', 'fx'].includes(s) ? `<span class="swatches" style="display:inline-flex">${ITEM_COLORS.slice(0, 5).map((c) => `<button style="background:${c};width:22px;height:22px" data-ic="${s}|${c}"></button>`).join('')}</span>` : ''}</div>`;
+    }).join('') : '<p class="muted">Aún no tienes premios. ¡Lee y gana puntos!</p>';
+    $$('[data-slot]', main).forEach((s) => (s.onchange = () => { cur.equipped = { ...cur.equipped, [s.dataset.slot]: s.value || null }; draw(); }));
+    $$('[data-ic]', main).forEach((b) => (b.onclick = () => { const [s, c] = b.dataset.ic.split('|'); cur.colors = { ...cur.colors, [s]: c }; draw(); }));
+  };
+  $$('[data-b]', main).forEach((b) => (b.onclick = () => { cur.base = b.dataset.b; if (!BASES[cur.base].furOptions) delete cur.fur; draw('celebra'); audio.sfx('pop'); }));
+  $$('[data-e]', main).forEach((b) => (b.onclick = () => draw(b.dataset.e)));
+  $('[data-save]', main).onclick = async () => {
+    store.state.avatar = cur; store.persist();
+    try { await backend.updateProfile(user.id, { avatar: cur }); } catch { }
+    audio.sfx('win'); home();
+  };
+  draw();
+}
+
+// ---------------- inicio ----------------
+const TIPS = [
+  'Antes de mirar las alternativas, intenta responder con tus palabras.',
+  'Si dos alternativas parecen correctas, vuelve al párrafo: una suele ser más exacta.',
+  'El título y las imágenes te dan pistas sobre el tema antes de leer.',
+  'Destaca con un color los personajes y con otro lo que sienten.',
+  'Las palabras “siempre”, “nunca” y “todos” suelen delatar a un distractor.',
+  'Pregúntate: ¿para qué habrá escrito esto el autor?',
+  'Si no conoces una palabra, mira las oraciones que la rodean.',
+  'Una alternativa puede ser verdadera… ¡y aun así no responder la pregunta!',
+];
+async function home() {
+  const s = store.state; const L = levelById(s.level);
+  const content = await store.level(s.level);
+  const done = Object.keys(s.texts).filter((k) => k.startsWith(s.level)).length;
+  const kudos = await backend.myKudos(user).catch(() => []);
+  const tip = TIPS[new Date().getDate() % TIPS.length];
+  const todayRead = (s.days[new Date().toLocaleDateString('sv-SE')] || 0) > 0;
+  const main = screen(`<div class="card home-hero">
+      <div data-mascot data-size="150" class="float">${avatarSVG(av(), kudos.length ? 'amor' : 'feliz', 150)}</div>
+      <div><h1>¡Hola, ${esc(user.display_name.split(' ')[0])}! 🐾</h1>
+        <p>${kudos.length ? `💌 <b>¡Tienes ${kudos.length} felicitación${kudos.length > 1 ? 'es' : ''}!</b>` : todayRead ? '¡Ya leíste hoy! Tu racha está a salvo. 🔥' : 'Lee un texto hoy para mantener tu racha 🔥.'}</p>
+        <div class="row"><span class="pill">🎓 ${esc(L.name)}</span><span class="pill amarillo">⭐ ${s.points} puntos</span><span class="pill rosa">🔥 Racha: ${s.streak.count} día${s.streak.count === 1 ? '' : 's'}</span><span class="pill verde">📖 ${done} de ${TEXTS_PER_LEVEL} textos</span></div>
+        <div class="ona-talk" style="margin-top:10px">${avatarBox(onaAvatar(), 'neutral', 54)}<div class="bubble small"><b>Consejo de Ona:</b> ${esc(tip)}</div></div>
+      </div></div>
+    <div data-kudos></div>
+    <div class="modes" style="margin-top:16px">
+      <button class="mode card celeste" data-go="textos"><span class="em">📚</span><h3>Leer textos</h3><span class="small">${content.texts.length} textos disponibles en ${esc(L.short)}. Tramo actual: ${specFor(s.level, Math.min(done + 1, TEXTS_PER_LEVEL)).step} de ${STEPS_PER_LEVEL}.</span></button>
+      <button class="mode card lila" data-go="desafios"><span class="em">🗝️</span><h3>Desafíos individuales</h3><span class="small">Sala de escape, tablero y laberinto de zanahorias. ${Object.keys(s.challenges).filter((k) => k.startsWith(s.level)).length}/10 jugados.</span></button>
+      <button class="mode card verde" data-go="grupo"><span class="em">🤝</span><h3>Desafíos en equipo</h3><span class="small">De 2 a 10 jugadores al mismo tiempo.</span></button>
+      <button class="mode card rosa" data-go="gimnasio"><span class="em">🏋️</span><h3>Gimnasio de palabras</h3><span class="small">100 juegos de vocabulario y 100 de ortografía: sinónimos, antónimos, contexto, letras difíciles y más.</span></button>
+      <button class="mode card amarillo" data-go="tienda"><span class="em">🎁</span><h3>Tienda de premios</h3><span class="small">Canjea tus puntos por cosas para tu avatar.</span></button>
+    </div>
+    ${user.role === 'student' && !user.class_code ? `<div class="card" style="margin-top:16px"><b>¿Tu docente te dio un código de curso?</b><div class="row" style="margin-top:6px"><input data-cc placeholder="Código de curso" style="max-width:220px;text-transform:uppercase"><button class="btn peq azul" data-join>Unirme</button></div></div>` : ''}`);
+  $$('[data-go]', main).forEach((b) => (b.onclick = () => ({ textos: textsMap, desafios: challengesScreen, grupo: groupScreen, tienda: shopScreen, gimnasio: () => gymScreen('vocab') }[b.dataset.go]())));
+  const j = $('[data-join]', main);
+  if (j) j.onclick = async () => { try { const n = await backend.joinClass(user.id, $('[data-cc]', main).value.trim()); user.class_code = $('[data-cc]', main).value.trim().toUpperCase(); toast(`¡Te uniste al curso ${esc(n.name || n)}!`); home(); } catch (e) { toast(esc(e.message)); } };
+  if (kudos.length) {
+    $('[data-kudos]', main).innerHTML = `<div class="card rosa" style="margin-top:14px">${kudos.map((k) => `<div class="row"><span style="font-size:2rem">${esc(k.sticker)}</span><div><b>${esc(k.from_name || 'Tu docente')}</b> te dice: ${esc(k.message || '¡Muy bien!')}</div></div>`).join('')}<button class="btn peq" data-seen style="margin-top:8px">¡Gracias! 💛</button></div>`;
+    audio.sfx('win');
+    $('[data-seen]', main).onclick = async () => { await backend.markKudosSeen(user, kudos.map((k) => k.id)); store.addPoints(10 * kudos.length); store.persist(); toast(`+${10 * kudos.length} ⭐ por tus felicitaciones`); home(); };
+  }
+}
+
+// ---------------- niveles ----------------
+function levelPicker() {
+  const s = store.state;
+  const m = modal(`<h2>🎓 Elige tu nivel</h2><p class="small muted">Puedes cambiar cuando quieras; tu avance en cada nivel queda guardado.</p>
+    <div class="grid">${LEVELS.map((L) => { const d = Object.keys(s.texts).filter((k) => k.startsWith(L.id)).length; return `<button class="mode card ${L.id === s.level ? 'lila' : ''}" data-l="${L.id}" style="min-height:auto"><h3>${esc(L.name)}</h3><span class="small">${esc(L.ages)} · ${L.q[0]}–${L.q[1]} preguntas · ${L.w[0]}–${L.w[1]} palabras</span><br><span class="pill verde">${d}/${TEXTS_PER_LEVEL}</span></button>`; }).join('')}</div>`, { wide: true });
+  $$('[data-l]', m.el).forEach((b) => (b.onclick = () => { store.state.level = b.dataset.l; store.persist(); m.close(); home(); }));
+}
+
+// ---------------- mapa de textos ----------------
+async function textsMap() {
+  const s = store.state; const L = levelById(s.level);
+  const content = await store.level(s.level);
+  const byN = Object.fromEntries(content.texts.map((t) => [t.n, t]));
+  let html = `<div class="card celeste"><h2>📚 Textos de ${esc(L.name)}</h2><p class="small">${esc(L.focus)}</p>
+    <p class="small"><b>Tipos de texto del nivel:</b> ${L.types.map(esc).join(' · ')}</p>
+    <p class="small muted">Cada círculo es un texto. Se desbloquean en orden. La dificultad sube cada 10 textos (tramo). ${content.texts.length < TEXTS_PER_LEVEL ? `Disponibles ahora: <b>${content.texts.length}</b>; los marcados “pronto” se agregan con el generador de contenidos.` : ''}</p></div>`;
+  for (let st = 0; st < STEPS_PER_LEVEL; st++) {
+    const from = st * TEXTS_PER_STEP + 1, to = Math.min(TEXTS_PER_LEVEL, from + TEXTS_PER_STEP - 1);
+    const spec = specFor(s.level, from);
+    const anyAvail = Array.from({ length: to - from + 1 }, (_, i) => byN[from + i]).some(Boolean);
+    if (!anyAvail && st > 2) { if (st === 3 || st === STEPS_PER_LEVEL - 1) html += `<div class="step-head"><b>${st === 3 ? `Tramos ${st + 1} a ${STEPS_PER_LEVEL}` : ''}</b><span class="bar"></span></div><p class="small muted">${st === 3 ? `Textos ${from}–${TEXTS_PER_LEVEL}: en preparación (hasta ${L.q[1]} preguntas y ${L.w[1]} palabras al final del nivel).` : ''}</p>`; continue; }
+    html += `<div class="step-head"><b>Tramo ${st + 1}</b><span class="small muted">${spec.qCount} preguntas · ~${spec.words[1]} palabras · ${spec.distractors}</span><span class="bar"></span></div><div class="path">`;
+    for (let n = from; n <= to; n++) {
+      const t = byN[n]; const id = `${s.level}-T${String(n).padStart(3, '0')}`; const r = s.texts[id];
+      const prevId = `${s.level}-T${String(n - 1).padStart(3, '0')}`;
+      const unlocked = n === 1 || s.texts[prevId] || (t && !byN[n - 1]);
+      const cls = !t ? 'soon' : r ? (r.best === r.total ? 'perfect' : 'done') : unlocked ? 'next' : 'locked';
+      html += `<button class="node ${cls}" data-n="${n}" ${!t || (!unlocked && !r) ? 'disabled' : ''} title="${t ? esc(t.title) : 'Pronto'}">${r ? (r.best === r.total ? '⭐' : '✓') : n}<small>${t ? (r ? `${r.best}/${r.total}` : esc(t.type || '').slice(0, 9)) : 'pronto'}</small></button>`;
+    }
+    html += '</div>';
+  }
+  const main = screen(html);
+  $$('[data-n]', main).forEach((b) => (b.onclick = () => readText(byN[+b.dataset.n])));
+}
+
+// ---------------- leer un texto ----------------
+async function readText(t) {
+  const s = store.state; const spec = specFor(s.level, t.n);
+  const hl = (s.highlights[t.id] = s.highlights[t.id] || {});
+  const t0 = Date.now();
+  const main = screen(`<div class="row" style="margin-bottom:10px"><button class="btn suave peq" data-back>⬅ Mapa</button><span class="pill amarillo">${esc(stepLabel(spec))}</span><span class="pill">${esc(DISTRACTOR_INFO[spec.distractors].split(':')[0])}</span></div>
+    <div class="reader"><article class="card text-card" data-text><h1>${esc(t.title)}</h1>${t.author ? `<div class="small muted" style="margin-top:-8px;margin-bottom:8px">${esc(t.author)}</div>` : ''}${metaHTML(t, spec)}<div data-body>${textHTML(t, hl)}</div>
+      ${t.glossary && t.glossary.length ? `<div class="glossary card amarillo"><b>📚 Glosario</b><ul>${t.glossary.map((g) => `<li><b>${esc(g[0])}:</b> ${esc(g[1])}</li>`).join('')}</ul></div>` : ''}
+      ${t.source ? `<p class="small muted">${esc(t.source)}</p>` : ''}</article>
+    <aside class="card q-panel"><div class="row"><div data-mascot data-size="90">${avatarSVG(av(), 'neutral', 90)}</div><div class="grow"><b>¡A leer con calma!</b><br><span class="small">Lee el texto completo primero. Usa el destacador para marcar lo importante. Cuando quieras, empieza las preguntas.</span></div></div>
+      <div class="row" style="margin-top:10px"><button class="btn verde" data-start>Comenzar preguntas (${t.questions.length}) ➜</button></div>
+      <div class="small muted" style="margin-top:8px">${esc(DISTRACTOR_INFO[spec.distractors])}</div><div data-q style="margin-top:12px"></div></aside></div>`);
+  $('[data-back]', main).onclick = textsMap;
+  enableHighlighter($('[data-text]', main), hl, () => store.persist());
+  $('[data-start]', main).onclick = async () => {
+    $('[data-start]', main).remove();
+    const qEl = $('[data-q]', main);
+    let correct = 0, pts = 0; const sk = {};
+    const prev = s.texts[t.id];
+    const factor = prev ? 0.25 : 1;
+    for (let i = 0; i < t.questions.length; i++) {
+      const q = t.questions[i];
+      const r = await askQuestion(qEl, q, { index: i, total: t.questions.length, hint: spec.step <= 20, onReact: react });
+      store.recordAnswer(q.skill, r.ok);
+      store.state.tachados += r.tachadosOk;
+      sk[q.skill] = sk[q.skill] || { ok: 0, n: 0 }; sk[q.skill].n++;
+      if (r.ok) { correct++; sk[q.skill].ok++; const p = Math.round(pointsFor(spec, q.skill) * factor); pts += p; audio.sfx('ok'); } else audio.sfx('bad');
+      if (window.innerWidth < 900) qEl.scrollIntoView({ behavior: 'smooth' });
+    }
+    const total = t.questions.length; const perfect = correct === total;
+    if (perfect) pts += Math.round(20 * factor);
+    store.addPoints(pts);
+    const best = Math.max(prev ? prev.best : 0, correct);
+    store.state.texts[t.id] = { best, total, tries: (prev ? prev.tries : 0) + 1, date: new Date().toISOString() };
+    store.logAttempt({ kind: 'texto', level: s.level, item_id: t.id, score: correct, total, points: pts, skills: sk, duration_s: (Date.now() - t0) / 1000 });
+    store.persist();
+    react(perfect ? 'celebra' : correct / total >= 0.6 ? 'feliz' : 'triste');
+    audio.sfx(perfect ? 'win' : 'coin');
+    const nextT = (await store.level(s.level)).texts.find((x) => x.n === t.n + 1);
+    qEl.innerHTML = `<div class="center"><h2>${perfect ? '¡Perfecto! 🌟' : correct / total >= 0.6 ? '¡Muy bien! 🎉' : '¡Buen intento! 💪'}</h2>
+      <p>Respondiste bien <b>${correct} de ${total}</b> preguntas.</p><p class="pill amarillo" style="font-size:1.1rem">+${pts} ⭐</p>
+      <div class="bars">${Object.entries(sk).map(([k, v]) => `<div class="b"><div class="t"><span>${esc(SKILLS[k]?.label || k)}</span><span>${v.ok}/${v.n}</span></div><div class="track"><i style="width:${(v.ok / v.n) * 100}%;background:${SKILLS[k]?.color}"></i></div></div>`).join('')}</div>
+      ${prev ? '<p class="small muted">Como ya habías leído este texto, los puntos valen un 25%.</p>' : ''}
+      <div class="row" style="justify-content:center;margin-top:10px">${nextT ? '<button class="btn verde" data-next>Siguiente texto ➜</button>' : ''}<button class="btn suave" data-map>Volver al mapa</button><button class="btn suave" data-again>Repetir</button></div></div>`;
+    const nx = $('[data-next]', qEl); if (nx) nx.onclick = () => readText(nextT);
+    $('[data-map]', qEl).onclick = textsMap; $('[data-again]', qEl).onclick = () => readText(t);
+  };
+}
+
+// ---------------- desafíos individuales ----------------
+async function challengesScreen() {
+  const s = store.state; const L = levelById(s.level);
+  const cards = Array.from({ length: 10 }, (_, i) => {
+    const k = i + 1; const id = `${s.level}-D${String(k).padStart(2, '0')}`; const f = challengeFormat(k); const r = s.challenges[id];
+    const unlocked = k === 1 || s.challenges[`${s.level}-D${String(k - 1).padStart(2, '0')}`];
+    return `<button class="mode card ${r ? 'verde' : unlocked ? 'lila' : ''}" data-k="${k}" ${unlocked ? '' : 'disabled style="opacity:.5"'}><span class="em">${FORMATS[f].icon}</span><h3>Desafío ${k}: ${esc(FORMATS[f].name)}</h3><span class="small">${esc(FORMATS[f].desc)}</span><br><span class="stars" style="font-size:1.2rem">${r ? '⭐'.repeat(r.stars) + '☆'.repeat(3 - r.stars) : unlocked ? '¡Juega!' : '🔒'}</span><br><span class="small muted">Dificultad ${'●'.repeat(Math.ceil(k / 2))}${'○'.repeat(5 - Math.ceil(k / 2))}${k >= 4 ? ' · con reloj' : ''}</span></button>`;
+  }).join('');
+  const main = screen(`<div class="card lila"><h2>🗝️ Desafíos individuales · ${esc(L.name)}</h2><p>10 desafíos, cada uno con <b>9 pruebas</b>: idea principal, personajes, motivaciones, función de párrafo, función de título o imagen, vocabulario, ortografía, sopa de letras y un reto final. Se vuelven más complejos: menos ayudas, reloj y sopas de letras más grandes.</p></div><div class="modes" style="margin-top:14px">${cards}</div>`);
+  $$('[data-k]', main).forEach((b) => (b.onclick = () => playChallenge(+b.dataset.k)));
+}
+
+async function playChallenge(k) {
+  const s = store.state; const content = await store.level(s.level);
+  const id = `${s.level}-D${String(k).padStart(2, '0')}`; const f = challengeFormat(k);
+  const main = screen(`<div class="row" style="margin-bottom:10px"><button class="btn suave peq" data-back>⬅ Desafíos</button><div class="grow"></div><div data-mascot data-size="70">${avatarSVG(av(), 'neutral', 70)}</div></div><div data-g></div>`);
+  $('[data-back]', main).onclick = challengesScreen;
+  const t0 = Date.now();
+  if (!content.texts.length) { $('[data-g]', main).innerHTML = '<div class="card">Este nivel aún no tiene textos cargados.</div>'; return; }
+  const res = await PLAYERS[f]($('[data-g]', main), { content, id, k, avatar: av(), onReact: react });
+  const st = starsFor(res.correct, res.total);
+  const prev = s.challenges[id];
+  const sk = {};
+  res.results.forEach((r) => { if (!r) return; store.recordAnswer(r.skill, r.ok); sk[r.skill] = sk[r.skill] || { ok: 0, n: 0 }; sk[r.skill].n++; if (r.ok) sk[r.skill].ok++; store.state.tachados += r.tachadosOk || 0; });
+  let pts = Math.round(res.correct * 12 * (1 + k / 10) + (res.bonus || 0) + st * 15);
+  if (prev && prev.stars >= st) pts = Math.round(pts * 0.25);
+  store.addPoints(pts);
+  s.challenges[id] = { stars: Math.max(st, prev ? prev.stars : 0), best: Math.max(res.correct, prev ? prev.best : 0), date: new Date().toISOString() };
+  store.logAttempt({ kind: 'desafio', level: s.level, item_id: id, score: res.correct, total: res.total, points: pts, skills: sk, duration_s: (Date.now() - t0) / 1000 });
+  store.persist();
+  react(st >= 2 ? 'celebra' : st === 1 ? 'feliz' : 'triste'); audio.sfx(st ? 'win' : 'bad');
+  $('[data-g]', main).innerHTML = `<div class="card center"><h2>${esc(res.story || '')}</h2><div class="stars">${'⭐'.repeat(st)}${'☆'.repeat(3 - st)}</div><p>Pruebas superadas: <b>${res.correct} de ${res.total}</b></p><p class="pill amarillo" style="font-size:1.1rem">+${pts} ⭐</p>
+    <div class="row" style="justify-content:center">${k < 10 ? '<button class="btn verde" data-nx>Siguiente desafío ➜</button>' : ''}<button class="btn suave" data-again>Jugar otra vez</button><button class="btn suave" data-list>Ver desafíos</button></div></div>`;
+  const nx = $('[data-nx]', main); if (nx) nx.onclick = () => playChallenge(k + 1);
+  $('[data-again]', main).onclick = () => playChallenge(k); $('[data-list]', main).onclick = challengesScreen;
+}
+
+// ---------------- desafíos en equipo ----------------
+async function groupScreen() {
+  const s = store.state; const content = await store.level(s.level);
+  const main = screen('<div data-gr></div>');
+  const t0 = Date.now();
+  groupLobby({
+    el: $('[data-gr]', main), user, avatar: av(), levelId: s.level, content,
+    onLeave: home,
+    onFinish: (r) => {
+      const id = `${s.level}-G${String(r.g).padStart(2, '0')}`; const prev = s.groups[id];
+      const sk = {}; r.hist.forEach((h) => { store.recordAnswer(h.skill, h.ok); sk[h.skill] = sk[h.skill] || { ok: 0, n: 0 }; sk[h.skill].n++; if (h.ok) sk[h.skill].ok++; });
+      let pts = Math.round(r.correct * 15 + r.stars * 40 + r.members * 5);
+      if (prev && prev.stars >= r.stars) pts = Math.round(pts * 0.25);
+      store.addPoints(pts); s.groups[id] = { stars: Math.max(r.stars, prev ? prev.stars : 0), date: new Date().toISOString() };
+      store.logAttempt({ kind: 'grupal', level: s.level, item_id: id, score: r.correct, total: r.total, points: pts, skills: sk, duration_s: (Date.now() - t0) / 1000 });
+      store.persist(); toast(`🤝 +${pts} ⭐ por el trabajo en equipo`); home();
+    },
+  });
+}
+
+
+// ---------------- gimnasio de palabras ----------------
+async function gymScreen(kind = 'vocab') {
+  const s = store.state; s.gym = s.gym || {}; const L = levelById(s.level);
+  const content = await store.level(s.level);
+  const pre = `${s.level}-${kind === 'vocab' ? 'V' : 'O'}`;
+  const tiles = Array.from({ length: GYM_GAMES }, (_, i) => {
+    const n = i + 1; const id = `${pre}${String(n).padStart(3, '0')}`; const r = s.gym[id]; const info = gymGameInfo(kind, n);
+    const unlocked = n === 1 || s.gym[`${pre}${String(n - 1).padStart(3, '0')}`];
+    const cls = r ? (r.best === r.total ? 'perfect' : 'done') : unlocked ? 'next' : 'locked';
+    return `<button class="node ${cls}" data-g="${n}" ${unlocked || r ? '' : 'disabled'} title="${esc(info.name)}">${r ? (r.best === r.total ? '⭐' : '✓') : info.icon}<small>${n}</small></button>`;
+  }).join('');
+  const bankN = kind === 'vocab' ? (content.vocab || []).length : (content.ortho || []).length;
+  const main = screen(`<div class="card rosa"><h2>🏋️ Gimnasio de palabras · ${esc(L.short)}</h2>
+    <div class="tabs" style="max-width:460px"><button data-k="vocab" class="${kind === 'vocab' ? 'on' : ''}">📚 Vocabulario (100)</button><button data-k="orto" class="${kind === 'orto' ? 'on' : ''}">✏️ Ortografía (100)</button></div>
+    <p class="small">${kind === 'vocab' ? 'Significado, sinónimos, antónimos, palabra en contexto, unir palabras con su significado, letras desordenadas y palabra escondida.' : '¿Cuál está bien escrita?, completa la letra (b/v, c/s/z, g/j, ll/y, h), escucha y escribe, detecta el error y retos mixtos.'} Cada juego tiene entre 5 y 9 retos; desde el juego 51 hay reloj.</p>
+    <p class="small muted">Banco del nivel: ${bankN} ${kind === 'vocab' ? 'palabras' : 'casos de ortografía'}.</p></div>
+    <div class="path" style="margin-top:14px">${tiles}</div>`);
+  $$('[data-k]', main).forEach((b) => (b.onclick = () => gymScreen(b.dataset.k)));
+  $$('[data-g]', main).forEach((b) => (b.onclick = () => playGymGame(kind, +b.dataset.g)));
+}
+async function playGymGame(kind, n) {
+  const s = store.state; const content = await store.level(s.level);
+  const g = buildGym(content, s.level, kind, n);
+  const id = `${s.level}-${kind === 'vocab' ? 'V' : 'O'}${String(n).padStart(3, '0')}`;
+  const main = screen(`<div class="row" style="margin-bottom:10px"><button class="btn suave peq" data-back>⬅ Gimnasio</button><span class="pill rosa">${g.info.icon} Juego ${n} · ${esc(g.info.name)}</span><div class="grow"></div><div data-mascot data-size="70">${avatarSVG(av(), 'neutral', 70)}</div></div><div class="card" data-play></div>`);
+  $('[data-back]', main).onclick = () => gymScreen(kind);
+  if ((kind === 'vocab' ? content.vocab : content.ortho || []).length < 4) { $('[data-play]', main).innerHTML = 'Este nivel aún no tiene banco de palabras suficiente.'; return; }
+  const t0 = Date.now();
+  const r = await playGym($('[data-play]', main), g, { onReact: react });
+  const skill = kind === 'vocab' ? 'vocabulario' : 'ortografia';
+  const sk = s.skills[skill] || (s.skills[skill] = { ok: 0, n: 0 }); sk.ok += r.correct; sk.n += r.total;
+  const prev = s.gym[id];
+  let pts = Math.round(r.correct * 6 * (1 + n / 100) + (r.correct === r.total ? 10 : 0));
+  if (prev && prev.best >= r.correct) pts = Math.round(pts * 0.25);
+  store.addPoints(pts);
+  s.gym[id] = { best: Math.max(r.correct, prev ? prev.best : 0), total: r.total, date: new Date().toISOString() };
+  store.logAttempt({ kind: 'gimnasio', level: s.level, item_id: id, score: r.correct, total: r.total, points: pts, skills: { [skill]: { ok: r.correct, n: r.total } }, duration_s: (Date.now() - t0) / 1000 });
+  store.persist();
+  react(r.correct === r.total ? 'celebra' : r.correct / r.total >= 0.6 ? 'feliz' : 'triste'); audio.sfx('coin');
+  $('[data-play]', main).innerHTML = `<div class="center"><h2>${r.correct === r.total ? '¡Perfecto! 🌟' : '¡Buen trabajo! 💪'}</h2><p>Lograste <b>${r.correct} de ${r.total}</b>.</p><p class="pill amarillo" style="font-size:1.1rem">+${pts} ⭐</p>
+    <div class="row" style="justify-content:center">${n < GYM_GAMES ? '<button class="btn verde" data-nx>Siguiente juego ➜</button>' : ''}<button class="btn suave" data-again>Repetir</button><button class="btn suave" data-list>Ver juegos</button></div></div>`;
+  const nx = $('[data-nx]', main); if (nx) nx.onclick = () => playGymGame(kind, n + 1);
+  $('[data-again]', main).onclick = () => playGymGame(kind, n); $('[data-list]', main).onclick = () => gymScreen(kind);
+}
+
+// ---------------- tienda ----------------
+function shopScreen() {
+  const s = store.state;
+  const cats = { head: '🎩 Cabeza', eyes: '👓 Ojos', neck: '🧣 Cuello', fx: '✨ Efectos', bg: '🖼️ Fondos', frame: '🖼️ Marcos', title: '🏷️ Títulos', music: '🎵 Música' };
+  const main = screen(`<div class="card amarillo"><div class="row"><h2 class="grow">🎁 Tienda de premios</h2><span class="pill amarillo" style="font-size:1.2rem">⭐ ${s.points}</span></div><p class="small">Canjea tus puntos por objetos para tu avatar. Lo que compras es tuyo para siempre: póntelo o sácatelo desde “Mi avatar”.</p></div>
+    ${Object.entries(cats).map(([slot, name]) => `<h3 style="margin-top:18px">${name}</h3><div class="shop">${ITEMS.filter((i) => i.slot === slot).sort((a, b) => a.price - b.price).map((it) => {
+      const owned = s.inventory.includes(it.id); const on = s.avatar?.equipped?.[slot] === it.id || (slot === 'music' && s.settings.theme === it.music);
+      const preview = it.svg || it.bg || it.frame ? avatarBox({ ...av(), equipped: { ...(av().equipped || {}), [slot]: it.id } }, 'feliz', 90) : `<div style="font-size:2.4rem">${slot === 'title' ? '🏷️' : '🎵'}</div>`;
+      return `<div class="item ${owned ? 'owned' : ''}">${preview}<b class="small">${esc(it.name)}</b>${owned ? `<button class="btn peq ${on ? 'suave' : 'verde'}" data-eq="${it.id}">${on ? 'Quitar' : 'Usar'}</button>` : `<span class="price">⭐ ${it.price}</span><button class="btn peq amarillo" data-buy="${it.id}" ${s.points < it.price ? 'disabled' : ''}>Canjear</button>`}</div>`;
+    }).join('')}</div>`).join('')}`);
+  $$('[data-buy]', main).forEach((b) => (b.onclick = async () => {
+    const it = itemById(b.dataset.buy);
+    if (s.points < it.price) return;
+    if (!(await confirmBox(`¿Canjear «${esc(it.name)}» por ${it.price} ⭐?`))) return;
+    s.points -= it.price; s.inventory.push(it.id); equip(it); store.persist(); audio.sfx('win'); toast(`¡${esc(it.name)} es tuyo! 🎉`); shopScreen();
+  }));
+  $$('[data-eq]', main).forEach((b) => (b.onclick = () => { equip(itemById(b.dataset.eq), true); store.persist(); shopScreen(); }));
+}
+function equip(it, toggle = false) {
+  const s = store.state;
+  if (it.slot === 'music') { s.settings.theme = toggle && s.settings.theme === it.music ? 'calma' : it.music; if (s.settings.music) audio.setTheme(s.settings.theme); return; }
+  s.avatar = s.avatar || { base: 'mafalda' }; s.avatar.equipped = s.avatar.equipped || {};
+  s.avatar.equipped[it.slot] = toggle && s.avatar.equipped[it.slot] === it.id ? null : it.id;
+  backend.updateProfile(user.id, { avatar: s.avatar }).catch(() => { });
+}
+
+// ---------------- mapa de progreso ----------------
+function progressModal() {
+  const s = store.state; const idx = levelIndex(s.level);
+  const totalDone = Object.keys(s.texts).length;
+  const lvlDone = (id) => Object.keys(s.texts).filter((k) => k.startsWith(id)).length;
+  const days = Array.from({ length: 14 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - 13 + i); const k = d.toLocaleDateString('sv-SE'); return { k, v: s.days[k] || 0, l: d.toLocaleDateString('es-CL', { weekday: 'narrow' }) }; });
+  const maxD = Math.max(1, ...days.map((d) => d.v));
+  const doneCur = lvlDone(s.level); const spec = specFor(s.level, Math.min(TEXTS_PER_LEVEL, doneCur + 1));
+  modal(`<h2>🗺️ Mi mapa de progreso</h2>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr))">
+      <div class="card stat"><b>⭐ ${s.points}</b>puntos para canjear</div><div class="card stat"><b>${s.earned}</b>puntos ganados</div>
+      <div class="card stat"><b>📖 ${totalDone}</b>textos leídos</div><div class="card stat"><b>🔥 ${s.streak.count}</b>días de racha (récord ${s.streak.best})</div>
+      <div class="card stat"><b>🗝️ ${Object.keys(s.challenges).length}</b>desafíos</div><div class="card stat"><b>⏱️ ${s.minutes}</b>minutos jugados</div></div>
+    <h3 style="margin-top:16px">Escalera lectora (14 niveles)</h3>
+    <div class="level-ladder">${LEVELS.map((L, i) => `<span class="${i === idx ? 'on' : lvlDone(L.id) >= TEXTS_PER_LEVEL ? 'done' : ''}" title="${esc(L.name)}">${esc(L.short)}<br>${lvlDone(L.id)}</span>`).join('')}</div>
+    <p class="small">Estás en <b>${esc(levelById(s.level).name)}</b>, ${esc(stepLabel(spec))}. ${doneCur}/${TEXTS_PER_LEVEL} textos del nivel.</p>
+    <div class="track" style="height:14px;border-radius:7px;background:#eeeaf8;overflow:hidden"><i style="display:block;height:100%;width:${(doneCur / TEXTS_PER_LEVEL) * 100}%;background:linear-gradient(90deg,#9ccbf0,#b9a7f2)"></i></div>
+    <h3 style="margin-top:16px">Avance por habilidad</h3>
+    <div class="bars">${Object.entries(SKILLS).map(([k, sk]) => { const v = s.skills[k] || { ok: 0, n: 0 }; const p = v.n ? Math.round((v.ok / v.n) * 100) : 0; return `<div class="b"><div class="t"><span>${esc(sk.label)} <span class="muted small">(${esc(sk.bloom)})</span></span><span>${v.n ? `${p}% · ${v.ok}/${v.n}` : 'sin datos'}</span></div><div class="track"><i style="width:${p}%;background:${sk.color}"></i></div></div>`; }).join('')}</div>
+    <h3 style="margin-top:16px">Mis últimos 14 días</h3>
+    <div style="display:flex;gap:4px;align-items:flex-end;height:80px">${days.map((d) => `<div style="flex:1;text-align:center"><div title="${d.k}: ${d.v} pts" style="height:${(d.v / maxD) * 60 + 2}px;background:var(--lila-2);border-radius:6px"></div><span class="small">${d.l}</span></div>`).join('')}</div>
+    <h3 style="margin-top:16px">Insignias (${s.badges.length}/${BADGES.length})</h3>
+    <div class="badges">${BADGES.map((b) => `<div class="badge ${s.badges.includes(b.id) ? '' : 'off'}"><div class="i">${b.icon}</div><b>${esc(b.name)}</b><div class="muted">${esc(b.desc)}</div></div>`).join('')}</div>`, { wide: true });
+}
+
+// ---------------- panel ----------------
+function dashboardScreen() {
+  const main = screen('<div data-dash></div>');
+  renderDashboard($('[data-dash]', main), user);
+}
+
+// ---------------- arranque ----------------
+store.on((ev, data) => {
+  if (ev === 'badge') { toast(`<span style="font-size:1.6rem">${data.icon}</span> ¡Nueva insignia: ${esc(data.name)}!`, 4000); audio.sfx('win'); react('celebra'); }
+  if (ev === 'sync') setSync(data);
+  if (ev === 'state') { const p = $('[data-nav="progreso"]'); if (p) p.innerHTML = `🗺️ <span class="lbl">Progreso</span> ⭐${data.points} 🔥${data.streak.count}`; }
+});
+window.addEventListener('offline', () => setSync('offline'));
+window.addEventListener('online', () => setSync('pending'));
+
+async function boot() {
+  app.innerHTML = `<div class="hero"><div class="float" style="display:inline-block">${avatarBox(onaAvatar(), 'feliz', 140)}</div><h1 class="logo">${esc(CONFIG.APP_NAME)}</h1><p>Cargando… 🐾</p></div>`;
+  try { await backend.init(); } catch (e) {
+    app.innerHTML = `<div class="wrap"><div class="card"><h2>No se pudo conectar</h2><p>Para entrar por primera vez necesitas internet. Si ya habías entrado antes en este dispositivo, revisa tu conexión y vuelve a intentar.</p><button class="btn" onclick="location.reload()">Reintentar</button></div></div>`;
+    return;
+  }
+  try { const u = await backend.currentUser(); if (u) return afterLogin(u); } catch (e) { console.warn(e); }
+  authScreen();
+}
+
+try { if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => { }); } catch { /* vista previa sin service worker */ }
+document.title = CONFIG.APP_NAME;
+boot();

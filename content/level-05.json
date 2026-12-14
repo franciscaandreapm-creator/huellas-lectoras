@@ -1,0 +1,860 @@
+{
+ "level": "L05",
+ "texts": [
+  {
+   "id": "L05-T001",
+   "n": 1,
+   "title": "El mapa de la abuela Elena",
+   "type": "Cuento",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Cuando la abuela Elena se cambió a vivir con nosotros, trajo una maleta de cuero, una planta de cardenal y una caja de lata cerrada con una cinta roja. Nadie sabía qué había en la caja, y ella no parecía apurada por contarlo.",
+    "Una tarde de lluvia, mientras mis papás trabajaban, la abuela me llamó a su pieza. Desató la cinta con mucho cuidado y sacó un papel doblado en ocho partes, amarillo y frágil como una hoja seca.",
+    "—Es el mapa de mi pueblo —dijo—. Lo dibujé a los once años, la misma edad que tienes tú.",
+    "En el mapa había casas pintadas con lápices de colores, un río con peces sonrientes y una cruz roja al lado de un sauce. —¿Un tesoro? —pregunté. La abuela se rió. —Algo mejor: ahí enterré una carta para mí misma, para leerla cuando fuera grande. Nunca volví a buscarla.",
+    "Me quedé mirando la cruz roja mucho rato. Esa noche, en vez de jugar en el celular, saqué una hoja y empecé a dibujar el mapa de mi barrio. Le puse una cruz al lado del almendro de la plaza.",
+    "Todavía no sé qué voy a escribir en mi carta. Pero ya sé dónde la voy a guardar."
+   ],
+   "glossary": [
+    [
+     "frágil",
+     "que se rompe con facilidad"
+    ],
+    [
+     "sauce",
+     "árbol de ramas largas que cuelgan hacia el agua"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L05-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué trajo la abuela cuando llegó a vivir con la familia?",
+     "why": "El párrafo 1 enumera: maleta de cuero, planta de cardenal y caja de lata.",
+     "options": [
+      "Una caja de madera llena de cartas.",
+      "Un mapa enmarcado y una maleta.",
+      "Un sauce pequeño en un macetero.",
+      "Una maleta de cuero, una planta de cardenal y una caja de lata."
+     ],
+     "answer": 3,
+     "distractors": [
+      "La caja era de lata y tenía un mapa.",
+      "El mapa estaba dentro de la caja, doblado.",
+      "El sauce está dibujado en el mapa.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T001-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "Según la abuela, ¿qué marca la cruz roja del mapa?",
+     "why": "La abuela explica: «ahí enterré una carta para mí misma».",
+     "options": [
+      "La casa donde nació la abuela.",
+      "El lugar donde había un tesoro de oro.",
+      "El río donde pescaba con su familia.",
+      "El lugar donde enterró una carta para sí misma."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Las casas están pintadas, pero la cruz marca otra cosa.",
+      "La narradora pregunta por un tesoro, pero la abuela dice que es «algo mejor».",
+      "El río aparece en el mapa, pero no es lo que marca la cruz.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T001-Q3",
+     "skill": "interpretar",
+     "task": "personaje",
+     "stem": "¿Quién cuenta la historia?",
+     "why": "El narrador usa primera persona («me llamó a su pieza», «pregunté»): es la nieta o el nieto.",
+     "options": [
+      "La nieta o nieto de la abuela Elena, que participa en los hechos.",
+      "La abuela Elena, contando su infancia.",
+      "Un narrador que no participa en la historia.",
+      "El papá de la familia."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La abuela habla en los diálogos, pero no narra.",
+      "El narrador dice «me llamó», «pregunté»: participa.",
+      "Los papás estaban trabajando."
+     ]
+    },
+    {
+     "id": "L05-T001-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué muestra que la abuela cuidaba mucho la caja?",
+     "why": "La forma en que la abre («con mucho cuidado») muestra que era valiosa para ella.",
+     "options": [
+      "Que los papás estaban trabajando.",
+      "Que estaba lloviendo esa tarde.",
+      "Que desató la cinta «con mucho cuidado».",
+      "Que la caja era de lata."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No tiene relación con la caja.",
+      "Es un detalle del ambiente.",
+      "",
+      "El material no muestra cuidado."
+     ]
+    },
+    {
+     "id": "L05-T001-Q5",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 5,
+     "stem": "¿Por qué la narradora o narrador dibuja el mapa de su barrio?",
+     "why": "Imita a la abuela: dibuja su mapa y marca dónde guardará su carta.",
+     "options": [
+      "Porque quería encontrar la carta de la abuela.",
+      "Porque la historia de la abuela le inspiró a guardar su propia carta.",
+      "Porque se aburrió del celular sin motivo.",
+      "Porque su profesora le dio una tarea."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Dibuja su barrio, no el pueblo de la abuela.",
+      "",
+      "Lo hace justo después de escuchar a la abuela.",
+      "El cuento no menciona una tarea."
+     ]
+    },
+    {
+     "id": "L05-T001-Q6",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 2,
+     "stem": "¿Qué efecto produce comparar el papel con «una hoja seca»?",
+     "why": "La comparación transmite antigüedad y fragilidad.",
+     "options": [
+      "Indica que el mapa era de un árbol.",
+      "Hace pensar que el mapa estaba mojado.",
+      "Ayuda a imaginar que el mapa es muy viejo y delicado.",
+      "Muestra que el mapa era verde."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es una comparación, no un hecho.",
+      "Una hoja seca es lo contrario.",
+      "",
+      "Las hojas secas no son verdes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05-T002",
+   "n": 2,
+   "title": "Oda al lápiz",
+   "type": "Poema",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "Pequeño lápiz amarillo,\nsoldado de mi mochila,\nmarchas sobre el cuaderno\ndejando huellas en fila."
+    },
+    {
+     "type": "verse",
+     "text": "Contigo escribí mi nombre\ncuando apenas sabía hablar,\ny dibujé un sol con lentes\ny una ballena en el mar."
+    },
+    {
+     "type": "verse",
+     "text": "Te mordí en las pruebas difíciles,\nte perdí bajo el sillón,\nte sacaste punta a ti mismo\nhasta quedar de botón."
+    },
+    {
+     "type": "verse",
+     "text": "Pequeño lápiz amarillo,\ncada día más chiquito:\ntú te vas haciendo corto\ny yo me hago más grandecito."
+    }
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L05-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué dibujó el hablante con el lápiz?",
+     "why": "La estrofa 2: «dibujé un sol con lentes / y una ballena en el mar».",
+     "options": [
+      "Su casa y su familia.",
+      "Un mapa del mar.",
+      "Un soldado marchando.",
+      "Un sol con lentes y una ballena."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No aparecen en el poema.",
+      "El mar aparece, pero con una ballena.",
+      "«Soldado» es como llama al lápiz.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T002-Q2",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "stem": "¿Quién es el hablante del poema?",
+     "why": "El hablante recuerda lo que ha hecho con su lápiz desde que «apenas sabía hablar».",
+     "options": [
+      "Un soldado en una marcha.",
+      "Alguien que ha usado el lápiz desde pequeño.",
+      "Una profesora que regala lápices.",
+      "El propio lápiz amarillo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "«Soldado» es una metáfora del lápiz.",
+      "",
+      "Nada lo indica.",
+      "El hablante le habla al lápiz («Contigo escribí»)."
+     ]
+    },
+    {
+     "id": "L05-T002-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Por qué se llama al lápiz «soldado de mi mochila»?",
+     "why": "Es una metáfora: el lápiz es leal y «marcha» por el cuaderno como un soldado.",
+     "options": [
+      "Porque la mochila es un cuartel.",
+      "Porque acompaña y sirve fielmente a su dueño, como un soldado.",
+      "Porque el lápiz es de color verde militar.",
+      "Porque el lápiz pelea con otros lápices."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La metáfora es sobre el lápiz.",
+      "",
+      "Es amarillo.",
+      "No hay pelea."
+     ]
+    },
+    {
+     "id": "L05-T002-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué muestra el verso «te mordí en las pruebas difíciles»?",
+     "why": "Morder el lápiz es un gesto típico de nerviosismo o concentración.",
+     "options": [
+      "Que el lápiz tenía sabor rico.",
+      "Que el lápiz se rompió.",
+      "Que el hablante tenía hambre.",
+      "Que el hablante se ponía nervioso en las pruebas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Morder el lápiz es una señal de nervios.",
+      "No lo dice.",
+      "No se relaciona con comer.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T002-Q5",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "para": 4,
+     "stem": "¿Qué idea expresa la última estrofa?",
+     "why": "El contraste «tú te vas haciendo corto / y yo me hago más grandecito» resume el poema.",
+     "options": [
+      "El lápiz está enojado por ser pequeño.",
+      "El hablante quiere comprar un lápiz nuevo.",
+      "Los lápices amarillos son los mejores.",
+      "Mientras el lápiz se gasta, el hablante va creciendo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El lápiz no expresa emociones.",
+      "No lo dice.",
+      "No compara lápices.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T002-Q6",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué actitud muestra el hablante hacia el lápiz?",
+     "why": "Le habla con ternura («pequeño lápiz») y recuerda todo lo que vivieron juntos.",
+     "options": [
+      "Indiferencia.",
+      "Miedo.",
+      "Cariño y agradecimiento.",
+      "Rabia porque se acaba."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Le dedica un poema completo.",
+      "No hay nada que temer.",
+      "",
+      "El tono es tierno, no enojado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05-T003",
+   "n": 3,
+   "title": "¿Tareas para la casa? Sí, pero pocas",
+   "type": "Texto de opinión",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En Chile, muchos estudiantes de básica pasan más de una hora diaria haciendo tareas después de clases. Algunos papás opinan que eso es demasiado; otros, que es necesario para aprender.",
+    "Yo creo que las tareas son útiles, pero deberían ser cortas. Una tarea breve permite repasar lo que aprendimos en la mañana sin quitarnos el tiempo para jugar, leer por gusto o ayudar en la casa.",
+    "Además, cuando las tareas son muy largas, muchos niños terminan pidiendo ayuda a los adultos para todo. Así, el profesor ya no sabe qué aprendió realmente el estudiante.",
+    "Por eso, propongo que las tareas no duren más de veinte minutos y que siempre se puedan hacer sin ayuda. Aprender también es descansar.",
+    "Tomás Aravena, 11 años, estudiante de quinto básico."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L05-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿Cuánto tiempo propone el autor que duren las tareas?",
+     "why": "El párrafo 4: «propongo que las tareas no duren más de veinte minutos».",
+     "options": [
+      "No más de veinte minutos.",
+      "Más de una hora.",
+      "Lo que el profesor decida.",
+      "Media hora exacta."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es lo que hacen muchos estudiantes hoy, no la propuesta.",
+      "Él hace una propuesta concreta.",
+      "No dice eso."
+     ]
+    },
+    {
+     "id": "L05-T003-Q2",
+     "skill": "interpretar",
+     "task": "hecho_opinion",
+     "stem": "¿Cuál de estas oraciones es una OPINIÓN?",
+     "why": "«Yo creo que…» y «deberían» muestran una idea personal: es una opinión.",
+     "options": [
+      "«Muchos estudiantes pasan más de una hora haciendo tareas».",
+      "«Las tareas son útiles, pero deberían ser cortas».",
+      "«Tomás Aravena tiene 11 años».",
+      "«Tomás es estudiante de quinto básico»."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es un hecho que se puede comprobar.",
+      "",
+      "Es un dato.",
+      "Es un dato."
+     ]
+    },
+    {
+     "id": "L05-T003-Q3",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 2,
+     "stem": "¿Qué razón da el autor para que las tareas sean cortas?",
+     "why": "El párrafo 2 explica que una tarea breve no quita tiempo para otras actividades.",
+     "options": [
+      "Que las tareas largas son más fáciles.",
+      "Que así queda tiempo para jugar, leer por gusto y ayudar en la casa.",
+      "Que los profesores no tienen tiempo de corregir.",
+      "Que los papás no saben ayudar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Dice lo contrario.",
+      "",
+      "No lo menciona.",
+      "Dice que los niños piden mucha ayuda, no que los papás no sepan."
+     ]
+    },
+    {
+     "id": "L05-T003-Q4",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 3,
+     "stem": "¿Qué función cumple el párrafo 3?",
+     "why": "Empieza con «Además», conector que suma una nueva razón.",
+     "options": [
+      "Cuenta una historia de su vida.",
+      "Entrega la propuesta final.",
+      "Presenta la opinión contraria.",
+      "Agrega otro argumento a favor de su postura."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es un relato.",
+      "Eso está en el párrafo 4.",
+      "Sigue defendiendo su idea.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T003-Q5",
+     "skill": "evaluar",
+     "task": "postura",
+     "stem": "¿Cuál es la postura del autor sobre las tareas?",
+     "why": "Él dice: «las tareas son útiles, pero deberían ser cortas».",
+     "options": [
+      "Está a favor de las tareas, siempre que sean cortas.",
+      "No da su opinión.",
+      "Quiere que las tareas sean más largas.",
+      "Está en contra de cualquier tarea."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La da claramente con «Yo creo».",
+      "Pide lo contrario.",
+      "Dice que «son útiles»."
+     ]
+    },
+    {
+     "id": "L05-T003-Q6",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 4,
+     "stem": "¿Qué efecto busca la frase final «Aprender también es descansar»?",
+     "why": "Cerrar con una frase breve y llamativa ayuda a convencer y a recordar.",
+     "options": [
+      "Explicar cómo se hace una tarea.",
+      "Dejar una idea fácil de recordar que resume su postura.",
+      "Presentar un dato numérico.",
+      "Contradecir todo lo que dijo antes."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No da instrucciones.",
+      "",
+      "No es un dato.",
+      "Al contrario, lo resume."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "frágil",
+   "Que se rompe con facilidad.",
+   "delicado",
+   "El vaso de cristal es frágil.",
+   ""
+  ],
+  [
+   "enterrar",
+   "Poner algo bajo tierra.",
+   "sepultar",
+   "El perro enterró su hueso.",
+   ""
+  ],
+  [
+   "inspirar",
+   "Dar una idea o ganas de hacer algo.",
+   "motivar",
+   "El viaje me inspiró a escribir.",
+   ""
+  ],
+  [
+   "oda",
+   "Poema que alaba algo o a alguien.",
+   "himno",
+   "Neruda escribió odas a cosas simples.",
+   ""
+  ],
+  [
+   "marchar",
+   "Caminar con paso ordenado.",
+   "desfilar",
+   "Los scouts marchan en la plaza.",
+   ""
+  ],
+  [
+   "opinión",
+   "Lo que alguien piensa sobre un tema.",
+   "parecer",
+   "Respeto tu opinión aunque no la comparta.",
+   ""
+  ],
+  [
+   "argumento",
+   "Razón que se da para convencer.",
+   "razón",
+   "Dio un buen argumento para defender su idea.",
+   ""
+  ],
+  [
+   "proponer",
+   "Presentar una idea para que otros la acepten.",
+   "plantear",
+   "Propuso hacer una feria.",
+   ""
+  ],
+  [
+   "repasar",
+   "Volver a estudiar algo.",
+   "revisar",
+   "Repasé las tablas antes de la prueba.",
+   ""
+  ],
+  [
+   "postura",
+   "Forma de pensar sobre un tema.",
+   "posición",
+   "Su postura es clara.",
+   ""
+  ],
+  [
+   "recuerdo",
+   "Imagen de algo que pasó.",
+   "memoria",
+   "Guardo un lindo recuerdo de ese viaje.",
+   ""
+  ],
+  [
+   "desatar",
+   "Soltar un nudo.",
+   "desanudar",
+   "Desató los cordones de sus zapatos.",
+   ""
+  ],
+  [
+   "apurado",
+   "Que tiene prisa.",
+   "presuroso",
+   "Iba apurado al colegio.",
+   "calmado"
+  ],
+  [
+   "antiguo",
+   "De hace mucho tiempo.",
+   "remoto",
+   "Un mapa antiguo.",
+   "actual"
+  ],
+  [
+   "valioso",
+   "Que tiene mucho valor.",
+   "preciado",
+   "La carta era muy valiosa.",
+   "insignificante"
+  ],
+  [
+   "ternura",
+   "Cariño suave.",
+   "dulzura",
+   "Miró a su perro con ternura.",
+   "dureza"
+  ],
+  [
+   "nostalgia",
+   "Tristeza por algo que ya pasó.",
+   "añoranza",
+   "Sintió nostalgia de su pueblo.",
+   ""
+  ],
+  [
+   "útil",
+   "Que sirve para algo.",
+   "provechoso",
+   "Un lápiz es útil.",
+   "inútil"
+  ],
+  [
+   "breve",
+   "De poca duración.",
+   "corto",
+   "Una tarea breve.",
+   "extenso"
+  ],
+  [
+   "necesario",
+   "Que hace falta.",
+   "indispensable",
+   "El agua es necesaria.",
+   "innecesario"
+  ],
+  [
+   "ventaja",
+   "Algo que favorece.",
+   "beneficio",
+   "Leer tiene muchas ventajas.",
+   "desventaja"
+  ],
+  [
+   "acuerdo",
+   "Opinión igual entre personas.",
+   "consenso",
+   "Llegamos a un acuerdo.",
+   "desacuerdo"
+  ],
+  [
+   "argumentar",
+   "Dar razones para convencer.",
+   "fundamentar",
+   "Argumentó su opinión con datos.",
+   ""
+  ],
+  [
+   "apoyar",
+   "Estar a favor de algo.",
+   "respaldar",
+   "Apoyo tu idea.",
+   "oponerse"
+  ],
+  [
+   "ignorar",
+   "No saber o no hacer caso.",
+   "desconocer",
+   "Ignoraba la respuesta.",
+   "saber"
+  ],
+  [
+   "descansar",
+   "Dejar de trabajar para recuperar fuerzas.",
+   "reposar",
+   "Hay que descansar.",
+   "trabajar"
+  ],
+  [
+   "esconder",
+   "Poner algo donde no se vea.",
+   "ocultar",
+   "Escondió la caja.",
+   "mostrar"
+  ],
+  [
+   "alabar",
+   "Decir cosas buenas de algo.",
+   "elogiar",
+   "La oda alaba al lápiz.",
+   "criticar"
+  ],
+  [
+   "chiquito",
+   "Muy pequeño.",
+   "pequeñito",
+   "Un lápiz chiquito.",
+   "grandote"
+  ],
+  [
+   "real",
+   "Que existe de verdad.",
+   "verdadero",
+   "Una historia real.",
+   "imaginario"
+  ],
+  [
+   "crecer",
+   "Hacerse más grande.",
+   "desarrollarse",
+   "Las plantas crecen con sol.",
+   "encoger"
+  ],
+  [
+   "recordar",
+   "Traer a la memoria.",
+   "rememorar",
+   "Recuerdo mi primer día.",
+   "olvidar"
+  ],
+  [
+   "interesante",
+   "Que llama la atención.",
+   "atractivo",
+   "Un libro interesante.",
+   "aburrido"
+  ],
+  [
+   "cuero",
+   "Piel curtida de un animal.",
+   "piel",
+   "Una maleta de cuero.",
+   ""
+  ]
+ ],
+ "ortho": [
+  [
+   "cardenal",
+   [
+    "cardenál",
+    "kardenal"
+   ],
+   "Cardenal es aguda terminada en l: no lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "pieza",
+   [
+    "pìeza",
+    "piesa"
+   ],
+   "Pieza se escribe con z.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Escribí mi nombre, dibujé un sol y pinté una ballena.",
+   [
+    "Escribí mi nombre dibujé un sol y pinté una ballena.",
+    "Escribí, mi nombre, dibujé un sol, y pinté una ballena."
+   ],
+   "Las acciones que se enumeran se separan con comas, sin coma antes de «y».",
+   "¿Qué oración está bien puntuada?"
+  ],
+  [
+   "tuvo",
+   [
+    "tubo",
+    "tuvó"
+   ],
+   "«Tuvo» (del verbo tener) se escribe con v; «tubo» es un cilindro hueco.",
+   "Martina ___ una idea. ¿Qué palabra va?"
+  ],
+  [
+   "ahí",
+   [
+    "hay",
+    "ay"
+   ],
+   "«Ahí» indica lugar; «hay» es del verbo haber; «ay» es una exclamación.",
+   "La carta está ___, junto al sauce. ¿Qué palabra va?"
+  ],
+  [
+   "veinte",
+   [
+    "beinte",
+    "veintes"
+   ],
+   "Veinte se escribe con v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "cuidado",
+   [
+    "cuidádo",
+    "kuidado"
+   ],
+   "Cuidado es grave terminada en vocal: no lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "además",
+   [
+    "ademas",
+    "adémas"
+   ],
+   "Además es aguda terminada en s: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "lápiz",
+   [
+    "lapiz",
+    "lápis"
+   ],
+   "Lápiz es grave terminada en z: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "lápices",
+   [
+    "lapices",
+    "lápizes"
+   ],
+   "Lápices es esdrújula; el plural de z cambia a c.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "peces",
+   [
+    "pezes",
+    "pecez"
+   ],
+   "El plural de pez es peces (z cambia a c).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "ballena",
+   [
+    "vallena",
+    "balena"
+   ],
+   "Ballena se escribe con b y ll.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hacer",
+   [
+    "aser",
+    "hacér"
+   ],
+   "Hacer lleva h y c.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "a ver",
+   [
+    "haber",
+    "aver"
+   ],
+   "«A ver» se usa para mirar o probar: «a ver qué hay».",
+   "___ qué hay en la caja. ¿Qué va?"
+  ],
+  [
+   "vez",
+   [
+    "ves",
+    "bez"
+   ],
+   "«Vez» (ocasión) con z; «ves» (de ver) con s.",
+   "Otra ___ perdí el lápiz. ¿Qué palabra va?"
+  ],
+  [
+   "echo",
+   [
+    "hecho",
+    "echó"
+   ],
+   "«Echo» es del verbo echar; «hecho» es del verbo hacer.",
+   "Yo ___ agua a la planta. ¿Qué palabra va?"
+  ],
+  [
+   "hecho",
+   [
+    "echo",
+    "hesho"
+   ],
+   "«Hecho» viene de hacer: «Ya está hecho».",
+   "El mapa está ___ a mano. ¿Qué palabra va?"
+  ],
+  [
+   "Yo creo que las tareas, si son cortas, ayudan.",
+   [
+    "Yo creo que las tareas si son cortas, ayudan.",
+    "Yo creo, que las tareas si son cortas ayudan."
+   ],
+   "Las frases que se intercalan van entre comas.",
+   "¿Qué oración está bien puntuada?"
+  ]
+ ]
+}

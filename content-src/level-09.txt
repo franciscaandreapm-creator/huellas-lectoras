@@ -1,0 +1,179 @@
+@nivel L09
+@texto 1 | La última función del cine Rex | Cuento | narrativo | continuo
+P: El cine Rex de Antofagasta cerraba el domingo, y mi abuelo, que había sido su proyeccionista durante cuarenta y dos años, decidió que no iría a la última función. «Los barcos se hunden solos», dijo, y siguió regando sus cactus como si nada. Mi madre suspiró; yo, que tenía quince años y ninguna paciencia para los dramas de los adultos, pensé que era un capricho más.
+P: El sábado en la noche lo encontré en la cocina, limpiando con un paño una lata redonda y oxidada. Dentro había una película enrollada, gruesa como un queso. —Es la primera que proyecté —me dijo sin levantar la vista—. Me la regaló el dueño cuando ya nadie la pedía. Nunca la he vuelto a ver.
+P: Le pregunté por qué no iba al cierre, si era tan importante para él. Tardó en contestar. Dobló el paño en cuatro, lo dejó sobre la mesa y me miró con unos ojos que yo no le conocía. —Porque prefiero recordarlo lleno —dijo—. A los lugares, como a las personas, hay que despedirlos cuando todavía están vivos.
+P: Esa frase me persiguió toda la noche. El domingo temprano fui al cine y hablé con la administradora, una mujer joven que llenaba cajas con afiches. Le expliqué quién era mi abuelo. Ella sonrió como si ya lo supiera y me mostró, en la pared de la cabina, una fotografía en blanco y negro: un muchacho flaco, con el pelo engominado, posando orgulloso junto a un proyector enorme.
+P: A las siete de la tarde, sin decirle a mi abuelo adónde íbamos, lo llevé del brazo hasta la puerta del Rex. Se detuvo en la vereda. Adentro no había más de veinte personas, pero cuando lo vieron entrar se pusieron de pie y aplaudieron. La administradora le pidió la lata. Él dudó un segundo, luego se la entregó con las dos manos, como quien entrega un recién nacido.
+P: Esa noche, por última vez, la luz del proyector atravesó la sala del Rex. La película era muda, rayada y saltaba cada tanto. Nadie se quejó. Mi abuelo no miró la pantalla ni una sola vez: miraba el haz de luz sobre nuestras cabezas, y movía los labios como si conversara con alguien.
+P: Al salir, me apretó el hombro. —Tenías razón —dijo, aunque yo nunca le había dicho nada—. Estaba vivo.
+GLOS: proyeccionista = persona que maneja el proyector en un cine
+GLOS: haz de luz = conjunto de rayos de luz que salen de un mismo punto
+?: L | dato_explicito | 1 | ¿Cuántos años trabajó el abuelo como proyeccionista del cine Rex?
++ Cuarenta y dos años.
+- Quince años. :: Es la edad del narrador.
+- Veinte años. :: Veinte es la cantidad aproximada de personas en la última función.
+- Siete años. :: Siete es la hora de la función.
+= El párrafo 1: «había sido su proyeccionista durante cuarenta y dos años».
+?: L | dato_explicito | 2 | ¿Qué contenía la lata que limpiaba el abuelo?
++ La primera película que él proyectó.
+- Fotografías del cine. :: La fotografía estaba en la pared de la cabina.
+- Afiches antiguos. :: Los afiches los guardaba la administradora.
+- Semillas de cactus. :: Los cactus aparecen en otro momento.
+= «Es la primera que proyecté», dice el abuelo.
+?: I | lenguaje_figurado | 1 | ¿Qué quiere decir el abuelo con «Los barcos se hunden solos»?
++ Que prefiere no presenciar el final del cine.
+- Que el cine se va a inundar. :: Es una expresión figurada.
+- Que antes trabajó en un barco. :: No se menciona.
+- Que el cine cerró por culpa de los dueños. :: No habla de culpables.
+= Compara el cierre con un naufragio que no quiere mirar: no asistirá a la despedida.
+?: I | personaje | 1 | ¿Cómo describe el narrador su propia actitud al comienzo del relato?
++ Impaciente y poco comprensivo con su abuelo.
+- Triste y preocupado por el cine. :: Esa emoción aparece después.
+- Entusiasmado por la última función. :: Al principio no le interesa.
+- Enojado con su madre. :: No se dice.
+= «ninguna paciencia para los dramas de los adultos… pensé que era un capricho más».
+?: I | motivacion | 3 | ¿Por qué el abuelo no quería ir al cierre?
++ Porque quería conservar el recuerdo del cine lleno de vida.
+- Porque estaba enfermo. :: No se menciona.
+- Porque estaba enojado con la administradora. :: No la conocía en ese momento del relato.
+- Porque no le gustaban las películas mudas. :: No lo dice.
+= «Prefiero recordarlo lleno… hay que despedirlos cuando todavía están vivos».
+?: I | cambio_personaje | 4 | ¿Qué provoca el cambio de actitud del narrador?
++ La frase de su abuelo sobre despedir a los lugares cuando están vivos.
+- Un reto de su madre. :: Su madre solo suspira.
+- Una carta de la administradora. :: No existe tal carta.
+- La fotografía que encontró en casa. :: La fotografía estaba en el cine.
+= «Esa frase me persiguió toda la noche» y al día siguiente actúa.
+?: I | inferencia_local | 4 | ¿Quién es probablemente el muchacho de la fotografía?
++ El abuelo cuando era joven.
+- El dueño del cine. :: Posa junto al proyector, el trabajo del abuelo.
+- El narrador. :: La foto es antigua, en blanco y negro.
+- Un actor de la película. :: Está en la cabina, junto al proyector.
+= Un joven orgulloso junto al proyector, en la cabina: es el abuelo en sus inicios.
+?: I | lenguaje_figurado | 5 | ¿Qué expresa la comparación «como quien entrega un recién nacido»?
++ El enorme cuidado y cariño del abuelo por la película.
+- Que la película era muy pequeña. :: No se refiere al tamaño.
+- Que el abuelo no quería soltarla nunca. :: La entrega, aunque duda.
+- Que la lata estaba sucia. :: La había limpiado.
+= Compara la película con un bebé para mostrar su valor afectivo.
+?: E | sentido_final | 7 | ¿Qué sentido tiene la palabra «vivo» en el final del cuento?
++ El cine seguía teniendo sentido mientras había gente que lo quería.
+- El cine no iba a cerrar. :: Sí cerraba.
+- El abuelo estaba sano. :: No se refiere a su salud.
+- La película volvería a proyectarse. :: Era la última vez.
+= Retoma la frase del párrafo 3: lo pudo despedir aún «vivo», lleno de cariño.
+?: E | narrador | | ¿Qué efecto produce que la historia la cuente el nieto en primera persona?
++ Permite ver cómo él mismo cambia y comprende a su abuelo.
+- Hace que conozcamos todos los pensamientos del abuelo. :: El nieto no sabe todo lo que piensa el abuelo.
+- Vuelve el relato completamente objetivo. :: La primera persona es subjetiva.
+- Evita mostrar emociones. :: El relato es muy emotivo.
+= El narrador protagonista transmite su propio proceso: de la impaciencia a la comprensión.
+@texto 2 | Defensa del aburrimiento | Columna de opinión | no literario | continuo
+P: Hace un par de semanas, en un viaje en micro entre Rancagua y Santiago, hice un experimento: conté cuántos pasajeros miraban por la ventana. De treinta y cuatro, solo dos. El resto, incluyéndome hasta ese momento, mirábamos una pantalla. No es una crítica; es un síntoma. Hemos declarado la guerra a cualquier minuto vacío, y lo hemos ganado. La pregunta es qué perdimos en esa victoria.
+P: Durante siglos, el aburrimiento fue un enemigo de la productividad. Hoy, sin embargo, varias investigaciones en psicología sugieren que esos momentos sin estímulos activan en el cerebro una red asociada a la imaginación, la memoria autobiográfica y la planificación del futuro. Dicho de manera sencilla: cuando no hacemos nada, la mente no se apaga; se pone a ordenar la casa.
+P: Algunos dirán que el celular también estimula la creatividad: videos, música, ideas de todo el mundo en la palma de la mano. Es cierto. Pero consumir ideas ajenas no es lo mismo que producir las propias. Una dieta compuesta solo de estímulos externos nos convierte en espectadores permanentes de la creatividad de otros.
+P: No propongo abandonar la tecnología; sería tan inútil como pedir que volvamos a escribir con pluma. Propongo algo más modesto: recuperar pequeños territorios de silencio. Un trayecto sin audífonos. Una fila sin revisar notificaciones. Una tarde en que nadie nos entretenga.
+P: Quizás ahí, en ese aburrimiento que tanto evitamos, nos esperan las mejores ideas que todavía no hemos tenido.
+?: L | dato_explicito | 1 | En el experimento del autor, ¿cuántos pasajeros miraban por la ventana?
++ Dos
+- Treinta y cuatro :: Es el total de pasajeros.
+- Ninguno :: Sí había dos.
+- Treinta y dos :: Esos miraban una pantalla.
+= «De treinta y cuatro, solo dos».
+?: I | tesis | | ¿Cuál es la tesis del autor?
++ Es valioso recuperar momentos de aburrimiento porque favorecen la imaginación propia.
+- Hay que prohibir los celulares en el transporte público. :: No propone prohibir nada.
+- La tecnología destruye la creatividad. :: Reconoce que también la estimula.
+- El aburrimiento es enemigo de la productividad. :: Esa es la idea que discute.
+= Defiende el aburrimiento como espacio para crear ideas propias.
+?: I | funcion_parrafo | 1 | ¿Qué función cumple la anécdota de la micro?
++ Introducir el tema con un ejemplo cotidiano.
+- Presentar la conclusión. :: La conclusión está al final.
+- Refutar una opinión contraria. :: Eso ocurre en el párrafo 3.
+- Entregar datos científicos. :: Eso ocurre en el párrafo 2.
+= La observación de los pasajeros muestra el fenómeno que se va a analizar.
+?: I | argumentos | 2 | ¿Qué tipo de argumento usa el autor en el párrafo 2?
++ Un argumento basado en investigaciones científicas.
+- Un argumento basado en una experiencia personal. :: Eso está en el párrafo 1.
+- Un argumento de autoridad religiosa. :: No aparece.
+- Una comparación histórica con la pluma. :: Eso está en el párrafo 4.
+= Cita estudios de psicología sobre la actividad cerebral en reposo.
+?: I | lenguaje_figurado | 2 | ¿Qué significa que la mente «se pone a ordenar la casa»?
++ Que el cerebro organiza recuerdos, ideas y planes cuando descansa.
+- Que las personas aburridas hacen el aseo. :: Es una metáfora.
+- Que el cerebro deja de funcionar. :: Dice que «no se apaga».
+- Que conviene aburrirse en la casa. :: No se refiere al lugar.
+= La metáfora compara la mente con una casa que se ordena en los momentos de calma.
+?: I | contraargumento | 3 | ¿Cómo responde el autor a quienes dicen que el celular estimula la creatividad?
++ Acepta que es cierto, pero distingue entre consumir ideas y producirlas.
+- Niega que el celular tenga ideas interesantes. :: Reconoce que las tiene.
+- Les pide que dejen de usar el celular. :: No lo pide.
+- Cambia de tema sin responder. :: Responde directamente.
+= «Es cierto. Pero consumir ideas ajenas no es lo mismo que producir las propias».
+?: I | vocabulario_contexto | 4 | En el párrafo 4, ¿qué significa «modesto»?
++ Sencillo, de alcance limitado.
+- Tímido. :: Es otro sentido de la palabra, que no corresponde aquí.
+- Barato. :: No habla de dinero.
+- Exagerado. :: Es lo contrario.
+= Su propuesta es pequeña comparada con «abandonar la tecnología».
+?: E | proposito | | ¿Cuál es el propósito principal de la columna?
++ Convencer al lector de valorar los momentos sin estímulos.
+- Informar sobre el transporte entre Rancagua y Santiago. :: Es solo el contexto de la anécdota.
+- Vender un producto para desconectarse. :: No vende nada.
+- Narrar un viaje personal. :: La anécdota sirve para argumentar.
+= Es un texto argumentativo que busca cambiar un hábito del lector.
+?: E | recursos | 1 | ¿Qué efecto tiene que el autor diga «incluyéndome hasta ese momento»?
++ Se muestra como parte del problema y no como alguien superior que juzga.
+- Demuestra que él nunca usa el celular. :: Admite que sí lo usaba.
+- Le quita seriedad al texto. :: Le da cercanía, no le quita seriedad.
+- Indica que el experimento falló. :: No falló.
+= Incluirse genera empatía con el lector: «No es una crítica; es un síntoma».
+?: E | valoracion | 4 | ¿Por qué se puede decir que la propuesta del autor es realista?
++ Porque no pide abandonar la tecnología, sino recuperar pequeños momentos de silencio.
+- Porque obliga a todos a dejar el celular. :: No obliga a nada.
+- Porque se basa solo en su opinión. :: También usa investigaciones.
+- Porque propone volver a la pluma. :: Dice que eso sería inútil.
+= Las acciones que sugiere (un trayecto sin audífonos, una fila sin notificaciones) son alcanzables.
+@vocab
+proyeccionista | Persona que maneja el proyector de cine. | operador | El proyeccionista encendió la máquina. |
+capricho | Deseo sin razón aparente. | antojo | Pensé que era un capricho. | necesidad
+oxidado | Cubierto de óxido por el tiempo. | herrumbroso | Una lata oxidada. | reluciente
+engominado | Peinado con gomina. | fijado | Pelo engominado. | despeinado
+orgulloso | Satisfecho de sí mismo. | ufano | Posaba orgulloso. | avergonzado
+haz | Conjunto de rayos que parten de un punto. | rayo | El haz de luz. |
+síntoma | Señal que indica algo. | indicio | No es una crítica; es un síntoma. |
+estímulo | Algo que provoca una reacción. | incentivo | Momentos sin estímulos. |
+autobiográfico | Relativo a la propia vida. | personal | Memoria autobiográfica. |
+modesto | Sencillo, sin pretensiones. | humilde | Una propuesta modesta. | ambicioso
+territorio | Espacio o ámbito. | terreno | Territorios de silencio. |
+productividad | Capacidad de producir mucho. | rendimiento | El enemigo de la productividad. | improductividad
+permanente | Que dura siempre. | constante | Espectadores permanentes. | pasajero
+abandonar | Dejar algo o a alguien. | desistir | No propongo abandonar la tecnología. | conservar
+inútil | Que no sirve. | vano | Sería inútil. | útil
+apretar | Presionar con fuerza. | estrechar | Me apretó el hombro. | soltar
+despedir | Decir adiós a alguien o algo. | dejar | Hay que despedirlos. | recibir
+evitar | Apartarse de algo. | eludir | El aburrimiento que tanto evitamos. | buscar
+producir | Crear algo. | generar | Producir ideas propias. | consumir
+consumir | Usar o gastar. | gastar | Consumir ideas ajenas. | producir
+@orto
+proyeccionista | proyecsionista ; proyeccionísta | Las palabras terminadas en -ción conservan cc cuando derivan de -cto (proyecto). | ¿Cuál palabra está bien escrita?
+Antofagasta | Antofagásta ; Antofagazta | Grave terminada en vocal: sin tilde. | ¿Cuál palabra está bien escrita?
+aburrimiento | aburimiento ; havurrimiento | Aburrir se escribe con b y rr. | ¿Cuál palabra está bien escrita?
+investigación | investigacion ; investigasión | Aguda terminada en n: lleva tilde. | ¿Cuál palabra está bien escrita?
+hubo | hubieron ; huvo | «Haber» impersonal no se pluraliza: hubo personas. | Esa noche ___ muchas personas en el cine. ¿Qué palabra va?
+Es cierto. Pero consumir ideas ajenas no es lo mismo. | Es cierto, pero, consumir ideas ajenas no es lo mismo. ; Es cierto pero: consumir ideas ajenas no es lo mismo. | No se pone coma después de «pero» cuando introduce una oración. | ¿Cuál está bien puntuada?
+haz | has ; az | Haz (conjunto de rayos) se escribe con h y z. | El ___ de luz atravesó la sala. ¿Qué palabra va?
+vereda | bereda ; veréda | Vereda se escribe con v y sin tilde. | ¿Cuál palabra está bien escrita?
+exhibir | exibir ; exhivir | Exhibir lleva h después de x y b. | ¿Cuál palabra está bien escrita?
+espontáneo | expontáneo ; espontaneo | Espontáneo: s, y tilde (esdrújula). | ¿Cuál palabra está bien escrita?
+ahí | hay ; ay | Ahí: lugar. Hay: verbo haber. Ay: queja. | La lata estaba ___, sobre la mesa.
+hay | ahí ; ay | Hay: forma del verbo haber. | En la micro ___ treinta y cuatro pasajeros.
+sino | si no ; cino | «Sino» contrapone tras una negación. | No es una crítica, ___ un síntoma.
+también | tambien ; tanbién | Aguda en n: tilde; antes de b, m. | ¿Cuál palabra está bien escrita?
+película | pelicula ; pelícola | Esdrújula: siempre lleva tilde. | ¿Cuál palabra está bien escrita?
+aun así | aún así ; aunasí | «Aun» sin tilde cuando significa «incluso». | ___, decidió ir al cine.
+tuvo | tubo ; tuvó | Tuvo (tener) con v; tubo es un cilindro. | Tardó en contestar; ___ que pensarlo.
+cayó | calló ; callo | Cayó (caer) con y; calló (callar) con ll. | La lata se ___ al suelo.
+desapercibido | desaperzivido ; dezapercibido | Desapercibido: s, c y b. | ¿Cuál palabra está bien escrita?
+travesía | trabesía ; travesia | Travesía: v y tilde en el hiato. | ¿Cuál palabra está bien escrita?

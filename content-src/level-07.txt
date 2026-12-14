@@ -1,0 +1,217 @@
+@nivel L07
+@texto 1 | La tejedora de estrellas | Relato mitológico | narrativo | continuo
+P: Al principio de los tiempos, cuando el cielo era una manta negra sin una sola luz, vivía en la cima de la montaña más alta una anciana llamada Ilén. Era la mejor tejedora del mundo: sus telares hacían ponchos tan tibios que quienes los usaban soñaban con el verano.
+P: Los habitantes del valle sufrían en las noches. Sin luz, los pastores perdían a sus animales, los viajeros caían en las quebradas y los niños lloraban de miedo. Un día, una niña llamada Rayén subió la montaña para pedirle ayuda a Ilén.
+P: —Abuela —le dijo—, tú que tejes todo, ¿no podrías tejer luz para la noche?
+P: Ilén sonrió con tristeza. —La luz no se teje con lana, niña. Se teje con algo que cuesta mucho más.
+P: Rayén insistió durante siete días. Al octavo, la anciana aceptó con una condición: cada persona del valle debía regalarle un recuerdo feliz. Los habitantes subieron uno por uno. Un pastor le entregó el día en que nació su primera llama; una madre, la primera palabra de su hijo; un anciano, el sabor de las frutas de su infancia.
+P: Ilén hiló esos recuerdos hasta convertirlos en hebras plateadas y tejió con ellas una red inmensa. Cuando la terminó, la lanzó hacia arriba con todas sus fuerzas. La red se enganchó en el techo del cielo y cada nudo quedó brillando.
+P: Desde entonces, dicen los antiguos, las estrellas son los recuerdos felices de la gente. Y cuando alguien mira el cielo y siente alegría sin saber por qué, es porque está reconociendo uno de los suyos.
+GLOS: telar = máquina para tejer
+GLOS: hilar = transformar fibras en hilo
+GLOS: quebrada = paso estrecho y profundo entre montañas
+?: L | dato_explicito | 1 | ¿Dónde vivía Ilén?
++ En la cima de la montaña más alta.
+- En el valle, junto a los pastores. :: Los pastores vivían en el valle; Ilén, en la cima.
+- En una quebrada profunda. :: En las quebradas caían los viajeros.
+- En el techo del cielo. :: Allí quedó enganchada la red.
+= El párrafo 1: «vivía en la cima de la montaña más alta».
+?: L | info_compite | 5 | ¿Qué condición puso Ilén para tejer la luz?
++ Que cada persona del valle le regalara un recuerdo feliz.
+- Que Rayén subiera la montaña durante siete días. :: Rayén insistió siete días, pero esa no fue la condición.
+- Que le llevaran lana de llama. :: Ilén dijo que la luz no se teje con lana.
+- Que nadie mirara el cielo mientras tejía. :: No aparece en el relato.
+= El párrafo 5: «cada persona del valle debía regalarle un recuerdo feliz».
+?: I | inferencia_local | 4 | ¿Qué quiere decir Ilén con que la luz «se teje con algo que cuesta mucho más»?
++ Que se necesita algo valioso de las personas, no un material común.
+- Que la luz es muy cara de comprar. :: No habla de dinero.
+- Que ella no sabe tejer. :: Es la mejor tejedora del mundo.
+- Que se necesita lana de mejor calidad. :: Dice justamente que no es con lana.
+= Anticipa la condición: los recuerdos felices de cada persona, algo muy valioso.
+?: I | motivacion | 2 | ¿Qué motivó a Rayén a subir la montaña?
++ El sufrimiento de su pueblo por la oscuridad de las noches.
+- Su deseo de aprender a tejer. :: Ella pide luz, no lecciones.
+- La curiosidad por conocer a Ilén. :: Sube para pedir ayuda.
+- Una orden de los pastores. :: El texto no dice que alguien la enviara.
+= El párrafo 2 describe los problemas del valle justo antes de que Rayén suba.
+?: I | causa_efecto | 6 | ¿Qué consecuencia tuvo que Ilén lanzara la red hacia arriba?
++ La red quedó enganchada en el cielo y sus nudos se convirtieron en estrellas.
+- La montaña se iluminó con fuego. :: No se menciona fuego.
+- Los recuerdos volvieron a sus dueños. :: Se transformaron en estrellas.
+- Ilén se convirtió en luna. :: No ocurre en el relato.
+= El párrafo 6: «La red se enganchó en el techo del cielo y cada nudo quedó brillando».
+?: I | idea_principal | | ¿Qué explica este relato mitológico?
++ El origen de las estrellas.
+- Por qué existen las montañas. :: La montaña es solo el escenario.
+- Cómo se domesticaron las llamas. :: Es un detalle de un recuerdo.
+- Por qué los ancianos tejen ponchos. :: No es lo que se explica.
+= Los mitos explican el origen de elementos de la naturaleza: aquí, las estrellas.
+?: I | lenguaje_figurado | 1 | ¿Qué significa que el cielo era «una manta negra»?
++ Que el cielo estaba completamente oscuro, sin ninguna luz.
+- Que el cielo estaba hecho de lana. :: Es una metáfora.
+- Que hacía mucho frío. :: La imagen se refiere a la oscuridad.
+- Que Ilén había tejido el cielo. :: Ilén teje después la red de estrellas.
+= La metáfora compara el cielo sin luces con una tela negra que lo cubre todo.
+?: E | valoracion | 7 | ¿Qué valor transmite el final del relato?
++ Que la felicidad compartida ilumina la vida de todos.
+- Que hay que obedecer siempre a los ancianos. :: No es el mensaje central.
+- Que los recuerdos tristes son más importantes. :: Son los recuerdos felices los que brillan.
+- Que es peligroso subir montañas. :: No se plantea como peligro.
+= Cada persona aportó un recuerdo feliz y juntos crearon la luz para todos.
+@texto 2 | Romance del niño y el río | Romance | lírico | continuo
+V: Por la orilla del río Maule / camina un niño descalzo, / lleva en la mano una caña / y en el pecho un sueño largo.
+V: —Río, río que te vas, / ¿adónde llevas el agua? / —La llevo a ver el océano, / que me espera en la distancia.
+V: —Río, río, llévame / a mí también en tu barca, / quiero conocer el mundo / más allá de mi montaña.
+V: —Niño, quédate en la orilla, / que el mar no tiene posada; / quien se va con la corriente / no regresa a su casa.
+V: El niño mira las aguas / que se pierden en la nada, / guarda su caña en silencio / y su sueño en la mirada.
+GLOS: romance = poema narrativo de versos de ocho sílabas con rima en los versos pares
+GLOS: posada = lugar donde alojan los viajeros
+?: L | dato_explicito | 1 | ¿Qué lleva el niño en la mano?
++ Una caña
+- Una barca :: La barca la menciona el niño cuando le habla al río.
+- Un sueño :: El sueño lo lleva «en el pecho».
+- Agua del río :: No lo dice.
+= Estrofa 1: «lleva en la mano una caña».
+?: L | personaje | 2 | ¿Quiénes dialogan en el romance?
++ El niño y el río.
+- El niño y su padre. :: El padre no aparece.
+- El río y el océano. :: El océano solo es nombrado.
+- El niño y un pescador. :: No hay pescador.
+= Los guiones muestran el diálogo entre el niño («Río, río…») y el río («Niño, quédate…»).
+?: I | motivacion | 3 | ¿Qué desea el niño?
++ Conocer el mundo más allá de su montaña.
+- Pescar muchos peces. :: Lleva una caña, pero su deseo es otro.
+- Volver rápido a su casa. :: Quiere irse.
+- Construir una barca. :: Pide ir en la barca del río.
+= Estrofa 3: «quiero conocer el mundo / más allá de mi montaña».
+?: I | inferencia_local | 4 | ¿Qué le advierte el río al niño?
++ Que si se va, quizás no pueda volver a su hogar.
+- Que el mar está muy contaminado. :: No habla de contaminación.
+- Que no sabe nadar. :: No lo dice.
+- Que debe ir a la escuela. :: No se menciona.
+= «quien se va con la corriente / no regresa a su casa».
+?: I | lenguaje_figurado | 2 | ¿Qué recurso aparece cuando el río responde al niño?
++ Personificación: el río habla como una persona.
+- Comparación con «como». :: No hay comparación con «como».
+- Hipérbole: una gran exageración. :: No es una exageración.
+- Onomatopeya: imitación de un sonido. :: No imita sonidos.
+= Dar a un elemento de la naturaleza la capacidad de hablar es una personificación.
+?: I | hablante_lirico | 5 | ¿Cómo termina el niño en la última estrofa?
++ Se queda, pero conserva su sueño.
+- Se va navegando por el río. :: Guarda su caña y se queda.
+- Olvida para siempre su deseo. :: Guarda el sueño «en la mirada».
+- Se enoja con el río. :: Lo hace «en silencio», sin enojo.
+= «guarda su caña en silencio / y su sueño en la mirada».
+?: E | recursos | | ¿Qué efecto tiene la repetición «Río, río» en el romance?
++ Da musicalidad y muestra la insistencia del niño.
+- Indica que hay dos ríos. :: Es el mismo río.
+- Muestra que el niño no sabe hablar. :: Es un recurso poético.
+- Sirve para contar los versos. :: No tiene esa función.
+= La repetición es típica del romance tradicional: crea ritmo y expresividad.
+?: E | valoracion | | ¿Qué tema plantea el romance?
++ El deseo de partir frente al apego al lugar de origen.
+- La contaminación de los ríos chilenos. :: No se trata ese tema.
+- La técnica de la pesca. :: La caña es un detalle.
+- Las vacaciones en la playa. :: No aparece.
+= Todo el diálogo enfrenta las ganas de conocer el mundo con el riesgo de dejar el hogar.
+@texto 3 | Celulares en la sala: menos prohibición, más educación | Columna de opinión | no literario | continuo
+P: Desde 2025, en muchos colegios del país los estudiantes deben guardar el celular durante la jornada. La medida busca mejorar la concentración y la convivencia, dos objetivos que nadie podría discutir.
+P: Sin embargo, creo que prohibir no basta. Los celulares no van a desaparecer de nuestras vidas cuando salgamos del colegio; al contrario, serán herramientas de trabajo, estudio y comunicación. Si la escuela solo los esconde, pierde la oportunidad de enseñarnos a usarlos bien.
+P: Un estudio de una universidad chilena encontró que el 70 % de los adolescentes ha recibido alguna vez una noticia falsa por redes sociales. ¿Dónde aprenderán a reconocerlas si en la sala el teléfono es un tema prohibido?
+P: Algunos dirán que los jóvenes no tenemos autocontrol y que el celular distrae. Es cierto que distrae, pero el autocontrol también se aprende, igual que la lectura o las matemáticas: con práctica y con adultos que guíen.
+P: Propongo, entonces, un camino intermedio: celulares guardados durante las clases comunes, pero momentos planificados para usarlos como herramienta, por ejemplo, para verificar fuentes, crear contenido o investigar. Educar es preparar para el mundo real, no para uno imaginario sin pantallas.
+P: Valentina Soto, estudiante de séptimo básico.
+?: L | dato_explicito | 3 | Según el estudio citado, ¿qué porcentaje de adolescentes ha recibido una noticia falsa?
++ 70 %
+- 25 % :: No aparece ese número.
+- 50 % :: No aparece ese número.
+- 100 % :: El texto dice 70 %.
+= El párrafo 3: «el 70 % de los adolescentes ha recibido alguna vez una noticia falsa».
+?: I | argumentos | 2 | ¿Cuál es la tesis de la autora?
++ Prohibir el celular no basta: la escuela debe enseñar a usarlo bien.
+- Los celulares deben estar permitidos en todo momento. :: Propone guardarlos en clases comunes.
+- Los celulares no distraen a los estudiantes. :: Reconoce que sí distraen.
+- Hay que prohibir los celulares también en la casa. :: No dice eso.
+= El párrafo 2 la plantea: «creo que prohibir no basta… enseñarnos a usarlos bien».
+?: I | hecho_opinion | | ¿Cuál de estos enunciados es un HECHO?
++ En muchos colegios los estudiantes deben guardar el celular.
+- Prohibir no basta. :: Es la opinión de la autora.
+- Educar es preparar para el mundo real. :: Es una valoración.
+- El autocontrol se aprende como la lectura. :: Es una idea que defiende, no un dato comprobable.
+= Que existe la medida en muchos colegios es un hecho verificable.
+?: I | funcion_parrafo | 4 | ¿Qué función cumple el párrafo 4?
++ Presenta una objeción y luego la responde.
+- Entrega la propuesta final. :: Eso ocurre en el párrafo 5.
+- Presenta el tema por primera vez. :: Eso hace el párrafo 1.
+- Da un dato estadístico. :: El dato está en el párrafo 3.
+= «Algunos dirán…» introduce un contraargumento que la autora refuta («Es cierto que…, pero…»).
+?: I | recursos | 3 | ¿Para qué la autora incluye una pregunta en el párrafo 3?
++ Para hacer reflexionar al lector y reforzar su argumento.
+- Porque no sabe la respuesta. :: Es una pregunta retórica.
+- Para pedir información a los profesores. :: No espera respuesta.
+- Para cambiar de tema. :: Sigue el mismo tema.
+= Es una pregunta retórica: invita a concluir que la escuela debe enseñar.
+?: E | proposito | 3 | ¿Con qué propósito se menciona el estudio de una universidad chilena?
++ Para respaldar con un dato la necesidad de educar en el uso del celular.
+- Para demostrar que los celulares son peligrosos. :: El dato habla de noticias falsas.
+- Para contar la historia de la universidad. :: No la cuenta.
+- Para contradecir su propia tesis. :: La apoya.
+= Un dato de una fuente confiable da fuerza al argumento.
+?: E | postura | 5 | ¿Qué tipo de solución propone la autora?
++ Un camino intermedio entre prohibir y permitir.
+- Prohibir totalmente el celular. :: Critica la prohibición sola.
+- Permitir el celular sin reglas. :: Propone guardarlo en clases comunes.
+- Eliminar las clases de tecnología. :: No lo dice.
+= Lo nombra así: «Propongo, entonces, un camino intermedio».
+?: E | valoracion | | ¿Qué argumento de la autora podría considerarse más débil?
++ Que el autocontrol se aprende igual que las matemáticas, sin dar evidencia.
+- El dato del 70 % de noticias falsas. :: Está respaldado por un estudio.
+- Que los celulares seguirán en nuestras vidas. :: Es una observación difícil de discutir.
+- Que la medida busca mejorar la concentración. :: Es la descripción de la medida.
+= La comparación es razonable, pero no la apoya con datos ni ejemplos concretos.
+@vocab
+anciana | Mujer de mucha edad. | viejecita | La anciana tejía ponchos. | joven
+tibio | Ni frío ni caliente. | templado | Un poncho tibio. | helado
+insistir | Pedir algo varias veces. | perseverar | Rayén insistió siete días. | desistir
+condición | Algo que se exige para hacer otra cosa. | requisito | Aceptó con una condición. |
+inmenso | Muy grande. | enorme | Una red inmensa. | diminuto
+hebra | Hilo delgado. | fibra | Hebras plateadas. |
+origen | Principio de algo. | comienzo | El origen de las estrellas. | fin
+descalzo | Sin zapatos. | sin calzado | Caminaba descalzo. | calzado
+distancia | Espacio entre dos cosas. | lejanía | El mar en la distancia. | cercanía
+advertir | Avisar de un peligro. | prevenir | El río le advirtió al niño. |
+regresar | Volver al lugar de donde se salió. | volver | No regresa a su casa. | partir
+prohibir | No dejar que se haga algo. | vetar | Prohibir el celular. | permitir
+concentración | Atención puesta en una sola cosa. | atención | Mejorar la concentración. | distracción
+convivencia | Vivir en armonía con otros. | coexistencia | La convivencia escolar. |
+herramienta | Objeto o medio que sirve para hacer algo. | instrumento | El celular es una herramienta. |
+falso | Que no es verdad. | mentiroso | Una noticia falsa. | verdadero
+autocontrol | Capacidad de controlar los propios impulsos. | dominio propio | Se necesita autocontrol. | impulsividad
+objeción | Razón que se da en contra de una idea. | reparo | Respondió a la objeción. |
+intermedio | Que está entre dos extremos. | medio | Un camino intermedio. | extremo
+verificar | Comprobar si algo es verdad. | comprobar | Hay que verificar las fuentes. |
+tesis | Idea principal que defiende un texto. | postura | La tesis de la columna. |
+planificar | Organizar con anticipación. | programar | Planificar la clase. | improvisar
+reconocer | Identificar algo que ya se conoce. | identificar | Reconocer una noticia falsa. | ignorar
+oportunidad | Momento favorable para hacer algo. | ocasión | Perder la oportunidad. |
+@orto
+—Abuela —le dijo—, ¿podrías tejer luz? | —Abuela, le dijo, ¿podrías tejer luz? ; Abuela —le dijo— ¿podrías tejer luz? | La raya encierra la voz del narrador dentro del diálogo. | ¿Qué diálogo está bien puntuado?
+tejió | tegió ; tejio | Tejer se escribe con j en todas sus formas; tejió es aguda en vocal: lleva tilde. | ¿Cuál palabra está bien escrita?
+octavo | octábo ; hoctavo | Octavo se escribe con v. | ¿Cuál palabra está bien escrita?
+océano | oceano ; océanno | Océano es esdrújula: lleva tilde. | ¿Cuál palabra está bien escrita?
+vaya | valla ; baya | «Vaya» viene de ir; «valla» es una cerca; «baya» es un fruto. | Ojalá que el niño no se ___ con la corriente. ¿Qué palabra va?
+Sin embargo, creo que prohibir no basta. | Sin embargo creo que prohibir no basta. ; Sin embargo, creo, que prohibir no basta. | Después de «sin embargo» al comienzo va coma. | ¿Qué oración está bien puntuada?
+adolescentes | adolecentes ; adolesentes | Adolescente se escribe con sc. | ¿Cuál palabra está bien escrita?
+distrae | destrae ; distráe | Distraer, distrae: con i. | ¿Cuál palabra está bien escrita?
+sabor | savor ; zabor | Sabor se escribe con b. | ¿Cuál palabra está bien escrita?
+hilar | ilar ; hiilar | Hilar (hacer hilo) lleva h. | ¿Cuál palabra está bien escrita?
+estrella | estreya ; ehstrella | Estrella se escribe con ll. | ¿Cuál palabra está bien escrita?
+tejedora | tegedora ; tejedóra | Tejer se escribe con j. | ¿Cuál palabra está bien escrita?
+prohibición | proibición ; prohibicion | Prohibición: h intercalada y tilde. | ¿Cuál palabra está bien escrita?
+celular | selular ; celulár | Celular con c; aguda en r sin tilde. | ¿Cuál palabra está bien escrita?
+río | rio ; rrío | Río lleva tilde en el hiato. | El niño caminaba junto al ___.
+mito | mìto ; mytho | Mito: grave en vocal, sin tilde. | ¿Cuál palabra está bien escrita?
+por qué | porque ; porqué | En preguntas se escribe «por qué». | ¿___ los celulares distraen en clases?
+porque | por qué ; porqué | «Porque» introduce una causa. | Distraen ___ llegan notificaciones.
+además | ademas ; adémas | Aguda en s: lleva tilde. | ¿Cuál palabra está bien escrita?
+Sin embargo, los celulares pueden ser útiles. | Sin embargo los celulares, pueden ser útiles. ; Sin, embargo los celulares pueden ser útiles. | «Sin embargo» al inicio va seguido de coma. | ¿Cuál oración está bien puntuada?

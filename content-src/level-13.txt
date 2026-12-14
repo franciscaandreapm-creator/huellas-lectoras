@@ -1,0 +1,251 @@
+@nivel L13
+@texto 1 | La lectura lenta como forma de resistencia | Ensayo académico | no literario | continuo
+P: En las últimas dos décadas, la lectura ha experimentado una transformación silenciosa. No leemos menos —de hecho, la cantidad de texto que un adulto procesa diariamente probablemente supera la de cualquier generación anterior—, pero leemos de otra manera: en fragmentos, en diagonal, saltando entre ventanas, notificaciones y titulares. La investigadora de la lectura Maryanne Wolf ha advertido que este patrón de «lectura rozada» podría estar debilitando lo que ella denomina «lectura profunda»: el conjunto de procesos que permiten inferir, establecer analogías, evaluar críticamente y experimentar empatía con otras perspectivas.
+P: La hipótesis es inquietante porque el cerebro lector no es un don natural, sino una construcción cultural. A diferencia del lenguaje oral, para el cual existen circuitos favorecidos por la evolución, la lectura recicla regiones cerebrales destinadas originalmente a otras funciones, como el reconocimiento visual de objetos. Ese circuito se forma, se fortalece o se debilita según el uso. Si la práctica predominante es la exploración veloz, el cerebro se especializa en ella, y la lectura sostenida se vuelve, literalmente, más costosa.
+P: Sería un error, no obstante, plantear el problema como una oposición simple entre papel y pantalla. Diversos metaanálisis sugieren que la comprensión tiende a ser algo menor en pantalla, sobre todo en textos informativos extensos y cuando los lectores tienen poco tiempo; pero la diferencia parece depender menos del soporte en sí que de los hábitos que cada soporte promueve. Quien lee en papel con la misma ansiedad con que revisa un muro de noticias no obtiene ventaja alguna. El problema, en suma, no es tecnológico sino atencional.
+P: De ahí que algunos autores propongan la noción de «lectura lenta», análoga al movimiento de la comida lenta: no como nostalgia de un pasado idealizado, sino como una práctica deliberada de recuperación de la atención. Leer lento significa releer, detenerse en una frase ambigua, anotar los márgenes, tolerar la incomodidad de no entender de inmediato. Significa, sobre todo, aceptar que ciertos textos exigen tiempo para revelar su sentido, y que ese tiempo no es una pérdida, sino la condición misma de la comprensión.
+P: Esta propuesta no está exenta de críticas. Se le reprocha cierto elitismo: no todas las personas disponen de tiempo libre para leer con calma, y la velocidad es, para muchos trabajadores, una exigencia laboral antes que una elección. La objeción es legítima y obliga a pensar la lectura lenta no solo como una virtud individual, sino como un derecho que las instituciones —en especial la escuela y la universidad— deberían garantizar mediante tiempos protegidos para la lectura sostenida.
+P: En un ecosistema informativo diseñado para capturar la atención en segundos, leer despacio adquiere una dimensión casi política. No se trata de rechazar la velocidad, que tiene usos legítimos, sino de preservar la capacidad de elegir cuándo y cómo leer. Un lector capaz de alternar entre la exploración rápida y la inmersión profunda —lo que Wolf llama un «cerebro bialfabetizado»— no es un lector anticuado: es, probablemente, el lector más libre de nuestro tiempo.
+GLOS: metaanálisis = estudio que combina y compara los resultados de muchas investigaciones
+GLOS: elitismo = preferencia por lo que solo está al alcance de un grupo privilegiado
+?: L | dato_explicito | 1 | Según el texto, ¿qué afirma la autora sobre la cantidad de texto que leemos hoy?
++ Que probablemente es mayor que la de cualquier generación anterior.
+- Que es mucho menor que antes. :: El texto dice «No leemos menos».
+- Que es igual que hace veinte años. :: Dice que «probablemente supera».
+- Que no se puede medir. :: No lo afirma.
+= Párrafo 1: «probablemente supera la de cualquier generación anterior».
+?: L | definicion | 1 | ¿Qué procesos incluye la «lectura profunda», según Wolf?
++ Inferir, establecer analogías, evaluar críticamente y empatizar con otras perspectivas.
+- Leer rápido, escanear titulares y resumir. :: Esos rasgos corresponden a la lectura «rozada».
+- Memorizar textos completos. :: No se menciona.
+- Leer solo en papel. :: No depende del soporte.
+= Párrafo 1 enumera esos procesos.
+?: L | info_compite | 3 | Según los metaanálisis citados, ¿en qué casos la comprensión en pantalla tiende a ser menor?
++ En textos informativos extensos y con poco tiempo para leer.
+- En textos narrativos breves. :: No es lo que indica.
+- En todos los textos sin excepción. :: Dice «tiende» y especifica casos.
+- Cuando se lee en papel. :: Se refiere a pantalla.
+= «sobre todo en textos informativos extensos y cuando los lectores tienen poco tiempo».
+?: L | dato_explicito | 6 | ¿Cómo llama Wolf al lector capaz de alternar lectura rápida y profunda?
++ Cerebro bialfabetizado.
+- Lector lento. :: No es el término de Wolf.
+- Lector rozado. :: Es un tipo de lectura, no de lector.
+- Lector anticuado. :: El texto niega que lo sea.
+= Párrafo 6: «lo que Wolf llama un “cerebro bialfabetizado”».
+?: I | tesis | | ¿Cuál es la tesis central del ensayo?
++ La lectura lenta es una práctica valiosa para preservar la atención y la comprensión profunda, y debe garantizarse institucionalmente.
+- Las pantallas deben eliminarse de la educación. :: Rechaza la oposición simple papel/pantalla.
+- La lectura rápida es siempre perjudicial. :: Reconoce usos legítimos de la velocidad.
+- Hoy se lee menos que antes. :: Afirma lo contrario.
+= Defiende la lectura lenta como práctica atencional y derecho, sin rechazar la velocidad.
+?: I | causa_efecto | 2 | ¿Por qué, según el párrafo 2, la lectura sostenida podría volverse más difícil?
++ Porque el circuito lector se especializa según la práctica predominante.
+- Porque el lenguaje oral reemplaza a la lectura. :: No lo plantea.
+- Porque los textos actuales son más complejos. :: No lo afirma.
+- Porque la evolución eliminó circuitos lectores. :: Dice que la lectura no tiene un circuito evolutivo propio.
+= «Si la práctica predominante es la exploración veloz, el cerebro se especializa en ella».
+?: I | comparar | 2 | ¿Qué diferencia establece el texto entre el lenguaje oral y la lectura?
++ El oral cuenta con circuitos favorecidos por la evolución; la lectura recicla regiones destinadas a otras funciones.
+- La lectura es más antigua que el lenguaje oral. :: No lo dice.
+- Ambos son dones naturales. :: La lectura es «una construcción cultural».
+- El oral se aprende en la escuela y la lectura no. :: No lo afirma.
+= Párrafo 2 contrasta ambos.
+?: I | funcion_parrafo | 3 | ¿Qué función cumple el párrafo 3 en la argumentación?
++ Matizar el problema: desplazar el foco del soporte a los hábitos de atención.
+- Presentar la conclusión. :: La conclusión está en el párrafo 6.
+- Narrar una experiencia personal. :: No hay anécdota.
+- Defender el papel frente a la pantalla. :: Lo relativiza.
+= «Sería un error… plantear el problema como una oposición simple»; el problema es «atencional».
+?: I | analogia | 4 | ¿Por qué se compara la lectura lenta con el movimiento de la comida lenta?
++ Porque ambas proponen una práctica deliberada frente a la cultura de la rapidez.
+- Porque ambas rechazan la tecnología. :: No es lo que se destaca.
+- Porque leer y comer son actividades simultáneas. :: No es la base de la analogía.
+- Porque los dos movimientos nacieron en la misma ciudad. :: No se menciona.
+= Ambos reaccionan contra la velocidad como valor dominante, sin nostalgia.
+?: I | inferencia_local | 4 | Según el párrafo 4, ¿qué actitud exige la lectura lenta frente a un texto difícil?
++ Tolerar la incomodidad de no comprender de inmediato.
+- Abandonar el texto y buscar un resumen. :: Es lo contrario.
+- Leerlo una sola vez con rapidez. :: Propone releer.
+- Pedir a otro que lo explique. :: No lo menciona.
+= «tolerar la incomodidad de no entender de inmediato».
+?: I | contraargumento | 5 | ¿Cuál es la crítica principal que se hace a la propuesta de lectura lenta?
++ Que puede ser elitista, porque no todos tienen tiempo para leer con calma.
+- Que es aburrida para los jóvenes. :: No es la crítica mencionada.
+- Que no tiene base científica. :: No se menciona.
+- Que perjudica la memoria. :: No se menciona.
+= Párrafo 5: «Se le reprocha cierto elitismo».
+?: I | refutacion | 5 | ¿Cómo responde la autora a esa crítica?
++ La acepta como legítima y propone entender la lectura lenta como un derecho institucional.
+- La rechaza por completo. :: La considera «legítima».
+- Abandona su propuesta. :: La reformula.
+- Ignora la crítica. :: La responde.
+= Integra la objeción: las instituciones deberían garantizar «tiempos protegidos».
+?: I | vocabulario_contexto | 4 | En el párrafo 4, ¿qué significa «idealizado»?
++ Imaginado como mejor de lo que realmente fue.
+- Olvidado completamente. :: No es el sentido.
+- Documentado con precisión. :: Es lo contrario.
+- Reciente. :: No tiene que ver con el tiempo.
+= Un pasado «idealizado» se recuerda más perfecto de lo real.
+?: E | proposito | 6 | ¿Por qué la autora afirma que leer despacio tiene una «dimensión casi política»?
++ Porque implica resistir un entorno diseñado para capturar la atención y preservar la libertad de elegir.
+- Porque los políticos leen lento. :: No es el sentido.
+- Porque se debe votar una ley sobre lectura. :: No se menciona.
+- Porque la lectura lenta es un partido político. :: Es figurado.
+= Leer despacio en un «ecosistema… diseñado para capturar la atención» es un acto de autonomía.
+?: E | fuentes | | ¿Qué aporta a la credibilidad del ensayo la referencia a Maryanne Wolf y a los metaanálisis?
++ Sustenta las afirmaciones en investigación especializada.
+- Reemplaza la opinión de la autora. :: La autora mantiene su postura.
+- Demuestra que no hay debate sobre el tema. :: El texto presenta debate.
+- Hace el texto más entretenido. :: Su función es argumentativa.
+= Las fuentes académicas funcionan como argumentos de autoridad y evidencia.
+?: E | valoracion | | ¿Qué rasgo hace que el texto sea equilibrado y no un alegato nostálgico?
++ Reconoce los usos legítimos de la velocidad y las críticas a su propuesta.
+- Rechaza las pantallas en todos los casos. :: No las rechaza.
+- Evita citar investigaciones. :: Cita varias.
+- Propone volver a la escritura a mano. :: No lo propone.
+= «No se trata de rechazar la velocidad»; «no como nostalgia de un pasado idealizado».
+@texto 2 | Resultados de una encuesta sobre hábitos lectores universitarios | Informe de investigación | no literario | discontinuo
+P: El presente informe resume los resultados de una encuesta aplicada a 1.200 estudiantes de primer y cuarto año de tres universidades chilenas, con el fin de describir sus hábitos de lectura académica. Los datos son ficticios y se presentan con fines pedagógicos.
+TABLA: Tabla 1. Porcentaje de estudiantes según práctica de lectura | Práctica;Primer año;Cuarto año | Lee el texto completo antes de la clase;34 %;52 % || Lee solo resúmenes o diapositivas;41 %;22 % || Subraya o toma notas al leer;48 %;71 % || Relee los pasajes difíciles;29 %;55 % || Lee principalmente en pantalla;63 %;58 % | Fuente: encuesta ficticia elaborada para este ejercicio.
+P: La comparación entre cohortes muestra que las prácticas asociadas a la lectura profunda —subrayar, tomar notas, releer— aumentan considerablemente entre el primer y el cuarto año. La práctica que registra el mayor aumento es la relectura de pasajes difíciles, que prácticamente se duplica. En contraste, la lectura basada exclusivamente en resúmenes o diapositivas disminuye casi a la mitad.
+P: El soporte de lectura, en cambio, varía poco: la mayoría de los estudiantes de ambas cohortes lee principalmente en pantalla. Este dato sugiere que el desarrollo de prácticas lectoras más profundas no depende necesariamente de abandonar los dispositivos digitales.
+P: Es necesario, sin embargo, interpretar estos resultados con cautela. Al tratarse de un estudio transversal, no se compara a los mismos estudiantes a lo largo del tiempo, sino a dos grupos distintos. Es posible que parte de la diferencia se explique porque los estudiantes con hábitos menos consolidados abandonan la universidad antes de llegar a cuarto año, lo que se conoce como sesgo de supervivencia.
+P: Se recomienda, en futuras investigaciones, realizar un seguimiento longitudinal de una misma cohorte, e incorporar entrevistas que permitan comprender las razones detrás de cada práctica.
+GLOS: cohorte = grupo de personas que comparten una característica, como el año de ingreso
+GLOS: estudio transversal = estudio que observa a distintos grupos en un mismo momento
+GLOS: estudio longitudinal = estudio que sigue a las mismas personas durante un tiempo
+?: L | tabla | 2 | Según la tabla, ¿qué porcentaje de estudiantes de cuarto año relee los pasajes difíciles?
++ 55 %
+- 29 % :: Corresponde a primer año.
+- 52 % :: Corresponde a leer el texto completo en cuarto año.
+- 71 % :: Corresponde a subrayar o tomar notas en cuarto año.
+= Fila «Relee los pasajes difíciles», columna «Cuarto año»: 55 %.
+?: L | tabla | 2 | ¿Qué práctica es la más frecuente entre los estudiantes de primer año?
++ Leer principalmente en pantalla.
+- Subrayar o tomar notas. :: 48 %, menor que 63 %.
+- Leer solo resúmenes o diapositivas. :: 41 %, menor que 63 %.
+- Leer el texto completo antes de la clase. :: 34 %, menor que 63 %.
+= En primer año el valor más alto es 63 %, lectura en pantalla.
+?: L | dato_explicito | 1 | ¿A cuántos estudiantes se aplicó la encuesta?
++ A 1.200 estudiantes.
+- A 3 estudiantes. :: Tres es el número de universidades.
+- A 52 estudiantes. :: 52 es un porcentaje de la tabla.
+- A 4 estudiantes. :: Cuarto año no es una cantidad.
+= Párrafo 1: «una encuesta aplicada a 1.200 estudiantes».
+?: L | info_compite | 3 | ¿Qué práctica registra el MAYOR aumento entre primer y cuarto año?
++ Releer los pasajes difíciles.
+- Subrayar o tomar notas. :: Aumenta 23 puntos; la relectura, 26.
+- Leer el texto completo. :: Aumenta 18 puntos.
+- Leer en pantalla. :: Disminuye.
+= El texto y la tabla coinciden: de 29 % a 55 %, casi el doble.
+?: I | calculo | 2 | ¿En cuántos puntos porcentuales disminuye la lectura basada solo en resúmenes?
++ 19 puntos.
+- 22 puntos. :: 22 % es el valor de cuarto año.
+- 41 puntos. :: 41 % es el valor de primer año.
+- 5 puntos. :: Es la variación de la lectura en pantalla.
+= 41 % − 22 % = 19 puntos.
+?: I | inferencia | 4 | ¿Qué sugiere el dato sobre el soporte de lectura?
++ Que se pueden desarrollar prácticas profundas sin dejar de leer en pantalla.
+- Que la pantalla impide leer en profundidad. :: Los datos sugieren lo contrario.
+- Que los estudiantes de cuarto año prefieren el papel. :: El 58 % lee en pantalla.
+- Que el soporte es la causa del aumento. :: El soporte casi no cambia.
+= Párrafo 4: «no depende necesariamente de abandonar los dispositivos digitales».
+?: I | definicion | 5 | ¿Por qué el estudio se considera «transversal»?
++ Porque compara a dos grupos distintos en un mismo momento.
+- Porque sigue a los mismos estudiantes durante cuatro años. :: Ese sería longitudinal.
+- Porque se aplicó en tres universidades. :: No define el tipo de estudio.
+- Porque incluye entrevistas. :: No incluyó entrevistas.
+= Glosario y párrafo 5: «no se compara a los mismos estudiantes».
+?: I | sesgo | 5 | ¿Qué es el «sesgo de supervivencia» en este contexto?
++ La posibilidad de que los estudiantes con hábitos más débiles hayan dejado la universidad antes de cuarto año.
+- Que los estudiantes de cuarto año mienten en la encuesta. :: No se plantea.
+- Que la encuesta tiene preguntas confusas. :: No se plantea.
+- Que los datos son ficticios. :: Es una advertencia distinta.
+= Los que «sobreviven» hasta cuarto año podrían ser los que ya leían mejor.
+?: I | funcion_parrafo | 5 | ¿Qué función cumple el párrafo 5?
++ Advertir las limitaciones del estudio para evitar conclusiones apresuradas.
+- Presentar los resultados principales. :: Eso se hace en los párrafos 3 y 4.
+- Describir la muestra. :: Se describe en el párrafo 1.
+- Proponer futuras investigaciones. :: Eso está en el párrafo 6.
+= «Es necesario… interpretar estos resultados con cautela».
+?: I | conectores | 3 | ¿Qué relación establece la expresión «En contraste» en el párrafo 3?
++ Oposición entre prácticas que aumentan y una que disminuye.
+- Causa y efecto. :: No introduce una causa.
+- Ejemplo de lo anterior. :: No es un ejemplo.
+- Conclusión final. :: No concluye.
+= Opone el aumento de prácticas profundas a la disminución del uso de resúmenes.
+?: I | intertextual | | ¿Cómo se relacionan los datos del informe con el ensayo «La lectura lenta como forma de resistencia»?
++ Apoyan la idea de que el problema es de hábitos y no del soporte.
+- Contradicen totalmente el ensayo. :: Lo respaldan en un punto clave.
+- Demuestran que el papel es superior. :: No lo demuestran.
+- No tienen ninguna relación. :: Ambos tratan la lectura profunda.
+= El ensayo dice que el problema es «atencional»; el informe muestra prácticas profundas con lectura en pantalla.
+?: E | recomendacion | 6 | ¿Por qué se recomienda un seguimiento longitudinal?
++ Porque permitiría saber si los mismos estudiantes cambian sus prácticas con el tiempo.
+- Porque es más barato. :: No se menciona el costo.
+- Porque elimina la necesidad de encuestas. :: No lo afirma.
+- Porque incluye más universidades. :: No es la razón.
+= Así se controla el sesgo de supervivencia y se observa el cambio real.
+?: E | transparencia | 1 | ¿Por qué es importante que el informe aclare que los datos son ficticios?
++ Porque evita que el lector los tome como evidencia real.
+- Porque los datos ficticios son más precisos. :: No lo son.
+- Porque así el informe es más corto. :: No es la razón.
+- Porque la encuesta fue cancelada. :: No se dice.
+= La transparencia sobre las fuentes es parte de la lectura crítica de datos.
+?: E | evaluar_conclusion | | ¿Cuál de las siguientes conclusiones NO se puede sostener con estos datos?
++ La universidad causa que los estudiantes lean mejor.
+- En cuarto año, más estudiantes declaran releer pasajes difíciles. :: Se sostiene con la tabla.
+- La lectura en pantalla es mayoritaria en ambas cohortes. :: Se sostiene con la tabla.
+- El uso exclusivo de resúmenes es menor en cuarto año. :: Se sostiene con la tabla.
+= Un estudio transversal no permite afirmar causalidad.
+?: E | discontinuo | | ¿Qué ventaja ofrece presentar los datos en tabla además del texto?
++ Permite comparar rápidamente las cohortes y verificar las afirmaciones del texto.
+- Reemplaza la interpretación del autor. :: El texto interpreta los datos.
+- Oculta los porcentajes exactos. :: Los muestra.
+- Hace innecesario leer el informe. :: Ambos se complementan.
+= La tabla y el texto se complementan: datos e interpretación.
+?: E | proposito | | ¿Cuál es el propósito principal del informe?
++ Describir hábitos de lectura y discutir sus posibles interpretaciones.
+- Convencer a los estudiantes de leer en papel. :: No promueve un soporte.
+- Narrar la vida universitaria. :: No narra.
+- Evaluar a los profesores. :: No los evalúa.
+= Presenta datos, los analiza, señala límites y propone estudios futuros.
+@vocab
+transformación | Cambio de forma o de modo. | cambio | Una transformación silenciosa. | permanencia
+fragmento | Parte pequeña de un todo. | trozo | Leemos en fragmentos. | totalidad
+inquietante | Que preocupa. | perturbador | La hipótesis es inquietante. | tranquilizador
+predominante | Que prevalece. | dominante | La práctica predominante. | minoritario
+soporte | Medio material donde algo se presenta. | medio | El soporte de lectura. |
+deliberado | Hecho a propósito. | intencional | Una práctica deliberada. | involuntario
+ambiguo | Que puede entenderse de varias maneras. | equívoco | Una frase ambigua. | unívoco
+exento | Libre de algo. | libre | No está exenta de críticas. | sujeto
+reprochar | Criticar a alguien por algo. | recriminar | Se le reprocha elitismo. | elogiar
+legítimo | Justo, razonable. | válido | La objeción es legítima. | ilegítimo
+preservar | Proteger y mantener. | conservar | Preservar la capacidad de elegir. | destruir
+inmersión | Acción de sumergirse por completo. | concentración | Inmersión profunda. |
+cohorte | Grupo que comparte una característica. | grupo | Comparación entre cohortes. |
+cautela | Precaución. | prudencia | Interpretar con cautela. | imprudencia
+sesgo | Desviación que distorsiona un resultado. | distorsión | Sesgo de supervivencia. | imparcialidad
+consolidado | Firme y estable. | afianzado | Hábitos consolidados. | frágil
+longitudinal | Que sigue algo a lo largo del tiempo. | prolongado | Seguimiento longitudinal. | transversal
+@orto
+análisis | analisis ; análisiz | Esdrújula: siempre lleva tilde. | ¿Cuál palabra está bien escrita?
+hipótesis | hipotesis ; hipótezis | Esdrújula: siempre lleva tilde. | ¿Cuál palabra está bien escrita?
+exhaustivo | exaustivo ; exahustivo | Exhaustivo lleva h después de x. | ¿Cuál palabra está bien escrita?
+No leemos menos —de hecho, leemos más—, pero leemos de otra manera. | No leemos menos —de hecho, leemos más— pero, leemos de otra manera. ; No leemos menos de hecho, leemos más, pero leemos de otra manera. | La coma que corresponde va después de la raya de cierre. | ¿Cuál oración está bien puntuada?
+cohorte | coorte ; cohórte | Cohorte lleva h intercalada. | ¿Cuál palabra está bien escrita?
+sino | si no ; cino | «Sino» contrapone ideas tras una negación. | El problema no es tecnológico, ___ atencional.
+transversal | tranversal ; transbersal | Trans- + versal: con ns y v. | ¿Cuál palabra está bien escrita?
+adquiere | adquire ; adquiére | Adquirir: adquiere, sin tilde. | Leer despacio ___ una dimensión política.
+psicología | sicologia ; psicologia | Lleva tilde en el hiato (í); la forma con ps es la preferida. | ¿Cuál palabra está bien escrita?
+autorregulación | autoregulación ; autorregulacion | Prefijo + palabra con r inicial: se duplica la r. | ¿Cuál palabra está bien escrita?
+analogía | analojía ; analogia | Analogía: g y tilde en el hiato. | ¿Cuál palabra está bien escrita?
+empatía | empatia ; enpatía | Tilde en el hiato; antes de p, m. | ¿Cuál palabra está bien escrita?
+inherente | inerente ; inherénte | Inherente lleva h intercalada. | ¿Cuál palabra está bien escrita?
+a sí mismo | así mismo ; asimismo | «A sí mismo» es reflexivo. | El lector se pregunta ___ por qué lee.
+asimismo | a sí mismo ; asímismo | «Asimismo» significa «también». | ___, se recomienda un seguimiento longitudinal.
+sinnúmero | sin número ; sinúmero | «Sinnúmero» (muchos) se escribe junto. | Un ___ de notificaciones.
+cohesión | coesión ; cohesion | Cohesión con h intercalada y tilde. | ¿Cuál palabra está bien escrita?
+Wolf advierte que la lectura profunda podría debilitarse. | Wolf advierte, que la lectura profunda podría debilitarse. ; Wolf, advierte que la lectura profunda podría debilitarse. | No va coma entre el verbo y su complemento con «que». | ¿Cuál oración está bien puntuada?
+paradigma | paradijma ; parádigma | Paradigma con g, grave sin tilde. | ¿Cuál palabra está bien escrita?
+exhaustivo | exaustivo ; exhaustibo | Exhaustivo: xh y v. | ¿Cuál palabra está bien escrita?

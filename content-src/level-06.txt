@@ -1,0 +1,208 @@
+@nivel L06
+@texto 1 | El último faro de la isla | Cuento | narrativo | continuo
+P: En la isla de Quenchi, donde el viento sopla tan fuerte que los árboles crecen inclinados, vivía don Aurelio, el último farero del sur. Todas las noches subía los ciento doce escalones de la torre para encender la luz que guiaba a los barcos entre las rocas.
+P: Un invierno llegó una carta de la Armada: el faro sería automático. Una máquina se encendería sola al anochecer y ya no harían falta fareros. Don Aurelio dobló la carta en cuatro, la guardó en el bolsillo de su chaleco y no le dijo nada a nadie.
+P: Su nieta Catalina, que pasaba las vacaciones con él, notó que el abuelo subía los escalones más lento que antes y que se quedaba mirando el mar mucho después de encender la luz.
+P: —¿Qué te pasa, tata? —le preguntó una noche.
+P: Él le mostró la carta. Catalina la leyó dos veces y luego dijo algo que el abuelo no esperaba: —Entonces vas a tener tiempo para enseñarme todo lo que sabes del mar.
+P: Esa misma noche empezaron un cuaderno. Don Aurelio le dictó los nombres de las corrientes, las señales de tormenta en las nubes y la historia de cada naufragio que recordaba. Catalina dibujaba los barcos al margen.
+P: Cuando llegaron los técnicos a instalar la máquina, el cuaderno ya tenía cien páginas. Y aunque la luz del faro ahora se encendía sola, en la casa del farero seguía habiendo alguien que sabía leer el mar.
+GLOS: farero = persona encargada de un faro
+GLOS: Armada = marina de guerra de un país, que también cuida las costas
+GLOS: naufragio = hundimiento de un barco
+?: L | dato_explicito | 1 | ¿Cuántos escalones tenía la torre del faro?
++ Ciento doce
+- Cien :: Cien son las páginas del cuaderno al final.
+- Cuatro :: Es el número de dobleces de la carta.
+- Doce :: Falta el «ciento»: eran ciento doce.
+= El párrafo 1 dice: «subía los ciento doce escalones de la torre».
+?: L | info_compite | 2 | ¿Qué decía la carta de la Armada?
++ Que el faro funcionaría con una máquina automática.
+- Que don Aurelio debía enseñar a otros fareros. :: La carta dice que ya no harán falta fareros.
+- Que el faro se cerraría para siempre. :: El faro sigue funcionando, solo que en forma automática.
+- Que llegaría una tormenta muy fuerte. :: Las tormentas aparecen en el cuaderno, no en la carta.
+= El párrafo 2: «el faro sería automático. Una máquina se encendería sola».
+?: I | motivacion | 2 | ¿Por qué don Aurelio no le dijo nada a nadie sobre la carta?
++ Porque la noticia le dolía y no sabía cómo compartirla.
+- Porque no sabía leer. :: La leyó y la dobló; no hay señales de que no supiera leer.
+- Porque estaba contento y quería dar una sorpresa. :: Los párrafos siguientes muestran tristeza.
+- Porque la carta era para Catalina. :: Era para él, el farero.
+= Su silencio, su lentitud y su mirada perdida muestran que la noticia lo entristeció.
+?: I | inferencia_local | 3 | ¿Qué revela que el abuelo se quedara «mirando el mar mucho después de encender la luz»?
++ Que estaba preocupado o triste pensando en la noticia.
+- Que estaba vigilando a un barco perdido. :: El texto no menciona ningún barco esa noche.
+- Que le gustaba contar las olas. :: No se dice; es una inferencia sin apoyo.
+- Que esperaba a los técnicos. :: Los técnicos llegan mucho después.
+= Catalina lo nota justo después de la carta: es una señal de su pena.
+?: I | personaje | 5 | ¿Qué característica de Catalina muestra su respuesta en el párrafo 5?
++ Es optimista: transforma la mala noticia en una oportunidad.
+- Es egoísta: solo piensa en sus vacaciones. :: Su propuesta ayuda a su abuelo.
+- Es tímida: no se atreve a hablar. :: Ella pregunta y propone.
+- Es desconfiada: no cree lo que dice la carta. :: La lee dos veces y la acepta.
+= Ella ve el lado positivo: el abuelo tendrá tiempo para enseñarle.
+?: I | funcion_parrafo | 6 | ¿Qué función cumple el párrafo 6 en el cuento?
++ Muestra cómo abuelo y nieta empiezan a resolver el conflicto.
+- Presenta el problema principal. :: El problema aparece en el párrafo 2.
+- Describe la isla donde ocurre la historia. :: Eso ocurre en el párrafo 1.
+- Cuenta el final del cuento. :: El final está en el párrafo 7.
+= El cuaderno es la respuesta al conflicto: el saber del abuelo no se pierde.
+?: I | idea_principal | | ¿Cuál es el tema central del cuento?
++ El conocimiento de las personas mayores puede seguir vivo al compartirlo.
+- Las máquinas son mejores que las personas. :: El cuento valora lo que la máquina no sabe hacer.
+- Los faros son peligrosos para los barcos. :: Los faros ayudan a los barcos.
+- Las vacaciones en el sur son aburridas. :: No es un tema del cuento.
+= La última oración lo dice: sigue habiendo «alguien que sabía leer el mar».
+?: E | recursos | 7 | ¿Qué sentido tiene la expresión «saber leer el mar»?
++ Entender las señales del mar, como corrientes, nubes y tormentas.
+- Leer libros sobre el mar en la playa. :: Es una expresión figurada.
+- Escribir cartas a la Armada. :: No se relaciona con la expresión.
+- Saber nadar muy bien. :: Leer el mar es interpretarlo, no nadar.
+= Leer aquí es interpretar: lo que aprendió Catalina en el cuaderno.
+@texto 2 | Reseña: «Mi planta de naranja lima» | Reseña | no literario | continuo
+P: Hay libros que uno lee y olvida, y otros que se quedan viviendo dentro de uno. «Mi planta de naranja lima», del escritor brasileño José Mauro de Vasconcelos, es de los segundos.
+P: La novela cuenta la historia de Zezé, un niño de cinco años muy travieso que vive en un barrio pobre de Río de Janeiro. Su familia pasa por momentos difíciles y él busca refugio en su imaginación: conversa con un pequeño árbol de naranja lima al que llama Minguito.
+P: Lo mejor del libro es la voz de Zezé, que narra con humor incluso las situaciones más tristes. El lector se ríe con sus travesuras en una página y se emociona en la siguiente. También destaca la amistad entre Zezé y el Portugués, un adulto que le enseña que la ternura existe.
+P: Lo único que podría ser una dificultad es que algunos capítulos tienen momentos duros, por lo que conviene leerlo acompañado o conversar sobre él en familia o en el curso.
+P: En resumen, es una novela inolvidable que nos recuerda que los niños sienten profundamente. La recomiendo para lectores desde sexto básico. Calificación: ★★★★★
+?: L | dato_explicito | 2 | ¿Cómo se llama el árbol con el que conversa Zezé?
++ Minguito
+- Portugués :: Es el adulto que se hace amigo de Zezé.
+- Río de Janeiro :: Es la ciudad donde vive Zezé.
+- Naranja lima :: Es el tipo de árbol, no su nombre.
+= El párrafo 2: «un pequeño árbol de naranja lima al que llama Minguito».
+?: L | dato_explicito | 5 | ¿Para qué lectores recomienda el libro el autor de la reseña?
++ Desde sexto básico
+- Solo para adultos :: Recomienda el libro para estudiantes.
+- Para niños de cinco años :: Cinco años tiene Zezé, el personaje.
+- Desde primero medio :: No dice eso.
+= El último párrafo: «La recomiendo para lectores desde sexto básico».
+?: I | personaje | 2 | ¿Cómo es Zezé, según la reseña?
++ Travieso e imaginativo.
+- Tímido y callado. :: Es travieso y narra con humor.
+- Rico y mimado. :: Vive en un barrio pobre.
+- Serio y aburrido. :: Narra con humor.
+= El párrafo 2 lo describe como «muy travieso» y dice que se refugia en su imaginación.
+?: I | funcion_parrafo | 3 | ¿Qué hace el autor de la reseña en el párrafo 3?
++ Destaca los aspectos positivos del libro.
+- Resume el argumento de la novela. :: Eso lo hizo en el párrafo 2.
+- Señala una dificultad del libro. :: Eso ocurre en el párrafo 4.
+- Presenta datos del escritor. :: Eso aparece brevemente en el párrafo 1.
+= Comienza con «Lo mejor del libro…»: valora sus virtudes.
+?: I | lenguaje_figurado | 1 | ¿Qué significa que un libro «se queda viviendo dentro de uno»?
++ Que se recuerda por mucho tiempo y deja huella.
+- Que el libro es muy pequeño. :: Es una expresión figurada.
+- Que hay que leerlo en la casa. :: No habla de un lugar.
+- Que el libro se pierde fácilmente. :: Significa lo contrario.
+= Es una metáfora: el libro deja recuerdos y emociones duraderas.
+?: I | hecho_opinion | | ¿Cuál de estas afirmaciones es un HECHO y no una opinión?
++ El autor de la novela es José Mauro de Vasconcelos.
+- Lo mejor del libro es la voz de Zezé. :: «Lo mejor» es una valoración.
+- Es una novela inolvidable. :: «Inolvidable» es un juicio personal.
+- El libro merece cinco estrellas. :: La calificación es una opinión.
+= El nombre del autor es un dato que se puede comprobar.
+?: E | proposito | | ¿Cuál es el propósito principal de una reseña como esta?
++ Describir y valorar un libro para orientar a posibles lectores.
+- Contar el final de la novela. :: Una reseña evita contar el final.
+- Vender el libro en una librería. :: Recomienda, pero no vende.
+- Enseñar a escribir novelas. :: No da instrucciones.
+= Una reseña informa sobre una obra y entrega una opinión fundamentada.
+?: E | postura | 4 | ¿Por qué el autor incluye el párrafo 4?
++ Para ser honesto y advertir que hay partes difíciles.
+- Para convencer de que nadie lea el libro. :: Igual lo recomienda.
+- Para contar un chiste de Zezé. :: Habla de momentos duros.
+- Para resumir la novela. :: El resumen está en el párrafo 2.
+= Una buena reseña también señala aspectos a considerar, lo que la hace más confiable.
+@texto 3 | ¿Cuánta agua usamos en un día? | Infografía | no literario | discontinuo
+IMG: 💧🚿🚽🍽️ | Una gota de agua sonriente rodeada de una ducha, un baño y un lavaplatos.
+P: El agua dulce es apenas una pequeña parte del agua del planeta, y en muchas zonas de Chile hay sequía. Por eso es importante saber cuánta usamos.
+TABLA: Litros aproximados por actividad | Actividad;Litros;Consejo | Ducha de 10 minutos;100;Dúchate en 5 minutos: ahorras 50 litros || Tirar la cadena;10;No uses el baño como basurero || Lavar los platos con la llave abierta;60;Llena un lavatorio: usas 20 litros || Lavarse los dientes con la llave abierta;12;Usa un vaso: solo 1 litro || Regar el jardín a mediodía;80;Riega de noche: se evapora menos | fuente: datos aproximados con fines educativos
+CAJAS: ¿Sabías que…? | 🌍~Planeta azul~De toda el agua del planeta, menos del 3 % es dulce. || 🇨🇱~Chile~Varias regiones del país viven una sequía de más de diez años. || 🧒~Tú puedes~Una familia que sigue estos consejos puede ahorrar más de 150 litros al día.
+?: L | dato_explicito | 2 | Según la tabla, ¿cuántos litros se usan en una ducha de 10 minutos?
++ 100 litros
+- 50 litros :: Son los litros que se ahorran duchándose en 5 minutos.
+- 60 litros :: Corresponde a lavar los platos con la llave abierta.
+- 80 litros :: Corresponde a regar el jardín.
+= La primera fila de la tabla: ducha de 10 minutos, 100 litros.
+?: L | info_compite | 2 | ¿Cuántos litros se usan al lavarse los dientes con un vaso?
++ 1 litro
+- 12 litros :: Es lo que se gasta con la llave abierta.
+- 20 litros :: Es el consejo para lavar platos.
+- 10 litros :: Es lo que se usa al tirar la cadena.
+= El consejo de esa fila dice: «Usa un vaso: solo 1 litro».
+?: L | dato_explicito | 3 | ¿Qué porcentaje del agua del planeta es dulce?
++ Menos del 3 %
+- Más de la mitad :: El recuadro dice lo contrario.
+- El 10 % :: No aparece ese dato.
+- Exactamente el 50 % :: No aparece ese dato.
+= El recuadro «Planeta azul» dice: «menos del 3 % es dulce».
+?: I | causa_efecto | 2 | ¿Por qué se recomienda regar de noche?
++ Porque se evapora menos agua.
+- Porque las plantas duermen de día. :: No es la razón que da el texto.
+- Porque el agua es más barata de noche. :: No se menciona el precio.
+- Porque hay menos ruido. :: No tiene relación con el agua.
+= La tabla dice: «Riega de noche: se evapora menos».
+?: I | funcion_paratexto | 1 | ¿Qué función cumple la imagen de la gota sonriente y los objetos de la casa?
++ Anticipar que el texto trata del uso del agua en el hogar.
+- Mostrar cómo se construye un baño. :: Es una ilustración, no instrucciones.
+- Indicar el precio del agua. :: No muestra precios.
+- Contar la historia de una gota. :: No es un relato.
+= La imagen resume visualmente el tema: el agua que usamos en la casa.
+?: I | sintesis | | ¿Cuál es la idea principal de la infografía?
++ Podemos ahorrar mucha agua cambiando hábitos diarios.
+- La ducha es la única actividad que gasta agua. :: Hay varias actividades en la tabla.
+- En Chile no hay problemas de agua. :: Dice que hay sequía.
+- Hay que dejar de regar los jardines. :: Recomienda regar de noche, no dejar de regar.
+= Los datos y consejos apuntan a cuidar el agua con pequeños cambios.
+?: I | aplicacion | 4 | Si una familia sigue el consejo de la ducha y el de lavar platos, ¿cuántos litros ahorra, aproximadamente, por cada vez?
++ 90 litros
+- 150 litros :: Es el total de todos los consejos según el recuadro.
+- 50 litros :: Es solo el ahorro de la ducha.
+- 40 litros :: Es solo el ahorro de los platos.
+= Ducha: 100−50 = 50 litros. Platos: 60−20 = 40 litros. Total: 90 litros.
+?: E | proposito | | ¿Cuál es el propósito de esta infografía?
++ Informar sobre el consumo de agua y motivar a ahorrarla.
+- Vender lavatorios y vasos. :: No promociona productos.
+- Narrar la historia de la sequía. :: No es un relato.
+- Criticar a quienes riegan. :: Da consejos, no críticas.
+= Combina datos (informar) con consejos (motivar a actuar).
+@vocab
+inclinado | Que no está derecho, sino ladeado. | ladeado | Los árboles crecen inclinados por el viento. | recto
+automático | Que funciona solo, sin ayuda de personas. | mecánico | La puerta automática se abrió. | manual
+naufragio | Hundimiento de un barco. | hundimiento | El naufragio ocurrió en 1890. |
+dictar | Decir algo para que otro lo escriba. | leer en voz alta | Me dictó su receta. |
+margen | Espacio en blanco al borde de la página. | borde | Escribió notas al margen. | centro
+refugio | Lugar donde uno se protege. | amparo | La cueva fue su refugio. | intemperie
+travieso | Que hace travesuras. | pícaro | El cachorro travieso rompió el cojín. | tranquilo
+inolvidable | Que no se puede olvidar. | memorable | Fue un viaje inolvidable. | olvidable
+recomendar | Aconsejar algo a alguien. | sugerir | Te recomiendo este libro. | desaconsejar
+calificación | Nota o puntaje que valora algo. | evaluación | La película tuvo buena calificación. |
+sequía | Falta de lluvia por mucho tiempo. | aridez | La sequía secó el río. | inundación
+evaporar | Convertir un líquido en vapor. | vaporizar | El sol evapora el agua. | condensar
+ahorrar | Gastar menos de algo. | economizar | Hay que ahorrar agua. | derrochar
+derrochar | Gastar sin cuidado. | malgastar | No derroches la luz. | ahorrar
+consumo | Cantidad que se gasta de algo. | gasto | El consumo de agua sube en verano. | ahorro
+optimista | Que ve el lado bueno de las cosas. | positivo | Catalina es optimista. | pesimista
+honesto | Que dice la verdad. | sincero | Una reseña honesta. | engañoso
+advertir | Avisar de un peligro o dificultad. | prevenir | Te advierto que hay hielo. |
+profundamente | De manera muy intensa. | intensamente | Sintió profundamente la pérdida. | superficialmente
+técnico | Persona experta en una máquina u oficio. | especialista | El técnico arregló la máquina. |
+señal | Algo que indica o anuncia otra cosa. | indicio | Las nubes negras son señal de lluvia. |
+corriente | Movimiento del agua en una dirección. | flujo | La corriente arrastró el bote. |
+dulce (agua) | Agua sin sal, como la de ríos y lagos. | potable | El agua dulce es escasa. | salada
+travesura | Acción traviesa sin mala intención. | diablura | Su travesura hizo reír a todos. |
+destacar | Hacer notar algo entre otros. | resaltar | Destacó la voz del narrador. | ocultar
+@orto
+escalones | escalónes ; ezcalones | Escalones es grave terminada en s: no lleva tilde (escalón sí). | ¿Cuál palabra está bien escrita?
+automático | automatico ; automátiko | Automático es esdrújula: siempre lleva tilde. | ¿Cuál palabra está bien escrita?
+técnicos | tecnicos ; técnicoz | Técnicos es esdrújula: lleva tilde. | ¿Cuál palabra está bien escrita?
+sequía | sequia ; sekía | Sequía lleva tilde para romper el diptongo (hiato). | ¿Cuál palabra está bien escrita?
+país | pais ; paiz | País lleva tilde en la í por hiato. | ¿Cuál palabra está bien escrita?
+porque | por que ; porqué | «Porque» (junto, sin tilde) introduce una causa. | Ahorro agua ___ hay sequía. ¿Qué palabra va?
+por qué | porque ; porqué | «Por qué» (separado y con tilde) se usa para preguntar. | ¿___ el abuelo estaba triste? ¿Qué palabra va?
+tuvo | tubo ; tuvó | «Tuvo» viene de tener; «tubo» es un cilindro hueco. | Zezé ___ una infancia difícil. ¿Qué palabra va?
+haya | halla ; aya | «Haya» viene de haber; «halla» viene de hallar (encontrar). | Ojalá ___ lluvia este invierno. ¿Qué palabra va?
+halla | haya ; aya | «Halla» viene de hallar (encontrar). | Catalina ___ el cuaderno del abuelo. ¿Qué palabra va?
+Don Aurelio, el farero, subía cada noche. | Don Aurelio el farero, subía cada noche. ; Don Aurelio, el farero subía cada noche. | La aposición (el farero) va entre comas. | ¿Qué oración está bien puntuada?
+reseña | reséña ; rezeña | Reseña es grave terminada en vocal: no lleva tilde. | ¿Cuál palabra está bien escrita?
+Vasconcelos | Basconcelos ; Vasconselos | Los apellidos se escriben como su dueño los escribe. | ¿Cómo se escribe el apellido del autor?
+lavatorio | labatorio ; lavatório | Lavatorio se escribe con v y sin tilde. | ¿Cuál palabra está bien escrita?

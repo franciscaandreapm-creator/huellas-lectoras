@@ -1,0 +1,1091 @@
+{
+ "level": "L14",
+ "texts": [
+  {
+   "id": "L14-T001",
+   "n": 1,
+   "title": "Cómo leer una liquidación de sueldo",
+   "type": "Texto informativo funcional",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Cada mes, quienes trabajan con contrato reciben una liquidación de sueldo: el documento que detalla cuánto se ganó, qué se descontó y cuánto se paga finalmente. Aunque suele revisarse en segundos, mirando solo la última línea, leerla con atención permite detectar errores, conocer los propios derechos y planificar mejor el presupuesto familiar.",
+    "La liquidación se organiza en tres grandes bloques. El primero corresponde a los haberes, es decir, todo lo que el trabajador gana: el sueldo base, las horas extraordinarias, las gratificaciones y las asignaciones, como la de movilización o colación. Algunos haberes son «imponibles», lo que significa que sobre ellos se calculan las cotizaciones; otros, como la movilización y la colación, generalmente no lo son, porque se consideran compensaciones por gastos del trabajo.",
+    "El segundo bloque reúne los descuentos. Los descuentos legales u obligatorios incluyen la cotización previsional para la pensión, la cotización de salud y el seguro de cesantía. A ellos pueden sumarse descuentos voluntarios, como un ahorro adicional, la cuota sindical o el pago de un préstamo, que el trabajador debe haber autorizado previamente.",
+    "El tercer bloque es el resultado: el «líquido a pagar», que se obtiene restando el total de descuentos al total de haberes. Es la cifra que efectivamente llega a la cuenta del trabajador y la que la mayoría de las personas mira primero.",
+    {
+     "type": "table",
+     "caption": "Ejemplo de liquidación (datos ficticios y simplificados)",
+     "headers": [
+      "Concepto",
+      "Tipo",
+      "Monto"
+     ],
+     "rows": [
+      [
+       "Sueldo base",
+       "Haber imponible",
+       "$ 800.000"
+      ],
+      [
+       "Horas extraordinarias",
+       "Haber imponible",
+       "$ 60.000"
+      ],
+      [
+       "Gratificación",
+       "Haber imponible",
+       "$ 90.000"
+      ],
+      [
+       "Asignación de movilización",
+       "Haber no imponible",
+       "$ 40.000"
+      ],
+      [
+       "Asignación de colación",
+       "Haber no imponible",
+       "$ 50.000"
+      ],
+      [
+       "TOTAL HABERES",
+       "—",
+       "$ 1.040.000"
+      ],
+      [
+       "Cotización previsional",
+       "Descuento legal",
+       "$ 106.000"
+      ],
+      [
+       "Cotización de salud",
+       "Descuento legal",
+       "$ 66.500"
+      ],
+      [
+       "Seguro de cesantía",
+       "Descuento legal",
+       "$ 5.700"
+      ],
+      [
+       "Cuota sindical",
+       "Descuento voluntario",
+       "$ 8.000"
+      ],
+      [
+       "TOTAL DESCUENTOS",
+       "—",
+       "$ 186.200"
+      ],
+      [
+       "LÍQUIDO A PAGAR",
+       "—",
+       "$ 853.800"
+      ]
+     ],
+     "source": "Fuente: datos ficticios. Los porcentajes reales dependen de la institución, el contrato y la normativa vigente."
+    },
+    "Algunos consejos prácticos: compare cada mes las horas extraordinarias registradas con las que efectivamente trabajó; verifique que las cotizaciones aparezcan pagadas en las plataformas de su institución de pensión y de salud; y guarde sus liquidaciones, porque pueden ser necesarias para solicitar un crédito, postular a beneficios o reclamar un derecho laboral.",
+    "Ante cualquier duda o diferencia, lo recomendable es conversar primero con el área de remuneraciones de la empresa. Si el problema persiste, existen organismos públicos de fiscalización laboral que orientan gratuitamente a los trabajadores."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L14-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué son los «haberes»?",
+     "why": "Párrafo 2: «los haberes, es decir, todo lo que el trabajador gana».",
+     "options": [
+      "Los descuentos obligatorios.",
+      "Los préstamos del trabajador.",
+      "Todo lo que el trabajador gana.",
+      "El dinero que llega a la cuenta."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Corresponden al segundo bloque.",
+      "Son descuentos voluntarios.",
+      "",
+      "Ese es el líquido a pagar."
+     ]
+    },
+    {
+     "id": "L14-T001-Q2",
+     "skill": "localizar",
+     "task": "tabla",
+     "para": 5,
+     "stem": "Según el ejemplo, ¿cuál es el total de haberes?",
+     "why": "Fila «TOTAL HABERES»: $ 1.040.000.",
+     "options": [
+      "$ 186.200",
+      "$ 853.800",
+      "$ 1.040.000",
+      "$ 800.000"
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es el total de descuentos.",
+      "Es el líquido a pagar.",
+      "",
+      "Es solo el sueldo base."
+     ]
+    },
+    {
+     "id": "L14-T001-Q3",
+     "skill": "localizar",
+     "task": "tabla",
+     "para": 5,
+     "stem": "¿Qué descuento del ejemplo es voluntario?",
+     "why": "La tabla clasifica la cuota sindical como «Descuento voluntario».",
+     "options": [
+      "La cotización de salud.",
+      "El seguro de cesantía.",
+      "La cotización previsional.",
+      "La cuota sindical."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es legal.",
+      "Es legal.",
+      "Es legal.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T001-Q4",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "Según el texto, ¿por qué la movilización y la colación generalmente no son imponibles?",
+     "why": "Párrafo 2: «se consideran compensaciones por gastos del trabajo».",
+     "options": [
+      "Porque son montos pequeños.",
+      "Porque se consideran compensaciones por gastos del trabajo.",
+      "Porque se pagan en efectivo.",
+      "Porque son voluntarias."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es la razón del texto.",
+      "",
+      "No se menciona.",
+      "Son haberes, no descuentos voluntarios."
+     ]
+    },
+    {
+     "id": "L14-T001-Q5",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué condición deben cumplir los descuentos voluntarios?",
+     "why": "«que el trabajador debe haber autorizado previamente».",
+     "options": [
+      "Ser menores que los legales.",
+      "Ser aprobados por el sindicato.",
+      "Ser pagados en efectivo.",
+      "Haber sido autorizados previamente por el trabajador."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "No se menciona.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T001-Q6",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 5,
+     "stem": "¿Cuánto suman los haberes imponibles del ejemplo?",
+     "why": "800.000 + 60.000 + 90.000 = 950.000.",
+     "options": [
+      "$ 90.000",
+      "$ 950.000",
+      "$ 1.040.000",
+      "$ 860.000"
+     ],
+     "answer": 1,
+     "distractors": [
+      "Suma solo los no imponibles.",
+      "",
+      "Incluye los no imponibles.",
+      "Omite la gratificación."
+     ]
+    },
+    {
+     "id": "L14-T001-Q7",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 5,
+     "stem": "¿Cuánto suman los descuentos legales del ejemplo?",
+     "why": "106.000 + 66.500 + 5.700 = 178.200.",
+     "options": [
+      "$ 106.000",
+      "$ 186.200",
+      "$ 178.200",
+      "$ 172.500"
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es solo la cotización previsional.",
+      "Incluye la cuota sindical voluntaria.",
+      "",
+      "Omite el seguro de cesantía."
+     ]
+    },
+    {
+     "id": "L14-T001-Q8",
+     "skill": "interpretar",
+     "task": "verificar",
+     "para": 5,
+     "stem": "¿Cómo se comprueba que el líquido a pagar del ejemplo es correcto?",
+     "why": "1.040.000 − 186.200 = 853.800, como indica el párrafo 4.",
+     "options": [
+      "Multiplicando el sueldo base por el número de horas extra.",
+      "Restando $ 186.200 a $ 1.040.000.",
+      "Sumando haberes y descuentos.",
+      "Restando la cuota sindical al sueldo base."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No corresponde.",
+      "",
+      "Se restan.",
+      "Es incompleto."
+     ]
+    },
+    {
+     "id": "L14-T001-Q9",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿Cuál es la idea central del texto?",
+     "why": "Párrafo 1 y consejos finales.",
+     "options": [
+      "El sueldo líquido es lo único importante.",
+      "Hay que pedir siempre un préstamo.",
+      "Las empresas siempre cometen errores en las liquidaciones.",
+      "Comprender la estructura de la liquidación permite revisar pagos, conocer derechos y planificar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Critica mirar solo la última línea.",
+      "No lo recomienda.",
+      "No lo afirma.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T001-Q10",
+     "skill": "interpretar",
+     "task": "estructura",
+     "para": 2,
+     "stem": "¿Cómo está organizada la explicación de los párrafos 2 a 4?",
+     "why": "«La liquidación se organiza en tres grandes bloques».",
+     "options": [
+      "Por bloques: haberes, descuentos y resultado.",
+      "Por comparación entre empresas.",
+      "Por problema y solución.",
+      "Por orden cronológico de pagos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No compara empresas.",
+      "Eso aparece recién en los consejos.",
+      "No sigue fechas."
+     ]
+    },
+    {
+     "id": "L14-T001-Q11",
+     "skill": "interpretar",
+     "task": "vocabulario_contexto",
+     "para": 2,
+     "stem": "En el texto, ¿qué significa que un haber sea «imponible»?",
+     "why": "El párrafo 2 lo define: «sobre ellos se calculan las cotizaciones».",
+     "options": [
+      "Que es obligatorio pagarlo en efectivo.",
+      "Que no se puede cobrar.",
+      "Que sobre él se calculan las cotizaciones.",
+      "Que lo impone el trabajador."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "No es el sentido.",
+      "",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L14-T001-Q12",
+     "skill": "interpretar",
+     "task": "inferencia",
+     "para": 6,
+     "stem": "¿Por qué conviene comparar las horas extraordinarias registradas con las trabajadas?",
+     "why": "Es una forma práctica de detectar errores, como plantea el párrafo 1.",
+     "options": [
+      "Para aumentar el descuento sindical.",
+      "Para trabajar menos el mes siguiente.",
+      "Para calcular la colación.",
+      "Para detectar si se pagaron menos horas de las realizadas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se relaciona.",
+      "No es la razón.",
+      "No se relaciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T001-Q13",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal del texto?",
+     "why": "Es un texto funcional e instructivo.",
+     "options": [
+      "Orientar al lector para que entienda y revise su liquidación de sueldo.",
+      "Narrar la experiencia de un trabajador.",
+      "Convencer al lector de cambiarse de trabajo.",
+      "Denunciar a una empresa específica."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No hay narración.",
+      "No lo propone.",
+      "No nombra empresas."
+     ]
+    },
+    {
+     "id": "L14-T001-Q14",
+     "skill": "evaluar",
+     "task": "advertencia",
+     "para": 5,
+     "stem": "¿Por qué el texto aclara que los montos son ilustrativos?",
+     "why": "«Los porcentajes reales dependen de la institución, el contrato y la normativa vigente».",
+     "options": [
+      "Porque las liquidaciones reales no tienen tablas.",
+      "Porque los montos son exagerados a propósito.",
+      "Porque los porcentajes reales varían y el lector no debe usarlos como referencia exacta.",
+      "Porque los montos están equivocados."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Sí las tienen.",
+      "No lo dice.",
+      "",
+      "Son coherentes entre sí."
+     ]
+    },
+    {
+     "id": "L14-T001-Q15",
+     "skill": "evaluar",
+     "task": "discontinuo",
+     "para": 5,
+     "stem": "¿Qué aporta la tabla al texto?",
+     "why": "Ejemplifica haberes, descuentos y líquido descritos en los párrafos.",
+     "options": [
+      "La opinión del autor sobre los sueldos.",
+      "Información distinta que contradice los párrafos.",
+      "Un ejemplo concreto que permite aplicar la explicación de los bloques.",
+      "Las leyes laborales completas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No contiene opiniones.",
+      "Es coherente.",
+      "",
+      "No las incluye."
+     ]
+    },
+    {
+     "id": "L14-T001-Q16",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 7,
+     "stem": "Si una persona detecta un error en su liquidación, ¿qué debería hacer primero según el texto?",
+     "why": "Párrafo 7: «conversar primero con el área de remuneraciones».",
+     "options": [
+      "Conversar con el área de remuneraciones de la empresa.",
+      "Dejar de pagar sus cotizaciones.",
+      "Ir directamente a tribunales.",
+      "Renunciar inmediatamente."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No corresponde.",
+      "No es el primer paso sugerido.",
+      "No se recomienda."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14-T002",
+   "n": 2,
+   "title": "Los botones de la señora Irma",
+   "type": "Cuento",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "La señora Irma tuvo durante treinta años un taller de costura en la calle Maipú, entre una botillería y una oficina de abogados que cambió de nombre cuatro veces. El letrero decía «Arreglos en el día», aunque todos en el barrio sabían que «en el día» significaba «cuando la señora Irma pueda», y nadie se quejaba. Se llegaba con un pantalón descosido y se salía, además, con una opinión sobre el matrimonio, una receta de charquicán y la noticia de quién se había mudado.",
+    "Sobre el mesón tenía un frasco de vidrio lleno de botones. Había de nácar, de madera, de metal con anclas, de plástico rojo como caramelos. Cuando un cliente perdía un botón, ella metía la mano en el frasco sin mirar y sacaba, casi siempre, uno que servía. Decía que los botones se conocían entre ellos y se llamaban.",
+    "Cuando le diagnosticaron la enfermedad en las manos, nadie del barrio lo supo durante meses. Ella siguió abriendo a las nueve, pero los arreglos tardaban cada vez más, y empezó a rechazar trabajos con excusas que no convencían a nadie: que se le acabó el hilo azul, que la máquina estaba mañosa, que ese tipo de tela no se cosía en invierno.",
+    "Fue la vecina de la botillería, la señora Ruth, la que entendió primero. La encontró una tarde intentando enhebrar una aguja durante casi diez minutos, con la paciencia rota de quien ya sabe que no lo va a lograr. No le dijo nada. Esa noche llamó a su hija, que había aprendido a coser en ese mismo taller cuando era niña.",
+    "Al lunes siguiente, la hija de la señora Ruth llegó al taller con una caja de galletas y una excusa: necesitaba práctica, ¿podía ayudar? La señora Irma la miró largo rato por encima de los anteojos. Luego le señaló una silla. «La máquina es mañosa», le advirtió. «Y yo también».",
+    "Así empezaron las tardes a dos manos —o a cuatro—. La señora Irma dirigía: cortaba con la tijera grande que aún podía sostener, marcaba con tiza, decidía. La muchacha cosía. Algunas semanas después llegó otra vecina, que sabía bordar; luego un joven del pasaje, que arreglaba cierres. El taller se llenó de gente que no cobraba y de clientes que pagaban con pan amasado, con huevos, con conversaciones largas.",
+    "La señora Irma murió en primavera. En el funeral, alguien propuso hacer una colecta para una corona. La señora Ruth tuvo otra idea. Al día siguiente, cada persona del barrio que tenía una prenda arreglada en el taller cosió en la solapa, en el puño o en la cintura, un botón sacado del frasco de vidrio.",
+    "El taller sigue abierto. El letrero ahora dice «Arreglos en el día (más o menos)». Y cuando alguien pierde un botón, la muchacha mete la mano en el frasco sin mirar, y casi siempre saca uno que sirve."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L14-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Entre qué lugares estaba el taller de la señora Irma?",
+     "why": "Párrafo 1: «entre una botillería y una oficina de abogados».",
+     "options": [
+      "Entre dos talleres de costura.",
+      "Entre una iglesia y una plaza.",
+      "Entre una panadería y una escuela.",
+      "Entre una botillería y una oficina de abogados."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se dice.",
+      "No se mencionan.",
+      "No se mencionan.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T002-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿Quién se dio cuenta primero de la enfermedad de la señora Irma?",
+     "why": "Párrafo 4: «Fue la vecina de la botillería, la señora Ruth, la que entendió primero».",
+     "options": [
+      "Un joven del pasaje.",
+      "Un médico del barrio.",
+      "La hija de la señora Ruth.",
+      "La señora Ruth, la vecina de la botillería."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Llegó semanas más tarde.",
+      "No se menciona.",
+      "Ella llegó después.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T002-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 6,
+     "stem": "¿Qué hacía el joven del pasaje que llegó al taller?",
+     "why": "Párrafo 6: «un joven del pasaje, que arreglaba cierres».",
+     "options": [
+      "Arreglaba cierres.",
+      "Bordaba.",
+      "Cosía a máquina.",
+      "Cortaba la tela."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso hacía otra vecina.",
+      "Eso hacía la hija de la señora Ruth.",
+      "Eso lo hacía la señora Irma."
+     ]
+    },
+    {
+     "id": "L14-T002-Q4",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Cómo pagaban algunos clientes del taller?",
+     "why": "«clientes que pagaban con pan amasado, con huevos, con conversaciones largas».",
+     "options": [
+      "Con pan amasado, huevos y conversaciones largas.",
+      "Con botones.",
+      "No pagaban nada.",
+      "Con transferencias bancarias."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Los botones son del frasco.",
+      "Pagaban de otras formas.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L14-T002-Q5",
+     "skill": "interpretar",
+     "task": "ironia",
+     "para": 1,
+     "stem": "¿Qué revela el letrero «Arreglos en el día» sobre la relación de la señora Irma con su barrio?",
+     "why": "El significado real del letrero era conocido y aceptado: muestra afecto y confianza.",
+     "options": [
+      "Que los clientes exigían rapidez.",
+      "Que el taller era el más rápido del barrio.",
+      "Que la señora Irma engañaba a sus clientes.",
+      "Que había una confianza y tolerancia mutuas que iban más allá del cumplimiento estricto."
+     ],
+     "answer": 3,
+     "distractors": [
+      "«nadie se quejaba».",
+      "Es irónico.",
+      "Nadie se sentía engañado.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T002-Q6",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 1,
+     "stem": "¿Qué rol cumplía el taller en el barrio, además de la costura?",
+     "why": "Se salía «con una opinión sobre el matrimonio, una receta… y la noticia de quién se había mudado».",
+     "options": [
+      "Era un almacén.",
+      "Era una escuela formal de costura.",
+      "Era una oficina de abogados.",
+      "Era un lugar de encuentro, conversación y noticias."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo era.",
+      "No lo era.",
+      "Esa era otra oficina.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T002-Q7",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué sugiere la idea de que los botones «se conocían entre ellos y se llamaban»?",
+     "why": "Personifica los botones para explicar su habilidad casi intuitiva.",
+     "options": [
+      "La intuición y la experiencia de la señora Irma, presentadas con un toque mágico.",
+      "Que los botones eran de una misma tienda.",
+      "Que los botones tenían nombres escritos.",
+      "Que la señora Irma estaba confundida."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eran muy variados.",
+      "Es figurado.",
+      "No se sugiere."
+     ]
+    },
+    {
+     "id": "L14-T002-Q8",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 3,
+     "stem": "¿Por qué la señora Irma inventaba excusas para rechazar trabajos?",
+     "why": "Las excusas «no convencían a nadie»: escondía su dificultad.",
+     "options": [
+      "Porque quería cobrar más.",
+      "Para ocultar que su enfermedad le impedía coser como antes.",
+      "Porque estaba aburrida del trabajo.",
+      "Porque se iba a mudar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No se sugiere.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L14-T002-Q9",
+     "skill": "interpretar",
+     "task": "inferencia",
+     "para": 4,
+     "stem": "¿Qué significa «la paciencia rota de quien ya sabe que no lo va a lograr»?",
+     "why": "Expresa el cansancio de intentar algo que el cuerpo ya no permite.",
+     "options": [
+      "Que estaba enojada con la señora Ruth.",
+      "Que siempre había sido impaciente.",
+      "Que había roto la aguja.",
+      "Que la señora Irma estaba frustrada y consciente de su limitación."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No sabía que Ruth la observaba.",
+      "No se dice.",
+      "No es literal.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T002-Q10",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 5,
+     "stem": "¿Por qué la hija de la señora Ruth llegó con «una excusa»?",
+     "why": "Fingir que necesitaba práctica evitaba que la señora Irma se sintiera dependiente.",
+     "options": [
+      "Porque quería quedarse con el taller.",
+      "Para ayudar sin herir el orgullo de la señora Irma.",
+      "Porque su madre la castigó.",
+      "Porque realmente no sabía coser."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se sugiere.",
+      "",
+      "No se menciona.",
+      "Aprendió en ese taller."
+     ]
+    },
+    {
+     "id": "L14-T002-Q11",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 5,
+     "stem": "¿Qué muestra la respuesta «La máquina es mañosa. Y yo también»?",
+     "why": "Acepta tácitamente la ayuda y advierte con ironía sobre sí misma.",
+     "options": [
+      "Que la máquina está rota.",
+      "Que rechaza a la muchacha.",
+      "Que está triste y resignada.",
+      "Que la señora Irma acepta la ayuda con humor y sin perder su carácter."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una advertencia humorística.",
+      "Le señala una silla.",
+      "Hay humor, no solo resignación.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T002-Q12",
+     "skill": "interpretar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema central del cuento?",
+     "why": "El barrio se organiza para acompañarla y mantener vivo el taller.",
+     "options": [
+      "La importancia de la moda.",
+      "La solidaridad comunitaria que sostiene a una persona y prolonga su legado.",
+      "La competencia entre comercios de una calle.",
+      "Las dificultades económicas de un taller."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se trata de moda.",
+      "",
+      "No hay competencia.",
+      "No es el foco."
+     ]
+    },
+    {
+     "id": "L14-T002-Q13",
+     "skill": "evaluar",
+     "task": "simbolo",
+     "para": 7,
+     "stem": "¿Qué simboliza que los vecinos cosieran en su ropa un botón del frasco?",
+     "why": "Reemplaza la corona por un gesto que la mantiene presente en la vida diaria del barrio.",
+     "options": [
+      "Que la ropa estaba rota.",
+      "Que cada uno lleva consigo una parte de la señora Irma y de lo que ella unió.",
+      "Que el frasco estaba demasiado lleno.",
+      "Que querían vender los botones."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Era un homenaje.",
+      "",
+      "No es el sentido.",
+      "No hay venta."
+     ]
+    },
+    {
+     "id": "L14-T002-Q14",
+     "skill": "evaluar",
+     "task": "estructura",
+     "para": 8,
+     "stem": "¿Qué efecto produce que el final repita la escena del frasco del párrafo 2?",
+     "why": "Estructura circular: el mismo gesto, nuevas manos.",
+     "options": [
+      "Muestra que la muchacha copia sin entender.",
+      "Indica que no pasó el tiempo.",
+      "Confunde al lector sobre quién narra.",
+      "Muestra la continuidad del legado: la muchacha ahora ocupa el lugar de la señora Irma."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Sugiere que heredó su saber.",
+      "Sí pasó: la señora Irma murió.",
+      "No hay confusión.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T002-Q15",
+     "skill": "evaluar",
+     "task": "cambio",
+     "para": 8,
+     "stem": "¿Qué sugiere el cambio del letrero a «Arreglos en el día (más o menos)»?",
+     "why": "El paréntesis hace explícita, con humor, la broma que el barrio ya entendía.",
+     "options": [
+      "Que el taller mantiene el humor y la honestidad del espíritu original.",
+      "Que el taller ahora es más rápido.",
+      "Que cambiaron los dueños por abogados.",
+      "Que el taller cerrará pronto."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo contrario.",
+      "No se dice.",
+      "«sigue abierto»."
+     ]
+    },
+    {
+     "id": "L14-T002-Q16",
+     "skill": "evaluar",
+     "task": "narrador",
+     "stem": "¿Qué tipo de narrador predomina en el cuento?",
+     "why": "Narra desde fuera, con conocimiento de los hechos y cercanía emocional.",
+     "options": [
+      "Un narrador que solo dialoga.",
+      "Un narrador en tercera persona que conoce el barrio y relata con tono afectuoso.",
+      "Un narrador testigo identificado como la señora Ruth.",
+      "Un narrador protagonista, la señora Irma."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Hay narración y descripción.",
+      "",
+      "Ruth aparece en tercera persona.",
+      "Se habla de ella en tercera persona."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "liquidación",
+   "Documento que detalla el pago de un sueldo.",
+   "comprobante",
+   "Revisa tu liquidación.",
+   ""
+  ],
+  [
+   "haber",
+   "Cantidad que se recibe o se gana.",
+   "ingreso",
+   "Los haberes del mes.",
+   "descuento"
+  ],
+  [
+   "cotización",
+   "Aporte obligatorio a un sistema de seguridad social.",
+   "aporte",
+   "La cotización de salud.",
+   ""
+  ],
+  [
+   "imponible",
+   "Sobre lo que se calculan cotizaciones o impuestos.",
+   "gravable",
+   "Un haber imponible.",
+   "exento"
+  ],
+  [
+   "gratificación",
+   "Pago adicional al sueldo.",
+   "bonificación",
+   "La gratificación anual.",
+   ""
+  ],
+  [
+   "fiscalización",
+   "Control del cumplimiento de normas.",
+   "supervisión",
+   "Organismos de fiscalización.",
+   ""
+  ],
+  [
+   "persistir",
+   "Mantenerse en el tiempo.",
+   "perdurar",
+   "Si el problema persiste.",
+   "cesar"
+  ],
+  [
+   "presupuesto",
+   "Cálculo de ingresos y gastos.",
+   "plan de gastos",
+   "El presupuesto familiar.",
+   ""
+  ],
+  [
+   "descosido",
+   "Que se le soltó la costura.",
+   "roto",
+   "Un pantalón descosido.",
+   "cosido"
+  ],
+  [
+   "nácar",
+   "Material brillante del interior de algunas conchas.",
+   "madreperla",
+   "Botones de nácar.",
+   ""
+  ],
+  [
+   "enhebrar",
+   "Pasar el hilo por el ojo de la aguja.",
+   "ensartar",
+   "Intentaba enhebrar una aguja.",
+   ""
+  ],
+  [
+   "mañoso",
+   "Que funciona con caprichos o dificultades.",
+   "caprichoso",
+   "La máquina es mañosa.",
+   "dócil"
+  ],
+  [
+   "colecta",
+   "Reunión de dinero para un fin.",
+   "recaudación",
+   "Hacer una colecta.",
+   ""
+  ],
+  [
+   "solapa",
+   "Parte del cuello de una chaqueta doblada hacia afuera.",
+   "doblez",
+   "Un botón en la solapa.",
+   ""
+  ],
+  [
+   "legado",
+   "Lo que alguien deja a quienes vienen después.",
+   "herencia",
+   "El legado de la señora Irma.",
+   ""
+  ],
+  [
+   "solidaridad",
+   "Apoyo mutuo entre personas.",
+   "fraternidad",
+   "La solidaridad del barrio.",
+   "egoísmo"
+  ],
+  [
+   "tácito",
+   "Que se entiende sin decirse.",
+   "implícito",
+   "Un acuerdo tácito.",
+   "explícito"
+  ]
+ ],
+ "ortho": [
+  [
+   "liquidación",
+   [
+    "liquidasión",
+    "liquidacion"
+   ],
+   "Aguda terminada en n: lleva tilde; -ción.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "cotización",
+   [
+    "cotizasión",
+    "cotisación"
+   ],
+   "Cotización: z y -ción con tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "haberes",
+   [
+    "averes",
+    "havéres"
+   ],
+   "Haber se escribe con h y b.",
+   "Los ___ del mes suman $ 1.040.000."
+  ],
+  [
+   "enhebrar",
+   [
+    "enebrar",
+    "enheblar"
+   ],
+   "Enhebrar lleva h intercalada.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "descosido",
+   [
+    "descocido",
+    "deskosido"
+   ],
+   "Descoser: con s (coser = unir con hilo).",
+   "Un pantalón ___."
+  ],
+  [
+   "coser",
+   [
+    "cocer",
+    "cozer"
+   ],
+   "Coser (con hilo) se escribe con s; cocer (cocinar), con c.",
+   "La muchacha aprendió a ___ en el taller."
+  ],
+  [
+   "Al día siguiente, cada persona del barrio cosió un botón.",
+   [
+    "Al día siguiente cada persona, del barrio cosió un botón.",
+    "Al día siguiente, cada persona del barrio, cosió un botón."
+   ],
+   "No se separa el sujeto del verbo con coma.",
+   "¿Cuál oración está bien puntuada?"
+  ],
+  [
+   "remuneración",
+   [
+    "renumeración",
+    "remuneracion"
+   ],
+   "Remuneración (no «renumeración»).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "previsional",
+   [
+    "previcional",
+    "prebisional"
+   ],
+   "Previsional con v y s.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "cesantía",
+   [
+    "sesantía",
+    "cesantia"
+   ],
+   "Cesantía con c y tilde en el hiato.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "extraordinario",
+   [
+    "estraordinario",
+    "extraordinário"
+   ],
+   "Extra- con x.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "préstamo",
+   [
+    "prestamo",
+    "préztamo"
+   ],
+   "Esdrújula (sustantivo): lleva tilde.",
+   "Pidió un ___ al banco."
+  ],
+  [
+   "asignación",
+   [
+    "asinación",
+    "asignacion"
+   ],
+   "Asignación: gn y tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "haya",
+   [
+    "halla",
+    "aya"
+   ],
+   "Haya (haber); halla (hallar).",
+   "Revise que no ___ errores en su liquidación."
+  ],
+  [
+   "halla",
+   [
+    "haya",
+    "aya"
+   ],
+   "Halla (encontrar).",
+   "Si se ___ un error, converse con remuneraciones."
+  ],
+  [
+   "a ver",
+   [
+    "haber",
+    "aver"
+   ],
+   "«A ver» = mirar o comprobar.",
+   "Vamos ___ si coinciden las horas extra."
+  ],
+  [
+   "Estimado señor:",
+   [
+    "Estimado señor,",
+    "Estimado señor",
+    ""
+   ],
+   "En cartas formales, el saludo va seguido de dos puntos.",
+   "¿Cómo comienza una carta de reclamo?"
+  ],
+  [
+   "vigente",
+   [
+    "bigente",
+    "vijente"
+   ],
+   "Vigente con v y g.",
+   "La normativa ___."
+  ],
+  [
+   "efectivamente",
+   [
+    "efectibamente",
+    "efectívamente"
+   ],
+   "Adverbio en -mente sin tilde si el adjetivo no la lleva.",
+   "La cifra que ___ llega a la cuenta."
+  ],
+  [
+   "colación",
+   [
+    "colasión",
+    "colacion"
+   ],
+   "Colación: c y tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ]
+ ]
+}

@@ -1,0 +1,933 @@
+{
+ "level": "L12",
+ "texts": [
+  {
+   "id": "L12-T001",
+   "n": 1,
+   "title": "El hombre que coleccionaba lunes",
+   "type": "Cuento fantástico",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Ernesto Valdivia, contador de una empresa de seguros en Concepción, descubrió su habilidad un lunes de marzo, mientras esperaba la micro bajo una lluvia fina. Pensó, como tantas veces, que odiaba los lunes, y deseó con todas sus fuerzas que ese día terminara. Entonces sintió algo pequeño y frío en el bolsillo del abrigo: una esfera de vidrio del tamaño de una canica, dentro de la cual llovía.",
+    "Cuando levantó la vista, era martes. Nadie a su alrededor parecía notar nada extraño. En la oficina le preguntaron por qué había faltado el día anterior; él no supo qué responder. Esa noche, en su departamento, observó la esfera bajo la lámpara: adentro estaba el paradero, la micro que se acercaba, él mismo con el paraguas abierto. Había guardado el lunes entero.",
+    "Al principio lo hizo con prudencia. Guardaba solo los lunes más grises: los de reuniones interminables, los de cuentas que no cuadraban. Las esferas se acumularon en una caja de zapatos, y luego en dos. Ernesto se sentía liviano, casi feliz; su semana empezaba siempre en martes, como un libro al que le arrancan el capítulo aburrido.",
+    "Con los años, sin embargo, la caja empezó a pesarle de otro modo. Su hermana dejó de invitarlo a almorzar porque él nunca aparecía los lunes, que era su único día libre. Su sobrino aprendió a andar en bicicleta un lunes, y Ernesto lo supo por una fotografía. Su madre murió un domingo, y el funeral fue un lunes que él, por costumbre, había guardado antes de saberlo.",
+    "Una noche abrió todas las cajas sobre la alfombra. Eran cientos de esferas, cada una con su clima diminuto: lluvias, sol pálido, neblina de puerto. Tomó una al azar y la acercó al oído. Escuchó, muy lejos, una voz que lo llamaba por su nombre. Era la de su madre, en una cocina, un lunes cualquiera de hacía nueve años, preguntándole si quería más té.",
+    "Ernesto intentó romper la esfera para entrar en ella, pero el vidrio no cedió. Probó con un martillo, con agua caliente, con súplicas. Nada. Comprendió entonces que los días guardados no se devuelven: se pueden mirar, como se mira una vitrina, pero no habitar.",
+    "Desde esa noche, Ernesto vive todos los lunes. Llega temprano al paradero, aunque llueva, y saluda al chofer por su nombre. En la repisa del living conserva las cajas, como quien guarda cartas que nunca envió. A veces, cuando la semana se pone difícil, siente el impulso de desear que el día termine. Entonces mete las manos en los bolsillos vacíos y espera, con una paciencia nueva, a que el lunes le muestre qué tiene para él."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L12-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde estaba Ernesto cuando descubrió su habilidad?",
+     "why": "Párrafo 1: «mientras esperaba la micro bajo una lluvia fina».",
+     "options": [
+      "Esperando la micro bajo la lluvia.",
+      "En la cocina de su madre.",
+      "En su departamento.",
+      "En su oficina de seguros."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Esa escena está en una esfera.",
+      "Allí observó la esfera después.",
+      "Llegó a la oficina después."
+     ]
+    },
+    {
+     "id": "L12-T001-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué apareció en el bolsillo de Ernesto?",
+     "why": "«una esfera de vidrio del tamaño de una canica, dentro de la cual llovía».",
+     "options": [
+      "Una fotografía de su sobrino.",
+      "Una carta de su madre.",
+      "Un boleto de micro.",
+      "Una esfera de vidrio dentro de la cual llovía."
+     ],
+     "answer": 3,
+     "distractors": [
+      "La foto aparece después.",
+      "No hay carta.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T001-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué día murió la madre de Ernesto?",
+     "why": "«Su madre murió un domingo, y el funeral fue un lunes».",
+     "options": [
+      "Un lunes de marzo.",
+      "Un domingo.",
+      "Un lunes.",
+      "Un martes."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Fue cuando descubrió su habilidad.",
+      "",
+      "El funeral fue un lunes.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L12-T001-Q4",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 6,
+     "stem": "¿Qué métodos usó Ernesto para intentar romper la esfera?",
+     "why": "Párrafo 6: «Probó con un martillo, con agua caliente, con súplicas».",
+     "options": [
+      "La dejó caer desde la ventana.",
+      "Una piedra y un cuchillo.",
+      "Fuego y hielo.",
+      "Un martillo, agua caliente y súplicas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "No se mencionan.",
+      "No se mencionan.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T001-Q5",
+     "skill": "interpretar",
+     "task": "genero",
+     "stem": "¿Qué elemento convierte este relato en un cuento fantástico?",
+     "why": "La capacidad de guardar días aparece en una rutina común de oficina.",
+     "options": [
+      "Tiene dragones y magos.",
+      "Un hecho imposible irrumpe en una vida cotidiana y realista.",
+      "Ocurre en un planeta lejano con naves espaciales.",
+      "Narra hechos históricos verificables."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No los tiene.",
+      "",
+      "Ocurre en Concepción.",
+      "Es ficción."
+     ]
+    },
+    {
+     "id": "L12-T001-Q6",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué significa la comparación de la semana con «un libro al que le arrancan el capítulo aburrido»?",
+     "why": "Arrancar un capítulo es quitarlo para siempre: anticipa la pérdida.",
+     "options": [
+      "Que a Ernesto no le gustaba leer.",
+      "Que los martes eran aburridos.",
+      "Que Ernesto eliminaba la parte que le desagradaba sin pensar en lo que perdía.",
+      "Que Ernesto escribía libros."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es una comparación.",
+      "Lo aburrido eran los lunes.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L12-T001-Q7",
+     "skill": "interpretar",
+     "task": "cambio_personaje",
+     "para": 4,
+     "stem": "¿Qué cambio se produce en el párrafo 4?",
+     "why": "«la caja empezó a pesarle de otro modo»: pierde almuerzos, el aprendizaje del sobrino, el funeral.",
+     "options": [
+      "Ernesto descubre su habilidad.",
+      "Ernesto decide vivir todos los lunes.",
+      "Ernesto empieza a notar lo que pierde al guardar los lunes.",
+      "Ernesto se cambia de trabajo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso pasa en el párrafo 1.",
+      "Eso pasa en el párrafo 7.",
+      "",
+      "No ocurre."
+     ]
+    },
+    {
+     "id": "L12-T001-Q8",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 4,
+     "stem": "¿Qué sugiere la expresión «la caja empezó a pesarle de otro modo»?",
+     "why": "El cambio de «peso» marca un giro emocional del personaje.",
+     "options": [
+      "Que las esferas se volvieron de plomo.",
+      "Que había demasiadas esferas y la caja se rompió.",
+      "Que Ernesto se enfermó de la espalda.",
+      "Que el peso ya no era físico sino emocional: culpa y pérdida."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es literal.",
+      "No es literal.",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T001-Q9",
+     "skill": "interpretar",
+     "task": "ironia",
+     "para": 4,
+     "stem": "¿Qué aspecto trágico tiene el hecho de que guardara el lunes del funeral?",
+     "why": "«había guardado antes de saberlo»: la costumbre lo privó de lo más importante.",
+     "options": [
+      "Que se perdió la despedida de su madre por un hábito que creía inofensivo.",
+      "Que el funeral se suspendió.",
+      "Que no quería a su madre.",
+      "Que la madre lo había pedido."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Se realizó sin él.",
+      "No se sugiere.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L12-T001-Q10",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 5,
+     "stem": "¿Qué simbolizan las esferas con «su clima diminuto»?",
+     "why": "Cada esfera contiene un lunes completo que él dejó pasar.",
+     "options": [
+      "Los recuerdos felices que vivió con plenitud.",
+      "Juguetes de su infancia.",
+      "Las monedas que ahorró.",
+      "Los días de vida que Ernesto evitó vivir."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Son días que no vivió.",
+      "No lo son.",
+      "No se relacionan con dinero.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T001-Q11",
+     "skill": "interpretar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema principal del cuento?",
+     "why": "Evitar lo incómodo también le quitó encuentros y afectos irrepetibles.",
+     "options": [
+      "La importancia de coleccionar objetos.",
+      "El valor de vivir plenamente incluso los días difíciles.",
+      "El clima lluvioso de Concepción.",
+      "Los peligros del trabajo de oficina."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La colección es un símbolo.",
+      "",
+      "Es un detalle del ambiente.",
+      "Es solo el ambiente."
+     ]
+    },
+    {
+     "id": "L12-T001-Q12",
+     "skill": "evaluar",
+     "task": "sentido",
+     "para": 6,
+     "stem": "¿Qué quiere decir que los días guardados «se pueden mirar, como se mira una vitrina, pero no habitar»?",
+     "why": "La vitrina deja ver sin tocar: se puede recordar, no revivir.",
+     "options": [
+      "Que el vidrio es muy delicado.",
+      "Que el tiempo no vivido no puede recuperarse, solo contemplarse desde fuera.",
+      "Que Ernesto puede volver al pasado cuando quiera.",
+      "Que las esferas se venden en tiendas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No cedió.",
+      "",
+      "No puede.",
+      "Es una comparación."
+     ]
+    },
+    {
+     "id": "L12-T001-Q13",
+     "skill": "evaluar",
+     "task": "desenlace",
+     "para": 7,
+     "stem": "¿Qué revela el final sobre la transformación de Ernesto?",
+     "why": "Saluda al chofer, espera con paciencia: ahora habita sus días.",
+     "options": [
+      "Se deshizo de todas las cajas.",
+      "Volvió a odiar los lunes.",
+      "Siguió guardando lunes en secreto.",
+      "Aprendió a aceptar los lunes y a vivirlos con atención y paciencia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Las conserva en la repisa.",
+      "Los espera con «paciencia nueva».",
+      "Vive todos los lunes.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T001-Q14",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 7,
+     "stem": "¿Qué efecto produce la imagen de los «bolsillos vacíos» al final?",
+     "why": "El bolsillo fue donde apareció la primera esfera: vaciarlo cierra el ciclo.",
+     "options": [
+      "Muestra que Ernesto renuncia a su poder y elige vivir el presente.",
+      "Muestra que tiene frío.",
+      "Indica que Ernesto perdió su dinero.",
+      "Señala que se olvidó las esferas en casa."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es simbólico.",
+      "No es el sentido.",
+      "Las conserva a propósito."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12-T002",
+   "n": 2,
+   "title": "Discurso de una exalumna en la licenciatura de cuarto medio",
+   "type": "Discurso",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Queridos estudiantes de cuarto medio, profesoras y profesores, familias: hace exactamente diez años yo estaba sentada en una de esas sillas plásticas que hoy ustedes ocupan, con un vestido que me apretaba y una certeza absoluta: sabía exactamente qué iba a ser en la vida. Hoy vengo a confesarles que me equivoqué en casi todo. Y que eso fue lo mejor que me pasó.",
+    "Quería estudiar ingeniería comercial porque mi papá decía que ahí estaba el futuro. Duré un semestre. Después probé con derecho, y duré un año. Recuerdo la sensación de fracaso, la vergüenza en los almuerzos familiares, la pregunta que todos repetían: «¿Y ahora qué vas a hacer?». No tenía respuesta. Lo único que tenía era un cuaderno en el que, sin darme cuenta, había empezado a dibujar plantas.",
+    "Hoy soy botánica. Trabajo en un herbario en Valdivia, clasificando especies del bosque templado, y les aseguro que nunca, a los diecisiete años, imaginé que existía este trabajo. Lo descubrí porque me equivoqué de camino dos veces y, en el desvío, presté atención a lo que hacía cuando nadie me pedía nada.",
+    "No les voy a decir que «sigan sus sueños», porque esa frase supone que ya los conocen. A su edad, la mayoría no los conoce, y eso no es un defecto: es una etapa. Les voy a decir algo menos poético, pero más útil: sigan su curiosidad. La curiosidad es más modesta que un sueño, pero tiene una ventaja: está aquí, ahora, y se puede alimentar todos los días.",
+    "También quiero decirles algo a las familias. Sé que la pregunta «¿qué vas a estudiar?» nace del cariño y de la preocupación. Pero a veces, para un joven, esa pregunta pesa como una piedra. Les propongo cambiarla por otra: «¿qué te dio curiosidad esta semana?». Es posible que la respuesta los sorprenda.",
+    "Hace diez años, la directora de este liceo nos dijo que el título que recibíamos era «un punto de partida». Yo pensé que era una frase hecha. Hoy sé que era la verdad más precisa que escuché ese día. Ustedes no están terminando nada: están empezando a equivocarse con libertad. Háganlo con valentía, con humor, y con un cuaderno a mano. Nunca se sabe qué van a empezar a dibujar.",
+    "Muchas gracias, y felicidades."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L12-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué carrera estudió primero la oradora?",
+     "why": "«Quería estudiar ingeniería comercial… Duré un semestre».",
+     "options": [
+      "Pedagogía.",
+      "Ingeniería comercial.",
+      "Derecho.",
+      "Botánica."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "Fue la segunda.",
+      "Es su profesión actual."
+     ]
+    },
+    {
+     "id": "L12-T002-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Dónde trabaja actualmente la oradora?",
+     "why": "Párrafo 3: «Trabajo en un herbario en Valdivia».",
+     "options": [
+      "En un estudio de abogados.",
+      "En el liceo donde estudió.",
+      "En una empresa de seguros.",
+      "En un herbario en Valdivia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Dejó derecho.",
+      "Solo vuelve para el discurso.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T002-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 6,
+     "stem": "Según la oradora, ¿quién dijo que el título era «un punto de partida»?",
+     "why": "«la directora de este liceo nos dijo que el título que recibíamos era “un punto de partida”».",
+     "options": [
+      "Una profesora universitaria.",
+      "Su papá.",
+      "La propia oradora en su licenciatura.",
+      "La directora del liceo, hace diez años."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "Él hablaba del «futuro» en ingeniería.",
+      "Ella pensó que era una frase hecha.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T002-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "stem": "¿Cuál es el mensaje central del discurso?",
+     "why": "Sus errores y su curiosidad la llevaron a la botánica.",
+     "options": [
+      "Equivocarse y seguir la curiosidad puede conducir a descubrir la propia vocación.",
+      "Es mejor no estudiar en la universidad.",
+      "Los sueños deben seguirse sin dudar.",
+      "Hay que elegir la carrera con más futuro económico."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo plantea.",
+      "Critica esa frase.",
+      "Contradice su experiencia."
+     ]
+    },
+    {
+     "id": "L12-T002-Q5",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 1,
+     "stem": "¿Qué función cumple el primer párrafo?",
+     "why": "Se identifica con los estudiantes y anuncia algo sorprendente: «me equivoqué en casi todo».",
+     "options": [
+      "Despedirse del público.",
+      "Presentar datos sobre la educación superior.",
+      "Saludar al público y generar cercanía e interés con una confesión inesperada.",
+      "Explicar qué es un herbario."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso ocurre al final.",
+      "No hay datos.",
+      "",
+      "No lo explica."
+     ]
+    },
+    {
+     "id": "L12-T002-Q6",
+     "skill": "interpretar",
+     "task": "ejemplo",
+     "para": 2,
+     "stem": "¿Para qué menciona la oradora el cuaderno donde dibujaba plantas?",
+     "why": "Anticipa su profesión actual: la curiosidad aparecía «cuando nadie me pedía nada».",
+     "options": [
+      "Para vender sus dibujos.",
+      "Para explicar por qué reprobó.",
+      "Para mostrar que su vocación ya se insinuaba en lo que hacía espontáneamente.",
+      "Para criticar a sus profesores de derecho."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No se dice que reprobara.",
+      "",
+      "No los critica."
+     ]
+    },
+    {
+     "id": "L12-T002-Q7",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 4,
+     "stem": "¿Por qué la oradora prefiere «sigan su curiosidad» en lugar de «sigan sus sueños»?",
+     "why": "«esa frase supone que ya los conocen… la curiosidad… está aquí, ahora».",
+     "options": [
+      "Porque los sueños son solo para niños.",
+      "Porque los sueños son peligrosos.",
+      "Porque la curiosidad da más dinero.",
+      "Porque muchos jóvenes aún no conocen sus sueños, pero sí pueden alimentar su curiosidad cada día."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo afirma.",
+      "No lo dice.",
+      "No se menciona el dinero.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T002-Q8",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué significa que la pregunta «¿qué vas a estudiar?» pese «como una piedra»?",
+     "why": "La comparación expresa una carga emocional.",
+     "options": [
+      "Que puede generar mucha presión y angustia en los jóvenes.",
+      "Que es una pregunta difícil de entender.",
+      "Que las familias son agresivas.",
+      "Que los jóvenes no quieren hablar con sus familias."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Reconoce que nace del cariño.",
+      "No lo dice."
+     ]
+    },
+    {
+     "id": "L12-T002-Q9",
+     "skill": "interpretar",
+     "task": "destinatario",
+     "para": 5,
+     "stem": "¿A quiénes se dirige especialmente el párrafo 5?",
+     "why": "«También quiero decirles algo a las familias».",
+     "options": [
+      "A la directora.",
+      "A los profesores.",
+      "A las familias de los estudiantes.",
+      "A otros botánicos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se dirige a ella.",
+      "Los saluda al inicio, pero aquí habla a las familias.",
+      "",
+      "No están mencionados."
+     ]
+    },
+    {
+     "id": "L12-T002-Q10",
+     "skill": "interpretar",
+     "task": "vocabulario_contexto",
+     "para": 6,
+     "stem": "¿Qué es una «frase hecha»?",
+     "why": "Ella pensaba que era una fórmula repetida, pero resultó verdadera.",
+     "options": [
+      "Una frase escrita con buena ortografía.",
+      "Una frase inventada en el momento.",
+      "Una expresión repetida que suele decirse sin mucho significado.",
+      "Una cita de un libro famoso."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "Es lo contrario.",
+      "",
+      "No necesariamente."
+     ]
+    },
+    {
+     "id": "L12-T002-Q11",
+     "skill": "evaluar",
+     "task": "recursos",
+     "stem": "¿Qué recurso persuasivo predomina en el discurso?",
+     "why": "Su propia historia de errores y descubrimiento sostiene el mensaje.",
+     "options": [
+      "El uso de la experiencia personal para dar credibilidad al mensaje.",
+      "La cita de autoridades científicas.",
+      "La amenaza de consecuencias.",
+      "El uso de estadísticas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No cita expertos.",
+      "El tono es esperanzador.",
+      "No hay cifras."
+     ]
+    },
+    {
+     "id": "L12-T002-Q12",
+     "skill": "evaluar",
+     "task": "tono",
+     "stem": "¿Cómo se puede describir el tono del discurso?",
+     "why": "Confiesa errores, bromea («un vestido que me apretaba») y anima.",
+     "options": [
+      "Agresivo y crítico.",
+      "Pesimista y amargo.",
+      "Solemne y distante.",
+      "Cercano, honesto y esperanzador, con toques de humor."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No ataca a nadie.",
+      "Es optimista.",
+      "Se dirige con cercanía.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T002-Q13",
+     "skill": "evaluar",
+     "task": "cierre",
+     "para": 6,
+     "stem": "¿Qué efecto tiene la frase «Nunca se sabe qué van a empezar a dibujar»?",
+     "why": "Cierre circular que conecta el consejo con su propia historia.",
+     "options": [
+      "Critica a quienes no dibujan.",
+      "Introduce un tema nuevo.",
+      "Anuncia que todos serán artistas.",
+      "Retoma la anécdota del cuaderno y deja abierta la posibilidad de descubrimientos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hay crítica.",
+      "Retoma uno anterior.",
+      "Es figurado.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T002-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 4,
+     "stem": "¿Por qué podría considerarse realista el consejo de la oradora?",
+     "why": "«no es un defecto: es una etapa»; alimentar la curiosidad «todos los días».",
+     "options": [
+      "Porque reconoce que la indecisión es normal y propone una acción cotidiana y posible.",
+      "Porque rechaza toda forma de error.",
+      "Porque garantiza el éxito profesional.",
+      "Porque recomienda una carrera específica."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Valora los errores.",
+      "No garantiza nada.",
+      "No recomienda carreras."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "habilidad",
+   "Capacidad para hacer algo.",
+   "destreza",
+   "Descubrió su habilidad.",
+   "torpeza"
+  ],
+  [
+   "esfera",
+   "Cuerpo redondo.",
+   "bola",
+   "Una esfera de vidrio.",
+   ""
+  ],
+  [
+   "prudencia",
+   "Cuidado para evitar riesgos.",
+   "cautela",
+   "Lo hizo con prudencia.",
+   "imprudencia"
+  ],
+  [
+   "interminable",
+   "Que no parece terminar.",
+   "eterno",
+   "Reuniones interminables.",
+   "breve"
+  ],
+  [
+   "acumular",
+   "Juntar en gran cantidad.",
+   "amontonar",
+   "Las esferas se acumularon.",
+   "dispersar"
+  ],
+  [
+   "diminuto",
+   "Muy pequeño.",
+   "minúsculo",
+   "Un clima diminuto.",
+   "enorme"
+  ],
+  [
+   "ceder",
+   "Romperse o dejar de resistir.",
+   "aflojar",
+   "El vidrio no cedió.",
+   "resistir"
+  ],
+  [
+   "súplica",
+   "Petición humilde e insistente.",
+   "ruego",
+   "Probó con súplicas.",
+   "exigencia"
+  ],
+  [
+   "habitar",
+   "Vivir en un lugar.",
+   "residir",
+   "No se pueden habitar.",
+   "abandonar"
+  ],
+  [
+   "impulso",
+   "Deseo repentino de hacer algo.",
+   "arrebato",
+   "Siente el impulso.",
+   ""
+  ],
+  [
+   "certeza",
+   "Seguridad de que algo es cierto.",
+   "seguridad",
+   "Una certeza absoluta.",
+   "duda"
+  ],
+  [
+   "herbario",
+   "Colección de plantas secas clasificadas.",
+   "colección",
+   "Trabajo en un herbario.",
+   ""
+  ],
+  [
+   "desvío",
+   "Camino distinto al previsto.",
+   "rodeo",
+   "En el desvío presté atención.",
+   "atajo"
+  ],
+  [
+   "curiosidad",
+   "Deseo de saber.",
+   "interés",
+   "Sigan su curiosidad.",
+   "indiferencia"
+  ],
+  [
+   "valentía",
+   "Coraje ante el peligro o el miedo.",
+   "coraje",
+   "Háganlo con valentía.",
+   "cobardía"
+  ],
+  [
+   "precisa",
+   "Exacta.",
+   "exacta",
+   "La verdad más precisa.",
+   "vaga"
+  ],
+  [
+   "etapa",
+   "Período de un proceso.",
+   "fase",
+   "Es una etapa.",
+   ""
+  ]
+ ],
+ "ortho": [
+  [
+   "esfera",
+   [
+    "ezfera",
+    "esféra"
+   ],
+   "Esfera se escribe con s y sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "vitrina",
+   [
+    "bitrina",
+    "vitrína"
+   ],
+   "Vitrina se escribe con v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "bolsillo",
+   [
+    "bolcillo",
+    "volsillo"
+   ],
+   "Bolsillo: b inicial y s (de bolsa).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "herbario",
+   [
+    "erbario",
+    "herbário"
+   ],
+   "Herbario lleva h (de hierba/herba).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "equivoqué",
+   [
+    "equivoque",
+    "equibocué"
+   ],
+   "Aguda terminada en vocal: tilde; qu ante e.",
+   "Hoy vengo a confesarles que me ___ en casi todo."
+  ],
+  [
+   "Queridos estudiantes, profesoras y familias:",
+   [
+    "Queridos estudiantes, profesoras y familias,",
+    "Queridos estudiantes profesoras y familias:"
+   ],
+   "En un discurso o carta, el vocativo inicial va seguido de dos puntos.",
+   "¿Cómo se escribe el saludo inicial?"
+  ],
+  [
+   "valentía",
+   [
+    "balentía",
+    "valentia"
+   ],
+   "Valentía: v y tilde en el hiato.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "haber",
+   [
+    "a ver",
+    "aver"
+   ],
+   "«Haber» es verbo; «a ver» es mirar o comprobar.",
+   "Debe ___ muchas esferas en la caja. ¿Qué va?"
+  ],
+  [
+   "concepción",
+   [
+    "conseción",
+    "concepcion"
+   ],
+   "Concepción: c, p y tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "interminable",
+   [
+    "interminavle",
+    "intérminable"
+   ],
+   "-ble con b.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "apareció",
+   [
+    "aparesió",
+    "aparecio"
+   ],
+   "Aguda en vocal: tilde; aparecer con c.",
+   "Una esfera ___ en su bolsillo."
+  ],
+  [
+   "botánica",
+   [
+    "botanica",
+    "votánica"
+   ],
+   "Esdrújula: lleva tilde; con b.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "vocación",
+   [
+    "bocación",
+    "vocacion"
+   ],
+   "Vocación con v; aguda en n con tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "equivocarse",
+   [
+    "equibocarse",
+    "ekivocarse"
+   ],
+   "Equivocarse con qu y v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "licenciatura",
+   [
+    "lisenciatura",
+    "licensiatura"
+   ],
+   "Licenciatura con c (de licencia).",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "porqué",
+   [
+    "porque",
+    "por qué"
+   ],
+   "«El porqué» es sustantivo: significa «la razón».",
+   "No entendía el ___ de su decisión."
+  ],
+  [
+   "conque",
+   [
+    "con que",
+    "con qué"
+   ],
+   "«Conque» introduce una consecuencia.",
+   "Ya terminaron cuarto medio, ___ a celebrar."
+  ],
+  [
+   "Ernesto, ven a ver las esferas.",
+   [
+    "Ernesto ven a ver las esferas.",
+    "Ernesto ven, a ver las esferas."
+   ],
+   "El vocativo se separa con coma.",
+   "¿Cuál oración está bien puntuada?"
+  ],
+  [
+   "reunión",
+   [
+    "reunion",
+    "reúnion"
+   ],
+   "Aguda en n: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "exalumna",
+   [
+    "ex alumna",
+    "exalunna"
+   ],
+   "El prefijo ex- se escribe unido a una palabra simple.",
+   "Discurso de una ___ del liceo."
+  ]
+ ]
+}

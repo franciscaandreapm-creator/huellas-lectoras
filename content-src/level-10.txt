@@ -1,0 +1,199 @@
+@nivel L10
+@texto 1 | Inventario de mi abuela | Poema | lírico | continuo
+V: Mi abuela dejó en herencia / un delantal con olor a membrillo, / tres botones que no son de nada / y una radio que solo sintoniza la lluvia.
+V: Dejó también un modo de doblar la ropa / como quien dobla un secreto, / y un silencio largo, de domingo, / que todavía se sienta a la mesa.
+V: Los abogados no saben qué hacer / con estas pertenencias sin precio. / No caben en un testamento, / no se pueden vender en la feria.
+V: Yo las guardo en el bolsillo izquierdo, / el del pecho, el que late. / A veces, cuando nadie me ve, / saco el olor a membrillo y lo respiro.
+V: Mi madre dice que estoy grande / para hablar con una radio apagada. / Pero ella no sabe / que la lluvia siempre contesta.
+?: L | dato_explicito | 1 | ¿A qué huele el delantal de la abuela?
++ A membrillo.
+- A lluvia. :: La lluvia aparece en la radio.
+- A pan. :: No se menciona.
+- A domingo. :: El domingo se asocia al silencio.
+= Estrofa 1: «un delantal con olor a membrillo».
+?: L | dato_explicito | 4 | ¿Dónde guarda el hablante las cosas que heredó?
++ En el bolsillo izquierdo, el del pecho.
+- En un testamento. :: Dice que no caben en un testamento.
+- En la feria. :: No se pueden vender en la feria.
+- En la radio. :: La radio es parte de la herencia.
+= Estrofa 4: «Yo las guardo en el bolsillo izquierdo, / el del pecho».
+?: I | hablante | | ¿Quién es el hablante lírico del poema?
++ Un nieto o nieta que recuerda a su abuela fallecida.
+- La abuela que hace su testamento. :: Se habla de ella en tercera persona.
+- Un abogado que revisa una herencia. :: Los abogados se mencionan, pero no hablan.
+- La madre del hablante. :: La madre aparece en la última estrofa.
+= Habla de «mi abuela» y de lo que heredó: es un nieto o nieta.
+?: I | tema | | ¿Cuál es el tema del poema?
++ El valor afectivo de los recuerdos que deja un ser querido.
+- Los problemas legales de una herencia. :: Los abogados son solo un contraste.
+- La importancia de ahorrar dinero. :: No se menciona.
+- El miedo a la lluvia. :: La lluvia es una imagen de compañía.
+= Lo heredado no tiene precio, pero se guarda en el corazón.
+?: I | lenguaje_figurado | 1 | ¿Qué sugiere el verso «una radio que solo sintoniza la lluvia»?
++ Que la radio ya no funciona bien y solo emite ruido, como de lluvia.
+- Que la radio informa el pronóstico del tiempo. :: Es una imagen poética.
+- Que la abuela odiaba la radio. :: No se dice.
+- Que siempre llueve en la casa. :: No es literal.
+= La estática de una radio vieja suena como lluvia: imagen de algo antiguo y querido.
+?: I | lenguaje_figurado | 2 | ¿Qué significa doblar la ropa «como quien dobla un secreto»?
++ Que la abuela lo hacía con cuidado, delicadeza e intimidad.
+- Que escondía cosas entre la ropa. :: Es una comparación.
+- Que doblaba mal la ropa. :: No se critica.
+- Que nadie sabía doblar ropa. :: No es el sentido.
+= La comparación destaca el cuidado de un gesto cotidiano.
+?: I | personificacion | 2 | ¿Qué figura literaria aparece en «un silencio largo… que todavía se sienta a la mesa»?
++ Personificación.
+- Hipérbole. :: No hay exageración principal.
+- Enumeración. :: Hay enumeración en la estrofa 1, no aquí.
+- Onomatopeya. :: No imita un sonido.
+= El silencio realiza una acción humana: sentarse a la mesa.
+?: I | interpretacion | 2 | ¿Qué expresa que el silencio «todavía se sienta a la mesa»?
++ Que la ausencia de la abuela se nota en los momentos familiares.
+- Que la familia ya no conversa porque está enojada. :: No hay enojo.
+- Que la mesa está vieja. :: No se refiere a la mesa.
+- Que la abuela sigue viva. :: Se habla de herencia: ha muerto.
+= Su ausencia ocupa un lugar en la mesa familiar.
+?: I | contraste | 3 | ¿Qué contraste se plantea en la estrofa 3?
++ Entre el valor económico y el valor afectivo de los objetos.
+- Entre la ciudad y el campo. :: No aparece.
+- Entre la abuela y la madre. :: No es el foco de esa estrofa.
+- Entre el pasado y el futuro. :: No es lo central.
+= Los abogados y la feria representan el precio; las pertenencias son «sin precio».
+?: I | lenguaje_figurado | 4 | ¿A qué se refiere «el que late»?
++ Al corazón.
+- A un reloj. :: No hay reloj en el poema.
+- A la radio. :: La radio no late.
+- A un animal. :: No se menciona.
+= El bolsillo del pecho, «el que late», alude al corazón.
+?: E | sentido_final | 5 | ¿Qué sentido tiene el último verso «la lluvia siempre contesta»?
++ Que el hablante siente que mantiene un vínculo con su abuela a través de los recuerdos.
+- Que la radio fue reparada. :: Está apagada.
+- Que siempre llueve cuando habla. :: No es literal.
+- Que su madre tiene razón. :: Dice que su madre «no sabe».
+= La lluvia (asociada a la radio de la abuela) responde: el recuerdo sigue vivo.
+?: E | estructura | | ¿Por qué el título es «Inventario»?
++ Porque el poema enumera lo que dejó la abuela, como una lista de bienes.
+- Porque la abuela tenía una tienda. :: No se menciona.
+- Porque el poema es un documento legal. :: Imita esa forma, pero es lírico.
+- Porque el hablante quiere vender las cosas. :: No se pueden vender.
+= Un inventario es una lista de bienes: el poema enumera objetos y gestos.
+@texto 2 | Glaciares: el agua que se está yendo | Artículo de divulgación | no literario | discontinuo
+P: Chile alberga cerca del 80 % de la superficie de glaciares de Sudamérica. Estas enormes masas de hielo no son solo paisajes postales: funcionan como reservas de agua dulce que se liberan lentamente durante los meses secos, alimentando ríos, cultivos y ciudades. En la zona central, en años de sequía, el deshielo de los glaciares puede aportar una parte importante del caudal de algunos ríos durante el verano.
+P: Sin embargo, la gran mayoría de los glaciares chilenos está retrocediendo. El aumento de las temperaturas y la disminución de las precipitaciones hacen que pierdan más hielo del que acumulan cada invierno. A ello se suma el polvo y el hollín que se deposita sobre su superficie: al oscurecer el hielo, este absorbe más radiación solar y se derrite más rápido.
+TABLA: Factores que afectan a los glaciares | Factor;Efecto sobre el glaciar | Aumento de temperatura;Más derretimiento en verano || Menos precipitación;Menos nieve que se transforme en hielo || Polvo y hollín;El hielo absorbe más calor || Actividad humana cercana;Puede dañar glaciares pequeños
+P: Los científicos distinguen entre glaciares descubiertos, de hielo visible, y glaciares rocosos, cubiertos por detritos. Estos últimos son menos conocidos, pero en la zona norte y central pueden almacenar volúmenes de agua significativos, y su derretimiento es más lento gracias a la capa de rocas que los protege del sol.
+P: ¿Qué se puede hacer? Las soluciones combinan escalas: a nivel global, reducir las emisiones que calientan el planeta; a nivel local, proteger los glaciares de actividades que los dañen directamente y monitorear su evolución. Cada glaciar que desaparece es un embalse natural que no volverá a llenarse en escala humana.
+GLOS: detritos = restos de rocas y material suelto
+GLOS: hollín = polvo negro que deja el humo
+GLOS: caudal = cantidad de agua que lleva un río
+?: L | dato_explicito | 1 | ¿Qué porcentaje de la superficie de glaciares de Sudamérica está en Chile, según el texto?
++ Cerca del 80 %.
+- Cerca del 50 %. :: No se menciona.
+- Cerca del 20 %. :: No se menciona.
+- El 100 %. :: No es la cifra del texto.
+= Párrafo 1: «cerca del 80 % de la superficie de glaciares de Sudamérica».
+?: L | tabla | 3 | Según la tabla, ¿qué efecto produce el polvo y el hollín?
++ El hielo absorbe más calor.
+- Menos nieve que se transforme en hielo. :: Corresponde a la menor precipitación.
+- Más derretimiento en verano. :: Corresponde al aumento de temperatura.
+- Puede dañar glaciares pequeños. :: Corresponde a la actividad humana cercana.
+= La fila «Polvo y hollín» indica: «El hielo absorbe más calor».
+?: L | info_compite | 4 | ¿Por qué los glaciares rocosos se derriten más lentamente?
++ Porque una capa de rocas los protege del sol.
+- Porque están en el sur. :: El texto dice que están en el norte y centro.
+- Porque tienen más hielo visible. :: Esos son los descubiertos.
+- Porque reciben más nieve. :: No se menciona.
+= Párrafo 4: «su derretimiento es más lento gracias a la capa de rocas».
+?: L | dato_explicito | 2 | ¿Cuáles son dos causas del retroceso de los glaciares mencionadas en el párrafo 2?
++ Aumento de las temperaturas y disminución de las precipitaciones.
+- Exceso de lluvias y terremotos. :: No se mencionan.
+- Turismo y pesca. :: No se mencionan.
+- Volcanes y vientos. :: No se mencionan.
+= «El aumento de las temperaturas y la disminución de las precipitaciones».
+?: I | funcion_glaciar | 1 | ¿Por qué el texto afirma que los glaciares «no son solo paisajes postales»?
++ Para destacar su función como reservas de agua dulce.
+- Para criticar a los turistas. :: No hay crítica.
+- Para decir que son feos. :: Dice que son paisajes postales, es decir, hermosos.
+- Para promocionar el turismo. :: No es su propósito.
+= A continuación explica que «funcionan como reservas de agua dulce».
+?: I | causa_efecto | 2 | ¿Por qué el hielo oscurecido se derrite más rápido?
++ Porque absorbe más radiación solar.
+- Porque pesa más. :: No se dice.
+- Porque recibe más lluvia. :: No se dice.
+- Porque se rompe con el polvo. :: El problema es el calor absorbido.
+= «al oscurecer el hielo, este absorbe más radiación solar y se derrite más rápido».
+?: I | funcion_tabla | 3 | ¿Qué función cumple la tabla en el texto?
++ Sintetizar los factores que afectan a los glaciares y sus efectos.
+- Presentar la opinión del autor. :: Es informativa.
+- Mostrar cifras de cuántos glaciares hay. :: No hay cifras.
+- Explicar cómo se forman los glaciares. :: Muestra amenazas, no su formación.
+= Ordena de forma breve la información causa-efecto del párrafo 2 y agrega un factor.
+?: I | comparar | 4 | ¿En qué se diferencian los glaciares descubiertos y los rocosos?
++ Los descubiertos tienen hielo visible; los rocosos están cubiertos por detritos.
+- Los rocosos son más conocidos. :: El texto dice que son menos conocidos.
+- Los descubiertos solo existen en el norte. :: No se dice.
+- Los rocosos no tienen agua. :: Pueden almacenar volúmenes significativos.
+= Párrafo 4: «descubiertos, de hielo visible, y glaciares rocosos, cubiertos por detritos».
+?: I | vocabulario_contexto | 4 | En el párrafo 4, ¿qué significa «significativos»?
++ Importantes, considerables.
+- Pequeños. :: Es lo contrario.
+- Que tienen un significado oculto. :: No es el sentido en este contexto.
+- Contaminados. :: No se relaciona.
+= Volúmenes «significativos» de agua son cantidades importantes.
+?: I | lenguaje_figurado | 5 | ¿Qué quiere decir que un glaciar es «un embalse natural que no volverá a llenarse en escala humana»?
++ Que su pérdida es prácticamente irreversible para nuestras generaciones.
+- Que los glaciares se pueden reconstruir fácilmente. :: Dice lo contrario.
+- Que los embalses artificiales son mejores. :: No compara eso.
+- Que el agua vuelve cada invierno. :: Pierden más de lo que acumulan.
+= Compara el glaciar con un embalse; formarse otra vez tardaría muchísimo más que una vida humana.
+?: E | proposito | | ¿Cuál es el propósito principal del texto?
++ Informar sobre la importancia de los glaciares y los riesgos que enfrentan.
+- Narrar una expedición a un glaciar. :: No hay narración.
+- Vender viajes a la Patagonia. :: No hay publicidad.
+- Criticar a los científicos. :: Se apoya en ellos.
+= Es un artículo de divulgación: explica funciones, amenazas y posibles acciones.
+?: E | estructura | 5 | ¿Por qué el texto termina con una pregunta y propuestas?
++ Para pasar del problema a las posibles soluciones.
+- Para dejar al lector sin respuesta. :: Sí responde.
+- Para cambiar de tema. :: Sigue con los glaciares.
+- Para presentar un nuevo problema. :: Presenta soluciones.
+= Estructura problema-solución: la pregunta introduce las medidas globales y locales.
+@vocab
+herencia | Bienes que se reciben de alguien que murió. | legado | Mi abuela dejó en herencia un delantal. |
+pertenencia | Objeto que es de alguien. | posesión | Pertenencias sin precio. |
+testamento | Documento con la voluntad de alguien sobre sus bienes. | legado | No caben en un testamento. |
+sintonizar | Captar una emisora en la radio. | captar | Una radio que solo sintoniza la lluvia. |
+inventario | Lista ordenada de bienes. | registro | Inventario de mi abuela. |
+albergar | Contener o dar refugio. | acoger | Chile alberga muchos glaciares. | expulsar
+retroceder | Ir hacia atrás. | replegarse | Los glaciares retroceden. | avanzar
+precipitación | Agua que cae de la atmósfera. | lluvia | Disminución de las precipitaciones. |
+depositar | Dejar algo sobre una superficie. | posar | El hollín se deposita. | retirar
+absorber | Atraer y retener. | captar | Absorbe radiación. | reflejar
+monitorear | Observar y medir algo de forma continua. | vigilar | Monitorear su evolución. | descuidar
+irreversible | Que no se puede revertir. | definitivo | Una pérdida irreversible. | reversible
+significativo | Importante o considerable. | relevante | Volúmenes significativos. | insignificante
+reserva | Cantidad guardada para el futuro. | depósito | Reservas de agua dulce. |
+emisión | Gas o sustancia expulsada. | expulsión | Reducir las emisiones. |
+liberar | Dejar salir. | soltar | El agua se libera lentamente. | retener
+escaso | Poco abundante. | insuficiente | Agua escasa. | abundante
+@orto
+herencia | erencia ; herensia | Herencia lleva h inicial y c. | ¿Cuál palabra está bien escrita?
+membrillo | menbrillo ; membriyo | Antes de b se escribe m. | ¿Cuál palabra está bien escrita?
+glaciar | glasiar ; glaciár | Glaciar se escribe con c y es aguda terminada en r: sin tilde. | ¿Cuál palabra está bien escrita?
+hollín | ollín ; hoyín | Hollín lleva h inicial, ll y tilde (aguda en n). | ¿Cuál palabra está bien escrita?
+absorbe | absorve ; avsorbe | Absorber se escribe con b. | El hielo oscuro ___ más calor. ¿Qué palabra va?
+detritos | detrítos ; detritoz | Grave terminada en s: sin tilde. | ¿Cuál palabra está bien escrita?
+porque | por que ; porqué | «Porque» une causa y efecto. | Se derrite ___ absorbe más radiación. ¿Qué palabra va?
+evolución | evolusión ; ebolución | Evolución: v y tilde (aguda en n). | ¿Cuál palabra está bien escrita?
+vaya | valla ; baya | Vaya (ir); valla (cerca); baya (fruto). | Ojalá que el glaciar no se ___ para siempre.
+reflexión | reflección ; reflexion | Reflexión con x y tilde. | ¿Cuál palabra está bien escrita?
+desierto | desiérto ; dezierto | Grave en vocal: sin tilde. | ¿Cuál palabra está bien escrita?
+sequía | sequia ; sekía | Sequía: tilde en el hiato. | ¿Cuál palabra está bien escrita?
+océano | oceano ; océanno | Esdrújula: siempre lleva tilde. | ¿Cuál palabra está bien escrita?
+atmósfera | atmosfera ; atmózfera | Esdrújula: lleva tilde. | ¿Cuál palabra está bien escrita?
+hielo | yelo ; ielo | Las palabras que empiezan con hie llevan h. | ¿Cuál palabra está bien escrita?
+hemisferio | emisferio ; hemisfério | Hemisferio lleva h inicial y no lleva tilde. | ¿Cuál palabra está bien escrita?
+estrofa | extrofa ; estrófa | Estrofa con s, grave sin tilde. | ¿Cuál palabra está bien escrita?
+metáfora | metafora ; metáfra | Esdrújula: lleva tilde. | ¿Cuál palabra está bien escrita?
+Chile alberga, según los científicos, muchos glaciares. | Chile alberga según los científicos, muchos glaciares. ; Chile, alberga según los científicos muchos glaciares. | Los incisos van entre dos comas. | ¿Cuál oración está bien puntuada?
+proteger | protejer ; proteguer | Los verbos en -ger se escriben con g. | ¿Cuál palabra está bien escrita?

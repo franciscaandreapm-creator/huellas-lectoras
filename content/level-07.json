@@ -1,0 +1,953 @@
+{
+ "level": "L07",
+ "texts": [
+  {
+   "id": "L07-T001",
+   "n": 1,
+   "title": "La tejedora de estrellas",
+   "type": "Relato mitológico",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Al principio de los tiempos, cuando el cielo era una manta negra sin una sola luz, vivía en la cima de la montaña más alta una anciana llamada Ilén. Era la mejor tejedora del mundo: sus telares hacían ponchos tan tibios que quienes los usaban soñaban con el verano.",
+    "Los habitantes del valle sufrían en las noches. Sin luz, los pastores perdían a sus animales, los viajeros caían en las quebradas y los niños lloraban de miedo. Un día, una niña llamada Rayén subió la montaña para pedirle ayuda a Ilén.",
+    "—Abuela —le dijo—, tú que tejes todo, ¿no podrías tejer luz para la noche?",
+    "Ilén sonrió con tristeza. —La luz no se teje con lana, niña. Se teje con algo que cuesta mucho más.",
+    "Rayén insistió durante siete días. Al octavo, la anciana aceptó con una condición: cada persona del valle debía regalarle un recuerdo feliz. Los habitantes subieron uno por uno. Un pastor le entregó el día en que nació su primera llama; una madre, la primera palabra de su hijo; un anciano, el sabor de las frutas de su infancia.",
+    "Ilén hiló esos recuerdos hasta convertirlos en hebras plateadas y tejió con ellas una red inmensa. Cuando la terminó, la lanzó hacia arriba con todas sus fuerzas. La red se enganchó en el techo del cielo y cada nudo quedó brillando.",
+    "Desde entonces, dicen los antiguos, las estrellas son los recuerdos felices de la gente. Y cuando alguien mira el cielo y siente alegría sin saber por qué, es porque está reconociendo uno de los suyos."
+   ],
+   "glossary": [
+    [
+     "telar",
+     "máquina para tejer"
+    ],
+    [
+     "hilar",
+     "transformar fibras en hilo"
+    ],
+    [
+     "quebrada",
+     "paso estrecho y profundo entre montañas"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde vivía Ilén?",
+     "why": "El párrafo 1: «vivía en la cima de la montaña más alta».",
+     "options": [
+      "En una quebrada profunda.",
+      "En el valle, junto a los pastores.",
+      "En el techo del cielo.",
+      "En la cima de la montaña más alta."
+     ],
+     "answer": 3,
+     "distractors": [
+      "En las quebradas caían los viajeros.",
+      "Los pastores vivían en el valle; Ilén, en la cima.",
+      "Allí quedó enganchada la red.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T001-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "¿Qué condición puso Ilén para tejer la luz?",
+     "why": "El párrafo 5: «cada persona del valle debía regalarle un recuerdo feliz».",
+     "options": [
+      "Que nadie mirara el cielo mientras tejía.",
+      "Que cada persona del valle le regalara un recuerdo feliz.",
+      "Que le llevaran lana de llama.",
+      "Que Rayén subiera la montaña durante siete días."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No aparece en el relato.",
+      "",
+      "Ilén dijo que la luz no se teje con lana.",
+      "Rayén insistió siete días, pero esa no fue la condición."
+     ]
+    },
+    {
+     "id": "L07-T001-Q3",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Qué quiere decir Ilén con que la luz «se teje con algo que cuesta mucho más»?",
+     "why": "Anticipa la condición: los recuerdos felices de cada persona, algo muy valioso.",
+     "options": [
+      "Que se necesita lana de mejor calidad.",
+      "Que la luz es muy cara de comprar.",
+      "Que se necesita algo valioso de las personas, no un material común.",
+      "Que ella no sabe tejer."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Dice justamente que no es con lana.",
+      "No habla de dinero.",
+      "",
+      "Es la mejor tejedora del mundo."
+     ]
+    },
+    {
+     "id": "L07-T001-Q4",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 2,
+     "stem": "¿Qué motivó a Rayén a subir la montaña?",
+     "why": "El párrafo 2 describe los problemas del valle justo antes de que Rayén suba.",
+     "options": [
+      "Una orden de los pastores.",
+      "La curiosidad por conocer a Ilén.",
+      "Su deseo de aprender a tejer.",
+      "El sufrimiento de su pueblo por la oscuridad de las noches."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto no dice que alguien la enviara.",
+      "Sube para pedir ayuda.",
+      "Ella pide luz, no lecciones.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T001-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 6,
+     "stem": "¿Qué consecuencia tuvo que Ilén lanzara la red hacia arriba?",
+     "why": "El párrafo 6: «La red se enganchó en el techo del cielo y cada nudo quedó brillando».",
+     "options": [
+      "Los recuerdos volvieron a sus dueños.",
+      "La montaña se iluminó con fuego.",
+      "Ilén se convirtió en luna.",
+      "La red quedó enganchada en el cielo y sus nudos se convirtieron en estrellas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se transformaron en estrellas.",
+      "No se menciona fuego.",
+      "No ocurre en el relato.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T001-Q6",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿Qué explica este relato mitológico?",
+     "why": "Los mitos explican el origen de elementos de la naturaleza: aquí, las estrellas.",
+     "options": [
+      "El origen de las estrellas.",
+      "Cómo se domesticaron las llamas.",
+      "Por qué los ancianos tejen ponchos.",
+      "Por qué existen las montañas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es un detalle de un recuerdo.",
+      "No es lo que se explica.",
+      "La montaña es solo el escenario."
+     ]
+    },
+    {
+     "id": "L07-T001-Q7",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué significa que el cielo era «una manta negra»?",
+     "why": "La metáfora compara el cielo sin luces con una tela negra que lo cubre todo.",
+     "options": [
+      "Que hacía mucho frío.",
+      "Que el cielo estaba completamente oscuro, sin ninguna luz.",
+      "Que el cielo estaba hecho de lana.",
+      "Que Ilén había tejido el cielo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La imagen se refiere a la oscuridad.",
+      "",
+      "Es una metáfora.",
+      "Ilén teje después la red de estrellas."
+     ]
+    },
+    {
+     "id": "L07-T001-Q8",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 7,
+     "stem": "¿Qué valor transmite el final del relato?",
+     "why": "Cada persona aportó un recuerdo feliz y juntos crearon la luz para todos.",
+     "options": [
+      "Que es peligroso subir montañas.",
+      "Que hay que obedecer siempre a los ancianos.",
+      "Que la felicidad compartida ilumina la vida de todos.",
+      "Que los recuerdos tristes son más importantes."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se plantea como peligro.",
+      "No es el mensaje central.",
+      "",
+      "Son los recuerdos felices los que brillan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07-T002",
+   "n": 2,
+   "title": "Romance del niño y el río",
+   "type": "Romance",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "Por la orilla del río Maule\ncamina un niño descalzo,\nlleva en la mano una caña\ny en el pecho un sueño largo."
+    },
+    {
+     "type": "verse",
+     "text": "—Río, río que te vas,\n¿adónde llevas el agua?\n—La llevo a ver el océano,\nque me espera en la distancia."
+    },
+    {
+     "type": "verse",
+     "text": "—Río, río, llévame\na mí también en tu barca,\nquiero conocer el mundo\nmás allá de mi montaña."
+    },
+    {
+     "type": "verse",
+     "text": "—Niño, quédate en la orilla,\nque el mar no tiene posada;\nquien se va con la corriente\nno regresa a su casa."
+    },
+    {
+     "type": "verse",
+     "text": "El niño mira las aguas\nque se pierden en la nada,\nguarda su caña en silencio\ny su sueño en la mirada."
+    }
+   ],
+   "glossary": [
+    [
+     "romance",
+     "poema narrativo de versos de ocho sílabas con rima en los versos pares"
+    ],
+    [
+     "posada",
+     "lugar donde alojan los viajeros"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué lleva el niño en la mano?",
+     "why": "Estrofa 1: «lleva en la mano una caña».",
+     "options": [
+      "Una caña",
+      "Agua del río",
+      "Un sueño",
+      "Una barca"
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo dice.",
+      "El sueño lo lleva «en el pecho».",
+      "La barca la menciona el niño cuando le habla al río."
+     ]
+    },
+    {
+     "id": "L07-T002-Q2",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Quiénes dialogan en el romance?",
+     "why": "Los guiones muestran el diálogo entre el niño («Río, río…») y el río («Niño, quédate…»).",
+     "options": [
+      "El río y el océano.",
+      "El niño y el río.",
+      "El niño y un pescador.",
+      "El niño y su padre."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El océano solo es nombrado.",
+      "",
+      "No hay pescador.",
+      "El padre no aparece."
+     ]
+    },
+    {
+     "id": "L07-T002-Q3",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 3,
+     "stem": "¿Qué desea el niño?",
+     "why": "Estrofa 3: «quiero conocer el mundo / más allá de mi montaña».",
+     "options": [
+      "Pescar muchos peces.",
+      "Construir una barca.",
+      "Conocer el mundo más allá de su montaña.",
+      "Volver rápido a su casa."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Lleva una caña, pero su deseo es otro.",
+      "Pide ir en la barca del río.",
+      "",
+      "Quiere irse."
+     ]
+    },
+    {
+     "id": "L07-T002-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Qué le advierte el río al niño?",
+     "why": "«quien se va con la corriente / no regresa a su casa».",
+     "options": [
+      "Que no sabe nadar.",
+      "Que el mar está muy contaminado.",
+      "Que debe ir a la escuela.",
+      "Que si se va, quizás no pueda volver a su hogar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo dice.",
+      "No habla de contaminación.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T002-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué recurso aparece cuando el río responde al niño?",
+     "why": "Dar a un elemento de la naturaleza la capacidad de hablar es una personificación.",
+     "options": [
+      "Onomatopeya: imitación de un sonido.",
+      "Personificación: el río habla como una persona.",
+      "Hipérbole: una gran exageración.",
+      "Comparación con «como»."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No imita sonidos.",
+      "",
+      "No es una exageración.",
+      "No hay comparación con «como»."
+     ]
+    },
+    {
+     "id": "L07-T002-Q6",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "para": 5,
+     "stem": "¿Cómo termina el niño en la última estrofa?",
+     "why": "«guarda su caña en silencio / y su sueño en la mirada».",
+     "options": [
+      "Se enoja con el río.",
+      "Se va navegando por el río.",
+      "Se queda, pero conserva su sueño.",
+      "Olvida para siempre su deseo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Lo hace «en silencio», sin enojo.",
+      "Guarda su caña y se queda.",
+      "",
+      "Guarda el sueño «en la mirada»."
+     ]
+    },
+    {
+     "id": "L07-T002-Q7",
+     "skill": "evaluar",
+     "task": "recursos",
+     "stem": "¿Qué efecto tiene la repetición «Río, río» en el romance?",
+     "why": "La repetición es típica del romance tradicional: crea ritmo y expresividad.",
+     "options": [
+      "Indica que hay dos ríos.",
+      "Muestra que el niño no sabe hablar.",
+      "Da musicalidad y muestra la insistencia del niño.",
+      "Sirve para contar los versos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es el mismo río.",
+      "Es un recurso poético.",
+      "",
+      "No tiene esa función."
+     ]
+    },
+    {
+     "id": "L07-T002-Q8",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué tema plantea el romance?",
+     "why": "Todo el diálogo enfrenta las ganas de conocer el mundo con el riesgo de dejar el hogar.",
+     "options": [
+      "La contaminación de los ríos chilenos.",
+      "La técnica de la pesca.",
+      "Las vacaciones en la playa.",
+      "El deseo de partir frente al apego al lugar de origen."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se trata ese tema.",
+      "La caña es un detalle.",
+      "No aparece.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07-T003",
+   "n": 3,
+   "title": "Celulares en la sala: menos prohibición, más educación",
+   "type": "Columna de opinión",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Desde 2025, en muchos colegios del país los estudiantes deben guardar el celular durante la jornada. La medida busca mejorar la concentración y la convivencia, dos objetivos que nadie podría discutir.",
+    "Sin embargo, creo que prohibir no basta. Los celulares no van a desaparecer de nuestras vidas cuando salgamos del colegio; al contrario, serán herramientas de trabajo, estudio y comunicación. Si la escuela solo los esconde, pierde la oportunidad de enseñarnos a usarlos bien.",
+    "Un estudio de una universidad chilena encontró que el 70 % de los adolescentes ha recibido alguna vez una noticia falsa por redes sociales. ¿Dónde aprenderán a reconocerlas si en la sala el teléfono es un tema prohibido?",
+    "Algunos dirán que los jóvenes no tenemos autocontrol y que el celular distrae. Es cierto que distrae, pero el autocontrol también se aprende, igual que la lectura o las matemáticas: con práctica y con adultos que guíen.",
+    "Propongo, entonces, un camino intermedio: celulares guardados durante las clases comunes, pero momentos planificados para usarlos como herramienta, por ejemplo, para verificar fuentes, crear contenido o investigar. Educar es preparar para el mundo real, no para uno imaginario sin pantallas.",
+    "Valentina Soto, estudiante de séptimo básico."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L07-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según el estudio citado, ¿qué porcentaje de adolescentes ha recibido una noticia falsa?",
+     "why": "El párrafo 3: «el 70 % de los adolescentes ha recibido alguna vez una noticia falsa».",
+     "options": [
+      "25 %",
+      "70 %",
+      "50 %",
+      "100 %"
+     ],
+     "answer": 1,
+     "distractors": [
+      "No aparece ese número.",
+      "",
+      "No aparece ese número.",
+      "El texto dice 70 %."
+     ]
+    },
+    {
+     "id": "L07-T003-Q2",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 2,
+     "stem": "¿Cuál es la tesis de la autora?",
+     "why": "El párrafo 2 la plantea: «creo que prohibir no basta… enseñarnos a usarlos bien».",
+     "options": [
+      "Los celulares no distraen a los estudiantes.",
+      "Prohibir el celular no basta: la escuela debe enseñar a usarlo bien.",
+      "Los celulares deben estar permitidos en todo momento.",
+      "Hay que prohibir los celulares también en la casa."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Reconoce que sí distraen.",
+      "",
+      "Propone guardarlos en clases comunes.",
+      "No dice eso."
+     ]
+    },
+    {
+     "id": "L07-T003-Q3",
+     "skill": "interpretar",
+     "task": "hecho_opinion",
+     "stem": "¿Cuál de estos enunciados es un HECHO?",
+     "why": "Que existe la medida en muchos colegios es un hecho verificable.",
+     "options": [
+      "El autocontrol se aprende como la lectura.",
+      "Educar es preparar para el mundo real.",
+      "Prohibir no basta.",
+      "En muchos colegios los estudiantes deben guardar el celular."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una idea que defiende, no un dato comprobable.",
+      "Es una valoración.",
+      "Es la opinión de la autora.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T003-Q4",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 4,
+     "stem": "¿Qué función cumple el párrafo 4?",
+     "why": "«Algunos dirán…» introduce un contraargumento que la autora refuta («Es cierto que…, pero…»).",
+     "options": [
+      "Presenta una objeción y luego la responde.",
+      "Entrega la propuesta final.",
+      "Da un dato estadístico.",
+      "Presenta el tema por primera vez."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso ocurre en el párrafo 5.",
+      "El dato está en el párrafo 3.",
+      "Eso hace el párrafo 1."
+     ]
+    },
+    {
+     "id": "L07-T003-Q5",
+     "skill": "interpretar",
+     "task": "recursos",
+     "para": 3,
+     "stem": "¿Para qué la autora incluye una pregunta en el párrafo 3?",
+     "why": "Es una pregunta retórica: invita a concluir que la escuela debe enseñar.",
+     "options": [
+      "Para hacer reflexionar al lector y reforzar su argumento.",
+      "Para pedir información a los profesores.",
+      "Para cambiar de tema.",
+      "Porque no sabe la respuesta."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No espera respuesta.",
+      "Sigue el mismo tema.",
+      "Es una pregunta retórica."
+     ]
+    },
+    {
+     "id": "L07-T003-Q6",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 3,
+     "stem": "¿Con qué propósito se menciona el estudio de una universidad chilena?",
+     "why": "Un dato de una fuente confiable da fuerza al argumento.",
+     "options": [
+      "Para contar la historia de la universidad.",
+      "Para respaldar con un dato la necesidad de educar en el uso del celular.",
+      "Para demostrar que los celulares son peligrosos.",
+      "Para contradecir su propia tesis."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No la cuenta.",
+      "",
+      "El dato habla de noticias falsas.",
+      "La apoya."
+     ]
+    },
+    {
+     "id": "L07-T003-Q7",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 5,
+     "stem": "¿Qué tipo de solución propone la autora?",
+     "why": "Lo nombra así: «Propongo, entonces, un camino intermedio».",
+     "options": [
+      "Eliminar las clases de tecnología.",
+      "Un camino intermedio entre prohibir y permitir.",
+      "Prohibir totalmente el celular.",
+      "Permitir el celular sin reglas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo dice.",
+      "",
+      "Critica la prohibición sola.",
+      "Propone guardarlo en clases comunes."
+     ]
+    },
+    {
+     "id": "L07-T003-Q8",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué argumento de la autora podría considerarse más débil?",
+     "why": "La comparación es razonable, pero no la apoya con datos ni ejemplos concretos.",
+     "options": [
+      "Que el autocontrol se aprende igual que las matemáticas, sin dar evidencia.",
+      "Que la medida busca mejorar la concentración.",
+      "Que los celulares seguirán en nuestras vidas.",
+      "El dato del 70 % de noticias falsas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es la descripción de la medida.",
+      "Es una observación difícil de discutir.",
+      "Está respaldado por un estudio."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "anciana",
+   "Mujer de mucha edad.",
+   "viejecita",
+   "La anciana tejía ponchos.",
+   "joven"
+  ],
+  [
+   "tibio",
+   "Ni frío ni caliente.",
+   "templado",
+   "Un poncho tibio.",
+   "helado"
+  ],
+  [
+   "insistir",
+   "Pedir algo varias veces.",
+   "perseverar",
+   "Rayén insistió siete días.",
+   "desistir"
+  ],
+  [
+   "condición",
+   "Algo que se exige para hacer otra cosa.",
+   "requisito",
+   "Aceptó con una condición.",
+   ""
+  ],
+  [
+   "inmenso",
+   "Muy grande.",
+   "enorme",
+   "Una red inmensa.",
+   "diminuto"
+  ],
+  [
+   "hebra",
+   "Hilo delgado.",
+   "fibra",
+   "Hebras plateadas.",
+   ""
+  ],
+  [
+   "origen",
+   "Principio de algo.",
+   "comienzo",
+   "El origen de las estrellas.",
+   "fin"
+  ],
+  [
+   "descalzo",
+   "Sin zapatos.",
+   "sin calzado",
+   "Caminaba descalzo.",
+   "calzado"
+  ],
+  [
+   "distancia",
+   "Espacio entre dos cosas.",
+   "lejanía",
+   "El mar en la distancia.",
+   "cercanía"
+  ],
+  [
+   "advertir",
+   "Avisar de un peligro.",
+   "prevenir",
+   "El río le advirtió al niño.",
+   ""
+  ],
+  [
+   "regresar",
+   "Volver al lugar de donde se salió.",
+   "volver",
+   "No regresa a su casa.",
+   "partir"
+  ],
+  [
+   "prohibir",
+   "No dejar que se haga algo.",
+   "vetar",
+   "Prohibir el celular.",
+   "permitir"
+  ],
+  [
+   "concentración",
+   "Atención puesta en una sola cosa.",
+   "atención",
+   "Mejorar la concentración.",
+   "distracción"
+  ],
+  [
+   "convivencia",
+   "Vivir en armonía con otros.",
+   "coexistencia",
+   "La convivencia escolar.",
+   ""
+  ],
+  [
+   "herramienta",
+   "Objeto o medio que sirve para hacer algo.",
+   "instrumento",
+   "El celular es una herramienta.",
+   ""
+  ],
+  [
+   "falso",
+   "Que no es verdad.",
+   "mentiroso",
+   "Una noticia falsa.",
+   "verdadero"
+  ],
+  [
+   "autocontrol",
+   "Capacidad de controlar los propios impulsos.",
+   "dominio propio",
+   "Se necesita autocontrol.",
+   "impulsividad"
+  ],
+  [
+   "objeción",
+   "Razón que se da en contra de una idea.",
+   "reparo",
+   "Respondió a la objeción.",
+   ""
+  ],
+  [
+   "intermedio",
+   "Que está entre dos extremos.",
+   "medio",
+   "Un camino intermedio.",
+   "extremo"
+  ],
+  [
+   "verificar",
+   "Comprobar si algo es verdad.",
+   "comprobar",
+   "Hay que verificar las fuentes.",
+   ""
+  ],
+  [
+   "tesis",
+   "Idea principal que defiende un texto.",
+   "postura",
+   "La tesis de la columna.",
+   ""
+  ],
+  [
+   "planificar",
+   "Organizar con anticipación.",
+   "programar",
+   "Planificar la clase.",
+   "improvisar"
+  ],
+  [
+   "reconocer",
+   "Identificar algo que ya se conoce.",
+   "identificar",
+   "Reconocer una noticia falsa.",
+   "ignorar"
+  ],
+  [
+   "oportunidad",
+   "Momento favorable para hacer algo.",
+   "ocasión",
+   "Perder la oportunidad.",
+   ""
+  ]
+ ],
+ "ortho": [
+  [
+   "—Abuela —le dijo—, ¿podrías tejer luz?",
+   [
+    "—Abuela, le dijo, ¿podrías tejer luz?",
+    "Abuela —le dijo— ¿podrías tejer luz?"
+   ],
+   "La raya encierra la voz del narrador dentro del diálogo.",
+   "¿Qué diálogo está bien puntuado?"
+  ],
+  [
+   "tejió",
+   [
+    "tegió",
+    "tejio"
+   ],
+   "Tejer se escribe con j en todas sus formas; tejió es aguda en vocal: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "octavo",
+   [
+    "octábo",
+    "hoctavo"
+   ],
+   "Octavo se escribe con v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "océano",
+   [
+    "oceano",
+    "océanno"
+   ],
+   "Océano es esdrújula: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "vaya",
+   [
+    "valla",
+    "baya"
+   ],
+   "«Vaya» viene de ir; «valla» es una cerca; «baya» es un fruto.",
+   "Ojalá que el niño no se ___ con la corriente. ¿Qué palabra va?"
+  ],
+  [
+   "Sin embargo, creo que prohibir no basta.",
+   [
+    "Sin embargo creo que prohibir no basta.",
+    "Sin embargo, creo, que prohibir no basta."
+   ],
+   "Después de «sin embargo» al comienzo va coma.",
+   "¿Qué oración está bien puntuada?"
+  ],
+  [
+   "adolescentes",
+   [
+    "adolecentes",
+    "adolesentes"
+   ],
+   "Adolescente se escribe con sc.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "distrae",
+   [
+    "destrae",
+    "distráe"
+   ],
+   "Distraer, distrae: con i.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "sabor",
+   [
+    "savor",
+    "zabor"
+   ],
+   "Sabor se escribe con b.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hilar",
+   [
+    "ilar",
+    "hiilar"
+   ],
+   "Hilar (hacer hilo) lleva h.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "estrella",
+   [
+    "estreya",
+    "ehstrella"
+   ],
+   "Estrella se escribe con ll.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "tejedora",
+   [
+    "tegedora",
+    "tejedóra"
+   ],
+   "Tejer se escribe con j.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "prohibición",
+   [
+    "proibición",
+    "prohibicion"
+   ],
+   "Prohibición: h intercalada y tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "celular",
+   [
+    "selular",
+    "celulár"
+   ],
+   "Celular con c; aguda en r sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "río",
+   [
+    "rio",
+    "rrío"
+   ],
+   "Río lleva tilde en el hiato.",
+   "El niño caminaba junto al ___."
+  ],
+  [
+   "mito",
+   [
+    "mìto",
+    "mytho"
+   ],
+   "Mito: grave en vocal, sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "por qué",
+   [
+    "porque",
+    "porqué"
+   ],
+   "En preguntas se escribe «por qué».",
+   "¿___ los celulares distraen en clases?"
+  ],
+  [
+   "porque",
+   [
+    "por qué",
+    "porqué"
+   ],
+   "«Porque» introduce una causa.",
+   "Distraen ___ llegan notificaciones."
+  ],
+  [
+   "además",
+   [
+    "ademas",
+    "adémas"
+   ],
+   "Aguda en s: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Sin embargo, los celulares pueden ser útiles.",
+   [
+    "Sin embargo los celulares, pueden ser útiles.",
+    "Sin, embargo los celulares pueden ser útiles."
+   ],
+   "«Sin embargo» al inicio va seguido de coma.",
+   "¿Cuál oración está bien puntuada?"
+  ]
+ ]
+}
