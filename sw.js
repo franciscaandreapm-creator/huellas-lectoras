@@ -3,7 +3,7 @@
 //  Guarda el juego y los textos en el dispositivo la primera vez.
 //  Si cambias archivos del juego, sube el número de VERSION.
 // ============================================================
-const VERSION = 'hl-v1.0.3';
+const VERSION = 'hl-v1.0.5';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/styles.css',
   './js/app.js', './js/config.js', './js/backend.js', './js/store.js', './js/avatar.js', './js/audio.js',
@@ -28,7 +28,8 @@ self.addEventListener('fetch', (e) => {
   if (url.hostname.endsWith('supabase.co') || url.hostname.endsWith('supabase.in')) return;
   // Contenido y archivos del juego: red primero, copia guardada si no hay internet
   e.respondWith(
-    fetch(e.request).then((res) => {
+    // cache: 'no-cache' obliga a preguntar a GitHub si hay una versión nueva (evita archivos viejos)
+    fetch(e.request, url.origin === location.origin ? { cache: 'no-cache' } : undefined).then((res) => {
       if (res && res.ok && (url.origin === location.origin || /jsdelivr|googleapis|gstatic/.test(url.hostname))) {
         const copy = res.clone(); caches.open(VERSION).then((c) => c.put(e.request, copy));
       }

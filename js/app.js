@@ -3,7 +3,7 @@
 //  Creado por Francisca Piñeira
 // ============================================================
 import { CONFIG } from './config.js';
-import { backend } from './backend.js';
+import { clean, backend } from './backend.js';
 import { store, BADGES } from './store.js';
 import { audio } from './audio.js';
 import { BASES, PLAYABLE, ITEMS, ITEM_COLORS, itemById, avatarSVG, avatarBox, onaAvatar } from './avatar.js';
@@ -114,7 +114,7 @@ function authScreen(tab = 'entrar') {
   const form = $('[data-form]', main);
   const draw = (t) => {
     $$('[data-tab]', main).forEach((b) => b.classList.toggle('on', b.dataset.tab === t));
-    const common = `<div><label>Nombre de usuario</label><input name="u" required minlength="3" autocomplete="username" placeholder="ej: sofia.r o profe.lenguaje"></div>
+    const common = `<div><label>Nombre de usuario</label><input name="u" required minlength="3" autocomplete="username" placeholder="ej: sofia.r o profe.lenguaje"><p class="small muted" data-uhint style="margin:4px 0 0">🔒 Debe ser <b>único</b>: nadie más puede usar el mismo. Anótalo junto a tu clave.</p></div>
       <div><label>Clave</label><input name="p" type="password" required minlength="6" autocomplete="${t === 'entrar' ? 'current-password' : 'new-password'}" placeholder="mínimo 6 caracteres"></div>`;
     const name = `<div><label>¿Cómo te llamas? (lo verá tu docente)</label><input name="n" required placeholder="Nombre y apellido"></div>`;
     form.innerHTML = t === 'entrar' ? common + '<button class="btn verde">Entrar 🐾</button>'
@@ -123,6 +123,12 @@ function authScreen(tab = 'entrar') {
       : `<p class="small">👑 Solo para la creadora del juego. Docentes y estudiantes usan las otras pestañas.</p>` + name + common + `<div><label>Clave privada de creadora</label><input name="k" type="password" autocomplete="off" required></div><button class="btn rosa">Crear cuenta de creadora</button>`;
     form.innerHTML += '<div class="err" data-err></div>';
     form.dataset.t = t;
+    const hint = $('[data-uhint]', form), uin = $('[name=u]', form);
+    if (t === 'entrar') hint.remove();
+    else uin.oninput = () => {
+      const c = clean(uin.value);
+      hint.innerHTML = '🔒 Debe ser <b>único</b>: nadie más puede usar el mismo. Anótalo junto a tu clave.' + (uin.value && c !== uin.value.trim() ? `<br>Tu usuario quedará así: <b>${esc(c || '—')}</b> (sin espacios, tildes ni mayúsculas)` : '');
+    };
   };
   $$('[data-tab]', main).forEach((b) => (b.onclick = () => draw(b.dataset.tab)));
   form.onsubmit = async (e) => {
@@ -541,6 +547,14 @@ async function boot() {
   authScreen();
 }
 
-try { if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => { }); } catch { /* vista previa sin service worker */ }
+try {
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => reg.update()).catch(() => { });
+    // Cuando llega una versión nueva del juego, se recarga sola una vez.
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController && !reloaded) { reloaded = true; location.reload(); } });
+  }
+} catch { /* vista previa sin service worker */ }
 document.title = CONFIG.APP_NAME;
 boot();

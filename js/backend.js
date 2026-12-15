@@ -5,7 +5,7 @@
 import { CONFIG, ONLINE } from './config.js';
 
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : 'id-' + Date.now() + '-' + Math.random().toString(16).slice(2));
-const clean = (u) => String(u || '').trim().toLowerCase().replace(/[^a-z0-9._-]/g, '');
+export const clean = (u) => String(u || '').trim().toLowerCase().replace(/[^a-z0-9._-]/g, '');
 
 export const CREATOR_SALT = 'huellas-lectoras-creadora-v1:';
 async function sha256(text) {
@@ -35,7 +35,7 @@ class LocalBackend {
     const d = this.db();
     const u = clean(username);
     if (u.length < 3) throw new Error('El nombre de usuario debe tener al menos 3 letras o números.');
-    if (Object.values(d.users).some((x) => x.username === u)) throw new Error('Ese nombre de usuario ya existe. Prueba con otro.');
+    if (Object.values(d.users).some((x) => x.username === u)) throw new Error('Ese nombre de usuario ya existe: cada usuario es único. Elige otro (por ejemplo, agrega un número o tu inicial).');
     let finalRole = 'student';
     if (role === 'teacher') {
       if (roleCode !== CONFIG.LOCAL_TEACHER_CODE) throw new Error('El código docente no es correcto.');
@@ -174,7 +174,7 @@ class SupabaseBackend {
   email(u) { return `${clean(u)}@${CONFIG.USERNAME_DOMAIN}`; }
   err(e) {
     const m = (e && e.message) || String(e);
-    if (/already registered|already exists/i.test(m)) return new Error('Ese nombre de usuario ya existe. Prueba con otro.');
+    if (/already registered|already exists|duplicate key|Database error saving new user/i.test(m)) return new Error('Ese nombre de usuario ya existe: cada usuario es único. Elige otro (por ejemplo, agrega un número o tu inicial).');
     if (/Invalid login/i.test(m)) return new Error('Usuario o clave incorrectos.');
     if (/Password should be/i.test(m)) return new Error('La clave debe tener al menos 6 caracteres.');
     if (/Failed to fetch|NetworkError/i.test(m)) return new Error('Sin conexión a internet. Para crear cuenta o entrar por primera vez necesitas internet.');
