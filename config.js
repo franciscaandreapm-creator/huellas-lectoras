@@ -36,7 +36,7 @@ export const CONFIG = {
   APP_NAME: 'Huellas Lectoras',   // Nombre visible del juego (cámbialo aquí)
   APP_SUBTITLE: 'Detectives de la lectura con Ona',
   CREATOR: 'Francisca Piñeira',
-  VERSION: '1.0.6',
+  VERSION: '1.0.7',
 };
 
 export const ONLINE = () => Boolean(CONFIG.SUPABASE_URL && CONFIG.SUPABASE_ANON_KEY);

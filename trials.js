@@ -126,7 +126,7 @@ export async function runTrial(el, trial, { onReact } = {}) {
     extraTop += `<details class="card" style="margin-bottom:10px" ${t.paragraphs.length <= 6 ? 'open' : ''}><summary style="cursor:pointer;font-weight:800">📖 ${esc(t.title)} (toca para ${t.paragraphs.length <= 6 ? 'ocultar' : 'leer'})</summary><div class="text-card" style="margin-top:10px">${metaHTML(t)}${textHTML(t)}</div></details>`;
   }
   if (trial.diff.seconds) extraTop += `<div class="pill amarillo" data-clock>⏱️ ${trial.diff.seconds}s</div>`;
-  const p = askQuestion(el, q, { hint: trial.diff.hints, onReact, extraTop });
+  const p = askQuestion(el, q, { hint: trial.diff.hints, onReact, extraTop, text: trial.type === 'pregunta' ? trial.data.text : null });
   if (trial.diff.seconds) {
     let s = trial.diff.seconds;
     timer = setInterval(() => {

@@ -4,6 +4,12 @@
 // ============================================================
 import { esc, countWords, LETTERS, $, $$ } from './ui.js';
 import { SKILLS, TASKS } from './progression.js';
+import { pautaHTML } from './pauta.js';
+
+/** Modo guía: solo creadora y docentes ven la pauta mientras juegan. */
+let GUIDE = false;
+export function setGuideMode(v) { GUIDE = !!v; }
+export const guideMode = () => GUIDE;
 
 export function textWords(text) {
   return countWords((text.paragraphs || []).map(paraPlain).join(' '));
@@ -135,7 +141,7 @@ export function skillTag(q) {
  * Muestra una pregunta de alternativas con "tachar lo malo".
  * Devuelve una promesa {ok, tachadosOk, tachadosMal}
  */
-export function askQuestion(el, q, { index, total, hint = true, onReact, extraTop = '' } = {}) {
+export function askQuestion(el, q, { index, total, hint = true, onReact, extraTop = '', text = null } = {}) {
   return new Promise((resolve) => {
     const crossed = new Set(); let chosen = null; let done = false;
     const opts = q.options.map((o, i) => ({ o, i }));
@@ -144,7 +150,8 @@ export function askQuestion(el, q, { index, total, hint = true, onReact, extraTo
       ${skillTag(q)} ${q.para ? `<span class="pill celeste">Párrafo ${esc(q.para)}</span>` : ''}
       <div class="stem">${esc(q.stem)}</div>
       ${q.context ? `<div class="box-info" style="margin-bottom:10px">${esc(q.context)}</div>` : ''}
-      <div class="opts">${opts.map(({ o, i }) => `<div class="opt" data-i="${i}"><span class="L">${LETTERS[i]}</span><span class="txt">${esc(o)}</span><button class="tachar" data-x="${i}" title="Tachar esta alternativa" aria-label="Tachar alternativa ${LETTERS[i]}">✗</button></div>`).join('')}</div>
+      ${GUIDE ? `<details class="pauta-box"><summary>🔑 Pauta docente: respuesta y justificación <span class="small muted">(solo la ven docentes y creadora)</span></summary>${pautaHTML(q, text)}</details>` : ''}
+      <div class="opts">${opts.map(({ o, i }) => `<div class="opt" data-i="${i}"><span class="L">${LETTERS[i]}</span><span class="txt">${esc(o)}${GUIDE && i === q.answer ? ' <span class="pill verde key-badge" title="Respuesta correcta (solo docentes)">🔑</span>' : ''}</span><button class="tachar" data-x="${i}" title="Tachar esta alternativa" aria-label="Tachar alternativa ${LETTERS[i]}">✗</button></div>`).join('')}</div>
       ${hint ? `<div class="tip">✂️ <b>Tacha lo malo:</b> marca con ✗ las alternativas que el texto contradice o que no responden la pregunta. Luego elige entre las que quedan.</div>` : ''}
       <div class="row" style="margin-top:10px"><button class="btn verde" data-ok disabled>Responder</button></div>
       <div class="fb"></div>`;

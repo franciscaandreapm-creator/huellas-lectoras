@@ -273,3 +273,12 @@ body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-ins
 .topbar [data-nav="salir"] .lbl { display: inline; }
 
 .back-row { margin: 0 0 10px; }
+
+/* Pauta docente (solo creadora y profesorado) */
+.pauta-box{margin:8px 0;padding:8px 12px;border:2px dashed #e6c35c;border-radius:14px;background:#fffaf0}
+.pauta-box summary{cursor:pointer;font-weight:800}
+.pauta p{margin:6px 0}
+.pauta-ev blockquote{margin:6px 0;padding:8px 12px;border-left:4px solid #e6c35c;background:#fff;border-radius:8px;font-style:italic}
+.pauta-ev mark{background:#ffe08a;padding:0 2px;border-radius:4px;font-style:normal;font-weight:700}
+.pauta-key{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.key-badge{font-size:.8rem;padding:1px 6px}

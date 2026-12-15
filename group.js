@@ -6,7 +6,8 @@
 // ============================================================
 import { esc, rng, shuffle, $, $$, toast, LETTERS } from '../ui.js';
 import { avatarSVG } from '../avatar.js';
-import { textHTML, metaHTML, skillTag } from '../reader.js';
+import { textHTML, metaHTML, skillTag, guideMode } from '../reader.js';
+import { pautaHTML } from '../pauta.js';
 import { backend } from '../backend.js';
 import { audio } from '../audio.js';
 
@@ -158,9 +159,10 @@ function enterRoom(ctx, code, g, isHost) {
         <div class="card text-card">${t ? `<h1>${esc(t.title)}</h1>${textHTML(t)}` : '<p>Pregunta de vocabulario u ortografía: no necesita texto.</p>'}</div>
         <div class="card q-panel"><div class="q-top"><b>Reto ${st.qi + 1} de ${built.items.length}</b><div class="q-progress"><i style="width:${(st.qi / built.items.length) * 100}%"></i></div></div>
           ${skillTag(q)}<div class="stem">${esc(q.stem)}</div>
+          ${guideMode() ? `<details class="pauta-box"><summary>🔑 Pauta docente <span class="small muted">(solo docentes y creadora)</span></summary>${pautaHTML(q, t)}</details>` : ''}
           ${q.options.map((o, i) => {
             const cls = st.phase === 'reveal' ? (i === q.answer ? 'correct' : i === st.team ? 'wrong' : '') : (myVote === i ? 'sel' : '') + (crossedByMe.has(i) ? ' tachada' : '');
-            return `<div class="opt ${cls}" data-v="${i}"><span class="L">${LETTERS[i]}</span><span class="txt">${esc(o)}${allCross[i] ? `<br><span class="small muted">✂️ ${esc(allCross[i].join(', '))}</span>` : ''}${st.phase === 'reveal' && voteCount[i] ? `<br><span class="small">🗳️ ${voteCount[i]} voto(s)</span>` : ''}</span><button class="tachar" data-x="${i}">✗</button></div>`;
+            return `<div class="opt ${cls}" data-v="${i}"><span class="L">${LETTERS[i]}</span><span class="txt">${esc(o)}${guideMode() && i === q.answer ? ' <span class="pill verde key-badge">🔑</span>' : ''}${allCross[i] ? `<br><span class="small muted">✂️ ${esc(allCross[i].join(', '))}</span>` : ''}${st.phase === 'reveal' && voteCount[i] ? `<br><span class="small">🗳️ ${voteCount[i]} voto(s)</span>` : ''}</span><button class="tachar" data-x="${i}">✗</button></div>`;
           }).join('')}
           ${st.phase === 'q' ? `<p class="small muted">Votos: ${Object.keys(st.votes).length}/${members.length}. La respuesta del equipo es la más votada.</p>${isHostNow() ? '<button class="btn suave peq" data-force>Revelar ya</button>' : ''}` :
             `<div class="feedback ${st.team === q.answer ? 'ok' : 'bad'}"><b>${st.team === q.answer ? '¡El equipo acertó! 🎉' : 'El equipo eligió otra. ¡A la próxima!'}</b><div>${esc(q.why || '')}</div></div>

@@ -8,21 +8,22 @@
 import { $, $$, esc, LETTERS } from './ui.js';
 import { LEVELS, levelById, specFor, stepLabel } from './progression.js';
 import { textHTML, metaHTML, skillTag } from './reader.js';
+import { pautaHTML, answerKeyHTML } from './pauta.js';
 import { buildTrials, challengeDifficulty } from './games/trials.js';
 import { FORMATS, challengeFormat } from './games/games.js';
 import { buildGroupItems, GROUP_NAMES } from './games/group.js';
 import { buildGym, gymGameInfo, GYM_GAMES } from './games/wordgym.js';
 
 /** Una pregunta con su pauta: correcta marcada y por qué las demás no. */
-function qHTML(q, i) {
+function qHTML(q, i, text = null) {
   if (!q) return '<p class="muted">Sin contenido para esta prueba en este nivel.</p>';
   return `<div class="card" style="margin:8px 0">
     <div class="row" style="align-items:baseline"><b>${i != null ? `${i}. ` : ''}${esc(q.stem)}</b> ${q.skill ? skillTag(q) : ''}${q.para ? `<span class="pill">Párrafo ${esc(String(q.para))}</span>` : ''}</div>
     ${q.context ? `<p class="small muted">${esc(q.context)}</p>` : ''}
     <ol style="list-style:none;padding:0;margin:8px 0">${(q.options || []).map((o, k) => `<li style="margin:4px 0;padding:6px 10px;border-radius:12px;background:${k === q.answer ? 'var(--menta, #d9f5e8)' : 'rgba(0,0,0,.03)'}">
       <b>${LETTERS[k]})</b> ${esc(o)} ${k === q.answer ? '✅ <b>Correcta</b>' : ''}
-      ${k !== q.answer && q.distractors && q.distractors[k] ? `<div class="small muted">✗ ${esc(q.distractors[k])}</div>` : ''}</li>`).join('')}</ol>
-    ${q.why ? `<p class="small"><b>Explicación:</b> ${esc(q.why)}</p>` : ''}</div>`;
+</li>`).join('')}</ol>
+    <details class="pauta-box" open><summary>🔑 Justificación con base en el texto</summary>${pautaHTML(q, text)}</details></div>`;
 }
 
 export async function renderViewer(el, { loadLevel, levelId, onPlay }) {
@@ -45,7 +46,7 @@ export async function renderViewer(el, { loadLevel, levelId, onPlay }) {
           <h2>${esc(t.title)}</h2>${metaHTML(t, spec)}<div class="text-body">${textHTML(t)}</div>
           ${t.glossary && t.glossary.length ? `<p class="small"><b>Glosario:</b> ${t.glossary.map(([w, d]) => `<b>${esc(w)}</b>: ${esc(d)}`).join(' · ')}</p>` : ''}
           ${onPlay ? `<button class="btn azul peq" data-play="texto">▶️ Jugarlo como estudiante</button>` : ''}</div>
-          <div class="card"><h3>Preguntas y pauta</h3>${t.questions.map((q, i) => qHTML(q, i + 1)).join('')}</div>`;
+          <div class="card"><h3>Preguntas y pauta</h3><p class="small"><b>Hoja de respuestas:</b></p>${answerKeyHTML(t)}${t.questions.map((q, i) => qHTML(q, i + 1, t)).join('')}</div>`;
       }
     } else if (tab === 'desafios') {
       const k = Math.min(Math.max(sel, 1), 10);
@@ -57,7 +58,7 @@ export async function renderViewer(el, { loadLevel, levelId, onPlay }) {
         ${onPlay ? `<button class="btn azul peq" data-play="desafio">▶️ Jugarlo como estudiante</button>` : ''}</div>`;
       body += trials.map((tr, i) => {
         let inner = '';
-        if (tr.type === 'pregunta') inner = `<p class="small muted">Del texto «${esc(tr.data.text.title)}»</p>${qHTML(tr.data.q)}`;
+        if (tr.type === 'pregunta') inner = `<p class="small muted">Del texto «${esc(tr.data.text.title)}»</p>${qHTML(tr.data.q, null, tr.data.text)}`;
         else if (tr.type === 'sopa') inner = tr.data ? `<p class="small">Palabras escondidas: ${tr.data.words.map((w) => `<b>${esc(w.w)}</b>`).join(', ')}</p><pre style="font-size:15px;line-height:1.3;letter-spacing:4px">${tr.data.grid.map((r) => r.join(' ')).join('\n')}</pre>` : '<p class="muted">Sin palabras suficientes.</p>';
         else inner = qHTML(tr.data);
         return `<div class="card"><h3>Prueba ${i + 1} · ${tr.icon} ${esc(tr.label)}</h3>${inner}</div>`;
@@ -67,7 +68,7 @@ export async function renderViewer(el, { loadLevel, levelId, onPlay }) {
       const b = buildGroupItems(content, `${lv}-grupal-${g}`, g);
       body = `<div class="card"><label>Desafío en equipo</label><select data-sel>${GROUP_NAMES.map((n, i) => `<option value="${i + 1}" ${i + 1 === g ? 'selected' : ''}>${i + 1}. ${esc(n)}</option>`).join('')}</select>
         <p class="small">Textos que lee el equipo: ${b.texts.map((t) => `<b>${esc(t.title)}</b>`).join(' y ') || '—'} · ${b.items.length} retos.</p></div>`;
-      body += `<div class="card">${b.items.map((q, i) => qHTML(q, i + 1)).join('')}</div>`;
+      body += `<div class="card">${b.items.map((q, i) => qHTML(q, i + 1, q.textIdx != null ? b.texts[q.textIdx] : null)).join('')}</div>`;
     } else {
       const n = Math.min(Math.max(sel, 1), GYM_GAMES);
       const info = gymGameInfo(kind, n);

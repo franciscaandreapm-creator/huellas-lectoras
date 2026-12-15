@@ -11,7 +11,8 @@ import { audio } from './audio.js';
 import { BASES, PLAYABLE, ITEMS, ITEM_COLORS, itemById, avatarSVG, avatarBox, onaAvatar } from './avatar.js';
 import { LEVELS, levelById, levelIndex, specFor, pointsFor, stepLabel, SKILLS, TEXTS_PER_LEVEL, TEXTS_PER_STEP, STEPS_PER_LEVEL, DISTRACTOR_INFO } from './progression.js';
 import { $, $$, esc, toast, modal, confirmBox, fmtDate } from './ui.js';
-import { textHTML, metaHTML, enableHighlighter, askQuestion, textWords } from './reader.js';
+import { textHTML, metaHTML, enableHighlighter, askQuestion, textWords, setGuideMode } from './reader.js';
+import { pautaHTML, answerKeyHTML } from './pauta.js';
 import { PLAYERS, FORMATS, challengeFormat, stars as starsFor } from './games/games.js';
 import { groupLobby, GROUP_NAMES } from './games/group.js';
 import { renderDashboard } from './dashboard.js';
@@ -24,11 +25,12 @@ let mascotExpr = 'neutral';
 // ---------------- utilidades de pantalla ----------------
 /** Creadora y docentes: ven y prueban todo sin bloqueos. */
 const staff = () => !!user && user.role !== 'student';
-const STAFF_NOTE = '<p class="small" style="background:var(--amarillo,#fff3c4);padding:6px 10px;border-radius:10px">👀 <b>Vista docente:</b> todo está desbloqueado para que puedas revisarlo.</p>';
+const STAFF_NOTE = '<p class="small" style="background:var(--amarillo,#fff3c4);padding:6px 10px;border-radius:10px">👀 <b>Vista docente:</b> todo está desbloqueado (también lo bloqueado) y en cada pregunta verás la 🔑 respuesta correcta con su justificación. Tus estudiantes no ven nada de esto.</p>';
 
 function cleanup() { if (window.__hlCleanup) { try { window.__hlCleanup(); } catch { } window.__hlCleanup = null; } }
 function screen(html, { bar = true, onSkip = null, skipLabel = 'Saltar instrucciones' } = {}) {
   cleanup();
+  setGuideMode(staff());
   const top = bar === 'mini' ? miniBarHTML(onSkip, skipLabel) : bar ? topbarHTML() : '';
   const cur = HIST[HIST.length - 1];
   const back = bar === true && cur && cur.name !== 'home' ? '<div class="back-row"><button class="btn suave peq" data-goback>⬅ Volver</button></div>' : '';
@@ -342,19 +344,21 @@ async function readText(t) {
       ${t.glossary && t.glossary.length ? `<div class="glossary card amarillo"><b>📚 Glosario</b><ul>${t.glossary.map((g) => `<li><b>${esc(g[0])}:</b> ${esc(g[1])}</li>`).join('')}</ul></div>` : ''}
       ${t.source ? `<p class="small muted">${esc(t.source)}</p>` : ''}</article>
     <aside class="card q-panel"><div class="row"><div data-mascot data-size="90">${avatarSVG(av(), 'neutral', 90)}</div><div class="grow"><b>¡A leer con calma!</b><br><span class="small">Lee el texto completo primero. Usa el destacador para marcar lo importante. Cuando quieras, empieza las preguntas.</span></div></div>
-      <div class="row" style="margin-top:10px"><button class="btn verde" data-start>Comenzar preguntas (${t.questions.length}) ➜</button></div>
+      <div class="row" style="margin-top:10px"><button class="btn verde" data-start>Comenzar preguntas (${t.questions.length}) ➜</button>${staff() ? '<button class="btn amarillo" data-pauta>🔑 Ver pauta completa</button>' : ''}</div>
       <div class="small muted" style="margin-top:8px">${esc(DISTRACTOR_INFO[spec.distractors])}</div><div data-q style="margin-top:12px"></div></aside></div>`);
   $('[data-back]', main).onclick = textsMap;
+  const pb = $('[data-pauta]', main);
+  if (pb) pb.onclick = () => { const qEl = $('[data-q]', main); const open = !qEl.dataset.pauta; qEl.dataset.pauta = open ? '1' : ''; pb.textContent = open ? '🙈 Ocultar pauta' : '🔑 Ver pauta completa'; qEl.innerHTML = open ? `<h3>🔑 Pauta docente</h3><p class="small muted">Solo la ven docentes y creadora.</p><p class="small"><b>Hoja de respuestas:</b></p>${answerKeyHTML(t)}${t.questions.map((q, i) => `<div class="card" style="margin:8px 0"><b>${i + 1}. ${esc(q.stem)}</b>${pautaHTML(q, t)}</div>`).join('')}` : ''; };
   enableHighlighter($('[data-text]', main), hl, () => store.persist());
   $('[data-start]', main).onclick = async () => {
-    $('[data-start]', main).remove();
+    $('[data-start]', main).remove(); $('[data-pauta]', main)?.remove();
     const qEl = $('[data-q]', main);
     let correct = 0, pts = 0; const sk = {};
     const prev = s.texts[t.id];
     const factor = prev ? 0.25 : 1;
     for (let i = 0; i < t.questions.length; i++) {
       const q = t.questions[i];
-      const r = await askQuestion(qEl, q, { index: i, total: t.questions.length, hint: spec.step <= 20, onReact: react });
+      const r = await askQuestion(qEl, q, { index: i, total: t.questions.length, hint: spec.step <= 20, onReact: react, text: t });
       store.recordAnswer(q.skill, r.ok);
       store.state.tachados += r.tachadosOk;
       sk[q.skill] = sk[q.skill] || { ok: 0, n: 0 }; sk[q.skill].n++;
