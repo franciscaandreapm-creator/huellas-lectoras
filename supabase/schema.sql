@@ -217,3 +217,8 @@ create policy kudos_update on public.kudos for update using (to_id = auth.uid())
 --
 --  update public.profiles set role = 'admin' where username = 'francisca';
 -- ============================================================
+
+-- ---------- Permisos de la API (por si no se marcaron al crear el proyecto) ----------
+grant usage on schema public to anon, authenticated;
+grant select, insert, update, delete on all tables in schema public to authenticated;
+grant execute on function public.class_exists(text) to anon, authenticated;

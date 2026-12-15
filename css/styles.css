@@ -267,3 +267,7 @@ table.data tr:hover td { background: #faf8ff; }
 /* Pantallas con muesca (iPhone): respetar las zonas seguras */
 body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); padding-bottom: env(safe-area-inset-bottom); }
 .topbar { padding-top: max(8px, env(safe-area-inset-top)); }
+
+/* Celular: la barra se acomoda en dos líneas para que «Salir» siempre se vea */
+@media (max-width: 600px) { .topbar { flex-wrap: wrap; overflow-x: visible; row-gap: 6px; } }
+.topbar [data-nav="salir"] .lbl { display: inline; }

@@ -23,8 +23,9 @@ export function modal(html, { onClose, wide } = {}) {
 export function confirmBox(text) {
   return new Promise((res) => {
     const m = modal(`<p style="font-weight:800">${text}</p><div class="row"><button class="btn verde" data-y>Sí</button><button class="btn suave" data-n>No</button></div>`, { onClose: () => res(false) });
-    m.el.querySelector('[data-y]').onclick = () => { m.close(); res(true); };
-    m.el.querySelector('[data-n]').onclick = () => { m.close(); res(false); };
+    // Primero se responde y luego se cierra (cerrar con ✕ o afuera cuenta como «No»).
+    m.el.querySelector('[data-y]').onclick = () => { res(true); m.close(); };
+    m.el.querySelector('[data-n]').onclick = () => { res(false); m.close(); };
   });
 }
 

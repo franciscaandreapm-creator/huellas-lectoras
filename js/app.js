@@ -74,7 +74,20 @@ async function nav(to) {
   if (to === 'musica') { store.state.settings.music = !store.state.settings.music; store.state.settings.music ? audio.start(store.state.settings.theme) : audio.stop(); store.persist(); $('[data-nav="musica"]').textContent = store.state.settings.music ? '🎵' : '🔇'; return; }
   if (to === 'panel') return dashboardScreen();
   if (to === 'inicio') return home();
-  if (to === 'salir') { if (await confirmBox('¿Cerrar sesión? Tu avance queda guardado.')) { audio.stop(); await store.flush(); await backend.signOut(); store.logout(); user = null; authScreen(); } }
+  if (to === 'salir') { if (await confirmBox('¿Cerrar sesión? Tu avance queda guardado.')) await logout(); }
+}
+
+/** Cierra la sesión siempre, aunque falle la sincronización o no haya internet. */
+async function logout() {
+  try { audio.stop(); } catch { }
+  try { await Promise.race([store.flush(), new Promise((r) => setTimeout(r, 4000))]); } catch { }
+  try { await backend.signOut(); } catch { }
+  try { localStorage.removeItem('hl_session'); localStorage.removeItem('hl_profile_cache'); } catch { }
+  store.logout(); user = null;
+  document.querySelectorAll('.modal-bg').forEach((m) => m.remove());
+  window.__hlCleanup && window.__hlCleanup(); window.__hlCleanup = null;
+  authScreen();
+  toast('Sesión cerrada. ¡Hasta pronto! 🐾');
 }
 
 // ---------------- ingreso ----------------
@@ -94,7 +107,7 @@ function authScreen(tab = 'entrar') {
     form.innerHTML = t === 'entrar' ? common + '<button class="btn verde">Entrar 🐾</button>'
       : t === 'estudiante' ? name + common + `<div><label>Código de curso (opcional, te lo da tu docente)</label><input name="c" placeholder="ej: 7BAS-4821" style="text-transform:uppercase"></div><button class="btn verde">Crear mi cuenta</button>`
       : t === 'docente' ? name + common + `<div><label>Código docente (te lo entrega la creadora del juego)</label><input name="k" required></div><button class="btn azul">Crear cuenta docente</button>`
-      : name + common + `<div><label>Código de creadora</label><input name="k" required></div><button class="btn rosa">Crear cuenta de creadora</button>`;
+      : `<p class="small">👑 Solo para la creadora del juego. Docentes y estudiantes usan las otras pestañas.</p>` + name + common + `<div><label>Clave privada de creadora</label><input name="k" type="password" autocomplete="off" required></div><button class="btn rosa">Crear cuenta de creadora</button>`;
     form.innerHTML += '<div class="err" data-err></div>';
     form.dataset.t = t;
   };

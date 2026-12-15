@@ -34,7 +34,7 @@ Te recomiendo seguir los pasos en orden: primero publicas el juego (pasos 1 y 2)
 
 ✅ **El juego ya funciona en modo local.** Puedes abrirlo en el celular, y desde el menú del navegador elegir **"Agregar a la pantalla de inicio"** para instalarlo como una app.
 
-> **Tu acceso de creadora en modo local:** en la pantalla de ingreso aparece la pestaña **Creadora**. El código es `ONA-CREADORA-2026`. Cámbialo en `js/config.js` (línea `LOCAL_ADMIN_CODE`) antes de compartir el enlace.
+> **Tu acceso de creadora en modo local:** en la pantalla de ingreso aparece la pestaña **Creadora**. Ahí solo puedes entrar tú, con la clave privada que te entregó Claude. Esa clave no está escrita en el código: `js/config.js` guarda solo su «huella» cifrada (`CREATOR_KEY_HASH`), así que nadie puede leerla en GitHub. Además, en cada dispositivo puede existir una sola cuenta de creadora. Para cambiar la clave, ejecuta `node tools/clave-creadora.mjs "clave nueva"` y pega el resultado en `CREATOR_KEY_HASH`.
 >
 > El código para docentes en modo local es `DOCENTE-ONI` (`LOCAL_TEACHER_CODE`).
 
@@ -120,7 +120,8 @@ Por seguridad, nadie puede darse a sí mismo el rol de creadora desde el juego: 
 Todo está en `js/config.js`:
 - `APP_NAME`: nombre del juego.
 - `APP_SUBTITLE`: subtítulo.
-- `LOCAL_ADMIN_CODE` y `LOCAL_TEACHER_CODE`: códigos del modo local.
+- `CREATOR_KEY_HASH`: huella cifrada de tu clave de creadora.
+- `LOCAL_TEACHER_CODE`: código docente del modo local.
 
 Si cambias archivos y los teléfonos siguen mostrando la versión antigua, abre `sw.js` y cambia `hl-v1.0.0` por `hl-v1.0.1`. Así se actualiza la copia guardada en los dispositivos.
 

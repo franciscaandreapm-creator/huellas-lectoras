@@ -7,6 +7,7 @@ import { CONFIG, ONLINE } from './config.js';
 const uid = () => (crypto.randomUUID ? crypto.randomUUID() : 'id-' + Date.now() + '-' + Math.random().toString(16).slice(2));
 const clean = (u) => String(u || '').trim().toLowerCase().replace(/[^a-z0-9._-]/g, '');
 
+export const CREATOR_SALT = 'huellas-lectoras-creadora-v1:';
 async function sha256(text) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
   return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
@@ -41,7 +42,9 @@ class LocalBackend {
       finalRole = 'teacher';
     }
     if (role === 'admin') {
-      if (roleCode !== CONFIG.LOCAL_ADMIN_CODE) throw new Error('El código de creadora no es correcto.');
+      // Solo la creadora: se compara la huella cifrada de la clave (la clave no está en el código).
+      if (!roleCode || (await sha256(CREATOR_SALT + roleCode)) !== CONFIG.CREATOR_KEY_HASH) throw new Error('La clave de creadora no es correcta. Si eres docente o estudiante, usa las otras pestañas.');
+      if (Object.values(d.users).some((x) => x.role === 'admin')) throw new Error('Ya existe la cuenta de la creadora en este dispositivo. Entra con ella en la pestaña «Entrar».');
       finalRole = 'admin';
     }
     if (classCode && !d.classes[classCode.toUpperCase()]) throw new Error('No existe un curso con ese código.');
