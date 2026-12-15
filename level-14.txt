@@ -1,0 +1,249 @@
+@nivel L14
+@texto 1 | Cómo leer una liquidación de sueldo | Texto informativo funcional | no literario | discontinuo
+P: Cada mes, quienes trabajan con contrato reciben una liquidación de sueldo: el documento que detalla cuánto se ganó, qué se descontó y cuánto se paga finalmente. Aunque suele revisarse en segundos, mirando solo la última línea, leerla con atención permite detectar errores, conocer los propios derechos y planificar mejor el presupuesto familiar.
+P: La liquidación se organiza en tres grandes bloques. El primero corresponde a los haberes, es decir, todo lo que el trabajador gana: el sueldo base, las horas extraordinarias, las gratificaciones y las asignaciones, como la de movilización o colación. Algunos haberes son «imponibles», lo que significa que sobre ellos se calculan las cotizaciones; otros, como la movilización y la colación, generalmente no lo son, porque se consideran compensaciones por gastos del trabajo.
+P: El segundo bloque reúne los descuentos. Los descuentos legales u obligatorios incluyen la cotización previsional para la pensión, la cotización de salud y el seguro de cesantía. A ellos pueden sumarse descuentos voluntarios, como un ahorro adicional, la cuota sindical o el pago de un préstamo, que el trabajador debe haber autorizado previamente.
+P: El tercer bloque es el resultado: el «líquido a pagar», que se obtiene restando el total de descuentos al total de haberes. Es la cifra que efectivamente llega a la cuenta del trabajador y la que la mayoría de las personas mira primero.
+TABLA: Ejemplo de liquidación (datos ficticios y simplificados) | Concepto;Tipo;Monto | Sueldo base;Haber imponible;$ 800.000 || Horas extraordinarias;Haber imponible;$ 60.000 || Gratificación;Haber imponible;$ 90.000 || Asignación de movilización;Haber no imponible;$ 40.000 || Asignación de colación;Haber no imponible;$ 50.000 || TOTAL HABERES;—;$ 1.040.000 || Cotización previsional;Descuento legal;$ 106.000 || Cotización de salud;Descuento legal;$ 66.500 || Seguro de cesantía;Descuento legal;$ 5.700 || Cuota sindical;Descuento voluntario;$ 8.000 || TOTAL DESCUENTOS;—;$ 186.200 || LÍQUIDO A PAGAR;—;$ 853.800 | fuente: datos ficticios. Los porcentajes reales dependen de la institución, el contrato y la normativa vigente.
+P: Algunos consejos prácticos: compare cada mes las horas extraordinarias registradas con las que efectivamente trabajó; verifique que las cotizaciones aparezcan pagadas en las plataformas de su institución de pensión y de salud; y guarde sus liquidaciones, porque pueden ser necesarias para solicitar un crédito, postular a beneficios o reclamar un derecho laboral.
+P: Ante cualquier duda o diferencia, lo recomendable es conversar primero con el área de remuneraciones de la empresa. Si el problema persiste, existen organismos públicos de fiscalización laboral que orientan gratuitamente a los trabajadores.
+?: L | dato_explicito | 2 | ¿Qué son los «haberes»?
++ Todo lo que el trabajador gana.
+- Los descuentos obligatorios. :: Corresponden al segundo bloque.
+- El dinero que llega a la cuenta. :: Ese es el líquido a pagar.
+- Los préstamos del trabajador. :: Son descuentos voluntarios.
+= Párrafo 2: «los haberes, es decir, todo lo que el trabajador gana».
+?: L | tabla | 5 | Según el ejemplo, ¿cuál es el total de haberes?
++ $ 1.040.000
+- $ 853.800 :: Es el líquido a pagar.
+- $ 800.000 :: Es solo el sueldo base.
+- $ 186.200 :: Es el total de descuentos.
+= Fila «TOTAL HABERES»: $ 1.040.000.
+?: L | tabla | 5 | ¿Qué descuento del ejemplo es voluntario?
++ La cuota sindical.
+- La cotización de salud. :: Es legal.
+- El seguro de cesantía. :: Es legal.
+- La cotización previsional. :: Es legal.
+= La tabla clasifica la cuota sindical como «Descuento voluntario».
+?: L | info_compite | 2 | Según el texto, ¿por qué la movilización y la colación generalmente no son imponibles?
++ Porque se consideran compensaciones por gastos del trabajo.
+- Porque son voluntarias. :: Son haberes, no descuentos voluntarios.
+- Porque son montos pequeños. :: No es la razón del texto.
+- Porque se pagan en efectivo. :: No se menciona.
+= Párrafo 2: «se consideran compensaciones por gastos del trabajo».
+?: L | dato_explicito | 3 | ¿Qué condición deben cumplir los descuentos voluntarios?
++ Haber sido autorizados previamente por el trabajador.
+- Ser aprobados por el sindicato. :: No se menciona.
+- Ser menores que los legales. :: No se menciona.
+- Ser pagados en efectivo. :: No se menciona.
+= «que el trabajador debe haber autorizado previamente».
+?: I | calculo | 5 | ¿Cuánto suman los haberes imponibles del ejemplo?
++ $ 950.000
+- $ 1.040.000 :: Incluye los no imponibles.
+- $ 90.000 :: Suma solo los no imponibles.
+- $ 860.000 :: Omite la gratificación.
+= 800.000 + 60.000 + 90.000 = 950.000.
+?: I | calculo | 5 | ¿Cuánto suman los descuentos legales del ejemplo?
++ $ 178.200
+- $ 186.200 :: Incluye la cuota sindical voluntaria.
+- $ 172.500 :: Omite el seguro de cesantía.
+- $ 106.000 :: Es solo la cotización previsional.
+= 106.000 + 66.500 + 5.700 = 178.200.
+?: I | verificar | 5 | ¿Cómo se comprueba que el líquido a pagar del ejemplo es correcto?
++ Restando $ 186.200 a $ 1.040.000.
+- Sumando haberes y descuentos. :: Se restan.
+- Restando la cuota sindical al sueldo base. :: Es incompleto.
+- Multiplicando el sueldo base por el número de horas extra. :: No corresponde.
+= 1.040.000 − 186.200 = 853.800, como indica el párrafo 4.
+?: I | idea_principal | | ¿Cuál es la idea central del texto?
++ Comprender la estructura de la liquidación permite revisar pagos, conocer derechos y planificar.
+- Las empresas siempre cometen errores en las liquidaciones. :: No lo afirma.
+- Hay que pedir siempre un préstamo. :: No lo recomienda.
+- El sueldo líquido es lo único importante. :: Critica mirar solo la última línea.
+= Párrafo 1 y consejos finales.
+?: I | estructura | 2 | ¿Cómo está organizada la explicación de los párrafos 2 a 4?
++ Por bloques: haberes, descuentos y resultado.
+- Por orden cronológico de pagos. :: No sigue fechas.
+- Por comparación entre empresas. :: No compara empresas.
+- Por problema y solución. :: Eso aparece recién en los consejos.
+= «La liquidación se organiza en tres grandes bloques».
+?: I | vocabulario_contexto | 2 | En el texto, ¿qué significa que un haber sea «imponible»?
++ Que sobre él se calculan las cotizaciones.
+- Que no se puede cobrar. :: No es el sentido.
+- Que es obligatorio pagarlo en efectivo. :: No es el sentido.
+- Que lo impone el trabajador. :: No es el sentido.
+= El párrafo 2 lo define: «sobre ellos se calculan las cotizaciones».
+?: I | inferencia | 6 | ¿Por qué conviene comparar las horas extraordinarias registradas con las trabajadas?
++ Para detectar si se pagaron menos horas de las realizadas.
+- Para trabajar menos el mes siguiente. :: No es la razón.
+- Para aumentar el descuento sindical. :: No se relaciona.
+- Para calcular la colación. :: No se relaciona.
+= Es una forma práctica de detectar errores, como plantea el párrafo 1.
+?: E | proposito | | ¿Cuál es el propósito principal del texto?
++ Orientar al lector para que entienda y revise su liquidación de sueldo.
+- Convencer al lector de cambiarse de trabajo. :: No lo propone.
+- Denunciar a una empresa específica. :: No nombra empresas.
+- Narrar la experiencia de un trabajador. :: No hay narración.
+= Es un texto funcional e instructivo.
+?: E | advertencia | 5 | ¿Por qué el texto aclara que los montos son ilustrativos?
++ Porque los porcentajes reales varían y el lector no debe usarlos como referencia exacta.
+- Porque los montos son exagerados a propósito. :: No lo dice.
+- Porque las liquidaciones reales no tienen tablas. :: Sí las tienen.
+- Porque los montos están equivocados. :: Son coherentes entre sí.
+= «Los porcentajes reales dependen de la institución, el contrato y la normativa vigente».
+?: E | discontinuo | 5 | ¿Qué aporta la tabla al texto?
++ Un ejemplo concreto que permite aplicar la explicación de los bloques.
+- Información distinta que contradice los párrafos. :: Es coherente.
+- La opinión del autor sobre los sueldos. :: No contiene opiniones.
+- Las leyes laborales completas. :: No las incluye.
+= Ejemplifica haberes, descuentos y líquido descritos en los párrafos.
+?: E | aplicacion | 7 | Si una persona detecta un error en su liquidación, ¿qué debería hacer primero según el texto?
++ Conversar con el área de remuneraciones de la empresa.
+- Renunciar inmediatamente. :: No se recomienda.
+- Ir directamente a tribunales. :: No es el primer paso sugerido.
+- Dejar de pagar sus cotizaciones. :: No corresponde.
+= Párrafo 7: «conversar primero con el área de remuneraciones».
+@texto 2 | Los botones de la señora Irma | Cuento | narrativo | continuo
+P: La señora Irma tuvo durante treinta años un taller de costura en la calle Maipú, entre una botillería y una oficina de abogados que cambió de nombre cuatro veces. El letrero decía «Arreglos en el día», aunque todos en el barrio sabían que «en el día» significaba «cuando la señora Irma pueda», y nadie se quejaba. Se llegaba con un pantalón descosido y se salía, además, con una opinión sobre el matrimonio, una receta de charquicán y la noticia de quién se había mudado.
+P: Sobre el mesón tenía un frasco de vidrio lleno de botones. Había de nácar, de madera, de metal con anclas, de plástico rojo como caramelos. Cuando un cliente perdía un botón, ella metía la mano en el frasco sin mirar y sacaba, casi siempre, uno que servía. Decía que los botones se conocían entre ellos y se llamaban.
+P: Cuando le diagnosticaron la enfermedad en las manos, nadie del barrio lo supo durante meses. Ella siguió abriendo a las nueve, pero los arreglos tardaban cada vez más, y empezó a rechazar trabajos con excusas que no convencían a nadie: que se le acabó el hilo azul, que la máquina estaba mañosa, que ese tipo de tela no se cosía en invierno.
+P: Fue la vecina de la botillería, la señora Ruth, la que entendió primero. La encontró una tarde intentando enhebrar una aguja durante casi diez minutos, con la paciencia rota de quien ya sabe que no lo va a lograr. No le dijo nada. Esa noche llamó a su hija, que había aprendido a coser en ese mismo taller cuando era niña.
+P: Al lunes siguiente, la hija de la señora Ruth llegó al taller con una caja de galletas y una excusa: necesitaba práctica, ¿podía ayudar? La señora Irma la miró largo rato por encima de los anteojos. Luego le señaló una silla. «La máquina es mañosa», le advirtió. «Y yo también».
+P: Así empezaron las tardes a dos manos —o a cuatro—. La señora Irma dirigía: cortaba con la tijera grande que aún podía sostener, marcaba con tiza, decidía. La muchacha cosía. Algunas semanas después llegó otra vecina, que sabía bordar; luego un joven del pasaje, que arreglaba cierres. El taller se llenó de gente que no cobraba y de clientes que pagaban con pan amasado, con huevos, con conversaciones largas.
+P: La señora Irma murió en primavera. En el funeral, alguien propuso hacer una colecta para una corona. La señora Ruth tuvo otra idea. Al día siguiente, cada persona del barrio que tenía una prenda arreglada en el taller cosió en la solapa, en el puño o en la cintura, un botón sacado del frasco de vidrio.
+P: El taller sigue abierto. El letrero ahora dice «Arreglos en el día (más o menos)». Y cuando alguien pierde un botón, la muchacha mete la mano en el frasco sin mirar, y casi siempre saca uno que sirve.
+?: L | dato_explicito | 1 | ¿Entre qué lugares estaba el taller de la señora Irma?
++ Entre una botillería y una oficina de abogados.
+- Entre una panadería y una escuela. :: No se mencionan.
+- Entre dos talleres de costura. :: No se dice.
+- Entre una iglesia y una plaza. :: No se mencionan.
+= Párrafo 1: «entre una botillería y una oficina de abogados».
+?: L | dato_explicito | 4 | ¿Quién se dio cuenta primero de la enfermedad de la señora Irma?
++ La señora Ruth, la vecina de la botillería.
+- La hija de la señora Ruth. :: Ella llegó después.
+- Un joven del pasaje. :: Llegó semanas más tarde.
+- Un médico del barrio. :: No se menciona.
+= Párrafo 4: «Fue la vecina de la botillería, la señora Ruth, la que entendió primero».
+?: L | info_compite | 6 | ¿Qué hacía el joven del pasaje que llegó al taller?
++ Arreglaba cierres.
+- Bordaba. :: Eso hacía otra vecina.
+- Cosía a máquina. :: Eso hacía la hija de la señora Ruth.
+- Cortaba la tela. :: Eso lo hacía la señora Irma.
+= Párrafo 6: «un joven del pasaje, que arreglaba cierres».
+?: L | dato_explicito | 6 | ¿Cómo pagaban algunos clientes del taller?
++ Con pan amasado, huevos y conversaciones largas.
+- Con transferencias bancarias. :: No se menciona.
+- Con botones. :: Los botones son del frasco.
+- No pagaban nada. :: Pagaban de otras formas.
+= «clientes que pagaban con pan amasado, con huevos, con conversaciones largas».
+?: I | ironia | 1 | ¿Qué revela el letrero «Arreglos en el día» sobre la relación de la señora Irma con su barrio?
++ Que había una confianza y tolerancia mutuas que iban más allá del cumplimiento estricto.
+- Que la señora Irma engañaba a sus clientes. :: Nadie se sentía engañado.
+- Que el taller era el más rápido del barrio. :: Es irónico.
+- Que los clientes exigían rapidez. :: «nadie se quejaba».
+= El significado real del letrero era conocido y aceptado: muestra afecto y confianza.
+?: I | personaje | 1 | ¿Qué rol cumplía el taller en el barrio, además de la costura?
++ Era un lugar de encuentro, conversación y noticias.
+- Era una oficina de abogados. :: Esa era otra oficina.
+- Era una escuela formal de costura. :: No lo era.
+- Era un almacén. :: No lo era.
+= Se salía «con una opinión sobre el matrimonio, una receta… y la noticia de quién se había mudado».
+?: I | lenguaje_figurado | 2 | ¿Qué sugiere la idea de que los botones «se conocían entre ellos y se llamaban»?
++ La intuición y la experiencia de la señora Irma, presentadas con un toque mágico.
+- Que los botones eran de una misma tienda. :: Eran muy variados.
+- Que la señora Irma estaba confundida. :: No se sugiere.
+- Que los botones tenían nombres escritos. :: Es figurado.
+= Personifica los botones para explicar su habilidad casi intuitiva.
+?: I | motivacion | 3 | ¿Por qué la señora Irma inventaba excusas para rechazar trabajos?
++ Para ocultar que su enfermedad le impedía coser como antes.
+- Porque estaba aburrida del trabajo. :: No se sugiere.
+- Porque quería cobrar más. :: No se menciona.
+- Porque se iba a mudar. :: No se menciona.
+= Las excusas «no convencían a nadie»: escondía su dificultad.
+?: I | inferencia | 4 | ¿Qué significa «la paciencia rota de quien ya sabe que no lo va a lograr»?
++ Que la señora Irma estaba frustrada y consciente de su limitación.
+- Que había roto la aguja. :: No es literal.
+- Que siempre había sido impaciente. :: No se dice.
+- Que estaba enojada con la señora Ruth. :: No sabía que Ruth la observaba.
+= Expresa el cansancio de intentar algo que el cuerpo ya no permite.
+?: I | motivacion | 5 | ¿Por qué la hija de la señora Ruth llegó con «una excusa»?
++ Para ayudar sin herir el orgullo de la señora Irma.
+- Porque realmente no sabía coser. :: Aprendió en ese taller.
+- Porque quería quedarse con el taller. :: No se sugiere.
+- Porque su madre la castigó. :: No se menciona.
+= Fingir que necesitaba práctica evitaba que la señora Irma se sintiera dependiente.
+?: I | personaje | 5 | ¿Qué muestra la respuesta «La máquina es mañosa. Y yo también»?
++ Que la señora Irma acepta la ayuda con humor y sin perder su carácter.
+- Que rechaza a la muchacha. :: Le señala una silla.
+- Que la máquina está rota. :: Es una advertencia humorística.
+- Que está triste y resignada. :: Hay humor, no solo resignación.
+= Acepta tácitamente la ayuda y advierte con ironía sobre sí misma.
+?: I | tema | | ¿Cuál es el tema central del cuento?
++ La solidaridad comunitaria que sostiene a una persona y prolonga su legado.
+- La competencia entre comercios de una calle. :: No hay competencia.
+- Las dificultades económicas de un taller. :: No es el foco.
+- La importancia de la moda. :: No se trata de moda.
+= El barrio se organiza para acompañarla y mantener vivo el taller.
+?: E | simbolo | 7 | ¿Qué simboliza que los vecinos cosieran en su ropa un botón del frasco?
++ Que cada uno lleva consigo una parte de la señora Irma y de lo que ella unió.
+- Que querían vender los botones. :: No hay venta.
+- Que el frasco estaba demasiado lleno. :: No es el sentido.
+- Que la ropa estaba rota. :: Era un homenaje.
+= Reemplaza la corona por un gesto que la mantiene presente en la vida diaria del barrio.
+?: E | estructura | 8 | ¿Qué efecto produce que el final repita la escena del frasco del párrafo 2?
++ Muestra la continuidad del legado: la muchacha ahora ocupa el lugar de la señora Irma.
+- Indica que no pasó el tiempo. :: Sí pasó: la señora Irma murió.
+- Muestra que la muchacha copia sin entender. :: Sugiere que heredó su saber.
+- Confunde al lector sobre quién narra. :: No hay confusión.
+= Estructura circular: el mismo gesto, nuevas manos.
+?: E | cambio | 8 | ¿Qué sugiere el cambio del letrero a «Arreglos en el día (más o menos)»?
++ Que el taller mantiene el humor y la honestidad del espíritu original.
+- Que el taller ahora es más rápido. :: Lo contrario.
+- Que cambiaron los dueños por abogados. :: No se dice.
+- Que el taller cerrará pronto. :: «sigue abierto».
+= El paréntesis hace explícita, con humor, la broma que el barrio ya entendía.
+?: E | narrador | | ¿Qué tipo de narrador predomina en el cuento?
++ Un narrador en tercera persona que conoce el barrio y relata con tono afectuoso.
+- Un narrador protagonista, la señora Irma. :: Se habla de ella en tercera persona.
+- Un narrador testigo identificado como la señora Ruth. :: Ruth aparece en tercera persona.
+- Un narrador que solo dialoga. :: Hay narración y descripción.
+= Narra desde fuera, con conocimiento de los hechos y cercanía emocional.
+@vocab
+liquidación | Documento que detalla el pago de un sueldo. | comprobante | Revisa tu liquidación. |
+haber | Cantidad que se recibe o se gana. | ingreso | Los haberes del mes. | descuento
+cotización | Aporte obligatorio a un sistema de seguridad social. | aporte | La cotización de salud. |
+imponible | Sobre lo que se calculan cotizaciones o impuestos. | gravable | Un haber imponible. | exento
+gratificación | Pago adicional al sueldo. | bonificación | La gratificación anual. |
+fiscalización | Control del cumplimiento de normas. | supervisión | Organismos de fiscalización. |
+persistir | Mantenerse en el tiempo. | perdurar | Si el problema persiste. | cesar
+presupuesto | Cálculo de ingresos y gastos. | plan de gastos | El presupuesto familiar. |
+descosido | Que se le soltó la costura. | roto | Un pantalón descosido. | cosido
+nácar | Material brillante del interior de algunas conchas. | madreperla | Botones de nácar. |
+enhebrar | Pasar el hilo por el ojo de la aguja. | ensartar | Intentaba enhebrar una aguja. |
+mañoso | Que funciona con caprichos o dificultades. | caprichoso | La máquina es mañosa. | dócil
+colecta | Reunión de dinero para un fin. | recaudación | Hacer una colecta. |
+solapa | Parte del cuello de una chaqueta doblada hacia afuera. | doblez | Un botón en la solapa. |
+legado | Lo que alguien deja a quienes vienen después. | herencia | El legado de la señora Irma. |
+solidaridad | Apoyo mutuo entre personas. | fraternidad | La solidaridad del barrio. | egoísmo
+tácito | Que se entiende sin decirse. | implícito | Un acuerdo tácito. | explícito
+@orto
+liquidación | liquidasión ; liquidacion | Aguda terminada en n: lleva tilde; -ción. | ¿Cuál palabra está bien escrita?
+cotización | cotizasión ; cotisación | Cotización: z y -ción con tilde. | ¿Cuál palabra está bien escrita?
+haberes | averes ; havéres | Haber se escribe con h y b. | Los ___ del mes suman $ 1.040.000.
+enhebrar | enebrar ; enheblar | Enhebrar lleva h intercalada. | ¿Cuál palabra está bien escrita?
+descosido | descocido ; deskosido | Descoser: con s (coser = unir con hilo). | Un pantalón ___.
+coser | cocer ; cozer | Coser (con hilo) se escribe con s; cocer (cocinar), con c. | La muchacha aprendió a ___ en el taller.
+Al día siguiente, cada persona del barrio cosió un botón. | Al día siguiente cada persona, del barrio cosió un botón. ; Al día siguiente, cada persona del barrio, cosió un botón. | No se separa el sujeto del verbo con coma. | ¿Cuál oración está bien puntuada?
+remuneración | renumeración ; remuneracion | Remuneración (no «renumeración»). | ¿Cuál palabra está bien escrita?
+previsional | previcional ; prebisional | Previsional con v y s. | ¿Cuál palabra está bien escrita?
+cesantía | sesantía ; cesantia | Cesantía con c y tilde en el hiato. | ¿Cuál palabra está bien escrita?
+extraordinario | estraordinario ; extraordinário | Extra- con x. | ¿Cuál palabra está bien escrita?
+préstamo | prestamo ; préztamo | Esdrújula (sustantivo): lleva tilde. | Pidió un ___ al banco.
+asignación | asinación ; asignacion | Asignación: gn y tilde. | ¿Cuál palabra está bien escrita?
+haya | halla ; aya | Haya (haber); halla (hallar). | Revise que no ___ errores en su liquidación.
+halla | haya ; aya | Halla (encontrar). | Si se ___ un error, converse con remuneraciones.
+a ver | haber ; aver | «A ver» = mirar o comprobar. | Vamos ___ si coinciden las horas extra.
+Estimado señor: | Estimado señor, ; Estimado señor; | En cartas formales, el saludo va seguido de dos puntos. | ¿Cómo comienza una carta de reclamo?
+vigente | bigente ; vijente | Vigente con v y g. | La normativa ___.
+efectivamente | efectibamente ; efectívamente | Adverbio en -mente sin tilde si el adjetivo no la lleva. | La cifra que ___ llega a la cuenta.
+colación | colasión ; colacion | Colación: c y tilde. | ¿Cuál palabra está bien escrita?

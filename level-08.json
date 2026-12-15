@@ -1,0 +1,1050 @@
+{
+ "level": "L08",
+ "texts": [
+  {
+   "id": "L08-T001",
+   "n": 1,
+   "title": "El caso de la bicicleta invisible",
+   "type": "Relato policial",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "El lunes por la mañana, la bicicleta roja de Matías Fuentes desapareció del estacionamiento del Liceo Bicentenario de Talca. El candado estaba intacto, tirado en el suelo, y nadie había visto nada. La inspectora general, la señora Gálvez, me llamó a su oficina porque, según ella, yo era «la única persona del liceo que lee novelas policiales en los recreos».",
+    "—Tienes hasta el viernes, Florencia —me dijo—. Después llamo a Carabineros.",
+    "Empecé por lo básico: hablar con los testigos que no habían visto nada. El auxiliar, don Héctor, aseguró que a las ocho en punto había cerrado el portón principal, como todos los días. La señora del kiosco recordó que esa mañana había llovido fuerte entre las siete y media y las ocho y cuarto. Y Benjamín, el mejor amigo de Matías, juró que el domingo la bicicleta tenía el neumático trasero pinchado.",
+    "Esa última declaración me dio vueltas toda la tarde. ¿Quién se roba una bicicleta con un neumático pinchado? Volví al estacionamiento y miré el suelo con atención. Bajo el techo había polvo seco; afuera, barro. Encontré una sola huella de neumático en el barro: salía del estacionamiento hacia la sala de talleres, no hacia la calle. Y era una huella extraña: una línea continua y, al lado, una línea más ancha y aplastada.",
+    "El jueves fui a la sala de talleres. El profesor de tecnología, el señor Rojas, estaba reparando una bicicleta roja con el neumático nuevo. —Me la trajo Matías el lunes temprano —explicó—. Me pidió que la arreglara para el campeonato del sábado y que no le dijera a nadie: quería sorprender a su equipo.",
+    "Matías se había olvidado de avisar, y cuando volvió al estacionamiento a buscar su mochila y no vio la bicicleta, pensó que se la habían robado. El candado lo había dejado él mismo en el suelo.",
+    "Cuando le conté todo a la señora Gálvez, se rió tanto que tuvo que sacarse los anteojos. —Caso cerrado —dijo—. Aunque el verdadero misterio es cómo alguien olvida algo que hizo hace dos horas."
+   ],
+   "glossary": [
+    [
+     "inspectora general",
+     "persona encargada de la disciplina en un liceo"
+    ],
+    [
+     "testigo",
+     "persona que vio o sabe algo de un hecho"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L08-T001-Q1",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 1,
+     "stem": "¿Quién narra la historia?",
+     "why": "Se identifica como Florencia y narra en primera persona.",
+     "options": [
+      "Matías Fuentes, el dueño de la bicicleta.",
+      "La señora Gálvez, la inspectora general.",
+      "Un narrador que no participa.",
+      "Florencia, una estudiante aficionada a las novelas policiales."
+     ],
+     "answer": 3,
+     "distractors": [
+      "La historia se cuenta desde otra persona.",
+      "Ella le encarga el caso a la narradora.",
+      "La narradora dice «me llamó», «empecé»: participa.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T001-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "Según la señora del kiosco, ¿cuándo llovió fuerte el lunes?",
+     "why": "El párrafo 3: «había llovido fuerte entre las siete y media y las ocho y cuarto».",
+     "options": [
+      "A las ocho en punto.",
+      "Entre las siete y media y las ocho y cuarto.",
+      "El domingo en la tarde.",
+      "Durante el recreo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es la hora en que don Héctor cerró el portón.",
+      "",
+      "El domingo es cuando Benjamín vio el neumático pinchado.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T001-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Hacia dónde iba la huella del neumático?",
+     "why": "El párrafo 4: «salía del estacionamiento hacia la sala de talleres».",
+     "options": [
+      "Hacia el kiosco.",
+      "Hacia la oficina de la inspectora.",
+      "Hacia la sala de talleres.",
+      "Hacia la calle."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No se menciona.",
+      "",
+      "Florencia aclara que «no hacia la calle»."
+     ]
+    },
+    {
+     "id": "L08-T001-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué la huella tenía una línea continua y otra «más ancha y aplastada»?",
+     "why": "Un neumático desinflado deja una marca más ancha: coincide con lo que dijo Benjamín.",
+     "options": [
+      "Porque el barro era de dos colores.",
+      "Porque eran dos bicicletas distintas.",
+      "Porque la llevaban sobre un auto.",
+      "Porque la bicicleta tenía un neumático pinchado."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se relaciona con el ancho.",
+      "Era una sola huella.",
+      "No habría huella de neumático.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T001-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué la lluvia es una pista importante?",
+     "why": "La huella solo pudo verse en el barro formado por la lluvia de esa mañana.",
+     "options": [
+      "Porque la lluvia borró todas las pistas.",
+      "Porque el ladrón se mojó.",
+      "Porque el portón se cerró por la lluvia.",
+      "Porque gracias al barro quedó marcada la huella hacia los talleres."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Al contrario, dejó una huella.",
+      "No hubo ladrón.",
+      "Se cerró por horario.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T001-Q6",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 5,
+     "stem": "¿Por qué Matías le pidió al profesor que no le dijera a nadie?",
+     "why": "El profesor cuenta: «quería sorprender a su equipo».",
+     "options": [
+      "Porque quería sorprender a su equipo en el campeonato.",
+      "Porque la bicicleta no era suya.",
+      "Porque quería engañar a la inspectora.",
+      "Porque tenía miedo de que lo castigaran."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Era su bicicleta.",
+      "Simplemente olvidó avisar.",
+      "No se menciona miedo."
+     ]
+    },
+    {
+     "id": "L08-T001-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "stem": "¿Qué se puede concluir del caso?",
+     "why": "Matías llevó su bicicleta a reparar y luego olvidó que lo había hecho.",
+     "options": [
+      "El profesor Rojas robó la bicicleta.",
+      "Don Héctor se llevó la bicicleta.",
+      "No hubo robo: fue un malentendido causado por un olvido.",
+      "Benjamín mintió sobre el neumático."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Se la llevó Matías para que la reparara.",
+      "Él solo cerró el portón.",
+      "",
+      "Su dato resultó verdadero y clave."
+     ]
+    },
+    {
+     "id": "L08-T001-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 6,
+     "stem": "¿Qué función cumple el párrafo 6?",
+     "why": "Aclara la confusión: Matías olvidó avisar y él mismo dejó el candado.",
+     "options": [
+      "Presenta el misterio.",
+      "Muestra la investigación en el lugar.",
+      "Describe a los testigos.",
+      "Explica cómo se produjo el malentendido."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Eso hace el párrafo 1.",
+      "Eso hace el párrafo 4.",
+      "Eso hace el párrafo 3.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T001-Q9",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 7,
+     "stem": "¿Qué efecto produce el comentario final de la señora Gálvez?",
+     "why": "Llamar «misterio» a un olvido es una ironía que termina el cuento con humor.",
+     "options": [
+      "Anuncia que llamará a Carabineros.",
+      "Abre un nuevo misterio por resolver.",
+      "Muestra que está enojada con Florencia.",
+      "Le da un cierre humorístico al relato."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El caso ya está cerrado.",
+      "Lo dice en broma.",
+      "Se ríe.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T001-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué rasgo del relato policial se cumple en este texto?",
+     "why": "Florencia investiga, interroga testigos, analiza huellas y llega a una conclusión lógica.",
+     "options": [
+      "El misterio queda sin resolver.",
+      "Un detective reúne pistas y testimonios para resolver un enigma.",
+      "Hay persecuciones con autos.",
+      "El culpable confiesa al principio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Se resuelve.",
+      "",
+      "No las hay.",
+      "No hay culpable ni confesión."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08-T002",
+   "n": 2,
+   "title": "Dos miradas sobre los perros comunitarios",
+   "type": "Textos múltiples",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Texto 1. Noticia"
+    },
+    "VALPARAÍSO. Según un catastro municipal, en la comuna viven cerca de 3.000 perros comunitarios, es decir, animales sin dueño que son alimentados y cuidados por los vecinos de un sector. Desde enero, la municipalidad ha esterilizado a 800 de ellos y planea instalar casetas en diez plazas.",
+    "La ley chilena de tenencia responsable reconoce a los perros comunitarios y establece que la municipalidad debe velar por su bienestar. La Junta de Vecinos del cerro Alegre valoró la medida; sin embargo, un grupo de comerciantes del plan pidió retirar a los animales de la zona turística.",
+    {
+     "type": "heading",
+     "text": "Texto 2. Carta al director"
+    },
+    "Señor director: Como vecina del cerro Alegre, quiero defender a nuestros perros comunitarios. Pirata, Canela y el Viejo nos acompañan hace años; los niños los conocen por su nombre y ellos cuidan las calles en la noche mejor que cualquier alarma.",
+    "Los comerciantes que piden retirarlos olvidan que un perro esterilizado, vacunado y alimentado no es un problema, sino parte de la comunidad. Quitarlos de su barrio sería cruel e inútil: otros animales sin control ocuparían su lugar. Lo que necesitamos es más apoyo para cuidarlos, no menos.",
+    "Marta Cifuentes, Valparaíso."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L08-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuántos perros comunitarios ha esterilizado la municipalidad desde enero?",
+     "why": "El texto 1: «la municipalidad ha esterilizado a 800 de ellos».",
+     "options": [
+      "800",
+      "3",
+      "3.000",
+      "10"
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son los perros que nombra la vecina.",
+      "Es el total de perros comunitarios estimados.",
+      "Son las plazas donde se instalarán casetas."
+     ]
+    },
+    {
+     "id": "L08-T002-Q2",
+     "skill": "localizar",
+     "task": "comparar_textos",
+     "stem": "¿Qué información aparece SOLO en el texto 2?",
+     "why": "Solo la carta nombra a Pirata, Canela y el Viejo.",
+     "options": [
+      "Los nombres de algunos perros comunitarios.",
+      "La cantidad de perros en la comuna.",
+      "Que los comerciantes piden retirar a los perros.",
+      "Que existe una ley de tenencia responsable."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Solo aparece en el texto 1.",
+      "Aparece en ambos textos.",
+      "Solo aparece en el texto 1."
+     ]
+    },
+    {
+     "id": "L08-T002-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué pidió el grupo de comerciantes?",
+     "why": "El texto 1: «pidió retirar a los animales de la zona turística».",
+     "options": [
+      "Construir más casetas.",
+      "Vacunar a todos los perros.",
+      "Retirar a los perros de la zona turística.",
+      "Ponerles nombre a los perros."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso planea la municipalidad.",
+      "No es lo que piden.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T002-Q4",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 1,
+     "stem": "Según el texto 1, ¿qué es un perro comunitario?",
+     "why": "La noticia lo define: «animales sin dueño que son alimentados y cuidados por los vecinos».",
+     "options": [
+      "Un perro de raza de un club canino.",
+      "Un perro abandonado que nadie alimenta.",
+      "Un perro que pertenece a la municipalidad.",
+      "Un perro sin dueño cuidado por los vecinos de un sector."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se dice eso.",
+      "Los vecinos sí lo alimentan.",
+      "La municipalidad vela por su bienestar, pero no es su dueña.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T002-Q5",
+     "skill": "interpretar",
+     "task": "comparar_textos",
+     "stem": "¿En qué se diferencian ambos textos?",
+     "why": "La noticia presenta hechos y posiciones; la carta argumenta a favor de los perros.",
+     "options": [
+      "Ambos critican a la municipalidad.",
+      "El texto 1 informa sobre el tema y el texto 2 defiende una postura.",
+      "El texto 1 opina y el texto 2 entrega solo datos.",
+      "Ambos piden retirar a los perros."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Ninguno la critica.",
+      "",
+      "Es al revés.",
+      "La carta se opone a eso."
+     ]
+    },
+    {
+     "id": "L08-T002-Q6",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 4,
+     "stem": "¿Qué argumento usa la vecina para oponerse al retiro de los perros?",
+     "why": "El párrafo 4: «Quitarlos sería cruel e inútil: otros animales sin control ocuparían su lugar».",
+     "options": [
+      "Que los perros traen turistas.",
+      "Que la ley prohíbe tocarlos.",
+      "Que otros animales sin control ocuparían su lugar.",
+      "Que los perros son de raza fina."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo menciona.",
+      "No usa ese argumento.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T002-Q7",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué quiere decir la vecina con que los perros cuidan las calles «mejor que cualquier alarma»?",
+     "why": "Es una comparación que destaca el valor de los perros como protectores.",
+     "options": [
+      "Que el barrio no tiene alarmas.",
+      "Que las alarmas son ruidosas.",
+      "Que los perros avisan y protegen al barrio de manera muy eficaz.",
+      "Que los perros tienen alarmas en el collar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo afirma.",
+      "No es el sentido.",
+      "",
+      "Es una comparación."
+     ]
+    },
+    {
+     "id": "L08-T002-Q8",
+     "skill": "evaluar",
+     "task": "postura",
+     "stem": "¿Cuál es la postura de Marta Cifuentes?",
+     "why": "«quiero defender a nuestros perros comunitarios… necesitamos más apoyo».",
+     "options": [
+      "Está de acuerdo con los comerciantes.",
+      "Pide que la municipalidad no gaste dinero en perros.",
+      "No tiene opinión clara.",
+      "Defiende que los perros comunitarios se queden y reciban más apoyo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se opone a ellos.",
+      "Pide más apoyo.",
+      "Su opinión es explícita.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T002-Q9",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 2,
+     "stem": "¿Para qué la noticia menciona la ley de tenencia responsable?",
+     "why": "La ley da contexto: explica por qué el municipio debe velar por su bienestar.",
+     "options": [
+      "Para criticar a los vecinos.",
+      "Para mostrar que la municipalidad tiene obligaciones con estos perros.",
+      "Para contar cómo se escribió la ley.",
+      "Para apoyar la petición de los comerciantes."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No critica a nadie.",
+      "",
+      "No da esa información.",
+      "La ley protege a los perros."
+     ]
+    },
+    {
+     "id": "L08-T002-Q10",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 3,
+     "stem": "¿Por qué la autora de la carta nombra a Pirata, Canela y el Viejo?",
+     "why": "Nombrarlos los humaniza y emociona al lector: un recurso persuasivo.",
+     "options": [
+      "Para pedir que alguien los adopte.",
+      "Para generar cercanía y mostrar que son parte de la comunidad.",
+      "Para denunciar que muerden.",
+      "Para informar cuántos perros hay."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo pide.",
+      "",
+      "Dice lo contrario.",
+      "Esa cifra está en la noticia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08-T003",
+   "n": 3,
+   "title": "Una visita inesperada (fragmento de comedia)",
+   "type": "Comedia",
+   "genre": "dramático",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "(Living de la familia Pérez. Muebles cubiertos con sábanas porque están pintando. Suena el timbre. Entra la MAMÁ corriendo con un rodillo en la mano.)",
+    "MAMÁ.— ¡Es la tía Gertrudis! ¡Llegó un día antes! ¡Y la casa está patas arriba!",
+    "PAPÁ.— (Saliendo de debajo de una sábana, con la cara llena de pintura.) Tranquila, mujer. Le decimos que estamos haciendo una obra de arte moderno.",
+    "HIJA.— (Entrando con el perro, que tiene una pata azul.) Mamá, el Chascón pisó la pintura y dejó huellas hasta en el techo.",
+    "MAMÁ.— ¿En el techo? ¡Eso es imposible!",
+    "HIJA.— Bueno, se subió a la escalera. Es un perro muy ambicioso.",
+    "(Vuelve a sonar el timbre, esta vez más largo.)",
+    "PAPÁ.— (Solemne.) Familia, ha llegado el momento. Hija, esconde al perro. Mujer, sonríe. Yo me encargo de la tía. (Abre la puerta con una gran sonrisa. Entra la TÍA GERTRUDIS, elegantísima, con un abrigo de piel blanca.)",
+    "TÍA GERTRUDIS.— ¡Queridos! Vine antes porque quería ayudarlos a pintar. (Ve las huellas azules.) ¡Oh, qué originales! ¿Las hizo un artista?",
+    "(El CHASCÓN escapa de los brazos de la HIJA, corre hacia la tía y salta sobre su abrigo blanco. Silencio absoluto.)",
+    "TÍA GERTRUDIS.— (Mirándose el abrigo lleno de huellas azules.) Bueno… ahora sí soy una obra de arte moderno.",
+    "(Todos se miran y estallan en carcajadas.)"
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L08-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué los muebles están cubiertos con sábanas?",
+     "why": "La acotación inicial: «Muebles cubiertos con sábanas porque están pintando».",
+     "options": [
+      "Porque se van de viaje.",
+      "Porque llegó la tía.",
+      "Porque el perro los ensucia.",
+      "Porque están pintando la casa."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona un viaje.",
+      "Ya estaban cubiertos antes.",
+      "El perro se ensucia después.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T003-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿De qué color es la pintura que pisó el Chascón?",
+     "why": "La hija entra «con el perro, que tiene una pata azul».",
+     "options": [
+      "Verde",
+      "Azul",
+      "Roja",
+      "Blanca"
+     ],
+     "answer": 1,
+     "distractors": [
+      "No aparece.",
+      "",
+      "No aparece.",
+      "Blanco es el abrigo de la tía."
+     ]
+    },
+    {
+     "id": "L08-T003-Q3",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 1,
+     "stem": "¿Qué función cumplen los textos entre paréntesis?",
+     "why": "Son acotaciones: guían la puesta en escena.",
+     "options": [
+      "Mostrar lo que piensa el autor del público.",
+      "Reemplazar los diálogos.",
+      "Contar lo que pasó antes de la obra.",
+      "Indicar el escenario, las acciones y la actitud de los personajes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Son acotaciones para la representación.",
+      "Acompañan los diálogos.",
+      "Describen lo que ocurre en escena.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T003-Q4",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 7,
+     "stem": "¿Cómo es el papá, según sus intervenciones?",
+     "why": "Bromea («obra de arte moderno») y actúa con solemnidad cómica.",
+     "options": [
+      "Desinteresado en la visita.",
+      "Muy serio y enojado.",
+      "Exagerado y con sentido del humor, aunque intenta mantener la calma.",
+      "Tímido y callado."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Se encarga de recibir a la tía.",
+      "Bromea con el «arte moderno».",
+      "",
+      "Toma el mando de la situación."
+     ]
+    },
+    {
+     "id": "L08-T003-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué significa que la casa esté «patas arriba»?",
+     "why": "«Patas arriba» es una expresión coloquial para un gran desorden.",
+     "options": [
+      "Que el perro está jugando.",
+      "Que está muy desordenada.",
+      "Que los muebles están al revés.",
+      "Que la casa es muy antigua."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el sentido.",
+      "",
+      "Es una expresión figurada.",
+      "No se relaciona."
+     ]
+    },
+    {
+     "id": "L08-T003-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 9,
+     "stem": "¿Qué provoca el «silencio absoluto»?",
+     "why": "La acotación lo muestra: el Chascón salta sobre el abrigo y todos quedan en silencio.",
+     "options": [
+      "Que la tía llegue un día antes.",
+      "Que el papá abra la puerta.",
+      "Que el perro salte con las patas azules sobre el abrigo blanco de la tía.",
+      "Que la mamá deje caer el rodillo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso ocurrió antes.",
+      "No genera silencio.",
+      "",
+      "No ocurre."
+     ]
+    },
+    {
+     "id": "L08-T003-Q7",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 6,
+     "stem": "¿Qué efecto tiene que la hija diga que el perro es «muy ambicioso»?",
+     "why": "Atribuir ambición a un perro que sube escaleras es un recurso cómico.",
+     "options": [
+      "Produce humor al atribuirle al perro una cualidad humana exagerada.",
+      "Indica que el perro está enfermo.",
+      "Muestra que la hija está asustada.",
+      "Explica que el perro es peligroso."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se dice.",
+      "Lo dice con humor.",
+      "No es peligroso."
+     ]
+    },
+    {
+     "id": "L08-T003-Q8",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿Cuál es el conflicto principal de la escena?",
+     "why": "Todos se esfuerzan por disimular el caos ante la tía Gertrudis.",
+     "options": [
+      "La familia intenta ocultar el desorden ante una visita importante.",
+      "El papá y la mamá discuten por la pintura.",
+      "La hija quiere regalar al perro.",
+      "La tía quiere quedarse a vivir con la familia."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No discuten.",
+      "No lo plantea.",
+      "No lo dice."
+     ]
+    },
+    {
+     "id": "L08-T003-Q9",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 10,
+     "stem": "¿Por qué el final es cómico?",
+     "why": "La frase de la tía retoma la excusa inicial y la convierte en realidad: un remate humorístico.",
+     "options": [
+      "Porque el perro se pierde.",
+      "Porque la tía se enoja mucho.",
+      "Porque la familia es castigada.",
+      "Porque la tía repite con ironía la broma del papá sobre el arte moderno."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se pierde.",
+      "Lo toma con humor.",
+      "Nadie es castigado.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T003-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué característica de la comedia aparece en este fragmento?",
+     "why": "La comedia exagera lo cotidiano para hacer reír y tiene un final feliz.",
+     "options": [
+      "Un héroe que muere al final.",
+      "Un lenguaje solemne y triste.",
+      "Un conflicto entre dioses.",
+      "Situaciones cotidianas exageradas que terminan bien."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es propio de la tragedia.",
+      "El tono es humorístico.",
+      "No aparece.",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "intacto",
+   "Que no ha sido tocado ni dañado.",
+   "íntegro",
+   "El candado estaba intacto.",
+   "dañado"
+  ],
+  [
+   "testigo",
+   "Persona que vio un hecho.",
+   "observador",
+   "Los testigos no vieron nada.",
+   ""
+  ],
+  [
+   "declaración",
+   "Lo que alguien afirma sobre un hecho.",
+   "testimonio",
+   "Su declaración fue clave.",
+   ""
+  ],
+  [
+   "enigma",
+   "Algo difícil de entender o resolver.",
+   "misterio",
+   "Florencia resolvió el enigma.",
+   "solución"
+  ],
+  [
+   "deducir",
+   "Llegar a una conclusión a partir de pistas.",
+   "inferir",
+   "Dedujo quién se llevó la bicicleta.",
+   ""
+  ],
+  [
+   "malentendido",
+   "Error al entender algo.",
+   "confusión",
+   "Todo fue un malentendido.",
+   "acuerdo"
+  ],
+  [
+   "catastro",
+   "Registro o recuento oficial.",
+   "censo",
+   "El catastro contó 3.000 perros.",
+   ""
+  ],
+  [
+   "esterilizar",
+   "Operar a un animal para que no tenga crías.",
+   "castrar",
+   "Esterilizaron a 800 perros.",
+   ""
+  ],
+  [
+   "velar",
+   "Cuidar con atención.",
+   "vigilar",
+   "Velar por su bienestar.",
+   "descuidar"
+  ],
+  [
+   "bienestar",
+   "Estado de estar bien.",
+   "comodidad",
+   "El bienestar animal.",
+   "malestar"
+  ],
+  [
+   "cruel",
+   "Que hace sufrir.",
+   "despiadado",
+   "Sería cruel quitarlos.",
+   "compasivo"
+  ],
+  [
+   "inútil",
+   "Que no sirve.",
+   "ineficaz",
+   "Sería una medida inútil.",
+   "útil"
+  ],
+  [
+   "solemne",
+   "Serio y formal.",
+   "ceremonioso",
+   "El papá habló en tono solemne.",
+   "informal"
+  ],
+  [
+   "ambicioso",
+   "Que desea lograr mucho.",
+   "aspirante",
+   "Un perro ambicioso.",
+   "conformista"
+  ],
+  [
+   "elegante",
+   "Que viste con buen gusto.",
+   "distinguido",
+   "La tía llegó elegantísima.",
+   "desaliñado"
+  ],
+  [
+   "estallar",
+   "Ocurrir de golpe con fuerza.",
+   "explotar",
+   "Estallaron en carcajadas.",
+   ""
+  ],
+  [
+   "ironía",
+   "Decir algo dando a entender otra cosa.",
+   "sarcasmo",
+   "Habló con ironía.",
+   ""
+  ],
+  [
+   "comunidad",
+   "Grupo de personas que conviven.",
+   "vecindario",
+   "Parte de la comunidad.",
+   ""
+  ],
+  [
+   "retirar",
+   "Quitar algo de un lugar.",
+   "sacar",
+   "Retirar a los perros.",
+   "colocar"
+  ],
+  [
+   "estereotipo",
+   "Idea simplificada y fija sobre un grupo.",
+   "prejuicio",
+   "Los estereotipos en la publicidad.",
+   ""
+  ],
+  [
+   "temprano",
+   "Antes de lo habitual.",
+   "pronto",
+   "La tía llegó temprano.",
+   "tarde"
+  ],
+  [
+   "reparar",
+   "Arreglar algo roto.",
+   "arreglar",
+   "Reparó la bicicleta.",
+   "romper"
+  ]
+ ],
+ "ortho": [
+  [
+   "inspectora",
+   [
+    "ispectora",
+    "inspetora"
+   ],
+   "Inspector se escribe con ns y ct.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "policial",
+   [
+    "polisial",
+    "policíal"
+   ],
+   "Policial se escribe con c y sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "neumático",
+   [
+    "neumatico",
+    "nehumático"
+   ],
+   "Neumático es esdrújula: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "huella",
+   [
+    "güella",
+    "uella"
+   ],
+   "Las palabras que empiezan con hue llevan h.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Según un catastro municipal, viven 3.000 perros.",
+   [
+    "Según un catastro municipal viven 3.000 perros.",
+    "Según, un catastro municipal viven 3.000 perros."
+   ],
+   "Cuando la oración empieza con un complemento largo, va coma antes del verbo principal.",
+   "¿Qué oración está bien puntuada?"
+  ],
+  [
+   "Señor director:",
+   [
+    "Señor director,",
+    "Señor director",
+    ""
+   ],
+   "En las cartas, el saludo va seguido de dos puntos.",
+   "¿Cómo se escribe el saludo de una carta formal?"
+  ],
+  [
+   "llegó",
+   [
+    "yegó",
+    "llego"
+   ],
+   "Llegó (pasado) es aguda en vocal: lleva tilde.",
+   "La tía ___ un día antes. ¿Qué palabra va?"
+  ],
+  [
+   "abrigo",
+   [
+    "avrigo",
+    "abrijo"
+   ],
+   "Abrigo se escribe con b y g.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "esconde",
+   [
+    "escóndete",
+    "ezconde"
+   ],
+   "Esconde va sin tilde (grave terminada en vocal).",
+   "Hija, ___ al perro. ¿Qué palabra va?"
+  ],
+  [
+   "ahí",
+   [
+    "ay",
+    "hay"
+   ],
+   "«Ahí» indica lugar.",
+   "El candado estaba ___, en el suelo. ¿Qué palabra va?"
+  ],
+  [
+   "bicicleta",
+   [
+    "bisicleta",
+    "vicicleta"
+   ],
+   "Bicicleta: b inicial y c.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "investigar",
+   [
+    "investijar",
+    "imvestigar"
+   ],
+   "Antes de v se escribe n.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "comedia",
+   [
+    "comédia",
+    "komedia"
+   ],
+   "Grave terminada en vocal: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "acotación",
+   [
+    "acotasión",
+    "acotacion"
+   ],
+   "Acotación: c y tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "carcajadas",
+   [
+    "carcajadaz",
+    "carcajádas"
+   ],
+   "Grave terminada en s: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "comunitario",
+   [
+    "comunitário",
+    "konunitario"
+   ],
+   "Comunitario: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "esterilizar",
+   [
+    "esterilisar",
+    "ezterilizar"
+   ],
+   "Los verbos en -izar se escriben con z.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "vacunado",
+   [
+    "bacunado",
+    "vacunádo"
+   ],
+   "Vacuna se escribe con v.",
+   "Un perro esterilizado y ___."
+  ],
+  [
+   "echo",
+   [
+    "hecho",
+    "ehco"
+   ],
+   "«Echo» (de echar) va sin h.",
+   "Le ___ la culpa al perro. ¿Qué palabra va?"
+  ],
+  [
+   "hecho",
+   [
+    "echo",
+    "ecjo"
+   ],
+   "«Hecho» (de hacer) lleva h.",
+   "Lo que ha ___ la municipalidad es valioso."
+  ]
+ ]
+}

@@ -1,0 +1,256 @@
+@nivel L08
+@texto 1 | El caso de la bicicleta invisible | Relato policial | narrativo | continuo
+P: El lunes por la mañana, la bicicleta roja de Matías Fuentes desapareció del estacionamiento del Liceo Bicentenario de Talca. El candado estaba intacto, tirado en el suelo, y nadie había visto nada. La inspectora general, la señora Gálvez, me llamó a su oficina porque, según ella, yo era «la única persona del liceo que lee novelas policiales en los recreos».
+P: —Tienes hasta el viernes, Florencia —me dijo—. Después llamo a Carabineros.
+P: Empecé por lo básico: hablar con los testigos que no habían visto nada. El auxiliar, don Héctor, aseguró que a las ocho en punto había cerrado el portón principal, como todos los días. La señora del kiosco recordó que esa mañana había llovido fuerte entre las siete y media y las ocho y cuarto. Y Benjamín, el mejor amigo de Matías, juró que el domingo la bicicleta tenía el neumático trasero pinchado.
+P: Esa última declaración me dio vueltas toda la tarde. ¿Quién se roba una bicicleta con un neumático pinchado? Volví al estacionamiento y miré el suelo con atención. Bajo el techo había polvo seco; afuera, barro. Encontré una sola huella de neumático en el barro: salía del estacionamiento hacia la sala de talleres, no hacia la calle. Y era una huella extraña: una línea continua y, al lado, una línea más ancha y aplastada.
+P: El jueves fui a la sala de talleres. El profesor de tecnología, el señor Rojas, estaba reparando una bicicleta roja con el neumático nuevo. —Me la trajo Matías el lunes temprano —explicó—. Me pidió que la arreglara para el campeonato del sábado y que no le dijera a nadie: quería sorprender a su equipo.
+P: Matías se había olvidado de avisar, y cuando volvió al estacionamiento a buscar su mochila y no vio la bicicleta, pensó que se la habían robado. El candado lo había dejado él mismo en el suelo.
+P: Cuando le conté todo a la señora Gálvez, se rió tanto que tuvo que sacarse los anteojos. —Caso cerrado —dijo—. Aunque el verdadero misterio es cómo alguien olvida algo que hizo hace dos horas.
+GLOS: inspectora general = persona encargada de la disciplina en un liceo
+GLOS: testigo = persona que vio o sabe algo de un hecho
+?: L | personaje | 1 | ¿Quién narra la historia?
++ Florencia, una estudiante aficionada a las novelas policiales.
+- La señora Gálvez, la inspectora general. :: Ella le encarga el caso a la narradora.
+- Matías Fuentes, el dueño de la bicicleta. :: La historia se cuenta desde otra persona.
+- Un narrador que no participa. :: La narradora dice «me llamó», «empecé»: participa.
+= Se identifica como Florencia y narra en primera persona.
+?: L | info_compite | 3 | Según la señora del kiosco, ¿cuándo llovió fuerte el lunes?
++ Entre las siete y media y las ocho y cuarto.
+- A las ocho en punto. :: Es la hora en que don Héctor cerró el portón.
+- El domingo en la tarde. :: El domingo es cuando Benjamín vio el neumático pinchado.
+- Durante el recreo. :: No se menciona.
+= El párrafo 3: «había llovido fuerte entre las siete y media y las ocho y cuarto».
+?: L | info_compite | 4 | ¿Hacia dónde iba la huella del neumático?
++ Hacia la sala de talleres.
+- Hacia la calle. :: Florencia aclara que «no hacia la calle».
+- Hacia el kiosco. :: No se menciona.
+- Hacia la oficina de la inspectora. :: No se menciona.
+= El párrafo 4: «salía del estacionamiento hacia la sala de talleres».
+?: I | inferencia_local | 4 | ¿Por qué la huella tenía una línea continua y otra «más ancha y aplastada»?
++ Porque la bicicleta tenía un neumático pinchado.
+- Porque eran dos bicicletas distintas. :: Era una sola huella.
+- Porque la llevaban sobre un auto. :: No habría huella de neumático.
+- Porque el barro era de dos colores. :: No se relaciona con el ancho.
+= Un neumático desinflado deja una marca más ancha: coincide con lo que dijo Benjamín.
+?: I | causa_efecto | 4 | ¿Por qué la lluvia es una pista importante?
++ Porque gracias al barro quedó marcada la huella hacia los talleres.
+- Porque la lluvia borró todas las pistas. :: Al contrario, dejó una huella.
+- Porque el ladrón se mojó. :: No hubo ladrón.
+- Porque el portón se cerró por la lluvia. :: Se cerró por horario.
+= La huella solo pudo verse en el barro formado por la lluvia de esa mañana.
+?: I | motivacion | 5 | ¿Por qué Matías le pidió al profesor que no le dijera a nadie?
++ Porque quería sorprender a su equipo en el campeonato.
+- Porque tenía miedo de que lo castigaran. :: No se menciona miedo.
+- Porque la bicicleta no era suya. :: Era su bicicleta.
+- Porque quería engañar a la inspectora. :: Simplemente olvidó avisar.
+= El profesor cuenta: «quería sorprender a su equipo».
+?: I | inferencia_global | | ¿Qué se puede concluir del caso?
++ No hubo robo: fue un malentendido causado por un olvido.
+- Don Héctor se llevó la bicicleta. :: Él solo cerró el portón.
+- Benjamín mintió sobre el neumático. :: Su dato resultó verdadero y clave.
+- El profesor Rojas robó la bicicleta. :: Se la llevó Matías para que la reparara.
+= Matías llevó su bicicleta a reparar y luego olvidó que lo había hecho.
+?: I | funcion_parrafo | 6 | ¿Qué función cumple el párrafo 6?
++ Explica cómo se produjo el malentendido.
+- Presenta el misterio. :: Eso hace el párrafo 1.
+- Describe a los testigos. :: Eso hace el párrafo 3.
+- Muestra la investigación en el lugar. :: Eso hace el párrafo 4.
+= Aclara la confusión: Matías olvidó avisar y él mismo dejó el candado.
+?: E | recursos | 7 | ¿Qué efecto produce el comentario final de la señora Gálvez?
++ Le da un cierre humorístico al relato.
+- Abre un nuevo misterio por resolver. :: Lo dice en broma.
+- Muestra que está enojada con Florencia. :: Se ríe.
+- Anuncia que llamará a Carabineros. :: El caso ya está cerrado.
+= Llamar «misterio» a un olvido es una ironía que termina el cuento con humor.
+?: E | valoracion | | ¿Qué rasgo del relato policial se cumple en este texto?
++ Un detective reúne pistas y testimonios para resolver un enigma.
+- Hay persecuciones con autos. :: No las hay.
+- El culpable confiesa al principio. :: No hay culpable ni confesión.
+- El misterio queda sin resolver. :: Se resuelve.
+= Florencia investiga, interroga testigos, analiza huellas y llega a una conclusión lógica.
+@texto 2 | Dos miradas sobre los perros comunitarios | Textos múltiples | no literario | continuo
+H: Texto 1. Noticia
+P: VALPARAÍSO. Según un catastro municipal, en la comuna viven cerca de 3.000 perros comunitarios, es decir, animales sin dueño que son alimentados y cuidados por los vecinos de un sector. Desde enero, la municipalidad ha esterilizado a 800 de ellos y planea instalar casetas en diez plazas.
+P: La ley chilena de tenencia responsable reconoce a los perros comunitarios y establece que la municipalidad debe velar por su bienestar. La Junta de Vecinos del cerro Alegre valoró la medida; sin embargo, un grupo de comerciantes del plan pidió retirar a los animales de la zona turística.
+H: Texto 2. Carta al director
+P: Señor director: Como vecina del cerro Alegre, quiero defender a nuestros perros comunitarios. Pirata, Canela y el Viejo nos acompañan hace años; los niños los conocen por su nombre y ellos cuidan las calles en la noche mejor que cualquier alarma.
+P: Los comerciantes que piden retirarlos olvidan que un perro esterilizado, vacunado y alimentado no es un problema, sino parte de la comunidad. Quitarlos de su barrio sería cruel e inútil: otros animales sin control ocuparían su lugar. Lo que necesitamos es más apoyo para cuidarlos, no menos.
+P: Marta Cifuentes, Valparaíso.
+?: L | dato_explicito | 1 | ¿Cuántos perros comunitarios ha esterilizado la municipalidad desde enero?
++ 800
+- 3.000 :: Es el total de perros comunitarios estimados.
+- 10 :: Son las plazas donde se instalarán casetas.
+- 3 :: Son los perros que nombra la vecina.
+= El texto 1: «la municipalidad ha esterilizado a 800 de ellos».
+?: L | comparar_textos | | ¿Qué información aparece SOLO en el texto 2?
++ Los nombres de algunos perros comunitarios.
+- La cantidad de perros en la comuna. :: Solo aparece en el texto 1.
+- Que existe una ley de tenencia responsable. :: Solo aparece en el texto 1.
+- Que los comerciantes piden retirar a los perros. :: Aparece en ambos textos.
+= Solo la carta nombra a Pirata, Canela y el Viejo.
+?: L | dato_explicito | 2 | ¿Qué pidió el grupo de comerciantes?
++ Retirar a los perros de la zona turística.
+- Construir más casetas. :: Eso planea la municipalidad.
+- Vacunar a todos los perros. :: No es lo que piden.
+- Ponerles nombre a los perros. :: No se menciona.
+= El texto 1: «pidió retirar a los animales de la zona turística».
+?: I | definicion | 1 | Según el texto 1, ¿qué es un perro comunitario?
++ Un perro sin dueño cuidado por los vecinos de un sector.
+- Un perro que pertenece a la municipalidad. :: La municipalidad vela por su bienestar, pero no es su dueña.
+- Un perro abandonado que nadie alimenta. :: Los vecinos sí lo alimentan.
+- Un perro de raza de un club canino. :: No se dice eso.
+= La noticia lo define: «animales sin dueño que son alimentados y cuidados por los vecinos».
+?: I | comparar_textos | | ¿En qué se diferencian ambos textos?
++ El texto 1 informa sobre el tema y el texto 2 defiende una postura.
+- El texto 1 opina y el texto 2 entrega solo datos. :: Es al revés.
+- Ambos critican a la municipalidad. :: Ninguno la critica.
+- Ambos piden retirar a los perros. :: La carta se opone a eso.
+= La noticia presenta hechos y posiciones; la carta argumenta a favor de los perros.
+?: I | argumentos | 4 | ¿Qué argumento usa la vecina para oponerse al retiro de los perros?
++ Que otros animales sin control ocuparían su lugar.
+- Que los perros traen turistas. :: No lo menciona.
+- Que la ley prohíbe tocarlos. :: No usa ese argumento.
+- Que los perros son de raza fina. :: No se menciona.
+= El párrafo 4: «Quitarlos sería cruel e inútil: otros animales sin control ocuparían su lugar».
+?: I | lenguaje_figurado | 3 | ¿Qué quiere decir la vecina con que los perros cuidan las calles «mejor que cualquier alarma»?
++ Que los perros avisan y protegen al barrio de manera muy eficaz.
+- Que los perros tienen alarmas en el collar. :: Es una comparación.
+- Que el barrio no tiene alarmas. :: No lo afirma.
+- Que las alarmas son ruidosas. :: No es el sentido.
+= Es una comparación que destaca el valor de los perros como protectores.
+?: E | postura | | ¿Cuál es la postura de Marta Cifuentes?
++ Defiende que los perros comunitarios se queden y reciban más apoyo.
+- Está de acuerdo con los comerciantes. :: Se opone a ellos.
+- Pide que la municipalidad no gaste dinero en perros. :: Pide más apoyo.
+- No tiene opinión clara. :: Su opinión es explícita.
+= «quiero defender a nuestros perros comunitarios… necesitamos más apoyo».
+?: E | proposito | 2 | ¿Para qué la noticia menciona la ley de tenencia responsable?
++ Para mostrar que la municipalidad tiene obligaciones con estos perros.
+- Para criticar a los vecinos. :: No critica a nadie.
+- Para contar cómo se escribió la ley. :: No da esa información.
+- Para apoyar la petición de los comerciantes. :: La ley protege a los perros.
+= La ley da contexto: explica por qué el municipio debe velar por su bienestar.
+?: E | recursos | 3 | ¿Por qué la autora de la carta nombra a Pirata, Canela y el Viejo?
++ Para generar cercanía y mostrar que son parte de la comunidad.
+- Para pedir que alguien los adopte. :: No lo pide.
+- Para denunciar que muerden. :: Dice lo contrario.
+- Para informar cuántos perros hay. :: Esa cifra está en la noticia.
+= Nombrarlos los humaniza y emociona al lector: un recurso persuasivo.
+@texto 3 | Una visita inesperada (fragmento de comedia) | Comedia | dramático | continuo
+P: (Living de la familia Pérez. Muebles cubiertos con sábanas porque están pintando. Suena el timbre. Entra la MAMÁ corriendo con un rodillo en la mano.)
+P: MAMÁ.— ¡Es la tía Gertrudis! ¡Llegó un día antes! ¡Y la casa está patas arriba!
+P: PAPÁ.— (Saliendo de debajo de una sábana, con la cara llena de pintura.) Tranquila, mujer. Le decimos que estamos haciendo una obra de arte moderno.
+P: HIJA.— (Entrando con el perro, que tiene una pata azul.) Mamá, el Chascón pisó la pintura y dejó huellas hasta en el techo.
+P: MAMÁ.— ¿En el techo? ¡Eso es imposible!
+P: HIJA.— Bueno, se subió a la escalera. Es un perro muy ambicioso.
+P: (Vuelve a sonar el timbre, esta vez más largo.)
+P: PAPÁ.— (Solemne.) Familia, ha llegado el momento. Hija, esconde al perro. Mujer, sonríe. Yo me encargo de la tía. (Abre la puerta con una gran sonrisa. Entra la TÍA GERTRUDIS, elegantísima, con un abrigo de piel blanca.)
+P: TÍA GERTRUDIS.— ¡Queridos! Vine antes porque quería ayudarlos a pintar. (Ve las huellas azules.) ¡Oh, qué originales! ¿Las hizo un artista?
+P: (El CHASCÓN escapa de los brazos de la HIJA, corre hacia la tía y salta sobre su abrigo blanco. Silencio absoluto.)
+P: TÍA GERTRUDIS.— (Mirándose el abrigo lleno de huellas azules.) Bueno… ahora sí soy una obra de arte moderno.
+P: (Todos se miran y estallan en carcajadas.)
+?: L | dato_explicito | 1 | ¿Por qué los muebles están cubiertos con sábanas?
++ Porque están pintando la casa.
+- Porque se van de viaje. :: No se menciona un viaje.
+- Porque llegó la tía. :: Ya estaban cubiertos antes.
+- Porque el perro los ensucia. :: El perro se ensucia después.
+= La acotación inicial: «Muebles cubiertos con sábanas porque están pintando».
+?: L | dato_explicito | 4 | ¿De qué color es la pintura que pisó el Chascón?
++ Azul
+- Blanca :: Blanco es el abrigo de la tía.
+- Roja :: No aparece.
+- Verde :: No aparece.
+= La hija entra «con el perro, que tiene una pata azul».
+?: I | funcion_parrafo | 1 | ¿Qué función cumplen los textos entre paréntesis?
++ Indicar el escenario, las acciones y la actitud de los personajes.
+- Mostrar lo que piensa el autor del público. :: Son acotaciones para la representación.
+- Contar lo que pasó antes de la obra. :: Describen lo que ocurre en escena.
+- Reemplazar los diálogos. :: Acompañan los diálogos.
+= Son acotaciones: guían la puesta en escena.
+?: I | personaje | 7 | ¿Cómo es el papá, según sus intervenciones?
++ Exagerado y con sentido del humor, aunque intenta mantener la calma.
+- Muy serio y enojado. :: Bromea con el «arte moderno».
+- Tímido y callado. :: Toma el mando de la situación.
+- Desinteresado en la visita. :: Se encarga de recibir a la tía.
+= Bromea («obra de arte moderno») y actúa con solemnidad cómica.
+?: I | inferencia_local | 2 | ¿Qué significa que la casa esté «patas arriba»?
++ Que está muy desordenada.
+- Que los muebles están al revés. :: Es una expresión figurada.
+- Que el perro está jugando. :: No es el sentido.
+- Que la casa es muy antigua. :: No se relaciona.
+= «Patas arriba» es una expresión coloquial para un gran desorden.
+?: I | causa_efecto | 9 | ¿Qué provoca el «silencio absoluto»?
++ Que el perro salte con las patas azules sobre el abrigo blanco de la tía.
+- Que la tía llegue un día antes. :: Eso ocurrió antes.
+- Que el papá abra la puerta. :: No genera silencio.
+- Que la mamá deje caer el rodillo. :: No ocurre.
+= La acotación lo muestra: el Chascón salta sobre el abrigo y todos quedan en silencio.
+?: I | lenguaje_figurado | 6 | ¿Qué efecto tiene que la hija diga que el perro es «muy ambicioso»?
++ Produce humor al atribuirle al perro una cualidad humana exagerada.
+- Explica que el perro es peligroso. :: No es peligroso.
+- Indica que el perro está enfermo. :: No se dice.
+- Muestra que la hija está asustada. :: Lo dice con humor.
+= Atribuir ambición a un perro que sube escaleras es un recurso cómico.
+?: I | idea_principal | | ¿Cuál es el conflicto principal de la escena?
++ La familia intenta ocultar el desorden ante una visita importante.
+- La tía quiere quedarse a vivir con la familia. :: No lo dice.
+- El papá y la mamá discuten por la pintura. :: No discuten.
+- La hija quiere regalar al perro. :: No lo plantea.
+= Todos se esfuerzan por disimular el caos ante la tía Gertrudis.
+?: E | recursos | 10 | ¿Por qué el final es cómico?
++ Porque la tía repite con ironía la broma del papá sobre el arte moderno.
+- Porque la familia es castigada. :: Nadie es castigado.
+- Porque el perro se pierde. :: No se pierde.
+- Porque la tía se enoja mucho. :: Lo toma con humor.
+= La frase de la tía retoma la excusa inicial y la convierte en realidad: un remate humorístico.
+?: E | valoracion | | ¿Qué característica de la comedia aparece en este fragmento?
++ Situaciones cotidianas exageradas que terminan bien.
+- Un héroe que muere al final. :: Es propio de la tragedia.
+- Un lenguaje solemne y triste. :: El tono es humorístico.
+- Un conflicto entre dioses. :: No aparece.
+= La comedia exagera lo cotidiano para hacer reír y tiene un final feliz.
+@vocab
+intacto | Que no ha sido tocado ni dañado. | íntegro | El candado estaba intacto. | dañado
+testigo | Persona que vio un hecho. | observador | Los testigos no vieron nada. |
+declaración | Lo que alguien afirma sobre un hecho. | testimonio | Su declaración fue clave. |
+enigma | Algo difícil de entender o resolver. | misterio | Florencia resolvió el enigma. | solución
+deducir | Llegar a una conclusión a partir de pistas. | inferir | Dedujo quién se llevó la bicicleta. |
+malentendido | Error al entender algo. | confusión | Todo fue un malentendido. | acuerdo
+catastro | Registro o recuento oficial. | censo | El catastro contó 3.000 perros. |
+esterilizar | Operar a un animal para que no tenga crías. | castrar | Esterilizaron a 800 perros. |
+velar | Cuidar con atención. | vigilar | Velar por su bienestar. | descuidar
+bienestar | Estado de estar bien. | comodidad | El bienestar animal. | malestar
+cruel | Que hace sufrir. | despiadado | Sería cruel quitarlos. | compasivo
+inútil | Que no sirve. | ineficaz | Sería una medida inútil. | útil
+solemne | Serio y formal. | ceremonioso | El papá habló en tono solemne. | informal
+ambicioso | Que desea lograr mucho. | aspirante | Un perro ambicioso. | conformista
+elegante | Que viste con buen gusto. | distinguido | La tía llegó elegantísima. | desaliñado
+estallar | Ocurrir de golpe con fuerza. | explotar | Estallaron en carcajadas. |
+ironía | Decir algo dando a entender otra cosa. | sarcasmo | Habló con ironía. |
+comunidad | Grupo de personas que conviven. | vecindario | Parte de la comunidad. |
+retirar | Quitar algo de un lugar. | sacar | Retirar a los perros. | colocar
+estereotipo | Idea simplificada y fija sobre un grupo. | prejuicio | Los estereotipos en la publicidad. |
+temprano | Antes de lo habitual. | pronto | La tía llegó temprano. | tarde
+reparar | Arreglar algo roto. | arreglar | Reparó la bicicleta. | romper
+@orto
+inspectora | ispectora ; inspetora | Inspector se escribe con ns y ct. | ¿Cuál palabra está bien escrita?
+policial | polisial ; policíal | Policial se escribe con c y sin tilde. | ¿Cuál palabra está bien escrita?
+neumático | neumatico ; nehumático | Neumático es esdrújula: lleva tilde. | ¿Cuál palabra está bien escrita?
+huella | güella ; uella | Las palabras que empiezan con hue llevan h. | ¿Cuál palabra está bien escrita?
+Según un catastro municipal, viven 3.000 perros. | Según un catastro municipal viven 3.000 perros. ; Según, un catastro municipal viven 3.000 perros. | Cuando la oración empieza con un complemento largo, va coma antes del verbo principal. | ¿Qué oración está bien puntuada?
+Señor director: | Señor director, ; Señor director; | En las cartas, el saludo va seguido de dos puntos. | ¿Cómo se escribe el saludo de una carta formal?
+llegó | yegó ; llego | Llegó (pasado) es aguda en vocal: lleva tilde. | La tía ___ un día antes. ¿Qué palabra va?
+abrigo | avrigo ; abrijo | Abrigo se escribe con b y g. | ¿Cuál palabra está bien escrita?
+esconde | escóndete ; ezconde | Esconde va sin tilde (grave terminada en vocal). | Hija, ___ al perro. ¿Qué palabra va?
+ahí | ay ; hay | «Ahí» indica lugar. | El candado estaba ___, en el suelo. ¿Qué palabra va?
+bicicleta | bisicleta ; vicicleta | Bicicleta: b inicial y c. | ¿Cuál palabra está bien escrita?
+investigar | investijar ; imvestigar | Antes de v se escribe n. | ¿Cuál palabra está bien escrita?
+comedia | comédia ; komedia | Grave terminada en vocal: sin tilde. | ¿Cuál palabra está bien escrita?
+acotación | acotasión ; acotacion | Acotación: c y tilde. | ¿Cuál palabra está bien escrita?
+carcajadas | carcajadaz ; carcajádas | Grave terminada en s: sin tilde. | ¿Cuál palabra está bien escrita?
+comunitario | comunitário ; konunitario | Comunitario: sin tilde. | ¿Cuál palabra está bien escrita?
+esterilizar | esterilisar ; ezterilizar | Los verbos en -izar se escriben con z. | ¿Cuál palabra está bien escrita?
+vacunado | bacunado ; vacunádo | Vacuna se escribe con v. | Un perro esterilizado y ___.
+echo | hecho ; ehco | «Echo» (de echar) va sin h. | Le ___ la culpa al perro. ¿Qué palabra va?
+hecho | echo ; ecjo | «Hecho» (de hacer) lleva h. | Lo que ha ___ la municipalidad es valioso.

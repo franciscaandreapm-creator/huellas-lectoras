@@ -1,0 +1,67 @@
+@nivel L01
+# Los textos de 1° básico están en content/level-01.json. Aquí va el banco del Gimnasio de palabras.
+@vocab
+mojada | Que tiene agua encima. | empapada | La rana estaba mojada por la lluvia. | seca
+paraguas | Objeto que nos tapa de la lluvia. | sombrilla | Abrí mi paraguas porque llovía. |
+redonda | Con forma de círculo. | circular | La luna llena es redonda. | cuadrada
+pasear | Caminar por gusto. | caminar | Ona sale a pasear al parque. |
+balcón | Ventana grande con baranda. | terraza | Mi abuela riega las flores del balcón. |
+invitar | Pedirle a alguien que venga. | convidar | Voy a invitar a mi amiga a jugar. |
+compartir | Dar parte de lo que uno tiene. | repartir | Me gusta compartir mi colación. | acaparar
+contento | Que siente alegría. | feliz | Tito está contento con su amiga. | triste
+despacio | Sin apuro. | lento | La tortuga camina despacio. | rápido
+biblioteca | Lugar donde se guardan y leen libros. | librería | Pedí un cuento en la biblioteca. |
+disfraz | Ropa para parecer otro personaje. | traje | Mi disfraz es de astronauta. |
+dulce | Suave y agradable. | tierno | La luna canta una canción dulce. | amargo
+grande | De mucho tamaño. | enorme | El elefante es grande. | pequeño
+alto | Que mide mucho hacia arriba. | elevado | El árbol es muy alto. | bajo
+abrir | Dejar algo destapado. | destapar | Voy a abrir la ventana. | cerrar
+entrar | Pasar hacia adentro. | ingresar | Los niños van a entrar a la sala. | salir
+caliente | Que tiene mucha temperatura. | tibio | La sopa está caliente. | frío
+limpio | Sin manchas ni basura. | aseado | Mi cuarto está limpio. | sucio
+lleno | Que no tiene espacio vacío. | repleto | El vaso está lleno de leche. | vacío
+cerca | A poca distancia. | junto | La escuela está cerca de mi casa. | lejos
+día | Tiempo en que hay luz del sol. | jornada | Hoy es un día soleado. | noche
+reír | Mostrar alegría con la boca y la voz. | carcajear | Me hace reír ese chiste. | llorar
+subir | Ir hacia arriba. | ascender | Vamos a subir la escalera. | bajar
+nuevo | Recién hecho o comprado. | flamante | Tengo un cuaderno nuevo. | viejo
+fuerte | Que tiene mucha fuerza. | forzudo | El caballo es fuerte. | débil
+amigo | Persona a quien se quiere y acompaña. | compañero | Tito es amigo de la rana. | enemigo
+mirar | Fijar la vista en algo. | observar | Me gusta mirar las estrellas. |
+saltar | Levantarse del suelo con impulso. | brincar | La rana puede saltar alto. |
+gritar | Hablar muy fuerte. | vocear | No hay que gritar en la biblioteca. | susurrar
+temprano | Antes de la hora de siempre. | pronto | Hoy me levanté temprano. | tarde
+ruido | Sonido fuerte y molesto. | bulla | El camión hace mucho ruido. | silencio
+oscuro | Sin luz. | sombrío | El cuarto está oscuro. | claro
+regalo | Algo que se da a otro sin pedir nada. | obsequio | Mi abuela me dio un regalo. |
+casa | Lugar donde vive una familia. | hogar | Mi casa tiene un patio. |
+perro | Animal doméstico que ladra. | can | Ona es un perro juguetón. |
+mañana | Primera parte del día. | madrugada | En la mañana tomo desayuno. | tarde
+ayudar | Hacer algo por otra persona. | apoyar | Me gusta ayudar a mi papá. |
+@orto
+Ona come. | ona come. ; Ona come | Las oraciones empiezan con mayúscula y terminan con punto. | ¿Qué oración está bien escrita?
+queso | keso ; cueso | Para el sonido /ke/ escribimos «que». | ¿Cuál palabra está bien escrita?
+perro | pero ; perrro | Entre dos vocales, el sonido fuerte de la r se escribe «rr». | Ona es un ___ juguetón. ¿Qué palabra va?
+campo | canpo ; cambo | Antes de p y b se escribe m. | ¿Cuál palabra está bien escrita?
+guitarra | gitarra ; guitara | Para el sonido /gui/ escribimos «gui» y entre vocales «rr». | ¿Cuál palabra está bien escrita?
+Chile | chile ; Chiles | Los nombres de países empiezan con mayúscula. | ¿Cómo se escribe el nombre de nuestro país?
+mariposa | maripoza ; marriposa | Mariposa se escribe con s y una sola r. | ¿Cuál palabra está bien escrita?
+llave | yave ; lave | Llave se escribe con ll. | ¿Cuál palabra está bien escrita?
+casa | kasa ; caza | Casa (donde vivimos) se escribe con c y s. | ¿Cuál palabra está bien escrita?
+queque | keke ; quequé | El sonido /ke/ se escribe «que». | ¿Cuál palabra está bien escrita?
+quince | kince ; cuince | El sonido /ki/ se escribe «qui». | ¿Cuál palabra está bien escrita?
+ratón | raton ; rratón | Al comienzo de palabra, la r suena fuerte con una sola r. | ¿Cuál palabra está bien escrita?
+carro | caro ; carrro | Carro lleva rr entre vocales. | ¿Cuál palabra está bien escrita?
+hombre | onbre ; honbre | Hombre lleva h y m antes de b. | ¿Cuál palabra está bien escrita?
+tambor | tanbor ; tamborr | Antes de b se escribe m. | ¿Cuál palabra está bien escrita?
+gato | jato ; gatto | Ga, go, gu suenan suave con g. | ¿Cuál palabra está bien escrita?
+gigante | jigante ; guigante | Gi suena como ji en gigante. | ¿Cuál palabra está bien escrita?
+yate | llate ; iate | Yate se escribe con y. | ¿Cuál palabra está bien escrita?
+pollito | poyito ; polito | Pollito se escribe con ll. | ¿Cuál palabra está bien escrita?
+Sofía | sofía ; Sofia | Los nombres de personas empiezan con mayúscula. | ¿Cómo se escribe el nombre?
+El sol brilla. | el sol brilla. ; El sol brilla | Mayúscula al inicio y punto al final. | ¿Qué oración está bien escrita?
+zapato | sapato ; zapatto | Zapato se escribe con z. | ¿Cuál palabra está bien escrita?
+helado | elado ; jelado | Helado lleva h al comienzo. | ¿Cuál palabra está bien escrita?
+vaca | baca ; vacca | Vaca (el animal) se escribe con v. | ¿Cuál palabra está bien escrita?
+burro | vurro ; buro | Burro se escribe con b y rr. | ¿Cuál palabra está bien escrita?
+chancho | chanco ; shancho | Chancho se escribe con ch. | ¿Cuál palabra está bien escrita?

@@ -1,0 +1,1062 @@
+{
+ "level": "L13",
+ "texts": [
+  {
+   "id": "L13-T001",
+   "n": 1,
+   "title": "La lectura lenta como forma de resistencia",
+   "type": "Ensayo académico",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En las últimas dos décadas, la lectura ha experimentado una transformación silenciosa. No leemos menos —de hecho, la cantidad de texto que un adulto procesa diariamente probablemente supera la de cualquier generación anterior—, pero leemos de otra manera: en fragmentos, en diagonal, saltando entre ventanas, notificaciones y titulares. La investigadora de la lectura Maryanne Wolf ha advertido que este patrón de «lectura rozada» podría estar debilitando lo que ella denomina «lectura profunda»: el conjunto de procesos que permiten inferir, establecer analogías, evaluar críticamente y experimentar empatía con otras perspectivas.",
+    "La hipótesis es inquietante porque el cerebro lector no es un don natural, sino una construcción cultural. A diferencia del lenguaje oral, para el cual existen circuitos favorecidos por la evolución, la lectura recicla regiones cerebrales destinadas originalmente a otras funciones, como el reconocimiento visual de objetos. Ese circuito se forma, se fortalece o se debilita según el uso. Si la práctica predominante es la exploración veloz, el cerebro se especializa en ella, y la lectura sostenida se vuelve, literalmente, más costosa.",
+    "Sería un error, no obstante, plantear el problema como una oposición simple entre papel y pantalla. Diversos metaanálisis sugieren que la comprensión tiende a ser algo menor en pantalla, sobre todo en textos informativos extensos y cuando los lectores tienen poco tiempo; pero la diferencia parece depender menos del soporte en sí que de los hábitos que cada soporte promueve. Quien lee en papel con la misma ansiedad con que revisa un muro de noticias no obtiene ventaja alguna. El problema, en suma, no es tecnológico sino atencional.",
+    "De ahí que algunos autores propongan la noción de «lectura lenta», análoga al movimiento de la comida lenta: no como nostalgia de un pasado idealizado, sino como una práctica deliberada de recuperación de la atención. Leer lento significa releer, detenerse en una frase ambigua, anotar los márgenes, tolerar la incomodidad de no entender de inmediato. Significa, sobre todo, aceptar que ciertos textos exigen tiempo para revelar su sentido, y que ese tiempo no es una pérdida, sino la condición misma de la comprensión.",
+    "Esta propuesta no está exenta de críticas. Se le reprocha cierto elitismo: no todas las personas disponen de tiempo libre para leer con calma, y la velocidad es, para muchos trabajadores, una exigencia laboral antes que una elección. La objeción es legítima y obliga a pensar la lectura lenta no solo como una virtud individual, sino como un derecho que las instituciones —en especial la escuela y la universidad— deberían garantizar mediante tiempos protegidos para la lectura sostenida.",
+    "En un ecosistema informativo diseñado para capturar la atención en segundos, leer despacio adquiere una dimensión casi política. No se trata de rechazar la velocidad, que tiene usos legítimos, sino de preservar la capacidad de elegir cuándo y cómo leer. Un lector capaz de alternar entre la exploración rápida y la inmersión profunda —lo que Wolf llama un «cerebro bialfabetizado»— no es un lector anticuado: es, probablemente, el lector más libre de nuestro tiempo."
+   ],
+   "glossary": [
+    [
+     "metaanálisis",
+     "estudio que combina y compara los resultados de muchas investigaciones"
+    ],
+    [
+     "elitismo",
+     "preferencia por lo que solo está al alcance de un grupo privilegiado"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "Según el texto, ¿qué afirma la autora sobre la cantidad de texto que leemos hoy?",
+     "why": "Párrafo 1: «probablemente supera la de cualquier generación anterior».",
+     "options": [
+      "Que probablemente es mayor que la de cualquier generación anterior.",
+      "Que es mucho menor que antes.",
+      "Que no se puede medir.",
+      "Que es igual que hace veinte años."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El texto dice «No leemos menos».",
+      "No lo afirma.",
+      "Dice que «probablemente supera»."
+     ]
+    },
+    {
+     "id": "L13-T001-Q2",
+     "skill": "localizar",
+     "task": "definicion",
+     "para": 1,
+     "stem": "¿Qué procesos incluye la «lectura profunda», según Wolf?",
+     "why": "Párrafo 1 enumera esos procesos.",
+     "options": [
+      "Leer rápido, escanear titulares y resumir.",
+      "Leer solo en papel.",
+      "Memorizar textos completos.",
+      "Inferir, establecer analogías, evaluar críticamente y empatizar con otras perspectivas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Esos rasgos corresponden a la lectura «rozada».",
+      "No depende del soporte.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T001-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "Según los metaanálisis citados, ¿en qué casos la comprensión en pantalla tiende a ser menor?",
+     "why": "«sobre todo en textos informativos extensos y cuando los lectores tienen poco tiempo».",
+     "options": [
+      "Cuando se lee en papel.",
+      "En todos los textos sin excepción.",
+      "En textos informativos extensos y con poco tiempo para leer.",
+      "En textos narrativos breves."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Se refiere a pantalla.",
+      "Dice «tiende» y especifica casos.",
+      "",
+      "No es lo que indica."
+     ]
+    },
+    {
+     "id": "L13-T001-Q4",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Cómo llama Wolf al lector capaz de alternar lectura rápida y profunda?",
+     "why": "Párrafo 6: «lo que Wolf llama un “cerebro bialfabetizado”».",
+     "options": [
+      "Cerebro bialfabetizado.",
+      "Lector anticuado.",
+      "Lector lento.",
+      "Lector rozado."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El texto niega que lo sea.",
+      "No es el término de Wolf.",
+      "Es un tipo de lectura, no de lector."
+     ]
+    },
+    {
+     "id": "L13-T001-Q5",
+     "skill": "interpretar",
+     "task": "tesis",
+     "stem": "¿Cuál es la tesis central del ensayo?",
+     "why": "Defiende la lectura lenta como práctica atencional y derecho, sin rechazar la velocidad.",
+     "options": [
+      "Hoy se lee menos que antes.",
+      "Las pantallas deben eliminarse de la educación.",
+      "La lectura lenta es una práctica valiosa para preservar la atención y la comprensión profunda, y debe garantizarse institucionalmente.",
+      "La lectura rápida es siempre perjudicial."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Afirma lo contrario.",
+      "Rechaza la oposición simple papel/pantalla.",
+      "",
+      "Reconoce usos legítimos de la velocidad."
+     ]
+    },
+    {
+     "id": "L13-T001-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Por qué, según el párrafo 2, la lectura sostenida podría volverse más difícil?",
+     "why": "«Si la práctica predominante es la exploración veloz, el cerebro se especializa en ella».",
+     "options": [
+      "Porque los textos actuales son más complejos.",
+      "Porque el circuito lector se especializa según la práctica predominante.",
+      "Porque la evolución eliminó circuitos lectores.",
+      "Porque el lenguaje oral reemplaza a la lectura."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo afirma.",
+      "",
+      "Dice que la lectura no tiene un circuito evolutivo propio.",
+      "No lo plantea."
+     ]
+    },
+    {
+     "id": "L13-T001-Q7",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 2,
+     "stem": "¿Qué diferencia establece el texto entre el lenguaje oral y la lectura?",
+     "why": "Párrafo 2 contrasta ambos.",
+     "options": [
+      "La lectura es más antigua que el lenguaje oral.",
+      "El oral cuenta con circuitos favorecidos por la evolución; la lectura recicla regiones destinadas a otras funciones.",
+      "Ambos son dones naturales.",
+      "El oral se aprende en la escuela y la lectura no."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo dice.",
+      "",
+      "La lectura es «una construcción cultural».",
+      "No lo afirma."
+     ]
+    },
+    {
+     "id": "L13-T001-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 3,
+     "stem": "¿Qué función cumple el párrafo 3 en la argumentación?",
+     "why": "«Sería un error… plantear el problema como una oposición simple»; el problema es «atencional».",
+     "options": [
+      "Matizar el problema: desplazar el foco del soporte a los hábitos de atención.",
+      "Presentar la conclusión.",
+      "Narrar una experiencia personal.",
+      "Defender el papel frente a la pantalla."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La conclusión está en el párrafo 6.",
+      "No hay anécdota.",
+      "Lo relativiza."
+     ]
+    },
+    {
+     "id": "L13-T001-Q9",
+     "skill": "interpretar",
+     "task": "analogia",
+     "para": 4,
+     "stem": "¿Por qué se compara la lectura lenta con el movimiento de la comida lenta?",
+     "why": "Ambos reaccionan contra la velocidad como valor dominante, sin nostalgia.",
+     "options": [
+      "Porque ambas proponen una práctica deliberada frente a la cultura de la rapidez.",
+      "Porque los dos movimientos nacieron en la misma ciudad.",
+      "Porque leer y comer son actividades simultáneas.",
+      "Porque ambas rechazan la tecnología."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No es la base de la analogía.",
+      "No es lo que se destaca."
+     ]
+    },
+    {
+     "id": "L13-T001-Q10",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "Según el párrafo 4, ¿qué actitud exige la lectura lenta frente a un texto difícil?",
+     "why": "«tolerar la incomodidad de no entender de inmediato».",
+     "options": [
+      "Leerlo una sola vez con rapidez.",
+      "Pedir a otro que lo explique.",
+      "Abandonar el texto y buscar un resumen.",
+      "Tolerar la incomodidad de no comprender de inmediato."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Propone releer.",
+      "No lo menciona.",
+      "Es lo contrario.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T001-Q11",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Cuál es la crítica principal que se hace a la propuesta de lectura lenta?",
+     "why": "Párrafo 5: «Se le reprocha cierto elitismo».",
+     "options": [
+      "Que es aburrida para los jóvenes.",
+      "Que perjudica la memoria.",
+      "Que no tiene base científica.",
+      "Que puede ser elitista, porque no todos tienen tiempo para leer con calma."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la crítica mencionada.",
+      "No se menciona.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T001-Q12",
+     "skill": "interpretar",
+     "task": "refutacion",
+     "para": 5,
+     "stem": "¿Cómo responde la autora a esa crítica?",
+     "why": "Integra la objeción: las instituciones deberían garantizar «tiempos protegidos».",
+     "options": [
+      "La rechaza por completo.",
+      "Ignora la crítica.",
+      "La acepta como legítima y propone entender la lectura lenta como un derecho institucional.",
+      "Abandona su propuesta."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La considera «legítima».",
+      "La responde.",
+      "",
+      "La reformula."
+     ]
+    },
+    {
+     "id": "L13-T001-Q13",
+     "skill": "interpretar",
+     "task": "vocabulario_contexto",
+     "para": 4,
+     "stem": "En el párrafo 4, ¿qué significa «idealizado»?",
+     "why": "Un pasado «idealizado» se recuerda más perfecto de lo real.",
+     "options": [
+      "Documentado con precisión.",
+      "Olvidado completamente.",
+      "Imaginado como mejor de lo que realmente fue.",
+      "Reciente."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es lo contrario.",
+      "No es el sentido.",
+      "",
+      "No tiene que ver con el tiempo."
+     ]
+    },
+    {
+     "id": "L13-T001-Q14",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 6,
+     "stem": "¿Por qué la autora afirma que leer despacio tiene una «dimensión casi política»?",
+     "why": "Leer despacio en un «ecosistema… diseñado para capturar la atención» es un acto de autonomía.",
+     "options": [
+      "Porque los políticos leen lento.",
+      "Porque la lectura lenta es un partido político.",
+      "Porque implica resistir un entorno diseñado para capturar la atención y preservar la libertad de elegir.",
+      "Porque se debe votar una ley sobre lectura."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "Es figurado.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L13-T001-Q15",
+     "skill": "evaluar",
+     "task": "fuentes",
+     "stem": "¿Qué aporta a la credibilidad del ensayo la referencia a Maryanne Wolf y a los metaanálisis?",
+     "why": "Las fuentes académicas funcionan como argumentos de autoridad y evidencia.",
+     "options": [
+      "Sustenta las afirmaciones en investigación especializada.",
+      "Hace el texto más entretenido.",
+      "Demuestra que no hay debate sobre el tema.",
+      "Reemplaza la opinión de la autora."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Su función es argumentativa.",
+      "El texto presenta debate.",
+      "La autora mantiene su postura."
+     ]
+    },
+    {
+     "id": "L13-T001-Q16",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué rasgo hace que el texto sea equilibrado y no un alegato nostálgico?",
+     "why": "«No se trata de rechazar la velocidad»; «no como nostalgia de un pasado idealizado».",
+     "options": [
+      "Evita citar investigaciones.",
+      "Reconoce los usos legítimos de la velocidad y las críticas a su propuesta.",
+      "Propone volver a la escritura a mano.",
+      "Rechaza las pantallas en todos los casos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Cita varias.",
+      "",
+      "No lo propone.",
+      "No las rechaza."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13-T002",
+   "n": 2,
+   "title": "Resultados de una encuesta sobre hábitos lectores universitarios",
+   "type": "Informe de investigación",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "El presente informe resume los resultados de una encuesta aplicada a 1.200 estudiantes de primer y cuarto año de tres universidades chilenas, con el fin de describir sus hábitos de lectura académica. Los datos son ficticios y se presentan con fines pedagógicos.",
+    {
+     "type": "table",
+     "caption": "Tabla 1. Porcentaje de estudiantes según práctica de lectura",
+     "headers": [
+      "Práctica",
+      "Primer año",
+      "Cuarto año"
+     ],
+     "rows": [
+      [
+       "Lee el texto completo antes de la clase",
+       "34 %",
+       "52 %"
+      ],
+      [
+       "Lee solo resúmenes o diapositivas",
+       "41 %",
+       "22 %"
+      ],
+      [
+       "Subraya o toma notas al leer",
+       "48 %",
+       "71 %"
+      ],
+      [
+       "Relee los pasajes difíciles",
+       "29 %",
+       "55 %"
+      ],
+      [
+       "Lee principalmente en pantalla",
+       "63 %",
+       "58 %"
+      ]
+     ],
+     "source": "Fuente: encuesta ficticia elaborada para este ejercicio."
+    },
+    "La comparación entre cohortes muestra que las prácticas asociadas a la lectura profunda —subrayar, tomar notas, releer— aumentan considerablemente entre el primer y el cuarto año. La práctica que registra el mayor aumento es la relectura de pasajes difíciles, que prácticamente se duplica. En contraste, la lectura basada exclusivamente en resúmenes o diapositivas disminuye casi a la mitad.",
+    "El soporte de lectura, en cambio, varía poco: la mayoría de los estudiantes de ambas cohortes lee principalmente en pantalla. Este dato sugiere que el desarrollo de prácticas lectoras más profundas no depende necesariamente de abandonar los dispositivos digitales.",
+    "Es necesario, sin embargo, interpretar estos resultados con cautela. Al tratarse de un estudio transversal, no se compara a los mismos estudiantes a lo largo del tiempo, sino a dos grupos distintos. Es posible que parte de la diferencia se explique porque los estudiantes con hábitos menos consolidados abandonan la universidad antes de llegar a cuarto año, lo que se conoce como sesgo de supervivencia.",
+    "Se recomienda, en futuras investigaciones, realizar un seguimiento longitudinal de una misma cohorte, e incorporar entrevistas que permitan comprender las razones detrás de cada práctica."
+   ],
+   "glossary": [
+    [
+     "cohorte",
+     "grupo de personas que comparten una característica, como el año de ingreso"
+    ],
+    [
+     "estudio transversal",
+     "estudio que observa a distintos grupos en un mismo momento"
+    ],
+    [
+     "estudio longitudinal",
+     "estudio que sigue a las mismas personas durante un tiempo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T002-Q1",
+     "skill": "localizar",
+     "task": "tabla",
+     "para": 2,
+     "stem": "Según la tabla, ¿qué porcentaje de estudiantes de cuarto año relee los pasajes difíciles?",
+     "why": "Fila «Relee los pasajes difíciles», columna «Cuarto año»: 55 %.",
+     "options": [
+      "71 %",
+      "55 %",
+      "29 %",
+      "52 %"
+     ],
+     "answer": 1,
+     "distractors": [
+      "Corresponde a subrayar o tomar notas en cuarto año.",
+      "",
+      "Corresponde a primer año.",
+      "Corresponde a leer el texto completo en cuarto año."
+     ]
+    },
+    {
+     "id": "L13-T002-Q2",
+     "skill": "localizar",
+     "task": "tabla",
+     "para": 2,
+     "stem": "¿Qué práctica es la más frecuente entre los estudiantes de primer año?",
+     "why": "En primer año el valor más alto es 63 %, lectura en pantalla.",
+     "options": [
+      "Leer solo resúmenes o diapositivas.",
+      "Subrayar o tomar notas.",
+      "Leer el texto completo antes de la clase.",
+      "Leer principalmente en pantalla."
+     ],
+     "answer": 3,
+     "distractors": [
+      "41 %, menor que 63 %.",
+      "48 %, menor que 63 %.",
+      "34 %, menor que 63 %.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T002-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A cuántos estudiantes se aplicó la encuesta?",
+     "why": "Párrafo 1: «una encuesta aplicada a 1.200 estudiantes».",
+     "options": [
+      "A 1.200 estudiantes.",
+      "A 52 estudiantes.",
+      "A 4 estudiantes.",
+      "A 3 estudiantes."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "52 es un porcentaje de la tabla.",
+      "Cuarto año no es una cantidad.",
+      "Tres es el número de universidades."
+     ]
+    },
+    {
+     "id": "L13-T002-Q4",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿Qué práctica registra el MAYOR aumento entre primer y cuarto año?",
+     "why": "El texto y la tabla coinciden: de 29 % a 55 %, casi el doble.",
+     "options": [
+      "Releer los pasajes difíciles.",
+      "Leer el texto completo.",
+      "Subrayar o tomar notas.",
+      "Leer en pantalla."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Aumenta 18 puntos.",
+      "Aumenta 23 puntos; la relectura, 26.",
+      "Disminuye."
+     ]
+    },
+    {
+     "id": "L13-T002-Q5",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 2,
+     "stem": "¿En cuántos puntos porcentuales disminuye la lectura basada solo en resúmenes?",
+     "why": "41 % − 22 % = 19 puntos.",
+     "options": [
+      "5 puntos.",
+      "22 puntos.",
+      "19 puntos.",
+      "41 puntos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es la variación de la lectura en pantalla.",
+      "22 % es el valor de cuarto año.",
+      "",
+      "41 % es el valor de primer año."
+     ]
+    },
+    {
+     "id": "L13-T002-Q6",
+     "skill": "interpretar",
+     "task": "inferencia",
+     "para": 4,
+     "stem": "¿Qué sugiere el dato sobre el soporte de lectura?",
+     "why": "Párrafo 4: «no depende necesariamente de abandonar los dispositivos digitales».",
+     "options": [
+      "Que el soporte es la causa del aumento.",
+      "Que los estudiantes de cuarto año prefieren el papel.",
+      "Que se pueden desarrollar prácticas profundas sin dejar de leer en pantalla.",
+      "Que la pantalla impide leer en profundidad."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El soporte casi no cambia.",
+      "El 58 % lee en pantalla.",
+      "",
+      "Los datos sugieren lo contrario."
+     ]
+    },
+    {
+     "id": "L13-T002-Q7",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 5,
+     "stem": "¿Por qué el estudio se considera «transversal»?",
+     "why": "Glosario y párrafo 5: «no se compara a los mismos estudiantes».",
+     "options": [
+      "Porque compara a dos grupos distintos en un mismo momento.",
+      "Porque se aplicó en tres universidades.",
+      "Porque incluye entrevistas.",
+      "Porque sigue a los mismos estudiantes durante cuatro años."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No define el tipo de estudio.",
+      "No incluyó entrevistas.",
+      "Ese sería longitudinal."
+     ]
+    },
+    {
+     "id": "L13-T002-Q8",
+     "skill": "interpretar",
+     "task": "sesgo",
+     "para": 5,
+     "stem": "¿Qué es el «sesgo de supervivencia» en este contexto?",
+     "why": "Los que «sobreviven» hasta cuarto año podrían ser los que ya leían mejor.",
+     "options": [
+      "Que la encuesta tiene preguntas confusas.",
+      "Que los estudiantes de cuarto año mienten en la encuesta.",
+      "La posibilidad de que los estudiantes con hábitos más débiles hayan dejado la universidad antes de cuarto año.",
+      "Que los datos son ficticios."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se plantea.",
+      "No se plantea.",
+      "",
+      "Es una advertencia distinta."
+     ]
+    },
+    {
+     "id": "L13-T002-Q9",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 5,
+     "stem": "¿Qué función cumple el párrafo 5?",
+     "why": "«Es necesario… interpretar estos resultados con cautela».",
+     "options": [
+      "Presentar los resultados principales.",
+      "Proponer futuras investigaciones.",
+      "Advertir las limitaciones del estudio para evitar conclusiones apresuradas.",
+      "Describir la muestra."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso se hace en los párrafos 3 y 4.",
+      "Eso está en el párrafo 6.",
+      "",
+      "Se describe en el párrafo 1."
+     ]
+    },
+    {
+     "id": "L13-T002-Q10",
+     "skill": "interpretar",
+     "task": "conectores",
+     "para": 3,
+     "stem": "¿Qué relación establece la expresión «En contraste» en el párrafo 3?",
+     "why": "Opone el aumento de prácticas profundas a la disminución del uso de resúmenes.",
+     "options": [
+      "Ejemplo de lo anterior.",
+      "Causa y efecto.",
+      "Conclusión final.",
+      "Oposición entre prácticas que aumentan y una que disminuye."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es un ejemplo.",
+      "No introduce una causa.",
+      "No concluye.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T002-Q11",
+     "skill": "interpretar",
+     "task": "intertextual",
+     "stem": "¿Cómo se relacionan los datos del informe con el ensayo «La lectura lenta como forma de resistencia»?",
+     "why": "El ensayo dice que el problema es «atencional»; el informe muestra prácticas profundas con lectura en pantalla.",
+     "options": [
+      "Apoyan la idea de que el problema es de hábitos y no del soporte.",
+      "Contradicen totalmente el ensayo.",
+      "No tienen ninguna relación.",
+      "Demuestran que el papel es superior."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo respaldan en un punto clave.",
+      "Ambos tratan la lectura profunda.",
+      "No lo demuestran."
+     ]
+    },
+    {
+     "id": "L13-T002-Q12",
+     "skill": "evaluar",
+     "task": "recomendacion",
+     "para": 6,
+     "stem": "¿Por qué se recomienda un seguimiento longitudinal?",
+     "why": "Así se controla el sesgo de supervivencia y se observa el cambio real.",
+     "options": [
+      "Porque es más barato.",
+      "Porque elimina la necesidad de encuestas.",
+      "Porque incluye más universidades.",
+      "Porque permitiría saber si los mismos estudiantes cambian sus prácticas con el tiempo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona el costo.",
+      "No lo afirma.",
+      "No es la razón.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T002-Q13",
+     "skill": "evaluar",
+     "task": "transparencia",
+     "para": 1,
+     "stem": "¿Por qué es importante que el informe aclare que los datos son ficticios?",
+     "why": "La transparencia sobre las fuentes es parte de la lectura crítica de datos.",
+     "options": [
+      "Porque los datos ficticios son más precisos.",
+      "Porque evita que el lector los tome como evidencia real.",
+      "Porque la encuesta fue cancelada.",
+      "Porque así el informe es más corto."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo son.",
+      "",
+      "No se dice.",
+      "No es la razón."
+     ]
+    },
+    {
+     "id": "L13-T002-Q14",
+     "skill": "evaluar",
+     "task": "evaluar_conclusion",
+     "stem": "¿Cuál de las siguientes conclusiones NO se puede sostener con estos datos?",
+     "why": "Un estudio transversal no permite afirmar causalidad.",
+     "options": [
+      "La lectura en pantalla es mayoritaria en ambas cohortes.",
+      "La universidad causa que los estudiantes lean mejor.",
+      "En cuarto año, más estudiantes declaran releer pasajes difíciles.",
+      "El uso exclusivo de resúmenes es menor en cuarto año."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Se sostiene con la tabla.",
+      "",
+      "Se sostiene con la tabla.",
+      "Se sostiene con la tabla."
+     ]
+    },
+    {
+     "id": "L13-T002-Q15",
+     "skill": "evaluar",
+     "task": "discontinuo",
+     "stem": "¿Qué ventaja ofrece presentar los datos en tabla además del texto?",
+     "why": "La tabla y el texto se complementan: datos e interpretación.",
+     "options": [
+      "Oculta los porcentajes exactos.",
+      "Permite comparar rápidamente las cohortes y verificar las afirmaciones del texto.",
+      "Hace innecesario leer el informe.",
+      "Reemplaza la interpretación del autor."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Los muestra.",
+      "",
+      "Ambos se complementan.",
+      "El texto interpreta los datos."
+     ]
+    },
+    {
+     "id": "L13-T002-Q16",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal del informe?",
+     "why": "Presenta datos, los analiza, señala límites y propone estudios futuros.",
+     "options": [
+      "Describir hábitos de lectura y discutir sus posibles interpretaciones.",
+      "Evaluar a los profesores.",
+      "Convencer a los estudiantes de leer en papel.",
+      "Narrar la vida universitaria."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No los evalúa.",
+      "No promueve un soporte.",
+      "No narra."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "transformación",
+   "Cambio de forma o de modo.",
+   "cambio",
+   "Una transformación silenciosa.",
+   "permanencia"
+  ],
+  [
+   "fragmento",
+   "Parte pequeña de un todo.",
+   "trozo",
+   "Leemos en fragmentos.",
+   "totalidad"
+  ],
+  [
+   "inquietante",
+   "Que preocupa.",
+   "perturbador",
+   "La hipótesis es inquietante.",
+   "tranquilizador"
+  ],
+  [
+   "predominante",
+   "Que prevalece.",
+   "dominante",
+   "La práctica predominante.",
+   "minoritario"
+  ],
+  [
+   "soporte",
+   "Medio material donde algo se presenta.",
+   "medio",
+   "El soporte de lectura.",
+   ""
+  ],
+  [
+   "deliberado",
+   "Hecho a propósito.",
+   "intencional",
+   "Una práctica deliberada.",
+   "involuntario"
+  ],
+  [
+   "ambiguo",
+   "Que puede entenderse de varias maneras.",
+   "equívoco",
+   "Una frase ambigua.",
+   "unívoco"
+  ],
+  [
+   "exento",
+   "Libre de algo.",
+   "libre",
+   "No está exenta de críticas.",
+   "sujeto"
+  ],
+  [
+   "reprochar",
+   "Criticar a alguien por algo.",
+   "recriminar",
+   "Se le reprocha elitismo.",
+   "elogiar"
+  ],
+  [
+   "legítimo",
+   "Justo, razonable.",
+   "válido",
+   "La objeción es legítima.",
+   "ilegítimo"
+  ],
+  [
+   "preservar",
+   "Proteger y mantener.",
+   "conservar",
+   "Preservar la capacidad de elegir.",
+   "destruir"
+  ],
+  [
+   "inmersión",
+   "Acción de sumergirse por completo.",
+   "concentración",
+   "Inmersión profunda.",
+   ""
+  ],
+  [
+   "cohorte",
+   "Grupo que comparte una característica.",
+   "grupo",
+   "Comparación entre cohortes.",
+   ""
+  ],
+  [
+   "cautela",
+   "Precaución.",
+   "prudencia",
+   "Interpretar con cautela.",
+   "imprudencia"
+  ],
+  [
+   "sesgo",
+   "Desviación que distorsiona un resultado.",
+   "distorsión",
+   "Sesgo de supervivencia.",
+   "imparcialidad"
+  ],
+  [
+   "consolidado",
+   "Firme y estable.",
+   "afianzado",
+   "Hábitos consolidados.",
+   "frágil"
+  ],
+  [
+   "longitudinal",
+   "Que sigue algo a lo largo del tiempo.",
+   "prolongado",
+   "Seguimiento longitudinal.",
+   "transversal"
+  ]
+ ],
+ "ortho": [
+  [
+   "análisis",
+   [
+    "analisis",
+    "análisiz"
+   ],
+   "Esdrújula: siempre lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hipótesis",
+   [
+    "hipotesis",
+    "hipótezis"
+   ],
+   "Esdrújula: siempre lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "exhaustivo",
+   [
+    "exaustivo",
+    "exahustivo"
+   ],
+   "Exhaustivo lleva h después de x.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "No leemos menos —de hecho, leemos más—, pero leemos de otra manera.",
+   [
+    "No leemos menos —de hecho, leemos más— pero, leemos de otra manera.",
+    "No leemos menos de hecho, leemos más, pero leemos de otra manera."
+   ],
+   "La coma que corresponde va después de la raya de cierre.",
+   "¿Cuál oración está bien puntuada?"
+  ],
+  [
+   "cohorte",
+   [
+    "coorte",
+    "cohórte"
+   ],
+   "Cohorte lleva h intercalada.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "sino",
+   [
+    "si no",
+    "cino"
+   ],
+   "«Sino» contrapone ideas tras una negación.",
+   "El problema no es tecnológico, ___ atencional."
+  ],
+  [
+   "transversal",
+   [
+    "tranversal",
+    "transbersal"
+   ],
+   "Trans- + versal: con ns y v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "adquiere",
+   [
+    "adquire",
+    "adquiére"
+   ],
+   "Adquirir: adquiere, sin tilde.",
+   "Leer despacio ___ una dimensión política."
+  ],
+  [
+   "psicología",
+   [
+    "sicologia",
+    "psicologia"
+   ],
+   "Lleva tilde en el hiato (í); la forma con ps es la preferida.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "autorregulación",
+   [
+    "autoregulación",
+    "autorregulacion"
+   ],
+   "Prefijo + palabra con r inicial: se duplica la r.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "analogía",
+   [
+    "analojía",
+    "analogia"
+   ],
+   "Analogía: g y tilde en el hiato.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "empatía",
+   [
+    "empatia",
+    "enpatía"
+   ],
+   "Tilde en el hiato; antes de p, m.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "inherente",
+   [
+    "inerente",
+    "inherénte"
+   ],
+   "Inherente lleva h intercalada.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "a sí mismo",
+   [
+    "así mismo",
+    "asimismo"
+   ],
+   "«A sí mismo» es reflexivo.",
+   "El lector se pregunta ___ por qué lee."
+  ],
+  [
+   "asimismo",
+   [
+    "a sí mismo",
+    "asímismo"
+   ],
+   "«Asimismo» significa «también».",
+   "___, se recomienda un seguimiento longitudinal."
+  ],
+  [
+   "sinnúmero",
+   [
+    "sin número",
+    "sinúmero"
+   ],
+   "«Sinnúmero» (muchos) se escribe junto.",
+   "Un ___ de notificaciones."
+  ],
+  [
+   "cohesión",
+   [
+    "coesión",
+    "cohesion"
+   ],
+   "Cohesión con h intercalada y tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Wolf advierte que la lectura profunda podría debilitarse.",
+   [
+    "Wolf advierte, que la lectura profunda podría debilitarse.",
+    "Wolf, advierte que la lectura profunda podría debilitarse."
+   ],
+   "No va coma entre el verbo y su complemento con «que».",
+   "¿Cuál oración está bien puntuada?"
+  ],
+  [
+   "paradigma",
+   [
+    "paradijma",
+    "parádigma"
+   ],
+   "Paradigma con g, grave sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ]
+ ]
+}

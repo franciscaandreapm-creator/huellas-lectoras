@@ -1,0 +1,14 @@
+{
+  "name": "huellas-lectoras-herramientas",
+  "private": true,
+  "type": "module",
+  "description": "Herramientas para crear y revisar los textos de Huellas Lectoras",
+  "scripts": {
+    "convertir": "node txt-a-json.mjs",
+    "validar": "node validar-contenido.mjs",
+    "generar": "node generar-contenido.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0"
+  }
+}

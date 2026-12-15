@@ -1,0 +1,224 @@
+@nivel L12
+@texto 1 | El hombre que coleccionaba lunes | Cuento fantástico | narrativo | continuo
+P: Ernesto Valdivia, contador de una empresa de seguros en Concepción, descubrió su habilidad un lunes de marzo, mientras esperaba la micro bajo una lluvia fina. Pensó, como tantas veces, que odiaba los lunes, y deseó con todas sus fuerzas que ese día terminara. Entonces sintió algo pequeño y frío en el bolsillo del abrigo: una esfera de vidrio del tamaño de una canica, dentro de la cual llovía.
+P: Cuando levantó la vista, era martes. Nadie a su alrededor parecía notar nada extraño. En la oficina le preguntaron por qué había faltado el día anterior; él no supo qué responder. Esa noche, en su departamento, observó la esfera bajo la lámpara: adentro estaba el paradero, la micro que se acercaba, él mismo con el paraguas abierto. Había guardado el lunes entero.
+P: Al principio lo hizo con prudencia. Guardaba solo los lunes más grises: los de reuniones interminables, los de cuentas que no cuadraban. Las esferas se acumularon en una caja de zapatos, y luego en dos. Ernesto se sentía liviano, casi feliz; su semana empezaba siempre en martes, como un libro al que le arrancan el capítulo aburrido.
+P: Con los años, sin embargo, la caja empezó a pesarle de otro modo. Su hermana dejó de invitarlo a almorzar porque él nunca aparecía los lunes, que era su único día libre. Su sobrino aprendió a andar en bicicleta un lunes, y Ernesto lo supo por una fotografía. Su madre murió un domingo, y el funeral fue un lunes que él, por costumbre, había guardado antes de saberlo.
+P: Una noche abrió todas las cajas sobre la alfombra. Eran cientos de esferas, cada una con su clima diminuto: lluvias, sol pálido, neblina de puerto. Tomó una al azar y la acercó al oído. Escuchó, muy lejos, una voz que lo llamaba por su nombre. Era la de su madre, en una cocina, un lunes cualquiera de hacía nueve años, preguntándole si quería más té.
+P: Ernesto intentó romper la esfera para entrar en ella, pero el vidrio no cedió. Probó con un martillo, con agua caliente, con súplicas. Nada. Comprendió entonces que los días guardados no se devuelven: se pueden mirar, como se mira una vitrina, pero no habitar.
+P: Desde esa noche, Ernesto vive todos los lunes. Llega temprano al paradero, aunque llueva, y saluda al chofer por su nombre. En la repisa del living conserva las cajas, como quien guarda cartas que nunca envió. A veces, cuando la semana se pone difícil, siente el impulso de desear que el día termine. Entonces mete las manos en los bolsillos vacíos y espera, con una paciencia nueva, a que el lunes le muestre qué tiene para él.
+?: L | dato_explicito | 1 | ¿Dónde estaba Ernesto cuando descubrió su habilidad?
++ Esperando la micro bajo la lluvia.
+- En su oficina de seguros. :: Llegó a la oficina después.
+- En la cocina de su madre. :: Esa escena está en una esfera.
+- En su departamento. :: Allí observó la esfera después.
+= Párrafo 1: «mientras esperaba la micro bajo una lluvia fina».
+?: L | dato_explicito | 1 | ¿Qué apareció en el bolsillo de Ernesto?
++ Una esfera de vidrio dentro de la cual llovía.
+- Una fotografía de su sobrino. :: La foto aparece después.
+- Un boleto de micro. :: No se menciona.
+- Una carta de su madre. :: No hay carta.
+= «una esfera de vidrio del tamaño de una canica, dentro de la cual llovía».
+?: L | info_compite | 4 | ¿Qué día murió la madre de Ernesto?
++ Un domingo.
+- Un lunes. :: El funeral fue un lunes.
+- Un martes. :: No se dice.
+- Un lunes de marzo. :: Fue cuando descubrió su habilidad.
+= «Su madre murió un domingo, y el funeral fue un lunes».
+?: L | info_compite | 6 | ¿Qué métodos usó Ernesto para intentar romper la esfera?
++ Un martillo, agua caliente y súplicas.
+- Fuego y hielo. :: No se mencionan.
+- Una piedra y un cuchillo. :: No se mencionan.
+- La dejó caer desde la ventana. :: No se menciona.
+= Párrafo 6: «Probó con un martillo, con agua caliente, con súplicas».
+?: I | genero | | ¿Qué elemento convierte este relato en un cuento fantástico?
++ Un hecho imposible irrumpe en una vida cotidiana y realista.
+- Ocurre en un planeta lejano con naves espaciales. :: Ocurre en Concepción.
+- Tiene dragones y magos. :: No los tiene.
+- Narra hechos históricos verificables. :: Es ficción.
+= La capacidad de guardar días aparece en una rutina común de oficina.
+?: I | lenguaje_figurado | 3 | ¿Qué significa la comparación de la semana con «un libro al que le arrancan el capítulo aburrido»?
++ Que Ernesto eliminaba la parte que le desagradaba sin pensar en lo que perdía.
+- Que a Ernesto no le gustaba leer. :: Es una comparación.
+- Que Ernesto escribía libros. :: No se menciona.
+- Que los martes eran aburridos. :: Lo aburrido eran los lunes.
+= Arrancar un capítulo es quitarlo para siempre: anticipa la pérdida.
+?: I | cambio_personaje | 4 | ¿Qué cambio se produce en el párrafo 4?
++ Ernesto empieza a notar lo que pierde al guardar los lunes.
+- Ernesto descubre su habilidad. :: Eso pasa en el párrafo 1.
+- Ernesto decide vivir todos los lunes. :: Eso pasa en el párrafo 7.
+- Ernesto se cambia de trabajo. :: No ocurre.
+= «la caja empezó a pesarle de otro modo»: pierde almuerzos, el aprendizaje del sobrino, el funeral.
+?: I | lenguaje_figurado | 4 | ¿Qué sugiere la expresión «la caja empezó a pesarle de otro modo»?
++ Que el peso ya no era físico sino emocional: culpa y pérdida.
+- Que había demasiadas esferas y la caja se rompió. :: No es literal.
+- Que Ernesto se enfermó de la espalda. :: No es el sentido.
+- Que las esferas se volvieron de plomo. :: No es literal.
+= El cambio de «peso» marca un giro emocional del personaje.
+?: I | ironia | 4 | ¿Qué aspecto trágico tiene el hecho de que guardara el lunes del funeral?
++ Que se perdió la despedida de su madre por un hábito que creía inofensivo.
+- Que no quería a su madre. :: No se sugiere.
+- Que la madre lo había pedido. :: No se dice.
+- Que el funeral se suspendió. :: Se realizó sin él.
+= «había guardado antes de saberlo»: la costumbre lo privó de lo más importante.
+?: I | simbolo | 5 | ¿Qué simbolizan las esferas con «su clima diminuto»?
++ Los días de vida que Ernesto evitó vivir.
+- Los recuerdos felices que vivió con plenitud. :: Son días que no vivió.
+- Juguetes de su infancia. :: No lo son.
+- Las monedas que ahorró. :: No se relacionan con dinero.
+= Cada esfera contiene un lunes completo que él dejó pasar.
+?: I | tema | | ¿Cuál es el tema principal del cuento?
++ El valor de vivir plenamente incluso los días difíciles.
+- Los peligros del trabajo de oficina. :: Es solo el ambiente.
+- La importancia de coleccionar objetos. :: La colección es un símbolo.
+- El clima lluvioso de Concepción. :: Es un detalle del ambiente.
+= Evitar lo incómodo también le quitó encuentros y afectos irrepetibles.
+?: E | sentido | 6 | ¿Qué quiere decir que los días guardados «se pueden mirar, como se mira una vitrina, pero no habitar»?
++ Que el tiempo no vivido no puede recuperarse, solo contemplarse desde fuera.
+- Que las esferas se venden en tiendas. :: Es una comparación.
+- Que Ernesto puede volver al pasado cuando quiera. :: No puede.
+- Que el vidrio es muy delicado. :: No cedió.
+= La vitrina deja ver sin tocar: se puede recordar, no revivir.
+?: E | desenlace | 7 | ¿Qué revela el final sobre la transformación de Ernesto?
++ Aprendió a aceptar los lunes y a vivirlos con atención y paciencia.
+- Siguió guardando lunes en secreto. :: Vive todos los lunes.
+- Se deshizo de todas las cajas. :: Las conserva en la repisa.
+- Volvió a odiar los lunes. :: Los espera con «paciencia nueva».
+= Saluda al chofer, espera con paciencia: ahora habita sus días.
+?: E | recursos | 7 | ¿Qué efecto produce la imagen de los «bolsillos vacíos» al final?
++ Muestra que Ernesto renuncia a su poder y elige vivir el presente.
+- Indica que Ernesto perdió su dinero. :: No es el sentido.
+- Señala que se olvidó las esferas en casa. :: Las conserva a propósito.
+- Muestra que tiene frío. :: Es simbólico.
+= El bolsillo fue donde apareció la primera esfera: vaciarlo cierra el ciclo.
+@texto 2 | Discurso de una exalumna en la licenciatura de cuarto medio | Discurso | no literario | continuo
+P: Queridos estudiantes de cuarto medio, profesoras y profesores, familias: hace exactamente diez años yo estaba sentada en una de esas sillas plásticas que hoy ustedes ocupan, con un vestido que me apretaba y una certeza absoluta: sabía exactamente qué iba a ser en la vida. Hoy vengo a confesarles que me equivoqué en casi todo. Y que eso fue lo mejor que me pasó.
+P: Quería estudiar ingeniería comercial porque mi papá decía que ahí estaba el futuro. Duré un semestre. Después probé con derecho, y duré un año. Recuerdo la sensación de fracaso, la vergüenza en los almuerzos familiares, la pregunta que todos repetían: «¿Y ahora qué vas a hacer?». No tenía respuesta. Lo único que tenía era un cuaderno en el que, sin darme cuenta, había empezado a dibujar plantas.
+P: Hoy soy botánica. Trabajo en un herbario en Valdivia, clasificando especies del bosque templado, y les aseguro que nunca, a los diecisiete años, imaginé que existía este trabajo. Lo descubrí porque me equivoqué de camino dos veces y, en el desvío, presté atención a lo que hacía cuando nadie me pedía nada.
+P: No les voy a decir que «sigan sus sueños», porque esa frase supone que ya los conocen. A su edad, la mayoría no los conoce, y eso no es un defecto: es una etapa. Les voy a decir algo menos poético, pero más útil: sigan su curiosidad. La curiosidad es más modesta que un sueño, pero tiene una ventaja: está aquí, ahora, y se puede alimentar todos los días.
+P: También quiero decirles algo a las familias. Sé que la pregunta «¿qué vas a estudiar?» nace del cariño y de la preocupación. Pero a veces, para un joven, esa pregunta pesa como una piedra. Les propongo cambiarla por otra: «¿qué te dio curiosidad esta semana?». Es posible que la respuesta los sorprenda.
+P: Hace diez años, la directora de este liceo nos dijo que el título que recibíamos era «un punto de partida». Yo pensé que era una frase hecha. Hoy sé que era la verdad más precisa que escuché ese día. Ustedes no están terminando nada: están empezando a equivocarse con libertad. Háganlo con valentía, con humor, y con un cuaderno a mano. Nunca se sabe qué van a empezar a dibujar.
+P: Muchas gracias, y felicidades.
+?: L | dato_explicito | 2 | ¿Qué carrera estudió primero la oradora?
++ Ingeniería comercial.
+- Derecho. :: Fue la segunda.
+- Botánica. :: Es su profesión actual.
+- Pedagogía. :: No se menciona.
+= «Quería estudiar ingeniería comercial… Duré un semestre».
+?: L | dato_explicito | 3 | ¿Dónde trabaja actualmente la oradora?
++ En un herbario en Valdivia.
+- En el liceo donde estudió. :: Solo vuelve para el discurso.
+- En una empresa de seguros. :: No se menciona.
+- En un estudio de abogados. :: Dejó derecho.
+= Párrafo 3: «Trabajo en un herbario en Valdivia».
+?: L | info_compite | 6 | Según la oradora, ¿quién dijo que el título era «un punto de partida»?
++ La directora del liceo, hace diez años.
+- Su papá. :: Él hablaba del «futuro» en ingeniería.
+- Una profesora universitaria. :: No se menciona.
+- La propia oradora en su licenciatura. :: Ella pensó que era una frase hecha.
+= «la directora de este liceo nos dijo que el título que recibíamos era “un punto de partida”».
+?: I | tesis | | ¿Cuál es el mensaje central del discurso?
++ Equivocarse y seguir la curiosidad puede conducir a descubrir la propia vocación.
+- Hay que elegir la carrera con más futuro económico. :: Contradice su experiencia.
+- Es mejor no estudiar en la universidad. :: No lo plantea.
+- Los sueños deben seguirse sin dudar. :: Critica esa frase.
+= Sus errores y su curiosidad la llevaron a la botánica.
+?: I | funcion_parrafo | 1 | ¿Qué función cumple el primer párrafo?
++ Saludar al público y generar cercanía e interés con una confesión inesperada.
+- Explicar qué es un herbario. :: No lo explica.
+- Presentar datos sobre la educación superior. :: No hay datos.
+- Despedirse del público. :: Eso ocurre al final.
+= Se identifica con los estudiantes y anuncia algo sorprendente: «me equivoqué en casi todo».
+?: I | ejemplo | 2 | ¿Para qué menciona la oradora el cuaderno donde dibujaba plantas?
++ Para mostrar que su vocación ya se insinuaba en lo que hacía espontáneamente.
+- Para criticar a sus profesores de derecho. :: No los critica.
+- Para explicar por qué reprobó. :: No se dice que reprobara.
+- Para vender sus dibujos. :: No se menciona.
+= Anticipa su profesión actual: la curiosidad aparecía «cuando nadie me pedía nada».
+?: I | contraste | 4 | ¿Por qué la oradora prefiere «sigan su curiosidad» en lugar de «sigan sus sueños»?
++ Porque muchos jóvenes aún no conocen sus sueños, pero sí pueden alimentar su curiosidad cada día.
+- Porque los sueños son peligrosos. :: No lo dice.
+- Porque la curiosidad da más dinero. :: No se menciona el dinero.
+- Porque los sueños son solo para niños. :: No lo afirma.
+= «esa frase supone que ya los conocen… la curiosidad… está aquí, ahora».
+?: I | lenguaje_figurado | 5 | ¿Qué significa que la pregunta «¿qué vas a estudiar?» pese «como una piedra»?
++ Que puede generar mucha presión y angustia en los jóvenes.
+- Que es una pregunta difícil de entender. :: No es el sentido.
+- Que las familias son agresivas. :: Reconoce que nace del cariño.
+- Que los jóvenes no quieren hablar con sus familias. :: No lo dice.
+= La comparación expresa una carga emocional.
+?: I | destinatario | 5 | ¿A quiénes se dirige especialmente el párrafo 5?
++ A las familias de los estudiantes.
+- A los profesores. :: Los saluda al inicio, pero aquí habla a las familias.
+- A la directora. :: No se dirige a ella.
+- A otros botánicos. :: No están mencionados.
+= «También quiero decirles algo a las familias».
+?: I | vocabulario_contexto | 6 | ¿Qué es una «frase hecha»?
++ Una expresión repetida que suele decirse sin mucho significado.
+- Una frase escrita con buena ortografía. :: No es el sentido.
+- Una frase inventada en el momento. :: Es lo contrario.
+- Una cita de un libro famoso. :: No necesariamente.
+= Ella pensaba que era una fórmula repetida, pero resultó verdadera.
+?: E | recursos | | ¿Qué recurso persuasivo predomina en el discurso?
++ El uso de la experiencia personal para dar credibilidad al mensaje.
+- El uso de estadísticas. :: No hay cifras.
+- La cita de autoridades científicas. :: No cita expertos.
+- La amenaza de consecuencias. :: El tono es esperanzador.
+= Su propia historia de errores y descubrimiento sostiene el mensaje.
+?: E | tono | | ¿Cómo se puede describir el tono del discurso?
++ Cercano, honesto y esperanzador, con toques de humor.
+- Solemne y distante. :: Se dirige con cercanía.
+- Pesimista y amargo. :: Es optimista.
+- Agresivo y crítico. :: No ataca a nadie.
+= Confiesa errores, bromea («un vestido que me apretaba») y anima.
+?: E | cierre | 6 | ¿Qué efecto tiene la frase «Nunca se sabe qué van a empezar a dibujar»?
++ Retoma la anécdota del cuaderno y deja abierta la posibilidad de descubrimientos.
+- Anuncia que todos serán artistas. :: Es figurado.
+- Critica a quienes no dibujan. :: No hay crítica.
+- Introduce un tema nuevo. :: Retoma uno anterior.
+= Cierre circular que conecta el consejo con su propia historia.
+?: E | valoracion | 4 | ¿Por qué podría considerarse realista el consejo de la oradora?
++ Porque reconoce que la indecisión es normal y propone una acción cotidiana y posible.
+- Porque garantiza el éxito profesional. :: No garantiza nada.
+- Porque recomienda una carrera específica. :: No recomienda carreras.
+- Porque rechaza toda forma de error. :: Valora los errores.
+= «no es un defecto: es una etapa»; alimentar la curiosidad «todos los días».
+@vocab
+habilidad | Capacidad para hacer algo. | destreza | Descubrió su habilidad. | torpeza
+esfera | Cuerpo redondo. | bola | Una esfera de vidrio. |
+prudencia | Cuidado para evitar riesgos. | cautela | Lo hizo con prudencia. | imprudencia
+interminable | Que no parece terminar. | eterno | Reuniones interminables. | breve
+acumular | Juntar en gran cantidad. | amontonar | Las esferas se acumularon. | dispersar
+diminuto | Muy pequeño. | minúsculo | Un clima diminuto. | enorme
+ceder | Romperse o dejar de resistir. | aflojar | El vidrio no cedió. | resistir
+súplica | Petición humilde e insistente. | ruego | Probó con súplicas. | exigencia
+habitar | Vivir en un lugar. | residir | No se pueden habitar. | abandonar
+impulso | Deseo repentino de hacer algo. | arrebato | Siente el impulso. |
+certeza | Seguridad de que algo es cierto. | seguridad | Una certeza absoluta. | duda
+herbario | Colección de plantas secas clasificadas. | colección | Trabajo en un herbario. |
+desvío | Camino distinto al previsto. | rodeo | En el desvío presté atención. | atajo
+curiosidad | Deseo de saber. | interés | Sigan su curiosidad. | indiferencia
+valentía | Coraje ante el peligro o el miedo. | coraje | Háganlo con valentía. | cobardía
+precisa | Exacta. | exacta | La verdad más precisa. | vaga
+etapa | Período de un proceso. | fase | Es una etapa. |
+@orto
+esfera | ezfera ; esféra | Esfera se escribe con s y sin tilde. | ¿Cuál palabra está bien escrita?
+vitrina | bitrina ; vitrína | Vitrina se escribe con v. | ¿Cuál palabra está bien escrita?
+bolsillo | bolcillo ; volsillo | Bolsillo: b inicial y s (de bolsa). | ¿Cuál palabra está bien escrita?
+herbario | erbario ; herbário | Herbario lleva h (de hierba/herba). | ¿Cuál palabra está bien escrita?
+equivoqué | equivoque ; equibocué | Aguda terminada en vocal: tilde; qu ante e. | Hoy vengo a confesarles que me ___ en casi todo.
+Queridos estudiantes, profesoras y familias: | Queridos estudiantes, profesoras y familias, ; Queridos estudiantes profesoras y familias: | En un discurso o carta, el vocativo inicial va seguido de dos puntos. | ¿Cómo se escribe el saludo inicial?
+valentía | balentía ; valentia | Valentía: v y tilde en el hiato. | ¿Cuál palabra está bien escrita?
+haber | a ver ; aver | «Haber» es verbo; «a ver» es mirar o comprobar. | Debe ___ muchas esferas en la caja. ¿Qué va?
+concepción | conseción ; concepcion | Concepción: c, p y tilde. | ¿Cuál palabra está bien escrita?
+interminable | interminavle ; intérminable | -ble con b. | ¿Cuál palabra está bien escrita?
+apareció | aparesió ; aparecio | Aguda en vocal: tilde; aparecer con c. | Una esfera ___ en su bolsillo.
+botánica | botanica ; votánica | Esdrújula: lleva tilde; con b. | ¿Cuál palabra está bien escrita?
+vocación | bocación ; vocacion | Vocación con v; aguda en n con tilde. | ¿Cuál palabra está bien escrita?
+equivocarse | equibocarse ; ekivocarse | Equivocarse con qu y v. | ¿Cuál palabra está bien escrita?
+licenciatura | lisenciatura ; licensiatura | Licenciatura con c (de licencia). | ¿Cuál palabra está bien escrita?
+porqué | porque ; por qué | «El porqué» es sustantivo: significa «la razón». | No entendía el ___ de su decisión.
+conque | con que ; con qué | «Conque» introduce una consecuencia. | Ya terminaron cuarto medio, ___ a celebrar.
+Ernesto, ven a ver las esferas. | Ernesto ven a ver las esferas. ; Ernesto ven, a ver las esferas. | El vocativo se separa con coma. | ¿Cuál oración está bien puntuada?
+reunión | reunion ; reúnion | Aguda en n: lleva tilde. | ¿Cuál palabra está bien escrita?
+exalumna | ex alumna ; exalunna | El prefijo ex- se escribe unido a una palabra simple. | Discurso de una ___ del liceo.

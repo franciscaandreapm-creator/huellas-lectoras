@@ -1,0 +1,834 @@
+{
+ "level": "L01",
+ "texts": [
+  {
+   "id": "L01-T001",
+   "n": 1,
+   "title": "El paraguas de Tito",
+   "type": "Cuento breve",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Tito es un perro pequeño. Tiene un paraguas amarillo.",
+    "Un día llueve mucho. Tito ve a una rana mojada debajo de una hoja.",
+    "—¡Ven conmigo! —dice Tito.",
+    "Tito y la rana caminan juntos bajo el paraguas amarillo. Los dos están contentos."
+   ],
+   "glossary": [
+    [
+     "mojada",
+     "llena de agua"
+    ],
+    [
+     "juntos",
+     "uno al lado del otro"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿De qué color es el paraguas de Tito?",
+     "options": [
+      "Rojo",
+      "Amarillo",
+      "Azul"
+     ],
+     "answer": 1,
+     "why": "El párrafo 1 dice: «Tiene un paraguas amarillo».",
+     "distractors": [
+      "El color rojo no aparece en el cuento.",
+      "",
+      "El color azul no aparece en el cuento."
+     ]
+    },
+    {
+     "id": "L01-T001-Q2",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Quién está mojada debajo de una hoja?",
+     "options": [
+      "Una rana",
+      "Una gallina",
+      "Una niña"
+     ],
+     "answer": 0,
+     "why": "El párrafo 2 dice: «Tito ve a una rana mojada debajo de una hoja».",
+     "distractors": [
+      "",
+      "En el cuento no hay una gallina.",
+      "En el cuento no hay una niña."
+     ]
+    },
+    {
+     "id": "L01-T001-Q3",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 3,
+     "stem": "¿Por qué Tito le dice a la rana «¡Ven conmigo!»?",
+     "options": [
+      "Porque quiere jugar a la pelota.",
+      "Porque la rana está mojada y quiere ayudarla.",
+      "Porque la rana tiene hambre."
+     ],
+     "answer": 1,
+     "why": "La rana estaba mojada por la lluvia y Tito tenía paraguas: la invita para cubrirla.",
+     "distractors": [
+      "El cuento no habla de una pelota.",
+      "",
+      "El cuento no dice que la rana tenga hambre."
+     ]
+    },
+    {
+     "id": "L01-T001-Q4",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿De qué se trata principalmente el cuento?",
+     "options": [
+      "De un perro que comparte su paraguas.",
+      "De una rana que salta muy alto.",
+      "De un día de mucho sol."
+     ],
+     "answer": 0,
+     "why": "Todo el cuento muestra cómo Tito comparte su paraguas con la rana.",
+     "distractors": [
+      "",
+      "La rana no salta en el cuento.",
+      "El cuento dice que llueve mucho, no que hay sol."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L01-T002",
+   "n": 2,
+   "title": "La luna paseadora",
+   "type": "Poema y rima",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "La luna redonda\nsale a pasear,\nse pone su capa\nde nubes de mar."
+    },
+    {
+     "type": "verse",
+     "text": "Saluda a los niños\ndesde su balcón\ny canta bajito\nsu dulce canción."
+    }
+   ],
+   "glossary": [
+    [
+     "balcón",
+     "ventana grande con baranda"
+    ],
+    [
+     "bajito",
+     "con voz suave"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T002-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué se pone la luna?",
+     "options": [
+      "Una capa de nubes",
+      "Un sombrero de sol",
+      "Unos zapatos rojos"
+     ],
+     "answer": 0,
+     "why": "La estrofa 1 dice: «se pone su capa de nubes de mar».",
+     "distractors": [
+      "",
+      "El poema no habla de un sombrero.",
+      "El poema no habla de zapatos."
+     ]
+    },
+    {
+     "id": "L01-T002-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿A quiénes saluda la luna?",
+     "options": [
+      "A los peces",
+      "A los niños",
+      "A los pájaros"
+     ],
+     "answer": 1,
+     "why": "La estrofa 2 dice: «Saluda a los niños».",
+     "distractors": [
+      "Los peces no aparecen en el poema.",
+      "",
+      "Los pájaros no aparecen en el poema."
+     ]
+    },
+    {
+     "id": "L01-T002-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "stem": "En el poema la luna hace cosas como si fuera una persona. ¿Cuál de estas cosas hace?",
+     "options": [
+      "Brilla en el cielo.",
+      "Es redonda.",
+      "Canta una canción."
+     ],
+     "answer": 2,
+     "why": "Cantar es algo que hacen las personas: el poema le da a la luna acciones humanas.",
+     "distractors": [
+      "Brillar es algo que la luna sí hace de verdad.",
+      "Ser redonda es cómo es la luna, no una acción de persona.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T002-Q4",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Para qué se escribió este poema?",
+     "options": [
+      "Para enseñar a hacer una receta.",
+      "Para entretener con palabras que suenan bonito.",
+      "Para contar una noticia."
+     ],
+     "answer": 1,
+     "why": "Los poemas juegan con las palabras y las rimas (pasear-mar, balcón-canción) para entretener.",
+     "distractors": [
+      "No da pasos ni ingredientes.",
+      "",
+      "No cuenta un hecho real ocurrido."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L01-T003",
+   "n": 3,
+   "title": "¡Ven a la fiesta de los libros!",
+   "type": "Afiche",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "image",
+     "emoji": "📚🎈🐶",
+     "caption": "Libros, globos y un perrito leyendo."
+    },
+    {
+     "type": "boxes",
+     "caption": "Fiesta de los libros",
+     "items": [
+      {
+       "icon": "🎉",
+       "title": "¿Qué haremos?",
+       "text": "Leeremos cuentos y nos disfrazaremos."
+      },
+      {
+       "icon": "📅",
+       "title": "¿Cuándo?",
+       "text": "El viernes a las 11 de la mañana."
+      },
+      {
+       "icon": "📍",
+       "title": "¿Dónde?",
+       "text": "En la biblioteca de la escuela."
+      },
+      {
+       "icon": "🎒",
+       "title": "Trae",
+       "text": "Tu cuento favorito."
+      }
+     ]
+    }
+   ],
+   "glossary": [
+    [
+     "disfrazarse",
+     "vestirse como otro personaje"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Dónde será la fiesta?",
+     "options": [
+      "En la plaza",
+      "En la biblioteca de la escuela",
+      "En la casa de Ona"
+     ],
+     "answer": 1,
+     "why": "El recuadro «¿Dónde?» dice: «En la biblioteca de la escuela».",
+     "distractors": [
+      "La plaza no aparece en el afiche.",
+      "",
+      "La casa de Ona no aparece en el afiche."
+     ]
+    },
+    {
+     "id": "L01-T003-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué hay que llevar a la fiesta?",
+     "options": [
+      "Tu cuento favorito",
+      "Una pelota",
+      "Un pastel"
+     ],
+     "answer": 0,
+     "why": "El recuadro «Trae» dice: «Tu cuento favorito».",
+     "distractors": [
+      "",
+      "El afiche no pide una pelota.",
+      "El afiche no pide un pastel."
+     ]
+    },
+    {
+     "id": "L01-T003-Q3",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "para": 1,
+     "stem": "¿Para qué sirve la imagen de libros y globos?",
+     "options": [
+      "Para mostrar que es una fiesta con libros.",
+      "Para vender globos.",
+      "Para enseñar a leer."
+     ],
+     "answer": 0,
+     "why": "Los libros y los globos muestran de un vistazo que habrá una fiesta de lectura.",
+     "distractors": [
+      "",
+      "El afiche no vende nada.",
+      "La imagen no enseña a leer."
+     ]
+    },
+    {
+     "id": "L01-T003-Q4",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Para qué se escribió este afiche?",
+     "options": [
+      "Para contar un cuento.",
+      "Para invitar a una fiesta de libros.",
+      "Para enseñar a dibujar."
+     ],
+     "answer": 1,
+     "why": "Un afiche invita o informa. Este dice qué, cuándo y dónde será la fiesta.",
+     "distractors": [
+      "No tiene personajes ni historia.",
+      "",
+      "No da pasos para dibujar."
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "mojada",
+   "Que tiene agua encima.",
+   "empapada",
+   "La rana estaba mojada por la lluvia.",
+   "seca"
+  ],
+  [
+   "paraguas",
+   "Objeto que nos tapa de la lluvia.",
+   "sombrilla",
+   "Abrí mi paraguas porque llovía.",
+   ""
+  ],
+  [
+   "redonda",
+   "Con forma de círculo.",
+   "circular",
+   "La luna llena es redonda.",
+   "cuadrada"
+  ],
+  [
+   "pasear",
+   "Caminar por gusto.",
+   "caminar",
+   "Ona sale a pasear al parque.",
+   ""
+  ],
+  [
+   "balcón",
+   "Ventana grande con baranda.",
+   "terraza",
+   "Mi abuela riega las flores del balcón.",
+   ""
+  ],
+  [
+   "invitar",
+   "Pedirle a alguien que venga.",
+   "convidar",
+   "Voy a invitar a mi amiga a jugar.",
+   ""
+  ],
+  [
+   "compartir",
+   "Dar parte de lo que uno tiene.",
+   "repartir",
+   "Me gusta compartir mi colación.",
+   "acaparar"
+  ],
+  [
+   "contento",
+   "Que siente alegría.",
+   "feliz",
+   "Tito está contento con su amiga.",
+   "triste"
+  ],
+  [
+   "despacio",
+   "Sin apuro.",
+   "lento",
+   "La tortuga camina despacio.",
+   "rápido"
+  ],
+  [
+   "biblioteca",
+   "Lugar donde se guardan y leen libros.",
+   "librería",
+   "Pedí un cuento en la biblioteca.",
+   ""
+  ],
+  [
+   "disfraz",
+   "Ropa para parecer otro personaje.",
+   "traje",
+   "Mi disfraz es de astronauta.",
+   ""
+  ],
+  [
+   "dulce",
+   "Suave y agradable.",
+   "tierno",
+   "La luna canta una canción dulce.",
+   "amargo"
+  ],
+  [
+   "grande",
+   "De mucho tamaño.",
+   "enorme",
+   "El elefante es grande.",
+   "pequeño"
+  ],
+  [
+   "alto",
+   "Que mide mucho hacia arriba.",
+   "elevado",
+   "El árbol es muy alto.",
+   "bajo"
+  ],
+  [
+   "abrir",
+   "Dejar algo destapado.",
+   "destapar",
+   "Voy a abrir la ventana.",
+   "cerrar"
+  ],
+  [
+   "entrar",
+   "Pasar hacia adentro.",
+   "ingresar",
+   "Los niños van a entrar a la sala.",
+   "salir"
+  ],
+  [
+   "caliente",
+   "Que tiene mucha temperatura.",
+   "tibio",
+   "La sopa está caliente.",
+   "frío"
+  ],
+  [
+   "limpio",
+   "Sin manchas ni basura.",
+   "aseado",
+   "Mi cuarto está limpio.",
+   "sucio"
+  ],
+  [
+   "lleno",
+   "Que no tiene espacio vacío.",
+   "repleto",
+   "El vaso está lleno de leche.",
+   "vacío"
+  ],
+  [
+   "cerca",
+   "A poca distancia.",
+   "junto",
+   "La escuela está cerca de mi casa.",
+   "lejos"
+  ],
+  [
+   "día",
+   "Tiempo en que hay luz del sol.",
+   "jornada",
+   "Hoy es un día soleado.",
+   "noche"
+  ],
+  [
+   "reír",
+   "Mostrar alegría con la boca y la voz.",
+   "carcajear",
+   "Me hace reír ese chiste.",
+   "llorar"
+  ],
+  [
+   "subir",
+   "Ir hacia arriba.",
+   "ascender",
+   "Vamos a subir la escalera.",
+   "bajar"
+  ],
+  [
+   "nuevo",
+   "Recién hecho o comprado.",
+   "flamante",
+   "Tengo un cuaderno nuevo.",
+   "viejo"
+  ],
+  [
+   "fuerte",
+   "Que tiene mucha fuerza.",
+   "forzudo",
+   "El caballo es fuerte.",
+   "débil"
+  ],
+  [
+   "amigo",
+   "Persona a quien se quiere y acompaña.",
+   "compañero",
+   "Tito es amigo de la rana.",
+   "enemigo"
+  ],
+  [
+   "mirar",
+   "Fijar la vista en algo.",
+   "observar",
+   "Me gusta mirar las estrellas.",
+   ""
+  ],
+  [
+   "saltar",
+   "Levantarse del suelo con impulso.",
+   "brincar",
+   "La rana puede saltar alto.",
+   ""
+  ],
+  [
+   "gritar",
+   "Hablar muy fuerte.",
+   "vocear",
+   "No hay que gritar en la biblioteca.",
+   "susurrar"
+  ],
+  [
+   "temprano",
+   "Antes de la hora de siempre.",
+   "pronto",
+   "Hoy me levanté temprano.",
+   "tarde"
+  ],
+  [
+   "ruido",
+   "Sonido fuerte y molesto.",
+   "bulla",
+   "El camión hace mucho ruido.",
+   "silencio"
+  ],
+  [
+   "oscuro",
+   "Sin luz.",
+   "sombrío",
+   "El cuarto está oscuro.",
+   "claro"
+  ],
+  [
+   "regalo",
+   "Algo que se da a otro sin pedir nada.",
+   "obsequio",
+   "Mi abuela me dio un regalo.",
+   ""
+  ],
+  [
+   "casa",
+   "Lugar donde vive una familia.",
+   "hogar",
+   "Mi casa tiene un patio.",
+   ""
+  ],
+  [
+   "perro",
+   "Animal doméstico que ladra.",
+   "can",
+   "Ona es un perro juguetón.",
+   ""
+  ],
+  [
+   "mañana",
+   "Primera parte del día.",
+   "madrugada",
+   "En la mañana tomo desayuno.",
+   "tarde"
+  ],
+  [
+   "ayudar",
+   "Hacer algo por otra persona.",
+   "apoyar",
+   "Me gusta ayudar a mi papá.",
+   ""
+  ]
+ ],
+ "ortho": [
+  [
+   "Ona come.",
+   [
+    "ona come.",
+    "Ona come"
+   ],
+   "Las oraciones empiezan con mayúscula y terminan con punto.",
+   "¿Qué oración está bien escrita?"
+  ],
+  [
+   "queso",
+   [
+    "keso",
+    "cueso"
+   ],
+   "Para el sonido /ke/ escribimos «que».",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "perro",
+   [
+    "pero",
+    "perrro"
+   ],
+   "Entre dos vocales, el sonido fuerte de la r se escribe «rr».",
+   "Ona es un ___ juguetón. ¿Qué palabra va?"
+  ],
+  [
+   "campo",
+   [
+    "canpo",
+    "cambo"
+   ],
+   "Antes de p y b se escribe m.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "guitarra",
+   [
+    "gitarra",
+    "guitara"
+   ],
+   "Para el sonido /gui/ escribimos «gui» y entre vocales «rr».",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Chile",
+   [
+    "chile",
+    "Chiles"
+   ],
+   "Los nombres de países empiezan con mayúscula.",
+   "¿Cómo se escribe el nombre de nuestro país?"
+  ],
+  [
+   "mariposa",
+   [
+    "maripoza",
+    "marriposa"
+   ],
+   "Mariposa se escribe con s y una sola r.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "llave",
+   [
+    "yave",
+    "lave"
+   ],
+   "Llave se escribe con ll.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "casa",
+   [
+    "kasa",
+    "caza"
+   ],
+   "Casa (donde vivimos) se escribe con c y s.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "queque",
+   [
+    "keke",
+    "quequé"
+   ],
+   "El sonido /ke/ se escribe «que».",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "quince",
+   [
+    "kince",
+    "cuince"
+   ],
+   "El sonido /ki/ se escribe «qui».",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "ratón",
+   [
+    "raton",
+    "rratón"
+   ],
+   "Al comienzo de palabra, la r suena fuerte con una sola r.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "carro",
+   [
+    "caro",
+    "carrro"
+   ],
+   "Carro lleva rr entre vocales.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "hombre",
+   [
+    "onbre",
+    "honbre"
+   ],
+   "Hombre lleva h y m antes de b.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "tambor",
+   [
+    "tanbor",
+    "tamborr"
+   ],
+   "Antes de b se escribe m.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "gato",
+   [
+    "jato",
+    "gatto"
+   ],
+   "Ga, go, gu suenan suave con g.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "gigante",
+   [
+    "jigante",
+    "guigante"
+   ],
+   "Gi suena como ji en gigante.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "yate",
+   [
+    "llate",
+    "iate"
+   ],
+   "Yate se escribe con y.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "pollito",
+   [
+    "poyito",
+    "polito"
+   ],
+   "Pollito se escribe con ll.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Sofía",
+   [
+    "sofía",
+    "Sofia"
+   ],
+   "Los nombres de personas empiezan con mayúscula.",
+   "¿Cómo se escribe el nombre?"
+  ],
+  [
+   "El sol brilla.",
+   [
+    "el sol brilla.",
+    "El sol brilla"
+   ],
+   "Mayúscula al inicio y punto al final.",
+   "¿Qué oración está bien escrita?"
+  ],
+  [
+   "zapato",
+   [
+    "sapato",
+    "zapatto"
+   ],
+   "Zapato se escribe con z.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "helado",
+   [
+    "elado",
+    "jelado"
+   ],
+   "Helado lleva h al comienzo.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "vaca",
+   [
+    "baca",
+    "vacca"
+   ],
+   "Vaca (el animal) se escribe con v.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "burro",
+   [
+    "vurro",
+    "buro"
+   ],
+   "Burro se escribe con b y rr.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "chancho",
+   [
+    "chanco",
+    "shancho"
+   ],
+   "Chancho se escribe con ch.",
+   "¿Cuál palabra está bien escrita?"
+  ]
+ ]
+}

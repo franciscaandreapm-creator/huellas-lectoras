@@ -1,0 +1,847 @@
+{
+ "level": "L11",
+ "texts": [
+  {
+   "id": "L11-T001",
+   "n": 1,
+   "title": "La feria de los martes",
+   "type": "Crónica",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "A las seis de la mañana, cuando la calle Los Aromos todavía es una cinta oscura entre edificios, llega el primer camión. Lo maneja don Raúl Inostroza, setenta y un años, cuarenta y nueve en la feria. Baja los cajones de lechugas con la misma calma con que otros leen el diario. «La verdura no espera», dice, y es la única frase que le escucharé antes de que salga el sol.",
+    "A las siete la calle ya es otra. Los toldos azules forman un túnel de lona y voces. «¡A luca el kilo, casera!», «¡Pruebe sin compromiso!», «¡Lleve la palta que se le acaba!». Los gritos no compiten: se entrelazan, como una orquesta que nadie dirige y que, sin embargo, no desafina. Cada puesto tiene su ritmo, y cada feriante, su repertorio de piropos comerciales.",
+    "La señora Marisol, que vende huevos de campo, me explica el secreto: «Aquí no se vende fruta, mijo; se vende confianza. Si yo le doy un huevo malo a la señora Elena, no vuelve más, y le cuenta a la vecina, y la vecina a la cuñada». Detrás de su sonrisa hay una red de relaciones que ningún supermercado ha logrado copiar: la feria es, antes que un mercado, una forma de comunidad.",
+    "Pero algo está cambiando. Varios puestos tienen ahora un código para pagar con el celular, y algunos feriantes jóvenes reciben pedidos por mensaje y los dejan listos en bolsas con nombre. Don Raúl mira estos cambios con desconfianza. «Antes uno conocía a la gente por la cara», dice. Su nieta, que lo ayuda los fines de semana, lo contradice con cariño: «Tata, ahora la conoce por la cara y por el número».",
+    "A las tres de la tarde comienza el desarme. Los toldos bajan, las cajas vacías se apilan, los perros del barrio recorren el suelo en busca de restos. Un camión municipal lava la calle con un chorro de agua que arrastra hojas de repollo y cáscaras de naranja. En media hora, Los Aromos vuelve a ser una calle cualquiera.",
+    "Nadie que pase por ahí el miércoles adivinaría que, el día anterior, ese mismo asfalto sostuvo una pequeña ciudad entera, con su economía, sus chismes, sus lealtades y su música. La feria no desaparece: solo espera, doblada en los camiones, a que vuelva a ser martes."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L11-T001-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuántos años lleva don Raúl trabajando en la feria?",
+     "why": "Párrafo 1: «setenta y un años, cuarenta y nueve en la feria».",
+     "options": [
+      "Cuarenta y nueve.",
+      "Tres.",
+      "Setenta y uno.",
+      "Seis."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es la hora del desarme.",
+      "Es su edad.",
+      "Es la hora de llegada."
+     ]
+    },
+    {
+     "id": "L11-T001-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué nuevas prácticas aparecen en la feria según el párrafo 4?",
+     "why": "«un código para pagar con el celular… reciben pedidos por mensaje».",
+     "options": [
+      "Pagos con celular y pedidos por mensaje.",
+      "Toldos azules y gritos de venta.",
+      "Venta de huevos de campo.",
+      "Lavado municipal de la calle."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son tradicionales.",
+      "No es una novedad.",
+      "Ocurre al final del día y no es una novedad."
+     ]
+    },
+    {
+     "id": "L11-T001-Q3",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 5,
+     "stem": "¿Qué ocurre a las tres de la tarde?",
+     "why": "Párrafo 5: «A las tres de la tarde comienza el desarme».",
+     "options": [
+      "Llega el primer camión.",
+      "La calle se llena de gritos.",
+      "La nieta ayuda a don Raúl.",
+      "Comienza el desarme de la feria."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Ocurre a las seis.",
+      "Ocurre a las siete.",
+      "Lo hace los fines de semana.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T001-Q4",
+     "skill": "interpretar",
+     "task": "genero",
+     "stem": "¿Por qué este texto es una crónica?",
+     "why": "La crónica narra cronológicamente (de las 6 a las 15 h) e incluye la voz del autor.",
+     "options": [
+      "Solo entrega datos estadísticos.",
+      "Busca vender productos de la feria.",
+      "Inventa personajes fantásticos.",
+      "Relata hechos reales en orden temporal, con la mirada personal del cronista."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Narra y describe con estilo literario.",
+      "No es publicidad.",
+      "Los personajes son verosímiles y reales.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T001-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué expresa la comparación de los gritos con «una orquesta que nadie dirige y que no desafina»?",
+     "why": "Destaca la armonía natural entre las voces de los vendedores.",
+     "options": [
+      "Que hay demasiado ruido para comprar.",
+      "Que el ruido de la feria tiene un orden y una armonía espontáneos.",
+      "Que en la feria hay músicos profesionales.",
+      "Que los feriantes cantan mal."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo critica.",
+      "",
+      "Es una comparación.",
+      "Dice que no desafina."
+     ]
+    },
+    {
+     "id": "L11-T001-Q6",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "para": 3,
+     "stem": "¿Cuál es la idea principal del párrafo 3?",
+     "why": "«se vende confianza… la feria es una forma de comunidad».",
+     "options": [
+      "La feria se sostiene en relaciones de confianza entre vendedores y clientes.",
+      "La señora Elena es la mejor clienta.",
+      "Los supermercados copian a las ferias.",
+      "Los huevos de campo son mejores que los del supermercado."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es solo un ejemplo.",
+      "Dice que no han logrado copiarla.",
+      "No compara calidad."
+     ]
+    },
+    {
+     "id": "L11-T001-Q7",
+     "skill": "interpretar",
+     "task": "vocabulario_contexto",
+     "para": 2,
+     "stem": "¿Qué significa «repertorio» en el párrafo 2?",
+     "why": "Cada feriante tiene su conjunto habitual de «piropos comerciales».",
+     "options": [
+      "Canción popular.",
+      "Conjunto de frases que cada feriante suele usar.",
+      "Lista de precios oficiales.",
+      "Puesto de la feria."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el sentido aquí.",
+      "",
+      "No es el sentido.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L11-T001-Q8",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 4,
+     "stem": "¿Qué diferencia de actitud se observa entre don Raúl y su nieta?",
+     "why": "Don Raúl: «Antes uno conocía a la gente por la cara»; la nieta: «por la cara y por el número».",
+     "options": [
+      "Don Raúl quiere modernizar la feria.",
+      "Ambos rechazan el pago con celular.",
+      "La nieta quiere cerrar el puesto.",
+      "Don Raúl desconfía de los cambios tecnológicos; la nieta los ve como algo positivo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Desconfía de los cambios.",
+      "La nieta lo defiende.",
+      "No se dice.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T001-Q9",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 6,
+     "stem": "¿Qué quiere decir que el asfalto «sostuvo una pequeña ciudad entera»?",
+     "why": "Enumera «su economía, sus chismes, sus lealtades y su música», como una ciudad.",
+     "options": [
+      "Que la feria funciona como una comunidad completa durante un día.",
+      "Que la calle es muy resistente.",
+      "Que se construyeron edificios en la calle.",
+      "Que la municipalidad organizó una ciudad."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Es figurado.",
+      "No es literal."
+     ]
+    },
+    {
+     "id": "L11-T001-Q10",
+     "skill": "interpretar",
+     "task": "personificacion",
+     "para": 6,
+     "stem": "¿Qué recurso aparece en «La feria no desaparece: solo espera, doblada en los camiones»?",
+     "why": "Se atribuye a la feria la acción humana de esperar.",
+     "options": [
+      "Pregunta retórica.",
+      "Personificación.",
+      "Ironía.",
+      "Hipérbole."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es una pregunta.",
+      "",
+      "No dice lo contrario de lo que piensa.",
+      "No es una exageración."
+     ]
+    },
+    {
+     "id": "L11-T001-Q11",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal del cronista?",
+     "why": "Retrata la vida de la feria, su valor comunitario y sus transformaciones.",
+     "options": [
+      "Comparar precios entre ferias.",
+      "Explicar cómo instalar un puesto.",
+      "Mostrar la feria como un espacio de comunidad y tradición que se adapta a los cambios.",
+      "Criticar el uso del celular en la feria."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No compara precios.",
+      "No es un instructivo.",
+      "",
+      "Presenta ambas miradas sin condenar."
+     ]
+    },
+    {
+     "id": "L11-T001-Q12",
+     "skill": "evaluar",
+     "task": "estructura",
+     "para": 1,
+     "stem": "¿Qué efecto tiene comenzar y terminar la crónica con la calle vacía?",
+     "why": "La calle vacía al inicio y al final enmarca la «pequeña ciudad» que existe solo un día.",
+     "options": [
+      "Indica que el cronista llegó tarde.",
+      "Muestra que la feria fracasó.",
+      "Confunde el orden de los hechos.",
+      "Crea una estructura circular que resalta el contraste entre la calle cotidiana y la feria."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Llegó a las seis.",
+      "La feria volverá el martes siguiente.",
+      "El orden es claro.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11-T002",
+   "n": 2,
+   "title": "¿Somos lo que nos muestra el algoritmo?",
+   "type": "Ensayo breve",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Cada vez que abrimos una red social, un sistema invisible decide qué veremos primero. Ese sistema, llamado algoritmo de recomendación, aprende de nuestros gestos: cuánto tiempo miramos un video, qué compartimos, qué ignoramos. Su objetivo declarado es mostrarnos «lo que nos interesa». Su objetivo real, en muchos casos, es mantenernos el mayor tiempo posible frente a la pantalla, porque nuestra atención es lo que las plataformas venden a sus anunciantes.",
+    "El problema no es que el algoritmo nos conozca, sino que nos simplifique. Si alguna vez vimos tres videos de recetas veganas, quizás nos ofrezca solo recetas veganas; si reaccionamos con rabia ante una noticia, nos mostrará más noticias que provoquen rabia. Así, poco a poco, se forma lo que algunos investigadores llaman «burbuja de filtro»: un entorno informativo hecho a la medida de nuestras preferencias, en el que las ideas distintas se vuelven cada vez más escasas.",
+    "Hay quienes sostienen que esta preocupación es exagerada. Señalan que las personas siempre han elegido medios afines a sus ideas —el diario de su barrio, la radio de su partido— y que internet, al contrario, ofrece más diversidad que nunca. El argumento tiene mérito: nunca fue tan fácil acceder a voces de todo el mundo. Pero la diferencia es que antes la elección era visible y consciente; hoy, buena parte de ella la realiza una máquina sin que lo notemos.",
+    "La solución no pasa por abandonar las redes, sino por recuperar la iniciativa. Buscar deliberadamente fuentes que piensen distinto, preguntarse por qué un contenido aparece en nuestra pantalla, desconfiar de lo que nos indigna con demasiada facilidad. La lectura crítica, que la escuela nos enseña frente a un poema o un artículo, es hoy también una herramienta de defensa frente a nuestra propia pantalla.",
+    "Somos, en parte, lo que leemos. Por eso importa tanto quién elige lo que leemos."
+   ],
+   "glossary": [],
+   "questions": [
+    {
+     "id": "L11-T002-Q1",
+     "skill": "localizar",
+     "task": "definicion",
+     "para": 1,
+     "stem": "Según el texto, ¿de qué aprende el algoritmo de recomendación?",
+     "why": "Párrafo 1: «aprende de nuestros gestos: cuánto tiempo miramos un video, qué compartimos, qué ignoramos».",
+     "options": [
+      "De lo que eligen los periodistas.",
+      "De nuestras conversaciones privadas.",
+      "De nuestros gestos: tiempo de visualización, lo que compartimos y lo que ignoramos.",
+      "De lo que nos enseñan en la escuela."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No se menciona.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L11-T002-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 1,
+     "stem": "Según el autor, ¿cuál es el objetivo REAL de muchos algoritmos?",
+     "why": "El texto distingue objetivo declarado y objetivo real.",
+     "options": [
+      "Protegernos de noticias falsas.",
+      "Mantenernos el mayor tiempo posible frente a la pantalla.",
+      "Mostrarnos lo que nos interesa.",
+      "Educarnos con contenidos diversos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "Ese es el objetivo «declarado», no el real.",
+      "No lo afirma."
+     ]
+    },
+    {
+     "id": "L11-T002-Q3",
+     "skill": "localizar",
+     "task": "definicion",
+     "para": 2,
+     "stem": "¿Qué es una «burbuja de filtro»?",
+     "why": "Párrafo 2: «un entorno informativo hecho a la medida de nuestras preferencias».",
+     "options": [
+      "Un programa para bloquear publicidad.",
+      "Un grupo de investigadores.",
+      "Un entorno informativo ajustado a nuestras preferencias donde escasean las ideas distintas.",
+      "Un tipo de red social."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es eso.",
+      "Los investigadores usan el término.",
+      "",
+      "No es una red social."
+     ]
+    },
+    {
+     "id": "L11-T002-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "stem": "¿Cuál es la tesis del ensayo?",
+     "why": "Problema: el algoritmo simplifica; propuesta: recuperar la iniciativa con lectura crítica.",
+     "options": [
+      "Los algoritmos tienden a simplificarnos, por lo que debemos leer críticamente lo que nos muestran.",
+      "Internet ofrece menos diversidad que los diarios antiguos.",
+      "Los algoritmos nos conocen perfectamente.",
+      "Las redes sociales deben prohibirse."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Reconoce que ofrece más.",
+      "Dice que nos simplifican.",
+      "El autor rechaza abandonarlas."
+     ]
+    },
+    {
+     "id": "L11-T002-Q5",
+     "skill": "interpretar",
+     "task": "ejemplo",
+     "para": 2,
+     "stem": "¿Para qué el autor menciona las recetas veganas?",
+     "why": "Es un ejemplo cotidiano de la «simplificación».",
+     "options": [
+      "Para criticar a los veganos.",
+      "Para ejemplificar cómo el algoritmo reduce nuestros intereses a lo que ya vimos.",
+      "Para recomendar una dieta.",
+      "Para mostrar que el algoritmo falla técnicamente."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No hay crítica.",
+      "",
+      "No es su propósito.",
+      "Funciona como está diseñado."
+     ]
+    },
+    {
+     "id": "L11-T002-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "Según el texto, ¿qué ocurre si reaccionamos con rabia ante una noticia?",
+     "why": "«nos mostrará más noticias que provoquen rabia».",
+     "options": [
+      "La noticia se eliminará.",
+      "El algoritmo dejará de mostrarnos noticias.",
+      "El algoritmo nos mostrará más contenidos que provoquen rabia.",
+      "Recibiremos una advertencia."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No lo dice.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L11-T002-Q7",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 3,
+     "stem": "¿Qué hace el autor en el párrafo 3?",
+     "why": "Contraargumento («Hay quienes sostienen…»), concesión («tiene mérito») y refutación («Pero…»).",
+     "options": [
+      "Cambia de opinión y apoya a los algoritmos.",
+      "Ofrece su conclusión final.",
+      "Narra una experiencia personal.",
+      "Presenta una objeción a su postura, le reconoce mérito y luego la matiza."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Mantiene su postura.",
+      "La conclusión está en el párrafo 5.",
+      "No hay anécdota.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T002-Q8",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 3,
+     "stem": "Según el autor, ¿qué diferencia hay entre elegir un diario antes y recibir contenidos hoy?",
+     "why": "«antes la elección era visible y consciente; hoy… la realiza una máquina».",
+     "options": [
+      "Antes la elección era visible y consciente; hoy la hace una máquina sin que lo notemos.",
+      "Antes había más diversidad.",
+      "Antes no se podía elegir.",
+      "Hoy todos leen los mismos contenidos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Reconoce que hoy hay más acceso a voces diversas.",
+      "Sí se elegía el diario o la radio.",
+      "Dice lo contrario: contenidos a la medida."
+     ]
+    },
+    {
+     "id": "L11-T002-Q9",
+     "skill": "interpretar",
+     "task": "vocabulario_contexto",
+     "para": 4,
+     "stem": "¿Qué significa «deliberadamente» en el párrafo 4?",
+     "why": "Buscar fuentes distintas a propósito, no por azar.",
+     "options": [
+      "Rápidamente.",
+      "En secreto.",
+      "Por casualidad.",
+      "De manera intencional y pensada."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el sentido.",
+      "No es el sentido.",
+      "Es lo contrario.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T002-Q10",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 4,
+     "stem": "¿Qué propósito tiene vincular la lectura crítica con lo que se aprende en la escuela?",
+     "why": "Transfiere una habilidad conocida a un contexto nuevo: la pantalla.",
+     "options": [
+      "Proponer que se cierren las redes en los colegios.",
+      "Mostrar que el lector ya tiene herramientas para defenderse de los algoritmos.",
+      "Decir que los poemas son más importantes que las redes.",
+      "Criticar a la escuela por no enseñar tecnología."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo propone.",
+      "",
+      "No los compara así.",
+      "No hay crítica."
+     ]
+    },
+    {
+     "id": "L11-T002-Q11",
+     "skill": "evaluar",
+     "task": "conclusion",
+     "para": 5,
+     "stem": "¿Qué función cumple el párrafo final?",
+     "why": "«Somos, en parte, lo que leemos…» condensa la tesis.",
+     "options": [
+      "Contradecir lo dicho antes.",
+      "Narrar un ejemplo.",
+      "Presentar un argumento nuevo y distinto.",
+      "Resumir la idea central con una frase breve y memorable."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo refuerza.",
+      "No narra.",
+      "Retoma lo dicho.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T002-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué fortalece la argumentación de este ensayo?",
+     "why": "Incluir y responder objeciones hace más sólido y honesto el argumento.",
+     "options": [
+      "Que solo usa opiniones sin razones.",
+      "Que no propone ninguna solución.",
+      "Que usa insultos contra las plataformas.",
+      "Que considera la postura contraria antes de defender la propia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Entrega razones y ejemplos.",
+      "Propone acciones concretas.",
+      "El tono es mesurado.",
+      ""
+     ]
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "toldo",
+   "Cubierta de tela para dar sombra.",
+   "lona",
+   "Los toldos azules.",
+   ""
+  ],
+  [
+   "entrelazarse",
+   "Unirse cruzándose.",
+   "entretejerse",
+   "Los gritos se entrelazan.",
+   "separarse"
+  ],
+  [
+   "repertorio",
+   "Conjunto de obras o frases que alguien domina.",
+   "conjunto",
+   "Su repertorio de piropos.",
+   ""
+  ],
+  [
+   "desconfianza",
+   "Falta de confianza.",
+   "recelo",
+   "Mira los cambios con desconfianza.",
+   "confianza"
+  ],
+  [
+   "contradecir",
+   "Decir lo contrario de otra persona.",
+   "rebatir",
+   "Su nieta lo contradice.",
+   "confirmar"
+  ],
+  [
+   "lealtad",
+   "Fidelidad a alguien.",
+   "fidelidad",
+   "Sus lealtades y su música.",
+   "traición"
+  ],
+  [
+   "apilar",
+   "Poner cosas unas sobre otras.",
+   "amontonar",
+   "Las cajas se apilan.",
+   "esparcir"
+  ],
+  [
+   "declarado",
+   "Dicho de manera pública.",
+   "manifiesto",
+   "Su objetivo declarado.",
+   "oculto"
+  ],
+  [
+   "simplificar",
+   "Hacer más sencillo.",
+   "reducir",
+   "El algoritmo nos simplifica.",
+   "complicar"
+  ],
+  [
+   "entorno",
+   "Ambiente que rodea a algo.",
+   "ambiente",
+   "Un entorno informativo.",
+   ""
+  ],
+  [
+   "afín",
+   "Que tiene semejanza o coincide.",
+   "similar",
+   "Medios afines a sus ideas.",
+   "opuesto"
+  ],
+  [
+   "mérito",
+   "Valor que merece reconocimiento.",
+   "valor",
+   "El argumento tiene mérito.",
+   "demérito"
+  ],
+  [
+   "deliberadamente",
+   "De forma intencionada.",
+   "adrede",
+   "Buscar deliberadamente.",
+   "casualmente"
+  ],
+  [
+   "indignar",
+   "Provocar enojo por algo injusto.",
+   "irritar",
+   "Lo que nos indigna.",
+   "calmar"
+  ],
+  [
+   "iniciativa",
+   "Capacidad de actuar por cuenta propia.",
+   "impulso",
+   "Recuperar la iniciativa.",
+   "pasividad"
+  ],
+  [
+   "escaso",
+   "Poco abundante.",
+   "insuficiente",
+   "Ideas cada vez más escasas.",
+   "abundante"
+  ],
+  [
+   "consciente",
+   "Que se da cuenta de lo que hace.",
+   "lúcido",
+   "Una elección consciente.",
+   "inconsciente"
+  ]
+ ],
+ "ortho": [
+  [
+   "feriante",
+   [
+    "fereante",
+    "feriánte"
+   ],
+   "Feriante viene de feria: conserva la i y es grave sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "algoritmo",
+   [
+    "halgoritmo",
+    "algorítmo"
+   ],
+   "Algoritmo es grave terminada en vocal: no lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "deliberadamente",
+   [
+    "deliveradamente",
+    "deliberadámente"
+   ],
+   "Los adverbios en -mente conservan la tilde del adjetivo; deliberada no lleva.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "desarme",
+   [
+    "dezarme",
+    "desharme"
+   ],
+   "Desarme se escribe con s.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "Hay quienes sostienen que esta preocupación es exagerada.",
+   [
+    "Hay, quienes sostienen que esta preocupación es exagerada.",
+    "Hay quienes sostienen, que esta preocupación es exagerada."
+   ],
+   "No se separa con coma el verbo de su complemento.",
+   "¿Cuál oración está bien puntuada?"
+  ],
+  [
+   "cáscaras",
+   [
+    "cascaras",
+    "cáscarass"
+   ],
+   "Esdrújula: siempre lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "por qué",
+   [
+    "porque",
+    "porqué"
+   ],
+   "En preguntas (directas o indirectas) se escribe «por qué».",
+   "Preguntarse ___ un contenido aparece en la pantalla. ¿Qué va?"
+  ],
+  [
+   "asfalto",
+   [
+    "asfálto",
+    "azfalto"
+   ],
+   "Grave terminada en vocal: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "crónica",
+   [
+    "cronica",
+    "crónika"
+   ],
+   "Esdrújula: lleva tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "exageración",
+   [
+    "exajeración",
+    "exageracion"
+   ],
+   "Exageración con g; aguda en n con tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "plataforma",
+   [
+    "platafórma",
+    "plataforrma"
+   ],
+   "Grave en vocal: sin tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "desconfianza",
+   [
+    "desconfiansa",
+    "desconfiánza"
+   ],
+   "-anza con z.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "contradice",
+   [
+    "contradise",
+    "contradíce"
+   ],
+   "Decir: dice con c.",
+   "Su nieta lo ___ con cariño."
+  ],
+  [
+   "indignación",
+   [
+    "indinación",
+    "indignacion"
+   ],
+   "Indignación: gn y tilde.",
+   "¿Cuál palabra está bien escrita?"
+  ],
+  [
+   "sí",
+   [
+    "si",
+    "cí"
+   ],
+   "«Sí» con tilde cuando es afirmación.",
+   "—¿Leíste la columna? —___, la leí."
+  ],
+  [
+   "si",
+   [
+    "sí",
+    "ci"
+   ],
+   "«Si» sin tilde cuando es condicional.",
+   "___ alguna vez vimos tres videos, nos ofrecerá más."
+  ],
+  [
+   "él",
+   [
+    "el",
+    "èl"
+   ],
+   "«Él» con tilde cuando es pronombre.",
+   "Don Raúl dice que ___ conoce a la gente por la cara."
+  ],
+  [
+   "más",
+   [
+    "mas",
+    "máss"
+   ],
+   "«Más» con tilde indica cantidad.",
+   "Nos mostrará ___ noticias que provoquen rabia."
+  ],
+  [
+   "tú",
+   [
+    "tu",
+    "tù"
+   ],
+   "«Tú» con tilde es pronombre personal.",
+   "¿___ sabes por qué aparece ese video?"
+  ],
+  [
+   "aún",
+   [
+    "aun",
+    "aúnn"
+   ],
+   "«Aún» con tilde equivale a «todavía».",
+   "___ no sabemos quién elige lo que leemos."
+  ]
+ ]
+}
