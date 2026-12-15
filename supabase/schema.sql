@@ -125,14 +125,18 @@ drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created after insert on auth.users
 for each row execute function public.handle_new_user();
 
--- Nadie puede cambiarse el rol a sí mismo (solo la admin).
+-- Nadie puede cambiarse el rol a sí mismo desde el juego (solo la admin).
+-- Los cambios hechos en el SQL Editor de Supabase (sin usuario del juego,
+-- auth.role() vacío) sí se permiten: así se nombra a la creadora.
 create or replace function public.protect_role() returns trigger
 language plpgsql security definer set search_path = public as $$
+declare
+  from_app boolean := coalesce(auth.role(), '') in ('anon', 'authenticated');
 begin
-  if new.role <> old.role and not public.is_admin() then
+  if from_app and new.role is distinct from old.role and not public.is_admin() then
     new.role := old.role;
   end if;
-  if new.username <> old.username and not public.is_admin() then
+  if from_app and new.username is distinct from old.username and not public.is_admin() then
     new.username := old.username;
   end if;
   return new;

@@ -3,7 +3,7 @@
 //  Guarda el juego y los textos en el dispositivo la primera vez.
 //  Si cambias archivos del juego, sube el número de VERSION.
 // ============================================================
-const VERSION = 'hl-v1.0.2';
+const VERSION = 'hl-v1.0.3';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/styles.css',
   './js/app.js', './js/config.js', './js/backend.js', './js/store.js', './js/avatar.js', './js/audio.js',

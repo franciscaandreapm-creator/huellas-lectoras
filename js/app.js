@@ -21,10 +21,14 @@ let mascotExpr = 'neutral';
 
 // ---------------- utilidades de pantalla ----------------
 function cleanup() { if (window.__hlCleanup) { try { window.__hlCleanup(); } catch { } window.__hlCleanup = null; } }
-function screen(html, { bar = true } = {}) {
+function screen(html, { bar = true, onSkip = null, skipLabel = 'Saltar instrucciones' } = {}) {
   cleanup();
-  app.innerHTML = (bar ? topbarHTML() : '') + `<main class="wrap">${html}</main>` + footerHTML();
-  if (bar) bindTopbar();
+  const top = bar === 'mini' ? miniBarHTML(onSkip, skipLabel) : bar ? topbarHTML() : '';
+  app.innerHTML = top + `<main class="wrap">${html}</main>` + footerHTML();
+  if (bar === 'mini') {
+    $('[data-nav="salir"]').onclick = () => nav('salir');
+    const sk = $('[data-skip]'); if (sk) sk.onclick = onSkip;
+  } else if (bar) bindTopbar();
   window.scrollTo(0, 0);
   return $('main', app);
 }
@@ -56,6 +60,15 @@ function topbarHTML() {
     <span class="sep"></span>
     <button class="icon-btn" data-nav="inicio" title="Inicio">🏠</button>
     <span class="sync-dot" data-sync title="Estado de guardado"></span>
+    <button class="icon-btn" data-nav="salir" title="Cerrar sesión">🚪 <span class="lbl">Salir</span></button>
+  </header>`;
+}
+/** Barra simple para la bienvenida y la creación del avatar: siempre se puede salir. */
+function miniBarHTML(onSkip, skipLabel) {
+  return `<header class="topbar">
+    <span class="who"><span><b>${esc(user.display_name || '')}</b><small>${esc(roleName(user.role))}</small></span></span>
+    <span style="flex:1"></span>
+    ${onSkip ? `<button class="icon-btn" data-skip title="${esc(skipLabel)}">⏭️ <span class="lbl-on">${esc(skipLabel)}</span></button>` : ''}
     <button class="icon-btn" data-nav="salir" title="Cerrar sesión">🚪 <span class="lbl">Salir</span></button>
   </header>`;
 }
@@ -160,7 +173,7 @@ function onboarding(again) {
   ];
   if (teacher) slides.push({ e: 'feliz', t: user.role === 'admin' ? 'Tu panel de creadora' : 'Tu panel docente', b: user.role === 'admin' ? `<p>Como creadora ves <b>todo</b>: docentes, cursos, estudiantes, resultados por habilidad y cada actividad. Entra con el botón 👑 Gestión de la barra de arriba.</p>` : `<p>En 🛠️ <b>Gestión</b> (barra de arriba) crea tus cursos: cada curso tiene un <b>código</b> que entregas a tus estudiantes. Solo verás a quienes se inscriban con tus códigos: sus puntajes, textos leídos, avance por habilidad y cada actividad.</p>` });
   let i = 0;
-  const main = screen('<div class="slides" data-s></div>', { bar: again });
+  const main = screen('<div class="slides" data-s></div>', again ? { bar: true } : { bar: 'mini', onSkip: () => { store.state.onboarded = true; store.persist(); avatarScreen(true); } });
   const draw = () => {
     const s = slides[i];
     $('[data-s]', main).innerHTML = `<div class="ona-talk"><div class="float">${avatarBox(onaAvatar(), s.e, 120)}</div><div class="bubble"><h2>${s.t}</h2>${s.b}</div></div>
@@ -191,7 +204,7 @@ function avatarScreen(first = false) {
         <div class="card" data-fur></div>
         <div class="card"><h3>Lo que tienes puesto</h3><div data-eq></div><p class="small muted">Consigue más cosas en la 🎁 Tienda con tus puntos.</p></div>
         <button class="btn verde" data-save>${first ? '¡Listo, a leer! 🐾' : 'Guardar'}</button>
-      </div></div>`, { bar: !first });
+      </div></div>`, { bar: first ? 'mini' : true });
   const draw = (expr = 'feliz') => {
     $('[data-prev]', main).innerHTML = avatarBox(cur, expr, 200);
     $('[data-name]', main).textContent = BASES[cur.base].name;
