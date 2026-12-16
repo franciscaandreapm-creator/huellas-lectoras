@@ -118,6 +118,20 @@ class LocalBackend {
     if (!ok) return [];
     return this.db().attempts.filter((a) => a.user_id === userId).sort((a, b) => b.created_at.localeCompare(a.created_at)).slice(0, 300);
   }
+  /** Ranking de estudiantes por puntos (todo el juego, un nivel o un curso). */
+  async leaderboard({ level = null, classCode = null, limit = 50 } = {}) {
+    const d = this.db(); const cc = classCode ? classCode.toUpperCase() : null;
+    const tot = {};
+    for (const a of d.attempts) {
+      if (level && a.level !== level) continue;
+      const t = (tot[a.user_id] = tot[a.user_id] || { points: 0, items: 0 }); t.points += a.points || 0; t.items++;
+    }
+    return Object.values(d.users)
+      .filter((u) => u.role === 'student' && (!cc || u.class_code === cc) && tot[u.id] && tot[u.id].points > 0)
+      .map((u) => ({ user_id: u.id, display_name: u.display_name, avatar: u.avatar || {}, class_code: u.class_code, class_name: d.classes[u.class_code]?.name || null, ...tot[u.id] }))
+      .sort((a, b) => b.points - a.points || b.items - a.items || a.display_name.localeCompare(b.display_name))
+      .slice(0, limit);
+  }
   async sendKudos(me, toId, sticker, message) {
     if (!this.visible(me).some((u) => u.id === toId)) throw new Error('Sin permiso.');
     const d = this.db(); d.kudos.push({ id: uid(), from_id: me.id, to_id: toId, sticker, message, seen: false, created_at: new Date().toISOString(), from_name: me.display_name });
@@ -270,6 +284,16 @@ class SupabaseBackend {
     const { data, error } = await this.sb.from('attempts').select('*').eq('user_id', userId).order('created_at', { ascending: false }).limit(300);
     if (error) throw this.err(error);
     return data;
+  }
+  async leaderboard({ level = null, classCode = null, limit = 50 } = {}) {
+    const { data, error } = await this.sb.rpc('leaderboard', { p_level: level || null, p_class: classCode || null, p_limit: limit });
+    if (error) {
+      if (/leaderboard|function|schema cache|404/i.test(error.message || '') || error.code === 'PGRST202') {
+        const e = new Error('RANKING_SQL'); e.needsSql = true; throw e;
+      }
+      throw this.err(error);
+    }
+    return (data || []).map((r) => ({ ...r, points: Number(r.points), items: Number(r.items) }));
   }
   async sendKudos(me, toId, sticker, message) {
     const { error } = await this.sb.from('kudos').insert({ from_id: me.id, to_id: toId, sticker, message, from_name: me.display_name });

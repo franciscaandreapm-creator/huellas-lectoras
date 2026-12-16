@@ -3,12 +3,12 @@
 //  Guarda el juego y los textos en el dispositivo la primera vez.
 //  Si cambias archivos del juego, sube el número de VERSION.
 // ============================================================
-const VERSION = 'hl-v1.0.7';
+const VERSION = 'hl-v1.1.0';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/styles.css',
   './js/app.js', './js/config.js', './js/backend.js', './js/store.js', './js/avatar.js', './js/audio.js',
   './js/progression.js', './js/ui.js', './js/reader.js', './js/dashboard.js',
-  './js/games/games.js', './js/games/trials.js', './js/games/group.js', './js/games/wordgym.js', './js/viewer.js', './js/saber.js', './js/pauta.js',
+  './js/games/games.js', './js/games/trials.js', './js/games/group.js', './js/games/wordgym.js', './js/viewer.js', './js/saber.js', './js/pauta.js', './js/ranking.js', './js/contenidos.js',
   './assets/icons/icon.svg', './assets/icons/icon-192.png', './assets/icons/icon-512.png',
   './assets/fotos/ona.jpg', './assets/fotos/mafalda.jpg', './assets/fotos/vader.jpg', './assets/fotos/haruko.jpg', './assets/fotos/rize.jpg', './assets/fotos/isolina.jpg',
   './content/index.json',

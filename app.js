@@ -13,6 +13,8 @@ import { LEVELS, levelById, levelIndex, specFor, pointsFor, stepLabel, SKILLS, T
 import { $, $$, esc, toast, modal, confirmBox, fmtDate } from './ui.js';
 import { textHTML, metaHTML, enableHighlighter, askQuestion, textWords, setGuideMode } from './reader.js';
 import { pautaHTML, answerKeyHTML } from './pauta.js';
+import { renderRanking } from './ranking.js';
+import { renderContenidos } from './contenidos.js';
 import { PLAYERS, FORMATS, challengeFormat, stars as starsFor } from './games/games.js';
 import { groupLobby, GROUP_NAMES } from './games/group.js';
 import { renderDashboard } from './dashboard.js';
@@ -64,9 +66,10 @@ function topbarHTML() {
     <button class="who" data-nav="avatar" title="Mi avatar">${avatarBox(av(), 'neutral', 46)}<span><b>${esc(user.display_name)}</b><small>${esc(titleOf())}</small></span></button>
     ${user.role !== 'student' ? `<button class="icon-btn gestion" data-nav="panel" title="Gestión: ordenar, organizar y revisar cursos, estudiantes y resultados">${user.role === 'admin' ? '👑' : '🛠️'} <span>Gestión</span></button>` : ''}
     <button class="icon-btn" data-nav="instrucciones" title="Instrucciones">📖 <span class="lbl">Instrucciones</span></button>
-    <button class="icon-btn" data-nav="saber" title="Rincón del saber: explicaciones y definiciones">💡 <span class="lbl">Saber</span></button>
+    <button class="icon-btn" data-nav="contenidos" title="Contenidos por curso, habilidades, estrategias y glosario">📘 <span class="lbl">Contenidos</span></button>
     <button class="icon-btn" data-nav="nivel" title="Cambiar nivel">🎓 <span>${esc(L.short)}</span></button>
     <button class="icon-btn" data-nav="progreso" title="Mapa de progreso">🗺️ <span class="lbl">Progreso</span> ⭐${s.points} 🔥${s.streak.count}</button>
+    <button class="icon-btn" data-nav="ranking" title="Ranking: todo el juego, por nivel y por curso">🏆 <span class="lbl">Ranking</span></button>
     <button class="icon-btn" data-nav="tienda" title="Tienda de premios">🎁 <span class="lbl">Tienda</span></button>
     <button class="icon-btn" data-nav="musica" title="Música">${s.settings.music ? '🎵' : '🔇'}</button>
     <span class="sep"></span>
@@ -94,6 +97,8 @@ async function nav(to) {
   if (to === 'avatar') return avatarScreen();
   if (to === 'instrucciones') return onboarding(true);
   if (to === 'saber') return saberScreen();
+  if (to === 'contenidos') return contenidosScreen();
+  if (to === 'ranking') return rankingScreen();
   if (to === 'nivel') return levelPicker();
   if (to === 'progreso') return progressModal();
   if (to === 'tienda') return shopScreen();
@@ -214,7 +219,7 @@ function demoTachar(el) {
 function avatarScreen(first = false) {
   const cur = JSON.parse(JSON.stringify(store.state.avatar || { base: user.role === 'admin' ? 'ona' : 'mafalda', equipped: {}, colors: {} }));
   const bases = user.role === 'admin' ? ['ona', ...PLAYABLE] : PLAYABLE;
-  const main = screen(`<div class="card lila"><div class="ona-talk">${avatarBox(onaAvatar(), 'feliz', 80)}<div class="bubble"><b>${first ? '¡Elige a tu compañero/a de lectura!' : 'Personaliza tu avatar'}</b><br><span class="small">Todos están inspirados en las mascotas de la creadora del juego, más un gato y un gorrión chileno. Después podrás vestirlos con premios de la tienda.</span></div></div></div>
+  const main = screen(`<div class="card lila"><div class="ona-talk">${avatarBox(onaAvatar(), 'feliz', 80)}<div class="bubble"><b>${first ? '¡Elige a tu compañero/a de lectura!' : 'Personaliza tu avatar'}</b><br><span class="small">Todos están inspirados en las mascotas de la creadora del juego, más muchos otros animales: gatos, gorrión, ardilla, delfín, hámster, loro, demonio de Tasmania, koala, pingüino de Humboldt, zorro culpeo, pudú, conejo y chuncho. Después podrás vestirlos con premios de la tienda.</span></div></div></div>
     <div class="row" style="align-items:flex-start;margin-top:14px;gap:16px">
       <div class="card center" style="min-width:240px"><div data-prev></div><h3 data-name></h3><p class="small muted" data-desc></p>
         <div class="row" style="justify-content:center">${['feliz', 'pensando', 'sorpresa', 'celebra'].map((e) => `<button class="icon-btn" data-e="${e}">${{ feliz: '😊', pensando: '🤔', sorpresa: '😮', celebra: '🥳' }[e]}</button>`).join('')}</div></div>
@@ -285,11 +290,12 @@ async function home() {
       <button class="mode card verde" data-go="grupo"><span class="em">🤝</span><h3>Desafíos en equipo</h3><span class="small">De 2 a 10 jugadores al mismo tiempo.</span></button>
       <button class="mode card rosa" data-go="gimnasio"><span class="em">🏋️</span><h3>Gimnasio de palabras</h3><span class="small">100 juegos de vocabulario y 100 de ortografía: sinónimos, antónimos, contexto, letras difíciles y más.</span></button>
       ${staff() ? '<button class="mode card amarillo" data-go="revisar"><span class="em">👀</span><h3>Revisar contenido y pautas</h3><span class="small">Todos los textos, preguntas, desafíos y juegos con sus respuestas correctas, tal como los ven tus estudiantes.</span></button>' : ''}
-      <button class="mode card celeste" data-go="saber"><span class="em">💡</span><h3>Rincón del saber</h3><span class="small">¿Tienes dudas? Explicaciones y ejemplos de cada tipo de texto, figuras literarias, acentuación, ortografía y conectores.</span></button>
+      <button class="mode card celeste" data-go="contenidos"><span class="em">📘</span><h3>Contenidos</h3><span class="small">Lo que se aprende en cada curso (red de contenidos), habilidades, estrategias, SIMCE y PAES, y un glosario por tipo de texto.</span></button>
+      <button class="mode card verde" data-go="ranking"><span class="em">🏆</span><h3>Ranking</h3><span class="small">De todo el juego, por nivel y por curso.</span></button>
       <button class="mode card amarillo" data-go="tienda"><span class="em">🎁</span><h3>Tienda de premios</h3><span class="small">Canjea tus puntos por cosas para tu avatar.</span></button>
     </div>
     ${user.role === 'student' && !user.class_code ? `<div class="card" style="margin-top:16px"><b>¿Tu docente te dio un código de curso?</b><div class="row" style="margin-top:6px"><input data-cc placeholder="Código de curso" style="max-width:220px;text-transform:uppercase"><button class="btn peq azul" data-join>Unirme</button></div></div>` : ''}`);
-  $$('[data-go]', main).forEach((b) => (b.onclick = () => ({ textos: textsMap, desafios: challengesScreen, grupo: groupScreen, tienda: shopScreen, gimnasio: () => gymScreen('vocab'), revisar: viewerScreen, saber: () => saberScreen() }[b.dataset.go]())));
+  $$('[data-go]', main).forEach((b) => (b.onclick = () => ({ textos: textsMap, desafios: challengesScreen, grupo: groupScreen, tienda: shopScreen, gimnasio: () => gymScreen('vocab'), revisar: viewerScreen, saber: () => saberScreen(), contenidos: () => contenidosScreen(), ranking: () => rankingScreen() }[b.dataset.go]())));
   const j = $('[data-join]', main);
   if (j) j.onclick = async () => { try { const n = await backend.joinClass(user.id, $('[data-cc]', main).value.trim()); user.class_code = $('[data-cc]', main).value.trim().toUpperCase(); toast(`¡Te uniste al curso ${esc(n.name || n)}!`); home(); } catch (e) { toast(esc(e.message)); } };
   if (kudos.length) {
@@ -573,15 +579,26 @@ function saberScreen(cat = SABER[0].id, q = '') {
     body = `<div class="card ${c.color}"><h2>${c.icon} ${esc(c.name)}</h2><p>${esc(c.intro)}</p></div>` +
       c.groups.map((g) => `<div class="card" style="margin-top:10px"><h3>${esc(g.title)}</h3>${g.items.map(card).join('')}</div>`).join('');
   }
-  const main = screen(`<div class="card amarillo"><div class="ona-talk">${avatarBox(onaAvatar(), 'pensando', 70)}<div class="bubble"><b>💡 Rincón del saber</b><br><span class="small">¿Tienes una duda? Elige un tipo de texto o busca una palabra. Toca cada tema para ver la explicación y un ejemplo.</span></div></div>
+  const main = screen(`<div class="card amarillo"><div class="ona-talk">${avatarBox(onaAvatar(), 'pensando', 70)}<div class="bubble"><b>💡 Glosario por tipo de texto</b> <button class="btn suave peq" data-vercont>📘 Ver contenidos por curso</button><br><span class="small">¿Tienes una duda? Elige un tipo de texto o busca una palabra. Toca cada tema para ver la explicación y un ejemplo.</span></div></div>
       <div class="row" style="margin-top:10px"><input data-q placeholder="Buscar: metáfora, tesis, tilde, conector…" value="${esc(q)}" style="max-width:420px"><button class="btn azul peq" data-buscar>Buscar</button>${q ? '<button class="btn suave peq" data-limpiar>Ver por tipo de texto</button>' : ''}</div></div>
     <div class="tabs" style="margin-top:12px;flex-wrap:wrap">${SABER.map((c) => `<button data-cat="${c.id}" class="${!q && c.id === cat ? 'on' : ''}">${c.icon} ${esc(c.name)}</button>`).join('')}</div>
     <div style="margin-top:12px">${body}</div>`);
   const input = $('[data-q]', main);
+  $('[data-vercont]', main).onclick = () => contenidosScreen();
   $('[data-buscar]', main).onclick = () => saberScreen(cat, input.value);
   input.onkeydown = (e) => { if (e.key === 'Enter') saberScreen(cat, input.value); };
   const lim = $('[data-limpiar]', main); if (lim) lim.onclick = () => saberScreen(cat, '');
   $$('[data-cat]', main).forEach((b) => (b.onclick = () => saberScreen(b.dataset.cat, '')));
+}
+
+// ---------------- contenidos y ranking ----------------
+function contenidosScreen(tab, curso) {
+  const main = screen('<div data-cont></div>');
+  renderContenidos($('[data-cont]', main), { levelId: store.state.level, tab, curso, onSaber: (q) => saberScreen(SABER[0].id, q || '') });
+}
+function rankingScreen() {
+  const main = screen('<div data-rank></div>');
+  renderRanking($('[data-rank]', main), { me: user, backend, levelId: store.state.level });
 }
 
 // ---------------- botón «Volver» (historial de pantallas) ----------------
@@ -615,6 +632,8 @@ viewerScreen = tracked(viewerScreen, 'revisar');
 avatarScreen = tracked(avatarScreen, 'avatar');
 onboarding = tracked(onboarding, 'instrucciones');
 saberScreen = tracked(saberScreen, 'saber');
+contenidosScreen = tracked(contenidosScreen, 'contenidos');
+rankingScreen = tracked(rankingScreen, 'ranking');
 
 // ---------------- arranque ----------------
 store.on((ev, data) => {

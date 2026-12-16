@@ -282,3 +282,29 @@ body { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-ins
 .pauta-ev mark{background:#ffe08a;padding:0 2px;border-radius:4px;font-style:normal;font-weight:700}
 .pauta-key{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .key-badge{font-size:.8rem;padding:1px 6px}
+
+/* Ranking */
+.podios{display:flex;justify-content:center;align-items:flex-end;gap:14px;margin:12px 0;flex-wrap:wrap}
+.podio{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 12px;border-radius:18px;background:#fff8e1;min-width:110px;text-align:center}
+.podio.p1{background:#fff1b8;order:2;transform:translateY(-10px)}.podio.p2{order:1;background:#eef2f8}.podio.p3{order:3;background:#fbe6d6}
+.podio .medal{font-size:1.8rem;line-height:1}
+.podio.yo{outline:3px solid #9fe0c4}
+table.rank{width:100%;border-collapse:collapse;margin-top:8px}
+table.rank th,table.rank td{padding:6px 8px;border-bottom:1px solid #eee;text-align:left;vertical-align:middle}
+table.rank .avatar-box{border-radius:50%}
+.tabla-scroll{overflow-x:auto}
+/* Contenidos */
+.red{display:flex;flex-direction:column;align-items:center;gap:12px}
+.red-centro{background:linear-gradient(135deg,#b9a7f2,#9ccbf0);color:#fff;font-weight:800;font-size:1.3rem;padding:12px 26px;border-radius:999px;box-shadow:0 4px 12px rgba(120,100,200,.25)}
+.red-ramas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;width:100%;position:relative}
+.red-rama{border-radius:16px;padding:10px 14px;border-top:4px solid rgba(0,0,0,.08)}
+.red-rama h4{margin:0 0 6px}.red-rama ul{margin:0;padding-left:18px}.red-rama li{margin:3px 0}
+.red-rama.celeste{background:#e3f2ff}.red-rama.lila{background:#efe9ff}.red-rama.rosa{background:#ffe9f1}.red-rama.amarillo{background:#fff6d6}.red-rama.verde{background:#e2f7ee}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+ul.check{list-style:none;padding-left:0}ul.check li{margin:5px 0;padding-left:26px;position:relative}ul.check li::before{content:'✔';position:absolute;left:4px;color:#3aa776;font-weight:800}
+.chip{display:inline-block;margin:3px;padding:4px 10px;border-radius:999px;background:#fff;border:1px solid #eadfb0;font-size:.9rem}
+ol.pasos li{margin:6px 0}
+/* v1.1: la barra superior se acomoda en dos filas si no cabe */
+.topbar{flex-wrap:wrap;row-gap:6px}
+@media (max-width:1320px){.topbar .icon-btn .lbl{display:none}.topbar .icon-btn[data-nav="salir"] .lbl,.topbar .icon-btn[data-nav="contenidos"] .lbl,.topbar .icon-btn[data-nav="ranking"] .lbl{display:inline}}
+.rank tr.yo td{outline:none;background:#e2f7ee}

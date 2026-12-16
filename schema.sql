@@ -226,3 +226,21 @@ create policy kudos_update on public.kudos for update using (to_id = auth.uid())
 grant usage on schema public to anon, authenticated;
 grant select, insert, update, delete on all tables in schema public to authenticated;
 grant execute on function public.class_exists(text) to anon, authenticated;
+
+-- ---------- Ranking (v1.1) ----------
+create or replace function public.leaderboard(p_level text default null, p_class text default null, p_limit int default 50)
+returns table(user_id uuid, display_name text, avatar jsonb, class_code text, class_name text, points bigint, items bigint)
+language sql stable security definer set search_path = public as $$
+  select p.id, p.display_name, coalesce(p.avatar, '{}'::jsonb), p.class_code, c.name,
+         coalesce(sum(a.points), 0)::bigint as points, count(a.id)::bigint as items
+  from profiles p
+  left join classes c on c.code = p.class_code
+  left join attempts a on a.user_id = p.id and (coalesce(p_level, '') = '' or a.level = p_level)
+  where p.role = 'student'
+    and (coalesce(p_class, '') = '' or p.class_code = upper(p_class))
+  group by p.id, c.name
+  having coalesce(sum(a.points), 0) > 0
+  order by points desc, items desc, p.display_name
+  limit greatest(1, least(coalesce(p_limit, 50), 200));
+$$;
+grant execute on function public.leaderboard(text, text, int) to authenticated;

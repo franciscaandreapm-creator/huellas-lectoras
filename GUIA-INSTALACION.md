@@ -97,6 +97,13 @@ Por seguridad, nadie puede darse a sí mismo el rol de creadora desde el juego: 
 
 ---
 
+## 7b. Activar el ranking (versión 1.1, una sola vez)
+
+1. En Supabase abre **SQL Editor → New query**.
+2. Copia todo el archivo `supabase/ranking.sql`, pégalo y presiona **Run**.
+3. Listo: el botón **🏆 Ranking** muestra el ranking de todo el juego, por nivel y por curso.
+   Solo aparecen estudiantes, con su nombre visible, avatar y curso.
+
 ## Cómo lo usan docentes y estudiantes
 
 - **Docente:**

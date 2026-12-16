@@ -143,7 +143,7 @@ function enterRoom(ctx, code, g, isHost) {
       body = `<div class="card center" style="margin-top:10px"><h3>Esperando al equipo (${members.length}/10)</h3>
         <p>Código para compartir: <b style="font-size:1.6rem;letter-spacing:3px">${code}</b></p>
         ${myRole ? `<p>Tu rol: <b>${myRole.icon} ${myRole.name}</b><br><span class="small">${myRole.tip}</span></p>` : ''}
-        ${isHostNow() ? `<button class="btn verde" data-start ${members.length < 2 ? 'disabled' : ''}>Comenzar (${members.length < 2 ? 'mínimo 2 jugadores' : '¡listos!'})</button>` : '<p class="muted">La persona con 👑 comenzará el desafío.</p>'}</div>`;
+        ${isHostNow() ? `<button class="btn verde" data-start ${members.length < 2 && !guideMode() ? 'disabled' : ''}>Comenzar (${members.length < 2 ? (guideMode() ? 'probar sola/o: vista docente' : 'mínimo 2 jugadores') : '¡listos!'})</button>` : '<p class="muted">La persona con 👑 comenzará el desafío.</p>'}</div>`;
     } else if (st.phase === 'read') {
       body = `<div class="card amarillo" style="margin-top:10px"><b>Fase 1: lean juntos.</b> ${myRole ? `Tu rol: ${myRole.icon} <b>${myRole.name}</b>. ${myRole.tip}` : ''} Usen 📍 para señalar párrafos. ${isHostNow() ? '' : 'Cuando el equipo esté listo, la persona con 👑 pasará a las preguntas.'}</div>
         ${built.texts.map((t, i) => `<div class="card text-card" style="margin-top:10px"><h1>${built.texts.length > 1 ? `Texto ${i + 1}: ` : ''}${esc(t.title)}</h1>${metaHTML(t)}${textHTML(t)}</div>`).join('')}

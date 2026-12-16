@@ -1,6 +1,9 @@
 // ============================================================
 //  Avatares soft-animé en SVG (dibujados por código, sin imágenes)
-//  Basados en las mascotas reales de la creadora + gato y gorrión.
+//  Basados en las mascotas reales de la creadora + otros animales
+//  (gato, gato negro, gorrión, ardilla, delfín, hámster, loro, demonio
+//  de Tasmania, koala, pingüino de Humboldt, zorro culpeo, pudú,
+//  conejo y chuncho).
 // ============================================================
 
 export const BASES = {
@@ -53,6 +56,84 @@ export const BASES = {
     desc: 'Un gorrión chileno que vuela de texto en texto buscando pistas.',
     fur: '#b98a5e', face: '#9fa0a8', blaze: null, muzzle: null, points: null,
     ears: 'none', cap: '#8b5a3c', bib: '#3a3238', eye: '#2a2228', collar: null, body: '#e9dccb', wing: '#8b5e3c',
+  },
+  gatonegro: {
+    name: 'Gato negro', kind: 'cat', photo: null,
+    desc: 'Elegante y misterioso; sus ojos amarillos encuentran pistas en la oscuridad.',
+    fur: '#2a2832', face: '#2a2832', blaze: null, muzzle: '#3a3844', points: null,
+    ears: 'cat', earColor: '#2a2832', eye: '#f2c94c', collar: '#ffb3cf', body: '#2a2832',
+  },
+  ardilla: {
+    name: 'Ardilla', kind: 'critter', photo: null,
+    desc: 'Rápida y curiosa: guarda palabras nuevas como si fueran nueces.',
+    fur: '#c9773e', face: '#c9773e', blaze: null, muzzle: '#f6e2c8', points: null,
+    ears: 'tuft', earColor: '#b5652f', eye: '#3a2418', collar: '#9fe0c4', body: '#c9773e', belly: '#f6e2c8',
+    tail: 'squirrel', tailColor: '#d98a4e', noseStyle: 'pink', whiskers: true, teeth: true,
+  },
+  delfin: {
+    name: 'Delfín', kind: 'dolphin', photo: null,
+    desc: 'Nada entre párrafos y salta de alegría con cada respuesta correcta.',
+    fur: '#7fa7c9', face: '#7fa7c9', eye: '#1f2a3a', body: '#7fa7c9', belly: '#e6f0f8', fin: '#6890b4', collar: null, ears: 'none',
+  },
+  hamster: {
+    name: 'Hámster', kind: 'critter', photo: null,
+    desc: 'Pequeño y redondito; lee con las mejillas llenas de ideas.',
+    fur: '#e8b36a', face: '#e8b36a', blaze: '#fff6ea', muzzle: '#fff6ea', points: null,
+    ears: 'round', earColor: '#e0a25a', eye: '#2a1e18', collar: '#c8b6f0', body: '#fff6ea',
+    cheeks: '#fff1e0', noseStyle: 'pink', whiskers: true,
+  },
+  loro: {
+    name: 'Loro', kind: 'bird', variant: 'parrot', photo: null,
+    desc: 'Repite las palabras difíciles hasta que le salen perfectas.',
+    fur: '#3fb26b', face: '#5cc97f', ears: 'none', cap: '#e8473f', bib: null, eye: '#2a2228', collar: null,
+    body: '#ffd24a', wing: '#2f8fd8', beak: 'hook', beakColor: '#f4ecd8',
+  },
+  tasmania: {
+    name: 'Demonio de Tasmania', kind: 'critter', photo: null,
+    desc: 'Un torbellino de energía que se calma con un buen libro.',
+    fur: '#2c2a30', face: '#2c2a30', blaze: null, muzzle: '#3e3a44', points: null,
+    ears: 'devil', earColor: '#2c2a30', eye: '#3a2418', collar: null, body: '#2c2a30', chest: '#fbfbff',
+    tongue: true, whiskers: true,
+  },
+  koala: {
+    name: 'Koala', kind: 'critter', photo: null,
+    desc: 'Tranquilo y sabio; abraza los textos largos sin apuro.',
+    fur: '#a3a6b4', face: '#a3a6b4', blaze: null, muzzle: null, points: null,
+    ears: 'koala', earColor: '#a3a6b4', eye: '#2a2630', collar: '#ffe08a', body: '#a3a6b4', belly: '#eceef4',
+    noseStyle: 'koala',
+  },
+  pinguino: {
+    name: 'Pingüino de Humboldt', kind: 'bird', variant: 'penguin', photo: null,
+    desc: 'Vive en las costas de Chile y Perú; anda de frac, listo para leer.',
+    fur: '#2b2a33', face: '#2b2a33', ears: 'none', cap: '#2b2a33', bib: null, eye: '#2a2228', collar: null,
+    body: '#fbfbff', wing: '#2b2a33', beak: 'short', beakColor: '#3a3840', mask: '#fbfbff',
+  },
+  zorro: {
+    name: 'Zorro culpeo', kind: 'critter', photo: null,
+    desc: 'Astuto zorro de la cordillera chilena; ningún distractor lo engaña.',
+    fur: '#d9783a', face: '#d9783a', blaze: null, muzzle: '#fff8f0', points: null,
+    ears: 'fox', earColor: '#c96a2e', eye: '#6b4a1b', collar: '#9ccbf0', body: '#d9783a', belly: '#fff8f0',
+    tail: 'fox', tailColor: '#d9783a', whiskers: true,
+  },
+  pudu: {
+    name: 'Pudú', kind: 'critter', photo: null,
+    desc: 'El ciervo más pequeño del mundo vive en los bosques del sur de Chile.',
+    fur: '#9a6a44', face: '#9a6a44', blaze: null, muzzle: '#c9a27e', points: null,
+    ears: 'pudu', earColor: '#8a5c3a', eye: '#2a1e18', collar: '#f7a8b8', body: '#9a6a44', horns: '#6b4a2e',
+  },
+  conejo: {
+    name: 'Conejo', kind: 'critter', photo: null,
+    desc: 'Salta de capítulo en capítulo con sus orejas atentas.',
+    fur: '#f1eef4', face: '#f1eef4', blaze: null, muzzle: '#ffffff', points: null,
+    ears: 'bunny', earColor: '#f1eef4', eye: '#3a2a30', collar: '#9fe0c4', body: '#f1eef4',
+    noseStyle: 'pink', whiskers: true, teeth: true,
+    furOptions: ['#f1eef4', '#c9a27e', '#8a8796', '#f2d3b0'],
+  },
+  chuncho: {
+    name: 'Chuncho', kind: 'bird', variant: 'owl', photo: null,
+    desc: 'Pequeño búho chileno; lee de noche con sus ojos enormes.',
+    fur: '#8a6a4e', face: '#a8876a', ears: 'none', cap: '#7a5a40', bib: null, eye: '#f2c94c', collar: null,
+    body: '#d8c3a8', wing: '#7a5a40', beak: 'short', beakColor: '#e0b04a', tufts: true, discs: '#efe2cf',
   },
 };
 
@@ -119,6 +200,25 @@ function ears(b, side) {
     // oreja que se levanta y dobla la punta hacia afuera (como Ona)
     return `<path d="M${100 + s * 26} 50 Q${100 + s * 52} 12 ${100 + s * 82} 34 Q${100 + s * 74} 46 ${100 + s * 62} 76 Z" fill="${c}" stroke="${c}" stroke-width="5" stroke-linejoin="round"/>`;
   }
+  if (b.ears === 'round' || b.ears === 'devil') {
+    const r = b.ears === 'devil' ? 20 : 17;
+    return `<circle cx="${100 + s * 46}" cy="54" r="${r}" fill="${c}"/><circle cx="${100 + s * 46}" cy="56" r="${r - 8}" fill="${b.ears === 'devil' ? '#f39aae' : '#f7c6d0'}"/>`;
+  }
+  if (b.ears === 'tuft') {
+    return `<path d="M${100 + s * 26} 56 Q${100 + s * 40} 10 ${100 + s * 56} 4 Q${100 + s * 54} 24 ${100 + s * 62} 66 Z" fill="${c}"/><path d="M${100 + s * 38} 54 Q${100 + s * 46} 28 ${100 + s * 52} 22 L${100 + s * 54} 60Z" fill="#f2c2a6"/>`;
+  }
+  if (b.ears === 'koala') {
+    return `${[0, 1, 2, 3, 4].map((i) => `<circle cx="${100 + s * (54 + Math.cos(i * 1.2) * 22)}" cy="${62 + Math.sin(i * 1.2) * 22}" r="12" fill="${c}"/>`).join('')}<circle cx="${100 + s * 56}" cy="62" r="30" fill="${c}"/><circle cx="${100 + s * 58}" cy="64" r="17" fill="#eceef4"/>`;
+  }
+  if (b.ears === 'bunny') {
+    return `<g transform="rotate(${s * 12} ${100 + s * 26} 60)"><ellipse cx="${100 + s * 26}" cy="36" rx="15" ry="34" fill="${c}"/><ellipse cx="${100 + s * 26}" cy="38" rx="7" ry="24" fill="#f7c6d0"/></g>`;
+  }
+  if (b.ears === 'fox') {
+    return `<path d="M${100 + s * 18} 58 L${100 + s * 56} 0 L${100 + s * 64} 72 Z" fill="${c}" stroke="${c}" stroke-width="6" stroke-linejoin="round"/><path d="M${100 + s * 32} 56 L${100 + s * 54} 20 L${100 + s * 58} 64 Z" fill="#3a2a24" opacity=".75"/>`;
+  }
+  if (b.ears === 'pudu') {
+    return `<ellipse cx="${100 + s * 62}" cy="70" rx="22" ry="11" fill="${c}" transform="rotate(${s * -25} ${100 + s * 62} 70)"/><ellipse cx="${100 + s * 62}" cy="70" rx="13" ry="5" fill="#e8b9a8" transform="rotate(${s * -25} ${100 + s * 62} 70)"/>${b.horns ? `<path d="M${100 + s * 18} 48 L${100 + s * 24} 22 L${100 + s * 30} 46Z" fill="${b.horns}"/>` : ''}`;
+  }
   if (b.ears === 'cat') {
     return `<path d="M${100 + s * 18} 56 L${100 + s * 52} 14 L${100 + s * 60} 72 Z" fill="${c}" stroke="${c}" stroke-width="7" stroke-linejoin="round"/>
             <path d="M${100 + s * 30} 54 L${100 + s * 50} 28 L${100 + s * 54} 64 Z" fill="#f7c6d0"/>`;
@@ -126,7 +226,32 @@ function ears(b, side) {
   return '';
 }
 
+function beakSVG(b, e) {
+  const c = b.beakColor || '#f2b04a';
+  if (b.beak === 'hook') return `<path d="M88 108 Q100 96 114 108 Q118 128 102 136 Q106 122 92 116Z" fill="${c}" stroke="#3a3238" stroke-width="2.5" stroke-linejoin="round"/><path d="M93 120 Q100 128 108 122" stroke="#3a3238" stroke-width="2" fill="none"/>`;
+  if (b.beak === 'short') return `<path d="M92 110 L108 110 L100 124 Z" fill="${c}" stroke="#2a2830" stroke-width="2" stroke-linejoin="round"/>${b.variant === 'penguin' ? '<path d="M92 110 Q100 106 108 110" stroke="#f39aae" stroke-width="4" fill="none"/>' : ''}`;
+  return `<path d="M90 112 L110 112 L100 126 Z" fill="${c}" stroke="#d48f2a" stroke-width="2" stroke-linejoin="round"/>${e === 'feliz' || e === 'celebra' ? '<path d="M93 118 L107 118 L100 124Z" fill="#c76a3a"/>' : ''}`;
+}
+
+function dolphin(b, e) {
+  return `
+    <ellipse cx="100" cy="182" rx="50" ry="34" fill="${b.body}"/>
+    <ellipse cx="100" cy="190" rx="32" ry="22" fill="${b.belly}"/>
+    <path d="M52 168 Q24 176 30 198 Q50 188 64 176Z" fill="${b.fin}"/>
+    <path d="M148 168 Q176 176 170 198 Q150 188 136 176Z" fill="${b.fin}"/>
+    <path d="M88 52 Q108 2 132 34 Q118 40 112 56Z" fill="${b.fin}"/>
+    <ellipse cx="100" cy="98" rx="62" ry="56" fill="${b.face}"/>
+    <ellipse cx="100" cy="124" rx="46" ry="26" fill="${b.belly}"/>
+    <ellipse cx="100" cy="132" rx="24" ry="13" fill="${b.face}" opacity=".9"/>
+    <path d="M80 132 Q100 ${e === 'triste' ? 126 : 142} 120 132" stroke="#3a4a5e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="100" cy="50" rx="5" ry="2.5" fill="#4f7396"/>
+    ${eyes(e, b.eye, 'bird')}
+    <ellipse cx="58" cy="114" rx="10" ry="6" fill="#ff9fb5" opacity=".45"/>
+    <ellipse cx="142" cy="114" rx="10" ry="6" fill="#ff9fb5" opacity=".45"/>`;
+}
+
 function bird(b, fur, e, eq) {
+  if (b.variant) return birdV(b, fur, e);
   return `
     <ellipse cx="100" cy="168" rx="50" ry="40" fill="${b.body}"/>
     <path d="M52 150 Q30 175 58 196 Q70 170 70 150Z" fill="${b.wing}"/>
@@ -140,6 +265,27 @@ function bird(b, fur, e, eq) {
     ${e === 'feliz' || e === 'celebra' ? '<path d="M93 118 L107 118 L100 124Z" fill="#c76a3a"/>' : ''}
     <ellipse cx="62" cy="118" rx="10" ry="6" fill="#ff9fb5" opacity=".5"/>
     <ellipse cx="138" cy="118" rx="10" ry="6" fill="#ff9fb5" opacity=".5"/>`;
+}
+
+function birdV(b, fur, e) {
+  const v = b.variant;
+  const tufts = b.tufts ? `<path d="M52 62 L44 18 L78 46Z" fill="${b.cap}"/><path d="M148 62 L156 18 L122 46Z" fill="${b.cap}"/>` : '';
+  const discs = b.discs ? `<circle cx="76" cy="100" r="24" fill="${b.discs}"/><circle cx="124" cy="100" r="24" fill="${b.discs}"/>` : '';
+  const mask = b.mask ? `<path d="M44 108 Q48 60 100 56 Q152 60 156 108 Q150 82 132 74 Q100 64 68 74 Q50 82 44 108Z" fill="${b.mask}"/><ellipse cx="100" cy="112" rx="40" ry="30" fill="${b.mask}"/>` : '';
+  const cap = v === 'parrot' ? `<path d="M46 76 Q66 36 100 34 Q134 36 154 76 Q128 56 100 56 Q72 56 46 76Z" fill="${b.cap}"/><circle cx="76" cy="100" r="19" fill="#fff" opacity=".85"/><circle cx="124" cy="100" r="19" fill="#fff" opacity=".85"/>` : '';
+  return `
+    <ellipse cx="100" cy="170" rx="52" ry="40" fill="${v === 'penguin' ? fur : b.wing}"/>
+    <ellipse cx="100" cy="176" rx="36" ry="32" fill="${b.body}"/>
+    <path d="M50 150 Q28 176 56 198 Q68 172 68 150Z" fill="${b.wing}"/>
+    <path d="M150 150 Q172 176 144 198 Q132 172 132 150Z" fill="${b.wing}"/>
+    ${tufts}
+    <ellipse cx="100" cy="98" rx="62" ry="58" fill="${b.face}"/>
+    <path d="M40 92 Q48 34 100 34 Q152 34 160 92 Q130 70 100 72 Q70 70 40 92Z" fill="${fur}"/>
+    ${mask}${cap}${discs}
+    ${eyes(e, b.eye, 'bird')}
+    ${beakSVG(b, e)}
+    <ellipse cx="60" cy="124" rx="10" ry="6" fill="#ff9fb5" opacity=".45"/>
+    <ellipse cx="140" cy="124" rx="10" ry="6" fill="#ff9fb5" opacity=".45"/>`;
 }
 
 // ---------- Accesorios (banco de premios) ----------
@@ -210,9 +356,18 @@ export function avatarSVG(av = {}, expr = 'neutral', size = 120) {
   let inner;
   if (b.kind === 'bird') {
     inner = bird(b, fur, expr, eq);
+  } else if (b.kind === 'dolphin') {
+    inner = dolphin(b, expr);
   } else {
-    const face = b.kind === 'cat' ? fur : (av.fur ? fur : b.face);
-    const body = b.sweater ? (col.sweater || b.body) : (b.kind === 'cat' ? fur : b.body);
+    const face = b.kind === 'cat' || b.furOptions ? fur : (av.fur ? fur : b.face);
+    const body = b.sweater ? (col.sweater || b.body) : (b.kind === 'cat' || b.furOptions ? fur : b.body);
+    const ec = b.furOptions && b.kind !== 'cat' ? { ...b, earColor: fur } : b;
+    const tail = b.tail === 'squirrel' ? `<path d="M136 196 Q196 190 184 120 Q176 70 140 84 Q170 100 160 140 Q150 170 128 176Z" fill="${b.tailColor}"/><path d="M150 150 Q172 130 160 100" stroke="#f6e2c8" stroke-width="5" fill="none" opacity=".7" stroke-linecap="round"/>`
+      : b.tail === 'fox' ? `<path d="M132 192 Q190 196 192 150 Q178 168 150 170 Q140 176 132 192Z" fill="${b.tailColor}"/><path d="M178 170 Q192 160 192 150 Q186 168 172 172Z" fill="#fff8f0"/>` : '';
+    const belly = b.belly ? `<ellipse cx="100" cy="190" rx="30" ry="22" fill="${b.belly}"/>` : '';
+    const chest = b.chest ? `<path d="M60 158 Q100 176 140 158 L138 170 Q100 186 62 170Z" fill="${b.chest}"/>` : '';
+    const cheeks = b.cheeks ? `<ellipse cx="62" cy="122" rx="22" ry="18" fill="${b.cheeks}"/><ellipse cx="138" cy="122" rx="22" ry="18" fill="${b.cheeks}"/>` : '';
+    const teeth = b.teeth ? '<rect x="95" y="128" width="10" height="9" rx="2" fill="#fff" stroke="#d8d4e0" stroke-width="1"/>' : '';
     const patches = b.patches
       ? `<path d="M48 70 Q60 46 96 48 L92 96 Q66 100 50 96Z" fill="${b.patches[0]}"/>
          <path d="M152 70 Q140 46 104 48 L108 96 Q134 100 150 96Z" fill="${b.patches[0]}"/>
@@ -226,24 +381,29 @@ export function avatarSVG(av = {}, expr = 'neutral', size = 120) {
     const stripes = b.stripes ? `<path d="M90 44 l4 14 M100 42 l0 16 M110 44 l-4 14" stroke="${b.stripes}" stroke-width="4" stroke-linecap="round"/>
        <path d="M42 98 l14 3 M42 110 l14 0 M158 98 l-14 3 M158 110 l-14 0" stroke="${b.stripes}" stroke-width="3" stroke-linecap="round"/>` : '';
     const fluff = b.fluffy ? [50, 64, 80, 100, 120, 136, 150].map((x, i) => `<circle cx="${x}" cy="${52 + Math.abs(3 - i) * 5}" r="12" fill="${face}"/>`).join('') : '';
-    const whiskers = b.kind === 'cat' ? `<path d="M70 122 L40 116 M70 128 L40 130 M130 122 L160 116 M130 128 L160 130" stroke="#6d6a86" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>` : '';
+    const whiskers = b.kind === 'cat' || b.whiskers ? `<path d="M70 122 L40 116 M70 128 L40 130 M130 122 L160 116 M130 128 L160 130" stroke="#6d6a86" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>` : '';
     const tag = b.tag === 'heart' ? `<path transform="translate(92,162) scale(.9)" d="M10 18 C-4 8 2 -2 10 5 C18 -2 24 8 10 18Z" fill="#e0475b"/>` : '';
     const collar = b.collar && !eq.neck ? `<path d="M62 146 Q100 162 138 146" stroke="${col.collar || b.collar}" stroke-width="9" fill="none" stroke-linecap="round"/>${tag}` : '';
     const sweaterBtns = b.sweater ? `<circle cx="100" cy="176" r="3" fill="#fff"/><circle cx="100" cy="190" r="3" fill="#fff"/>` : '';
-    const nose = b.kind === 'cat'
+    const nose = b.noseStyle === 'koala'
+      ? `<ellipse cx="100" cy="114" rx="15" ry="19" fill="#2f2c36"/><ellipse cx="95" cy="106" rx="4" ry="3" fill="#fff" opacity=".5"/>`
+      : b.kind === 'cat' || b.noseStyle === 'pink'
       ? `<path d="M94 113 L106 113 L100 120Z" fill="#f08aa0"/>`
       : `<path d="M88 110 Q100 104 112 110 Q108 122 100 122 Q92 122 88 110Z" fill="#2a2630"/><ellipse cx="96" cy="110" rx="4" ry="2" fill="#fff" opacity=".6"/>`;
     inner = `
+      ${tail}
       <ellipse cx="100" cy="182" rx="48" ry="36" fill="${body}"/>
+      ${belly}${chest}
       ${sweaterBtns}
-      ${ears(b, -1)}${ears(b, 1)}
+      ${ears(ec, -1)}${ears(ec, 1)}
       ${fluff}
       <ellipse cx="100" cy="98" rx="60" ry="55" fill="${face}"/>
       ${patches}${stripes}${blaze}${points}
+      ${cheeks}
       ${b.muzzle ? `<ellipse cx="100" cy="122" rx="26" ry="18" fill="${b.muzzle}"/>` : ''}
       ${eyes(expr, b.eye, b.kind)}
       ${nose}
-      ${mouth(expr, b.kind, b.tongue)}
+      ${mouth(expr, b.kind, b.tongue)}${teeth}
       ${whiskers}
       <ellipse cx="60" cy="116" rx="10" ry="6" fill="#ff9fb5" opacity=".45"/>
       <ellipse cx="140" cy="116" rx="10" ry="6" fill="#ff9fb5" opacity=".45"/>
