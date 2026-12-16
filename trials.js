@@ -5,8 +5,8 @@
 //  motivaciones, función de párrafo, función de título/imagen,
 //  vocabulario, ortografía, sopa de letras y secuencia/inferencia.
 // ============================================================
-import { esc, rng, shuffle, $, $$ } from '../ui.js';
-import { askQuestion, textHTML, metaHTML } from '../reader.js';
+import { esc, rng, shuffle, $, $$ } from './ui.js';
+import { askQuestion, textHTML, metaHTML } from './reader.js';
 
 export const TRIAL_PLAN = [
   { key: 'idea', label: 'Idea principal', icon: '💡', tasks: ['idea_principal', 'inferencia_global', 'sintesis'] },

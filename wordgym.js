@@ -4,9 +4,9 @@
 //  Se arman con el banco de palabras (vocab) y de ortografía
 //  (ortho) del nivel; cada juego es siempre el mismo (semilla).
 // ============================================================
-import { esc, rng, shuffle, $, $$, LETTERS } from '../ui.js';
-import { askQuestion } from '../reader.js';
-import { audio } from '../audio.js';
+import { esc, rng, shuffle, $, $$, LETTERS } from './ui.js';
+import { askQuestion } from './reader.js';
+import { audio } from './audio.js';
 
 export const GYM_GAMES = 100;
 

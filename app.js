@@ -15,10 +15,10 @@ import { textHTML, metaHTML, enableHighlighter, askQuestion, textWords, setGuide
 import { pautaHTML, answerKeyHTML } from './pauta.js';
 import { renderRanking } from './ranking.js';
 import { renderContenidos } from './contenidos.js';
-import { PLAYERS, FORMATS, challengeFormat, stars as starsFor } from './games/games.js';
-import { groupLobby, GROUP_NAMES } from './games/group.js';
+import { PLAYERS, FORMATS, challengeFormat, stars as starsFor } from './games.js';
+import { groupLobby, GROUP_NAMES } from './group.js';
 import { renderDashboard } from './dashboard.js';
-import { GYM_GAMES, gymGameInfo, buildGym, playGym } from './games/wordgym.js';
+import { GYM_GAMES, gymGameInfo, buildGym, playGym } from './wordgym.js';
 
 const app = document.getElementById('app');
 let user = null;

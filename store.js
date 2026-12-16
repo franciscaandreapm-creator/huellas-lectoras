@@ -150,7 +150,7 @@ class Store {
     if (this.content[levelId]) return this.content[levelId];
     const n = levelId.slice(1);
     try {
-      const r = await fetch(`content/level-${n}.json`);
+      const r = await fetch(`level-${n}.json`);
       if (!r.ok) throw new Error(r.status);
       this.content[levelId] = await r.json();
     } catch (e) {

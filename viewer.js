@@ -9,10 +9,10 @@ import { $, $$, esc, LETTERS } from './ui.js';
 import { LEVELS, levelById, specFor, stepLabel } from './progression.js';
 import { textHTML, metaHTML, skillTag } from './reader.js';
 import { pautaHTML, answerKeyHTML } from './pauta.js';
-import { buildTrials, challengeDifficulty } from './games/trials.js';
-import { FORMATS, challengeFormat } from './games/games.js';
-import { buildGroupItems, GROUP_NAMES } from './games/group.js';
-import { buildGym, gymGameInfo, GYM_GAMES } from './games/wordgym.js';
+import { buildTrials, challengeDifficulty } from './trials.js';
+import { FORMATS, challengeFormat } from './games.js';
+import { buildGroupItems, GROUP_NAMES } from './group.js';
+import { buildGym, gymGameInfo, GYM_GAMES } from './wordgym.js';
 
 /** Una pregunta con su pauta: correcta marcada y por qué las demás no. */
 function qHTML(q, i, text = null) {

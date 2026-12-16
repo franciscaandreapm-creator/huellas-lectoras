@@ -5,10 +5,10 @@
 //   3) Laberinto de zanahorias: recorres un laberinto, comes
 //      zanahorias y cada zanahoria dorada trae un reto lector.
 // ============================================================
-import { esc, rng, $, $$ } from '../ui.js';
+import { esc, rng, $, $$ } from './ui.js';
 import { buildTrials, runTrial } from './trials.js';
-import { avatarSVG } from '../avatar.js';
-import { audio } from '../audio.js';
+import { avatarSVG } from './avatar.js';
+import { audio } from './audio.js';
 
 export const FORMATS = {
   escape: { name: 'Sala de escape', icon: '🗝️', desc: 'Abre 9 candados resolviendo retos lectores para escapar.' },

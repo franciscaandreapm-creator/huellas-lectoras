@@ -8,38 +8,38 @@
 
 export const BASES = {
   ona: {
-    name: 'Ona', kind: 'dog', creatorOnly: true, photo: 'assets/fotos/ona.jpg',
+    name: 'Ona', kind: 'dog', creatorOnly: true, photo: 'ona.jpg',
     desc: 'La guía del juego. Tricolor, orejas traviesas y su placa de corazón.',
     fur: '#2f2f3a', face: '#2f2f3a', blaze: '#fbfbff', muzzle: '#fbfbff', points: '#d9a06b',
     ears: 'semi', earColor: '#2f2f3a', eye: '#6b4a2b', collar: '#8fd3b5', tag: 'heart', body: '#fbfbff',
   },
   mafalda: {
-    name: 'Mafalda', kind: 'dog', photo: 'assets/fotos/mafalda.jpg',
+    name: 'Mafalda', kind: 'dog', photo: 'mafalda.jpg',
     desc: 'Negra y fuego, orejas en punta y mirada de exploradora.',
     fur: '#2b2a33', face: '#2b2a33', blaze: null, muzzle: '#d99a5b', points: '#d99a5b',
     ears: 'pointy', earColor: '#2b2a33', eye: '#5a3a1f', collar: '#f3b3c8', body: '#d99a5b',
   },
   vader: {
-    name: 'Vader', kind: 'dog', photo: 'assets/fotos/vader.jpg',
+    name: 'Vader', kind: 'dog', photo: 'vader.jpg',
     desc: 'Negro brillante, orejas suaves y un corazón enorme.',
     fur: '#25242c', face: '#25242c', blaze: null, muzzle: '#5a5866', points: null,
     ears: 'floppy', earColor: '#1d1c23', eye: '#4a3320', collar: '#9ccbf0', body: '#25242c',
   },
   haruko: {
-    name: 'Haruko', kind: 'dog', photo: 'assets/fotos/haruko.jpg',
+    name: 'Haruko', kind: 'dog', photo: 'haruko.jpg',
     desc: 'Blanca con manchas café y negras; siempre con su chaleco rosado.',
     fur: '#fdfbf7', face: '#fdfbf7', blaze: null, muzzle: '#fdfbf7', points: null,
     patches: ['#8a5a3b', '#2d2b31'], ears: 'semi', earColor: '#8a5a3b', eye: '#3b2a1e',
     collar: '#c8b6f0', body: '#f6b6cc', sweater: true,
   },
   rize: {
-    name: 'Rize', kind: 'dog', photo: 'assets/fotos/rize.jpg',
+    name: 'Rize', kind: 'dog', photo: 'rize.jpg',
     desc: 'Pequeño, negro y blanco, con una franja blanca en la carita.',
     fur: '#2a2930', face: '#2a2930', blaze: '#ffffff', muzzle: '#ffffff', points: null,
     ears: 'floppy', earColor: '#2a2930', eye: '#3a2a20', collar: '#ffe08a', body: '#ffffff',
   },
   isolina: {
-    name: 'Isolina', kind: 'dog', photo: 'assets/fotos/isolina.jpg',
+    name: 'Isolina', kind: 'dog', photo: 'isolina.jpg',
     desc: 'Esponjosa color crema, orejitas damasco y sonrisa eterna.',
     fur: '#fbf1e1', face: '#fbf1e1', blaze: null, muzzle: '#fffaf2', points: null,
     ears: 'floppy', earColor: '#f2c79a', eye: '#3b2a1e', collar: '#f7a8b8', body: '#fbf1e1', fluffy: true, tongue: true,

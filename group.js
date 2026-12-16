@@ -4,12 +4,12 @@
 //  "miren el párrafo N" y votación. Sin chat libre, para cuidar
 //  a niñas y niños (no hay mensajes privados ni texto abierto).
 // ============================================================
-import { esc, rng, shuffle, $, $$, toast, LETTERS } from '../ui.js';
-import { avatarSVG } from '../avatar.js';
-import { textHTML, metaHTML, skillTag, guideMode } from '../reader.js';
-import { pautaHTML } from '../pauta.js';
-import { backend } from '../backend.js';
-import { audio } from '../audio.js';
+import { esc, rng, shuffle, $, $$, toast, LETTERS } from './ui.js';
+import { avatarSVG } from './avatar.js';
+import { textHTML, metaHTML, skillTag, guideMode } from './reader.js';
+import { pautaHTML } from './pauta.js';
+import { backend } from './backend.js';
+import { audio } from './audio.js';
 
 export const GROUP_NAMES = ['El misterio de la biblioteca', 'La expedición del faro', 'El diario perdido', 'Detectives del museo', 'La isla de los mitos', 'El caso del poema robado', 'La noticia imposible', 'El tribunal de los argumentos', 'La máquina del tiempo lectora', 'El gran archivo final'];
 
