@@ -596,6 +596,1564 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L07-T004",
+   "n": 4,
+   "title": "Campaña: «Adopta, no compres»",
+   "type": "Publicidad",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "¿Buscas un amigo fiel? ¡Él te está esperando!"
+    },
+    {
+     "type": "image",
+     "emoji": "🐕❤️",
+     "caption": "Imagen: un perro mestizo mira a la cámara detrás de la reja de un refugio."
+    },
+    "En Chile hay miles de perros y gatos en refugios esperando una familia. Muchos fueron abandonados; otros nacieron en la calle. Todos tienen algo en común: un montón de amor para dar.",
+    {
+     "type": "boxes",
+     "caption": "¿Por qué adoptar?",
+     "items": [
+      {
+       "icon": "🏠",
+       "title": "Le das un hogar",
+       "text": "Cada adopción libera un espacio en el refugio para rescatar a otro animal."
+      },
+      {
+       "icon": "💉",
+       "title": "Llegan cuidados",
+       "text": "Los animales adoptados se entregan vacunados, desparasitados y esterilizados."
+      },
+      {
+       "icon": "💸",
+       "title": "No pagas por un amigo",
+       "text": "Adoptar es gratuito o tiene un costo muy bajo."
+      }
+     ]
+    },
+    {
+     "type": "boxes",
+     "caption": "Antes de adoptar, pregúntate",
+     "items": [
+      {
+       "icon": "⏰",
+       "title": "Tiempo",
+       "text": "¿Tengo tiempo para pasearlo y jugar con él?"
+      },
+      {
+       "icon": "📅",
+       "title": "Compromiso",
+       "text": "¿Puedo cuidarlo durante toda su vida, unos 12 a 15 años?"
+      },
+      {
+       "icon": "🏡",
+       "title": "Espacio",
+       "text": "¿Mi casa es adecuada para su tamaño?"
+      }
+     ]
+    },
+    "Tenencia responsable es amor responsable. Ley 21.020. Visita el refugio de tu comuna este sábado, de 10:00 a 14:00 horas. #AdoptaNoCompres"
+   ],
+   "glossary": [
+    [
+     "mestizo",
+     "animal nacido de padres de distintas razas"
+    ],
+    [
+     "esterilizado",
+     "operado para que no pueda tener crías"
+    ],
+    [
+     "tenencia responsable",
+     "obligación de cuidar bien a una mascota durante toda su vida"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿Cuánto tiempo puede vivir un perro, según el afiche?",
+     "why": "La caja «Compromiso» lo indica.",
+     "options": [
+      "Unos 21 años.",
+      "Unos 3 a 5 años.",
+      "Toda la vida del dueño.",
+      "Unos 12 a 15 años."
+     ],
+     "answer": 3,
+     "distractors": [
+      "21.020 es el número de la ley.",
+      "El afiche dice 12 a 15.",
+      "Dice 12 a 15 años.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "¿Cuándo se puede visitar el refugio?",
+     "why": "El último párrafo da el día y el horario.",
+     "options": [
+      "El domingo en la tarde.",
+      "Todos los días.",
+      "El lunes en la mañana.",
+      "El sábado, de 10:00 a 14:00 horas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El afiche dice sábado.",
+      "Solo menciona el sábado.",
+      "El afiche dice sábado.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T004-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿En qué condiciones se entregan los animales adoptados?",
+     "why": "La caja «Llegan cuidados» lo dice.",
+     "options": [
+      "Vacunados, desparasitados y esterilizados.",
+      "Entrenados para obedecer.",
+      "Con un seguro médico pagado.",
+      "Con collar y cama nueva."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No se menciona.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L07-T004-Q4",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "para": 1,
+     "stem": "¿Qué función cumple la imagen del perro detrás de la reja?",
+     "why": "La mirada del perro apela a los sentimientos.",
+     "options": [
+      "Informar la raza exacta del perro.",
+      "Provocar emoción en el lector para que quiera adoptar.",
+      "Mostrar cómo se construye una reja.",
+      "Indicar la dirección del refugio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es mestizo.",
+      "",
+      "El foco es el perro.",
+      "No da direcciones."
+     ]
+    },
+    {
+     "id": "L07-T004-Q5",
+     "skill": "interpretar",
+     "task": "recursos",
+     "stem": "¿Por qué el eslogan se escribe como pregunta: «¿Buscas un amigo fiel?»?",
+     "why": "Interpela al lector para involucrarlo.",
+     "options": [
+      "Para indicar que el texto es una encuesta.",
+      "Porque el autor no sabe la respuesta.",
+      "Para hablarle directamente al lector y captar su atención.",
+      "Para pedir información al lector."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es publicidad.",
+      "Es una pregunta retórica.",
+      "",
+      "No espera respuesta escrita."
+     ]
+    },
+    {
+     "id": "L07-T004-Q6",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 4,
+     "stem": "¿Para qué se incluye la sección «Antes de adoptar, pregúntate»?",
+     "why": "Coherente con «tenencia responsable».",
+     "options": [
+      "Para enumerar las razas disponibles.",
+      "Para desanimar a las personas a adoptar.",
+      "Para explicar cómo se compra un perro.",
+      "Para que la adopción sea una decisión responsable y no impulsiva."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hay razas.",
+      "Busca responsabilidad, no desanimar.",
+      "El lema es no comprar.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T004-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué quiere decir «No pagas por un amigo»?",
+     "why": "La caja explica que adoptar es gratuito o de bajo costo.",
+     "options": [
+      "Que adoptar es gratis o casi gratis, a diferencia de comprar.",
+      "Que el refugio paga a quien adopta.",
+      "Que los amigos no deben recibir regalos.",
+      "Que los perros no necesitan gastos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se dice eso.",
+      "No es el sentido.",
+      "Sí necesitan cuidados."
+     ]
+    },
+    {
+     "id": "L07-T004-Q8",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal de este texto?",
+     "why": "Es un afiche publicitario de bien público.",
+     "options": [
+      "Informar sobre la historia de los refugios.",
+      "Narrar la vida de un perro abandonado.",
+      "Persuadir a las personas para que adopten mascotas de forma responsable.",
+      "Vender alimentos para perros."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No cuenta historia.",
+      "No es narración.",
+      "",
+      "No vende productos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07-T005",
+   "n": 5,
+   "title": "Ícaro y el sol",
+   "type": "Relato mitológico",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Dédalo era el inventor más hábil de Atenas. Por encargo del rey Minos, había construido en la isla de Creta el Laberinto, un enredo de pasillos tan complejo que nadie que entrara podía encontrar la salida. Pero cuando Minos quiso asegurarse de que el secreto del Laberinto nunca saliera de la isla, encerró a Dédalo y a su hijo Ícaro en una torre.",
+    "Dédalo pasó muchas noches mirando a las gaviotas que volaban libres sobre el mar. —Minos controla la tierra y el agua —se dijo—, pero no el cielo. Entonces comenzó a reunir plumas: las grandes las amarraba con hilo y las pequeñas las pegaba con cera de abejas. Así fabricó dos pares de alas.",
+    "Antes de partir, le habló a su hijo con seriedad: —Escúchame bien, Ícaro. Vuela siempre por el camino del medio. Si bajas demasiado, la humedad del mar mojará tus plumas y te hundirás. Si subes demasiado, el calor del sol derretirá la cera. Sígueme y no te alejes.",
+    "Padre e hijo se lanzaron desde la torre. Al principio, Ícaro volaba con cuidado detrás de su padre. Pero pronto sintió el viento en la cara, vio las islas pequeñas como piedras allá abajo y una alegría salvaje se apoderó de él. Olvidó las advertencias. Quiso llegar más alto, cada vez más alto, como si el cielo entero le perteneciera.",
+    "El sol, cada vez más cerca, ablandó la cera. Las plumas comenzaron a soltarse una a una. Ícaro agitó los brazos desesperado, pero ya no tenía alas: solo brazos desnudos que no podían sostenerlo. Cayó al mar llamando a su padre.",
+    "Dédalo volvió la cabeza y no vio a su hijo. Solo encontró plumas flotando sobre las olas. Desde entonces, ese mar se llama mar Icario. Y los antiguos griegos contaban esta historia para recordar que la libertad sin prudencia puede convertirse en tragedia."
+   ],
+   "glossary": [
+    [
+     "laberinto",
+     "lugar con muchos caminos cruzados, del que es difícil salir"
+    ],
+    [
+     "prudencia",
+     "cualidad de actuar con cuidado, pensando en las consecuencias"
+    ],
+    [
+     "tragedia",
+     "suceso muy triste y desgraciado"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué Minos encerró a Dédalo y a Ícaro?",
+     "why": "El párrafo 1 lo explica.",
+     "options": [
+      "Porque Ícaro se había perdido en el Laberinto.",
+      "Porque Dédalo intentó robarle.",
+      "Para que construyeran unas alas.",
+      "Para que el secreto del Laberinto nunca saliera de Creta."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se dice.",
+      "No se menciona.",
+      "Las alas son idea de Dédalo.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Con qué materiales fabricó Dédalo las alas?",
+     "why": "El párrafo 2 nombra los materiales.",
+     "options": [
+      "Hojas de palmera y resina.",
+      "Metal y cuero.",
+      "Plumas, hilo y cera de abejas.",
+      "Madera, tela y clavos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se mencionan.",
+      "No se mencionan.",
+      "",
+      "No se mencionan."
+     ]
+    },
+    {
+     "id": "L07-T005-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "Según Dédalo, ¿qué pasaría si Ícaro volaba demasiado bajo?",
+     "why": "El párrafo 3 explica ambos peligros; hay que distinguirlos.",
+     "options": [
+      "El sol derretiría la cera.",
+      "Se cansaría muy pronto.",
+      "La humedad del mar mojaría sus plumas y se hundiría.",
+      "Lo verían los guardias de Minos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso pasa si vuela muy alto.",
+      "No lo menciona.",
+      "",
+      "No lo menciona."
+     ]
+    },
+    {
+     "id": "L07-T005-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué significa «Minos controla la tierra y el agua, pero no el cielo»?",
+     "why": "Dédalo descubre una salida que el rey no vigila.",
+     "options": [
+      "Que Dédalo quería conquistar el cielo.",
+      "Que el cielo estaba siempre nublado.",
+      "Que la única vía de escape posible era volando.",
+      "Que Minos era un dios del cielo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Quería escapar.",
+      "No es el sentido.",
+      "",
+      "Era un rey."
+     ]
+    },
+    {
+     "id": "L07-T005-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 5,
+     "stem": "¿Cuál fue la causa directa de la caída de Ícaro?",
+     "why": "El párrafo 5 lo explica.",
+     "options": [
+      "Un rayo lo golpeó.",
+      "Su padre lo empujó.",
+      "Las gaviotas lo atacaron.",
+      "El calor del sol ablandó la cera y las plumas se soltaron."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "No ocurrió.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T005-Q6",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 4,
+     "stem": "¿Por qué Ícaro desobedeció a su padre?",
+     "why": "«una alegría salvaje se apoderó de él. Olvidó las advertencias».",
+     "options": [
+      "Porque se dejó llevar por la emoción y la sensación de libertad.",
+      "Porque su padre le ordenó subir.",
+      "Porque no escuchó las instrucciones.",
+      "Porque quería volver a la torre."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Le ordenó lo contrario.",
+      "Las escuchó, pero las olvidó.",
+      "Quería subir más."
+     ]
+    },
+    {
+     "id": "L07-T005-Q7",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 4,
+     "stem": "¿Qué recurso se usa en «vio las islas pequeñas como piedras allá abajo»?",
+     "why": "Desde lo alto, las islas parecen piedras.",
+     "options": [
+      "Una onomatopeya del viento.",
+      "Una exageración que indica que las islas eran piedras.",
+      "Una comparación que muestra la gran altura a la que volaba.",
+      "Una personificación de las islas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No imita sonidos.",
+      "Es comparación.",
+      "",
+      "No se les dan rasgos humanos."
+     ]
+    },
+    {
+     "id": "L07-T005-Q8",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Qué enseñanza transmite el relato, según el último párrafo?",
+     "why": "Se expresa explícitamente al final.",
+     "options": [
+      "Que los inventos siempre fallan.",
+      "Que los padres deben volar con sus hijos.",
+      "Que nunca hay que intentar escapar.",
+      "Que la libertad sin prudencia puede llevar a la tragedia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Las alas funcionaron.",
+      "No es la enseñanza.",
+      "El escape de Dédalo resultó.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07-T006",
+   "n": 6,
+   "title": "Estudiantes de Arica crean sensor para medir la calidad del aire",
+   "type": "Noticia",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Estudiantes de Arica crean sensor de bajo costo para medir la calidad del aire"
+    },
+    "Arica, 15 de septiembre. Un grupo de cinco estudiantes de séptimo básico de un liceo público de Arica obtuvo el primer lugar en la Feria Científica Regional con un sensor que mide la calidad del aire y cuesta menos de 25 mil pesos.",
+    "El proyecto nació después de que varios compañeros del curso presentaran problemas respiratorios durante el invierno. «Nos preguntamos si el aire que respirábamos en la sala era bueno, y nadie nos supo responder», explicó Javiera Mamani, una de las integrantes del equipo.",
+    "Con la ayuda de su profesor de Ciencias, los estudiantes aprendieron a programar una pequeña placa electrónica y la conectaron a un sensor de material particulado, es decir, de las partículas de polvo y humo que flotan en el aire. El aparato enciende una luz verde, amarilla o roja según la cantidad de partículas que detecta.",
+    "Durante dos meses midieron el aire de su sala, del patio y de la calle frente al liceo. Descubrieron que la peor calidad se registraba en la sala a primera hora, cuando las ventanas permanecían cerradas, y en la calle durante la hora de salida, por el tráfico de vehículos.",
+    {
+     "type": "table",
+     "caption": "Resultados promedio de las mediciones",
+     "headers": [
+      "Lugar y horario",
+      "Nivel registrado"
+     ],
+     "rows": [
+      [
+       "|Sala, 8:00 (ventanas cerradas)",
+       "Rojo"
+      ],
+      [
+       "Sala, 11:00 (ventanas abiertas)",
+       "Verde"
+      ],
+      [
+       "Patio, recreo",
+       "Verde"
+      ],
+      [
+       "Calle, 13:30 (salida)",
+       "Amarillo a rojo|Equipo del proyecto"
+      ]
+     ],
+     "source": ""
+    },
+    "Gracias a estos resultados, la dirección del liceo decidió ventilar todas las salas durante diez minutos al inicio de cada jornada. «Lo más importante es que ahora sabemos que la ciencia sirve para resolver problemas reales de nuestra comunidad», señaló el profesor Hernán Choque.",
+    "El equipo representará a la región en la feria nacional que se realizará en noviembre en Santiago."
+   ],
+   "glossary": [
+    [
+     "material particulado",
+     "pequeñísimas partículas de polvo, humo u otras sustancias que flotan en el aire"
+    ],
+    [
+     "ventilar",
+     "dejar entrar aire nuevo a un lugar cerrado"
+    ],
+    [
+     "placa electrónica",
+     "pieza con circuitos que puede programarse para controlar aparatos"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuánto cuesta el sensor creado por los estudiantes?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "Menos de 25 mil pesos.",
+      "Es gratuito.",
+      "5 mil pesos exactos.",
+      "Más de 100 mil pesos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Tiene un costo.",
+      "No es el dato.",
+      "El texto dice menos de 25 mil."
+     ]
+    },
+    {
+     "id": "L07-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué indica la luz roja del sensor?",
+     "why": "Las luces cambian según la cantidad de partículas.",
+     "options": [
+      "Que el aire está limpio.",
+      "Que hay mucha cantidad de partículas en el aire.",
+      "Que la batería está baja.",
+      "Que el aparato está apagado."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Eso indica la luz verde.",
+      "",
+      "No se menciona.",
+      "La luz cambia según las partículas."
+     ]
+    },
+    {
+     "id": "L07-T006-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "Según la tabla, ¿qué nivel se registró en la sala a las 11:00 con las ventanas abiertas?",
+     "why": "Segunda fila de la tabla.",
+     "options": [
+      "Rojo.",
+      "Verde.",
+      "Amarillo a rojo.",
+      "Amarillo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es a las 8:00 con ventanas cerradas.",
+      "",
+      "Es en la calle a la salida.",
+      "No corresponde a ese horario."
+     ]
+    },
+    {
+     "id": "L07-T006-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Qué motivó a los estudiantes a crear el sensor?",
+     "why": "El párrafo 2 explica el origen.",
+     "options": [
+      "Que el liceo estaba cerca de una fábrica.",
+      "Que el profesor les dio la tarea obligatoria.",
+      "Que querían ganar dinero vendiendo sensores.",
+      "Que varios compañeros tuvieron problemas respiratorios y nadie sabía si el aire de la sala era bueno."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "Nació de una pregunta de ellos.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T006-Q5",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 5,
+     "stem": "Al comparar las mediciones de la sala, ¿qué se puede concluir?",
+     "why": "Rojo con ventanas cerradas, verde con ventanas abiertas.",
+     "options": [
+      "Abrir las ventanas mejora la calidad del aire dentro de la sala.",
+      "La hora no influye en la calidad del aire.",
+      "El patio tiene el peor aire del liceo.",
+      "La sala siempre tiene peor aire que la calle."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Cambia según el horario.",
+      "El patio está en verde.",
+      "A las 11:00 está en verde."
+     ]
+    },
+    {
+     "id": "L07-T006-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 6,
+     "stem": "¿Qué consecuencia tuvo el proyecto en el liceo?",
+     "why": "El párrafo 6 lo indica.",
+     "options": [
+      "Se compraron purificadores de aire.",
+      "Se cerró la calle frente al liceo.",
+      "Se decidió ventilar las salas diez minutos al inicio de cada jornada.",
+      "Se cambió el horario de salida."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No se menciona.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L07-T006-Q7",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 6,
+     "stem": "¿Para qué se incluye la cita del profesor Hernán Choque?",
+     "why": "Su cita resume el sentido del proyecto.",
+     "options": [
+      "Para explicar cómo se programa la placa.",
+      "Para criticar a la dirección del liceo.",
+      "Para anunciar la fecha de la feria nacional.",
+      "Para destacar el valor de la ciencia aplicada a problemas de la comunidad."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Eso está en el párrafo 3.",
+      "No hay crítica.",
+      "Eso está en el párrafo 7.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T006-Q8",
+     "skill": "evaluar",
+     "task": "estructura",
+     "para": 1,
+     "stem": "¿Por qué la noticia comienza con el lugar y la fecha, y resume el hecho principal en el primer párrafo?",
+     "why": "La noticia sigue la estructura de pirámide invertida.",
+     "options": [
+      "Porque es un cuento que inicia con «había una vez».",
+      "Porque el resto del texto no es importante.",
+      "Porque así lo exige la feria científica.",
+      "Porque así el lector sabe de inmediato qué pasó, dónde y cuándo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una noticia.",
+      "Se agregan detalles.",
+      "Es una característica del género.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07-T007",
+   "n": 7,
+   "title": "Romance de la niña de Chañaral",
+   "type": "Poema y romance",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "En el puerto de Chañaral,\ndonde el desierto toca el mar,\nvivía una niña morena\nque no paraba de mirar."
+    },
+    {
+     "type": "verse",
+     "text": "Miraba las olas grises,\nmiraba la arena oscura,\ny le preguntaba al viento\npor qué el mar no tenía dulzura."
+    },
+    {
+     "type": "verse",
+     "text": "—Hace tiempo, niña mía,\n—le contestó su abuelo—,\nesta bahía era azul\ncomo un pedazo de cielo."
+    },
+    {
+     "type": "verse",
+     "text": "Llegaron los relaves\nde las minas del interior,\ny la playa quedó gris\nsin peces y sin color."
+    },
+    {
+     "type": "verse",
+     "text": "La niña cerró los ojos\ny juró con voz serena:\n—Cuando yo sea grande, abuelo,\nle devolveré el azul a la arena."
+    },
+    {
+     "type": "verse",
+     "text": "Hoy estudia en la universidad,\naprende química y paciencia,\nporque sabe que a veces el amor\ntambién se escribe con ciencia."
+    }
+   ],
+   "glossary": [
+    [
+     "relave",
+     "desecho que queda después de extraer minerales en una mina"
+    ],
+    [
+     "bahía",
+     "entrada del mar en la costa, rodeada de tierra"
+    ],
+    [
+     "romance",
+     "poema narrativo de origen tradicional español, que cuenta una historia en verso y rima los versos pares"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde vivía la niña del romance?",
+     "why": "Primer verso.",
+     "options": [
+      "En un pueblo de la cordillera.",
+      "En el puerto de Chañaral.",
+      "En Santiago.",
+      "En una isla del sur."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Vivía en un puerto.",
+      "",
+      "El poema dice Chañaral.",
+      "Chañaral está en el desierto."
+     ]
+    },
+    {
+     "id": "L07-T007-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según el abuelo, ¿qué cambió el color de la playa?",
+     "why": "Estrofa 4: «Llegaron los relaves…».",
+     "options": [
+      "Un terremoto.",
+      "La basura de los turistas.",
+      "Una tormenta de arena.",
+      "Los relaves de las minas del interior."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "No se menciona.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T007-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Qué estudia la niña cuando crece?",
+     "why": "Estrofa 6: «aprende química y paciencia».",
+     "options": [
+      "Música.",
+      "Pesca.",
+      "Medicina.",
+      "Química."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El poema dice química.",
+      "El poema dice química.",
+      "El poema dice química.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T007-Q4",
+     "skill": "interpretar",
+     "task": "genero",
+     "stem": "¿Qué característica del romance se observa en este poema?",
+     "why": "El romance es un poema narrativo.",
+     "options": [
+      "No tiene personajes.",
+      "Cuenta una historia en verso, con diálogo entre personajes.",
+      "Es un texto informativo con datos.",
+      "Está escrito en prosa."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Están la niña y el abuelo.",
+      "",
+      "Es literario.",
+      "Está en verso."
+     ]
+    },
+    {
+     "id": "L07-T007-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué recurso se usa en «esta bahía era azul / como un pedazo de cielo»?",
+     "why": "Usa «como» para comparar la bahía con el cielo.",
+     "options": [
+      "Una comparación que muestra cómo era antes la bahía.",
+      "Una pregunta retórica.",
+      "Una exageración absurda.",
+      "Una personificación del cielo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es pregunta.",
+      "Es una comparación.",
+      "No se le dan rasgos humanos."
+     ]
+    },
+    {
+     "id": "L07-T007-Q6",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 5,
+     "stem": "¿Qué rasgo muestra la niña cuando «juró con voz serena»?",
+     "why": "Hace una promesa con calma y firmeza.",
+     "options": [
+      "Enojo con su abuelo.",
+      "Indiferencia.",
+      "Miedo y desesperación.",
+      "Determinación y compromiso."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No está enojada con él.",
+      "Se compromete.",
+      "Habla con serenidad.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T007-Q7",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 2,
+     "stem": "¿Qué contraste se presenta entre la estrofa 3 y la estrofa 4?",
+     "why": "Antes azul «como un pedazo de cielo»; después gris «sin color».",
+     "options": [
+      "El desierto frente a la selva.",
+      "El día frente a la noche.",
+      "La niña frente al abuelo como enemigos.",
+      "La bahía azul del pasado frente a la playa gris del presente."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hay selva.",
+      "No es el contraste.",
+      "No son enemigos.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T007-Q8",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Qué significa que «a veces el amor / también se escribe con ciencia»?",
+     "why": "Une el sentimiento con el conocimiento para actuar.",
+     "options": [
+      "Que el cariño por su tierra la lleva a estudiar para repararla.",
+      "Que escribe cartas de amor en clases de química.",
+      "Que se enamoró de un científico.",
+      "Que la ciencia no sirve para nada."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Es una interpretación literal.",
+      "Dice lo contrario."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07-T008",
+   "n": 8,
+   "title": "El paraguas de don Abel",
+   "type": "Narración",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Don Abel tenía un paraguas negro que nunca abría. Lo llevaba colgado del brazo los días de sol, los días nublados y también los de lluvia, cuando todos en la calle Esmeralda lo miraban empaparse con curiosidad. Algunos vecinos decían que estaba roto; otros, que don Abel ya no estaba en sus cabales.",
+    "Tamara, que tenía trece años y vivía en el departamento de al lado, decidió averiguar el misterio. Durante una semana anotó en su cuaderno cada vez que lo veía salir: la hora, el clima, la dirección. Descubrió que todos los jueves, sin falta, don Abel caminaba hasta el cementerio con su paraguas cerrado.",
+    "Un jueves de lluvia intensa, Tamara lo siguió a la distancia. Lo vio detenerse frente a una tumba pequeña, con flores frescas. Don Abel se quitó el sombrero, se quedó en silencio un largo rato y, finalmente, abrió el paraguas por primera vez. Pero no se cubrió él: lo sostuvo sobre la lápida.",
+    "Tamara sintió que había visto algo que no le correspondía. Quiso irse, pero pisó una rama y don Abel se dio vuelta. En lugar de enojarse, le hizo un gesto para que se acercara.",
+    "—Era de mi esposa, Elena —dijo, mostrándole el paraguas—. Siempre se le olvidaba y yo siempre le reclamaba. «Abel, tú eres mi paraguas», me decía, y se reía. Cuando se fue, me prometí que este paraguas sería solo para ella.",
+    "Tamara no supo qué responder. Esa noche, en su cuaderno, tachó todas las anotaciones de la semana y escribió una sola frase: «Algunos misterios no se resuelven; se acompañan».",
+    "Desde entonces, los jueves de lluvia, una niña con un paraguas amarillo camina junto a un anciano con un paraguas negro cerrado. Los vecinos de la calle Esmeralda ya no hacen comentarios."
+   ],
+   "glossary": [
+    [
+     "en sus cabales",
+     "en su sano juicio, pensando con claridad"
+    ],
+    [
+     "lápida",
+     "piedra que cubre o señala una tumba"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué día de la semana iba don Abel al cementerio?",
+     "why": "El párrafo 2 lo dice.",
+     "options": [
+      "Todos los días.",
+      "Solo los días de lluvia.",
+      "Los domingos.",
+      "Los jueves."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Solo los jueves.",
+      "Iba todos los jueves.",
+      "El texto dice jueves.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué hizo don Abel con el paraguas frente a la tumba?",
+     "why": "El párrafo 3 lo describe.",
+     "options": [
+      "Lo dejó enterrado junto a las flores.",
+      "Lo regaló a Tamara.",
+      "Se cubrió con él.",
+      "Lo abrió y lo sostuvo sobre la lápida."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo sostuvo.",
+      "No lo regaló.",
+      "Dice que no se cubrió él.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T008-Q3",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 5,
+     "stem": "¿De quién era el paraguas?",
+     "why": "«Era de mi esposa, Elena».",
+     "options": [
+      "De Elena, la esposa de don Abel.",
+      "De un vecino de la calle Esmeralda.",
+      "De Tamara.",
+      "Del cuidador del cementerio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Era de Elena.",
+      "Tamara tiene uno amarillo.",
+      "Era de Elena."
+     ]
+    },
+    {
+     "id": "L07-T008-Q4",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Qué rasgo de Tamara se observa en el párrafo 2?",
+     "why": "Registra hora, clima y dirección como una investigadora.",
+     "options": [
+      "Es burlona con los vecinos.",
+      "Es miedosa y evita a don Abel.",
+      "Es curiosa y metódica para investigar.",
+      "Es descuidada e impaciente."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se burla.",
+      "Lo observa y lo sigue.",
+      "",
+      "Anota todo durante una semana."
+     ]
+    },
+    {
+     "id": "L07-T008-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué Tamara «sintió que había visto algo que no le correspondía»?",
+     "why": "Era un momento privado de recuerdo.",
+     "options": [
+      "Porque entró sin permiso a una casa.",
+      "Porque don Abel la descubrió robando.",
+      "Porque presenció un momento íntimo de duelo de don Abel.",
+      "Porque vio un delito."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Estaba en el cementerio.",
+      "No robó nada.",
+      "",
+      "No hay delito."
+     ]
+    },
+    {
+     "id": "L07-T008-Q6",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué quería decir Elena con «Abel, tú eres mi paraguas»?",
+     "why": "Metáfora: él era su protección.",
+     "options": [
+      "Que Abel siempre llevaba paraguas.",
+      "Que Abel era aburrido.",
+      "Que Abel era muy delgado.",
+      "Que él la protegía y la cuidaba."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Ella era la que olvidaba el suyo.",
+      "Lo decía con cariño.",
+      "Es una metáfora.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T008-Q7",
+     "skill": "interpretar",
+     "task": "cambio_personaje",
+     "para": 6,
+     "stem": "¿Qué cambio se produce en Tamara al final?",
+     "why": "«Algunos misterios no se resuelven; se acompañan».",
+     "options": [
+      "Deja de ver a don Abel como un misterio y decide acompañarlo.",
+      "Decide contar el secreto a todos los vecinos.",
+      "Se enoja con don Abel.",
+      "Deja de escribir en su cuaderno."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Los vecinos dejan de comentar.",
+      "Lo acompaña.",
+      "Escribe una frase importante."
+     ]
+    },
+    {
+     "id": "L07-T008-Q8",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 7,
+     "stem": "¿Por qué los vecinos «ya no hacen comentarios»?",
+     "why": "El final sugiere un cambio de mirada en la comunidad.",
+     "options": [
+      "Porque Tamara los amenazó.",
+      "Porque don Abel se mudó de la calle.",
+      "Porque dejó de llover en la ciudad.",
+      "Porque la compañía de Tamara les muestra que detrás de la rareza había una historia que merece respeto."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No ocurre.",
+      "Sigue allí.",
+      "No es la razón.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07-T009",
+   "n": 9,
+   "title": "Carta al director: ¿y si cerramos la calle los domingos?",
+   "type": "Texto argumentativo",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Señor director:",
+    "Escribo como vecina de la comuna de Ñuñoa y madre de dos niños para proponer algo sencillo: cerrar al tránsito de vehículos la avenida principal de nuestro barrio los domingos en la mañana, de 9 a 14 horas, para convertirla en un espacio de recreación.",
+    "Esta idea no es nueva. Ciudades como Bogotá la aplican desde hace décadas con su «ciclovía recreativa», a la que asisten más de un millón de personas cada domingo. En Santiago, varias comunas ya tienen experiencias similares. En todas ellas, las familias salen a caminar, andar en bicicleta o patinar en un ambiente seguro.",
+    "Los beneficios son evidentes. En primer lugar, promueve la actividad física en un país donde, según encuestas de salud, una gran parte de la población es sedentaria. En segundo lugar, fortalece la vida de barrio: los vecinos se encuentran, conversan y se conocen. En tercer lugar, por algunas horas disminuyen el ruido y la contaminación.",
+    "Sé que algunos comerciantes temen perder clientes. Sin embargo, la experiencia muestra lo contrario: cafés, heladerías y almacenes suelen aumentar sus ventas cuando cientos de personas pasan caminando frente a sus vitrinas. También se puede organizar desvíos para quienes necesiten usar el auto.",
+    "Recuperar la calle para las personas, aunque sea unas pocas horas a la semana, es una forma de recordar que la ciudad es de todos. Invito a la municipalidad a hacer una prueba durante tres meses y medir los resultados.",
+    "Atentamente, Carolina Fuentes R."
+   ],
+   "glossary": [
+    [
+     "sedentario",
+     "que hace poca actividad física"
+    ],
+    [
+     "recreación",
+     "actividad para divertirse o descansar"
+    ],
+    [
+     "desvío",
+     "camino alternativo cuando el habitual está cerrado"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué propone la autora de la carta?",
+     "why": "El párrafo 2 presenta la propuesta.",
+     "options": [
+      "Abrir más comercios en la avenida.",
+      "Prohibir los autos en toda la comuna.",
+      "Construir una nueva ciclovía permanente.",
+      "Cerrar la avenida principal a los vehículos los domingos de 9 a 14 horas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es su propuesta.",
+      "Solo una avenida, unas horas.",
+      "Propone cerrar los domingos.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué ciudad menciona como ejemplo con más de un millón de asistentes?",
+     "why": "El párrafo 3: «Bogotá… más de un millón de personas».",
+     "options": [
+      "Buenos Aires.",
+      "Bogotá.",
+      "Lima.",
+      "Santiago."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No se menciona.",
+      "Menciona Santiago, pero no con ese dato."
+     ]
+    },
+    {
+     "id": "L07-T009-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 6,
+     "stem": "¿Por cuánto tiempo pide la autora hacer una prueba?",
+     "why": "El párrafo 6 lo indica.",
+     "options": [
+      "Un año.",
+      "Tres meses.",
+      "Cinco horas.",
+      "Un solo domingo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Dice tres meses.",
+      "",
+      "Es el horario de cada domingo.",
+      "Pide tres meses."
+     ]
+    },
+    {
+     "id": "L07-T009-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 2,
+     "stem": "¿Cuál es la tesis de la autora?",
+     "why": "Defiende la propuesta como beneficiosa.",
+     "options": [
+      "Bogotá es mejor ciudad que Santiago.",
+      "Hay que comprar bicicletas para todos.",
+      "Cerrar la avenida los domingos beneficiaría al barrio y a sus habitantes.",
+      "Los comerciantes perderán clientes."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es su tesis.",
+      "No se plantea.",
+      "",
+      "Es la objeción que refuta."
+     ]
+    },
+    {
+     "id": "L07-T009-Q5",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 4,
+     "stem": "¿Cuál de estos NO es un argumento de la autora a favor de su propuesta?",
+     "why": "El párrafo 4 enumera tres beneficios; los accidentes no aparecen.",
+     "options": [
+      "Que promueve la actividad física.",
+      "Que disminuye el ruido y la contaminación.",
+      "Que fortalece la vida de barrio.",
+      "Que así se reducirán los accidentes en toda la ciudad."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es el primer beneficio.",
+      "Es el tercer beneficio.",
+      "Es el segundo beneficio.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T009-Q6",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Cómo responde la autora a la preocupación de los comerciantes?",
+     "why": "Refuta la objeción con evidencia de otras experiencias.",
+     "options": [
+      "Reconoce que perderán clientes y no ofrece solución.",
+      "Señala que la experiencia muestra que las ventas suelen aumentar.",
+      "Dice que los comerciantes no importan.",
+      "Propone cerrar los comercios los domingos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Ofrece una respuesta.",
+      "",
+      "No los descalifica.",
+      "No lo propone."
+     ]
+    },
+    {
+     "id": "L07-T009-Q7",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 3,
+     "stem": "¿Qué función cumple el párrafo 3 en la carta?",
+     "why": "Usa ejemplos como argumento de autoridad práctica.",
+     "options": [
+      "Despedirse del director.",
+      "Dar ejemplos de otras ciudades para mostrar que la idea funciona.",
+      "Contar una anécdota familiar.",
+      "Presentar la propuesta por primera vez."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Eso es al final.",
+      "",
+      "Habla de otras ciudades.",
+      "Eso hace el párrafo 2."
+     ]
+    },
+    {
+     "id": "L07-T009-Q8",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 6,
+     "stem": "¿Qué aspecto hace más convincente el cierre de la carta?",
+     "why": "Una prueba con resultados reduce el riesgo para quien decide.",
+     "options": [
+      "Amenaza a la municipalidad.",
+      "Exige que la calle se cierre para siempre.",
+      "Repite los mismos ejemplos.",
+      "Propone una prueba medible, lo que facilita que la autoridad acepte la idea."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Usa una invitación.",
+      "Pide solo tres meses de prueba.",
+      "Agrega una propuesta concreta.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L07-T010",
+   "n": 10,
+   "title": "El agua en el cuerpo humano (texto multimodal)",
+   "type": "Texto multimodal",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Somos casi dos tercios agua"
+    },
+    "El agua es el componente más abundante de nuestro cuerpo. En un adulto representa alrededor del 60 % del peso corporal, y en un recién nacido puede llegar al 75 %. No se almacena en un solo lugar: está en la sangre, dentro de cada célula y en los espacios entre ellas.",
+    {
+     "type": "table",
+     "caption": "¿Cuánta agua tienen algunos órganos?",
+     "headers": [
+      "Órgano o tejido",
+      "Porcentaje aproximado de agua"
+     ],
+     "rows": [
+      [
+       "|Cerebro",
+       "73 %"
+      ],
+      [
+       "Pulmones",
+       "83 %"
+      ],
+      [
+       "Músculos",
+       "76 %"
+      ],
+      [
+       "Piel",
+       "64 %"
+      ],
+      [
+       "Huesos",
+       "31 %|Datos aproximados de fisiología humana"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "heading",
+     "text": "¿Para qué sirve?"
+    },
+    "El agua cumple funciones vitales. Transporta nutrientes y oxígeno a través de la sangre; regula la temperatura mediante el sudor; lubrica las articulaciones; y ayuda a eliminar desechos a través de la orina. Sin ella, ninguna de las reacciones químicas que nos mantienen vivos podría ocurrir.",
+    {
+     "type": "heading",
+     "text": "Cuando falta"
+    },
+    "Perdemos agua constantemente al respirar, transpirar y orinar. Si no la reponemos, aparece la deshidratación. Sus primeras señales son sed, boca seca, cansancio y dolor de cabeza. Una pérdida de apenas un 2 % del agua corporal ya puede disminuir la concentración y el rendimiento físico.",
+    {
+     "type": "boxes",
+     "caption": "Consejos de hidratación",
+     "items": [
+      {
+       "icon": "🥤",
+       "title": "Bebe antes de tener sed",
+       "text": "La sed es una señal tardía: cuando aparece, ya comenzaste a deshidratarte."
+      },
+      {
+       "icon": "🍉",
+       "title": "Come frutas y verduras",
+       "text": "La sandía, el pepino y la naranja tienen más de un 85 % de agua."
+      },
+      {
+       "icon": "🏃",
+       "title": "Repón después del ejercicio",
+       "text": "En días de calor o actividad física necesitas más líquido."
+      }
+     ]
+    },
+    "Aunque la cantidad de agua que necesita cada persona varía según su edad, su actividad y el clima, los especialistas coinciden en que el agua pura es la mejor opción para hidratarse, por sobre las bebidas azucaradas."
+   ],
+   "glossary": [
+    [
+     "articulación",
+     "unión entre dos huesos que permite el movimiento"
+    ],
+    [
+     "deshidratación",
+     "falta de agua en el cuerpo"
+    ],
+    [
+     "nutriente",
+     "sustancia de los alimentos que el cuerpo necesita para vivir y crecer"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L07-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué porcentaje del peso de un adulto corresponde aproximadamente al agua?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "Alrededor del 2 %.",
+      "Alrededor del 75 %.",
+      "Alrededor del 31 %.",
+      "Alrededor del 60 %."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es la pérdida que afecta la concentración.",
+      "Es en un recién nacido.",
+      "Es el porcentaje de los huesos.",
+      ""
+     ]
+    },
+    {
+     "id": "L07-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "Según la tabla, ¿qué órgano o tejido tiene mayor porcentaje de agua?",
+     "why": "Pulmones: 83 %, el mayor de la tabla.",
+     "options": [
+      "El cerebro.",
+      "Los pulmones.",
+      "La piel.",
+      "Los músculos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Tiene 73 %.",
+      "",
+      "Tiene 64 %.",
+      "Tienen 76 %."
+     ]
+    },
+    {
+     "id": "L07-T010-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Cuáles son las primeras señales de deshidratación?",
+     "why": "El párrafo 4 las enumera.",
+     "options": [
+      "Dolor de huesos y articulaciones.",
+      "Sed, boca seca, cansancio y dolor de cabeza.",
+      "Hambre y sueño.",
+      "Fiebre alta y tos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se mencionan.",
+      "",
+      "No se mencionan.",
+      "No se mencionan."
+     ]
+    },
+    {
+     "id": "L07-T010-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Por qué el texto aconseja beber «antes de tener sed»?",
+     "why": "La sed es «una señal tardía».",
+     "options": [
+      "Porque la sed nunca aparece.",
+      "Porque cuando aparece la sed el cuerpo ya comenzó a deshidratarse.",
+      "Porque beber con sed hace daño.",
+      "Porque así se come menos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Sí aparece, pero tarde.",
+      "",
+      "No se dice.",
+      "No se relaciona."
+     ]
+    },
+    {
+     "id": "L07-T010-Q5",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 2,
+     "stem": "¿Qué diferencia se observa entre los huesos y los demás tejidos de la tabla?",
+     "why": "31 % frente a valores sobre 60 %.",
+     "options": [
+      "Los huesos tienen más agua que el cerebro.",
+      "Los huesos no tienen agua.",
+      "Los huesos tienen mucha menos agua que los demás.",
+      "Todos tienen el mismo porcentaje."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Tienen 31 %, menos que el cerebro.",
+      "Tienen 31 %.",
+      "",
+      "Son distintos."
+     ]
+    },
+    {
+     "id": "L07-T010-Q6",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué función cumplen los subtítulos «¿Para qué sirve?» y «Cuando falta»?",
+     "why": "Ordenan la información del texto multimodal.",
+     "options": [
+      "Anticipan el tema de cada sección: funciones del agua y efectos de su falta.",
+      "Presentan opiniones del autor.",
+      "Son preguntas para que el lector responda por escrito.",
+      "Indican las fuentes de la información."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son temas.",
+      "Organizan el texto.",
+      "No son fuentes."
+     ]
+    },
+    {
+     "id": "L07-T010-Q7",
+     "skill": "interpretar",
+     "task": "sintesis",
+     "stem": "¿Qué idea resume mejor el texto?",
+     "why": "Integra composición, funciones, riesgos y consejos.",
+     "options": [
+      "Los pulmones son el órgano más importante del cuerpo.",
+      "El agua es esencial para el cuerpo, por eso es importante reponerla constantemente.",
+      "Los recién nacidos no necesitan agua.",
+      "Las bebidas azucaradas hidratan mejor que el agua."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es un dato puntual.",
+      "",
+      "Tienen más agua que los adultos.",
+      "Dice lo contrario."
+     ]
+    },
+    {
+     "id": "L07-T010-Q8",
+     "skill": "evaluar",
+     "task": "discontinuo",
+     "para": 5,
+     "stem": "¿Qué aporta la sección «Consejos de hidratación» en formato de cajas?",
+     "why": "Las cajas organizan recomendaciones prácticas.",
+     "options": [
+      "Contradice lo dicho en el texto.",
+      "Repite los datos de la tabla.",
+      "Explica la historia del agua.",
+      "Presenta acciones concretas de forma breve y fácil de recordar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo complementa.",
+      "Agrega consejos nuevos.",
+      "No es su contenido.",
+      ""
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

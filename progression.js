@@ -43,6 +43,20 @@ export const TASKS = {
   hablante_lirico: 'Hablante lírico',
   narrador: 'Narrador y punto de vista',
   valoracion: 'Opinión fundamentada',
+  tesis: 'Tesis del texto',
+  contraargumento: 'Contraargumentos',
+  comparar: 'Comparar información',
+  contraste: 'Contrastes',
+  cambio_personaje: 'Cambio de un personaje',
+  ironia: 'Ironía y humor',
+  sentido_final: 'Sentido del final',
+  estructura: 'Estructura del texto',
+  genero: 'Género y tipo de texto',
+  tema: 'Tema',
+  definicion: 'Definiciones en el texto',
+  relacion: 'Relacionar información',
+  discontinuo: 'Texto discontinuo',
+  personificacion: 'Personificación',
 };
 
 // q = preguntas por texto (mín → máx dentro del nivel)

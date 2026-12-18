@@ -630,6 +630,1515 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L06-T004",
+   "n": 4,
+   "title": "El lustrabotas de la Plaza de Armas",
+   "type": "Cuento",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Todas las mañanas, don Efraín instalaba su cajón de lustrabotas bajo el mismo árbol de la Plaza de Armas. Tenía setenta y dos años, las manos manchadas de betún y una memoria prodigiosa: recordaba el nombre de cada cliente, el de sus hijos y hasta el de sus perros.",
+    "Matías pasaba por ahí cada día camino al colegio. Al principio solo miraba de reojo, con la mochila apretada contra el pecho. Un día, don Efraín lo llamó: —Oiga, joven, ¿y usted no tiene zapatos que necesiten cariño?",
+    "Matías se miró las zapatillas, rotas en la punta y llenas de barro. —Estas no tienen arreglo —dijo, avergonzado.",
+    "—Todo tiene arreglo si uno se da el tiempo —respondió el viejo, y le hizo un gesto para que se sentara.",
+    "Mientras le limpiaba las zapatillas con un paño húmedo, don Efraín le contó que había llegado a Santiago a los catorce años, desde un pueblo de la cordillera, con un solo par de zapatos y muchas ganas de estudiar. No había podido terminar el liceo, pero cada noche leía los diarios que los clientes dejaban olvidados en su banco.",
+    "—Por eso sé tantas cosas —dijo, guiñando un ojo—. El diario de ayer también enseña.",
+    "Desde ese día, Matías se detenía cada mañana unos minutos. Le llevaba el diario que su papá ya había leído y don Efraín, a cambio, le hacía preguntas sobre lo que estaba aprendiendo en clases. Cuando Matías no sabía responder, el viejo le decía: —Entonces ya tiene tarea para mañana.",
+    "Al terminar el año, Matías llegó con su libreta de notas y se la mostró con orgullo. Don Efraín la leyó despacio, como si fuera un documento muy importante, y luego se la devolvió con los ojos brillantes. —¿Ve? Todo tiene arreglo si uno se da el tiempo."
+   ],
+   "glossary": [
+    [
+     "lustrabotas",
+     "persona que limpia y saca brillo a los zapatos en la calle"
+    ],
+    [
+     "betún",
+     "crema para limpiar y dar brillo al calzado"
+    ],
+    [
+     "prodigioso",
+     "extraordinario, que causa admiración"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L06-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué característica destacaba en la memoria de don Efraín?",
+     "why": "El párrafo 1 lo describe.",
+     "options": [
+      "Recordaba los precios de todos los zapatos.",
+      "Recordaba cada noticia del diario de memoria.",
+      "Recordaba el nombre de cada cliente, de sus hijos y de sus perros.",
+      "Recordaba todas las calles de Santiago."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "Dice que leía, no que memorizaba.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L06-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "¿A qué edad llegó don Efraín a Santiago?",
+     "why": "El párrafo 5: «había llegado a Santiago a los catorce años».",
+     "options": [
+      "A los diez años.",
+      "A los setenta y dos años.",
+      "A los dieciocho años.",
+      "A los catorce años."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "Es su edad actual.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T004-Q3",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 7,
+     "stem": "¿Qué intercambiaban Matías y don Efraín cada mañana?",
+     "why": "El párrafo 7 lo cuenta.",
+     "options": [
+      "Matías le llevaba el diario y don Efraín le hacía preguntas sobre sus clases.",
+      "Don Efraín le regalaba libros a Matías.",
+      "Matías le pagaba y don Efraín le lustraba los zapatos.",
+      "Matías le enseñaba a leer a don Efraín."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es Matías quien lleva el diario.",
+      "No se menciona pago.",
+      "Don Efraín ya leía."
+     ]
+    },
+    {
+     "id": "L06-T004-Q4",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 3,
+     "stem": "¿Cómo se sentía Matías al comienzo del cuento?",
+     "why": "Mira «de reojo», aprieta la mochila y responde «avergonzado».",
+     "options": [
+      "Enojado con don Efraín.",
+      "Avergonzado e inseguro.",
+      "Orgulloso de sus zapatillas.",
+      "Aburrido de ir al colegio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No hay enojo.",
+      "",
+      "Dice que no tienen arreglo, avergonzado.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L06-T004-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué quiere decir don Efraín con «zapatos que necesiten cariño»?",
+     "why": "Usa «cariño» para referirse al cuidado de los zapatos.",
+     "options": [
+      "Zapatos que hay que regalar.",
+      "Zapatos que están tristes.",
+      "Zapatos que necesitan cuidado y limpieza.",
+      "Zapatos nuevos que hay que comprar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "Es una forma figurada de hablar.",
+      "",
+      "Se refiere a cuidarlos."
+     ]
+    },
+    {
+     "id": "L06-T004-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 6,
+     "stem": "¿Qué quiere decir «El diario de ayer también enseña»?",
+     "why": "Don Efraín aprendió leyendo diarios olvidados.",
+     "options": [
+      "Que solo se aprende en el colegio.",
+      "Que hay que leer el diario dos veces.",
+      "Que los diarios antiguos son más baratos.",
+      "Que se puede aprender de cualquier lectura, aunque no sea nueva."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Dice lo contrario.",
+      "No es el sentido.",
+      "No habla de precios.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T004-Q7",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "para": 8,
+     "stem": "¿Qué significado tiene la frase «Todo tiene arreglo si uno se da el tiempo» al final del cuento?",
+     "why": "La frase pasa de los zapatos a la vida de Matías.",
+     "options": [
+      "Se refiere también al esfuerzo de Matías, que mejoró sus notas con constancia.",
+      "Significa que Matías debe ser lustrabotas.",
+      "Significa que don Efraín arregló las notas.",
+      "Se refiere solo a las zapatillas de Matías."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es la idea.",
+      "Matías las mejoró.",
+      "Al final se aplica a la libreta."
+     ]
+    },
+    {
+     "id": "L06-T004-Q8",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué valor destaca principalmente el cuento?",
+     "why": "Un anciano y un niño se enseñan mutuamente.",
+     "options": [
+      "La riqueza material.",
+      "El aprendizaje compartido entre generaciones.",
+      "La rapidez para hacer las cosas.",
+      "La competencia entre personas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Don Efraín es humilde.",
+      "",
+      "El cuento valora darse tiempo.",
+      "Se ayudan."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06-T005",
+   "n": 5,
+   "title": "Reportaje: el regreso del agua a Petorca",
+   "type": "Reportaje",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Una provincia con sed"
+    },
+    "Hace quince años, el río Petorca, en la región de Valparaíso, todavía corría durante buena parte del año. Hoy, en muchos tramos, su cauce es una franja de piedras secas. La provincia de Petorca se convirtió en uno de los símbolos de la crisis hídrica en Chile: miles de familias dependen de camiones aljibe que les llevan agua potable varias veces por semana.",
+    {
+     "type": "heading",
+     "text": "Las causas"
+    },
+    "Los especialistas coinciden en que la escasez tiene varias causas. La primera es la megasequía: desde 2010, en la zona central de Chile llueve mucho menos que el promedio histórico. La segunda es el uso intensivo del agua subterránea para regar cultivos que requieren mucha agua. La tercera, según varias organizaciones, es que la ley permite que los derechos de agua se compren y vendan, lo que ha concentrado el recurso en pocas manos.",
+    {
+     "type": "heading",
+     "text": "Lo que hacen las comunidades"
+    },
+    "Frente a la crisis, los vecinos no se han quedado de brazos cruzados. En el sector de La Ligua, una junta de vecinos instaló un sistema para reutilizar las aguas grises de lavamanos y duchas en el riego de huertos. En otras localidades se han construido estanques para acumular agua de lluvia y se han organizado talleres para enseñar a cuidar cada litro.",
+    "«Aprendimos que el agua no es infinita», cuenta Rosa, una dirigente vecinal. «Mi abuela me decía que el río sonaba de noche. Mis nietos nunca lo han escuchado».",
+    {
+     "type": "table",
+     "caption": "Petorca en cifras (aproximadas)",
+     "headers": [
+      "Indicador",
+      "Dato"
+     ],
+     "rows": [
+      [
+       "|Años de megasequía en la zona central",
+       "Desde 2010"
+      ],
+      [
+       "Litros diarios por persona entregados por camión",
+       "50 a 100"
+      ],
+      [
+       "Litros recomendados por la OMS para necesidades básicas",
+       "100|Elaboración propia a partir de informes públicos"
+      ]
+     ],
+     "source": ""
+    },
+    "El caso de Petorca abrió un debate nacional sobre cómo se reparte el agua. En 2022, la reforma al Código de Aguas estableció que el consumo humano tiene prioridad sobre otros usos. Para Rosa, es un paso importante: «Ahora falta que el agua vuelva a las casas»."
+   ],
+   "glossary": [
+    [
+     "crisis hídrica",
+     "situación grave de falta de agua"
+    ],
+    [
+     "camión aljibe",
+     "camión que transporta agua en un estanque"
+    ],
+    [
+     "aguas grises",
+     "aguas ya usadas en lavamanos, duchas o lavadoras, que pueden reutilizarse"
+    ],
+    [
+     "megasequía",
+     "sequía muy larga e intensa que dura muchos años"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L06-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cómo reciben agua potable muchas familias de Petorca?",
+     "why": "El párrafo 1 lo explica.",
+     "options": [
+      "Comprando agua embotellada.",
+      "Por camiones aljibe que llegan varias veces por semana.",
+      "Por pozos propios en cada casa.",
+      "Directamente del río Petorca."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No es lo que dice el texto.",
+      "El río está seco en muchos tramos."
+     ]
+    },
+    {
+     "id": "L06-T005-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Cuál de estas NO aparece como causa de la escasez de agua?",
+     "why": "El párrafo 2 menciona tres causas; las fábricas no están.",
+     "options": [
+      "La contaminación de las fábricas del sector.",
+      "El uso intensivo del agua subterránea para riego.",
+      "La compra y venta de derechos de agua.",
+      "La megasequía."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es la segunda causa.",
+      "Es la tercera causa.",
+      "Es la primera causa."
+     ]
+    },
+    {
+     "id": "L06-T005-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "Según la tabla, ¿cuántos litros diarios recomienda la OMS para necesidades básicas?",
+     "why": "La tercera fila de la tabla.",
+     "options": [
+      "50 litros.",
+      "100 litros.",
+      "2010 litros.",
+      "10 litros."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es el mínimo entregado por camión.",
+      "",
+      "2010 es un año.",
+      "No aparece."
+     ]
+    },
+    {
+     "id": "L06-T005-Q4",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 5,
+     "stem": "Al comparar los datos de la tabla, ¿qué se puede concluir?",
+     "why": "50 a 100 litros es igual o menor a los 100 recomendados.",
+     "options": [
+      "La sequía comenzó en 2022.",
+      "La OMS entrega el agua en camiones.",
+      "Algunas familias reciben menos agua de la recomendada para sus necesidades básicas.",
+      "Todas las familias reciben más agua de la recomendada."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Comenzó en 2010.",
+      "La OMS solo recomienda.",
+      "",
+      "Reciben entre 50 y 100."
+     ]
+    },
+    {
+     "id": "L06-T005-Q5",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 4,
+     "stem": "¿Para qué se incluye la cita de Rosa sobre su abuela y el río?",
+     "why": "El testimonio humaniza la información del reportaje.",
+     "options": [
+      "Para explicar las causas científicas de la sequía.",
+      "Para criticar a su abuela.",
+      "Para contar una leyenda del río.",
+      "Para mostrar de forma emotiva cuánto ha cambiado el lugar en pocas generaciones."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es un testimonio personal.",
+      "No hay crítica.",
+      "Es un recuerdo real.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T005-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué significa que los vecinos «no se han quedado de brazos cruzados»?",
+     "why": "Luego enumera acciones concretas de las comunidades.",
+     "options": [
+      "Que esperan que el gobierno lo resuelva todo.",
+      "Que han actuado para enfrentar el problema.",
+      "Que están cansados.",
+      "Que se han ido de la provincia."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Hacen sus propias acciones.",
+      "",
+      "Es una expresión que significa actuar.",
+      "Siguen allí."
+     ]
+    },
+    {
+     "id": "L06-T005-Q7",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué función cumplen los subtítulos del reportaje?",
+     "why": "«Una provincia con sed», «Las causas», «Lo que hacen las comunidades».",
+     "options": [
+      "Presentar a los personajes.",
+      "Organizar la información en problema, causas y respuestas de la comunidad.",
+      "Dar la opinión del periodista.",
+      "Indicar las fuentes de la tabla."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es un cuento.",
+      "",
+      "Organizan la información.",
+      "La fuente está al pie."
+     ]
+    },
+    {
+     "id": "L06-T005-Q8",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal de este reportaje?",
+     "why": "Un reportaje profundiza en un tema con datos, causas y testimonios.",
+     "options": [
+      "Vender estanques de agua de lluvia.",
+      "Entretener con una historia inventada.",
+      "Convencer de que hay que irse de Petorca.",
+      "Informar en profundidad sobre la crisis del agua en Petorca, sus causas y respuestas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es publicidad.",
+      "Presenta hechos reales.",
+      "No hace esa propuesta.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06-T006",
+   "n": 6,
+   "title": "Oda al tomate chileno",
+   "type": "Poema",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "En enero\nel tomate\nse sienta a la mesa\ncomo un vecino rojo\nque llega sin avisar."
+    },
+    {
+     "type": "verse",
+     "text": "Viene del campo de Limache,\nviene con olor a tierra,\ncon la piel tirante\nde tanto sol,\ny se abre\ncomo una pequeña\npuesta de sol\nen el plato."
+    },
+    {
+     "type": "verse",
+     "text": "Lo cortamos en rodajas,\nlo juntamos con cebolla,\ncon cilantro y aceite,\ny nace la ensalada chilena,\nbandera sin mástil\nque flamea\nen todas las casas."
+    },
+    {
+     "type": "verse",
+     "text": "Oh tomate,\nhumilde y generoso,\nno pides nada\ny lo das todo:\ntu jugo, tu color,\ntu verano."
+    },
+    {
+     "type": "verse",
+     "text": "Cuando llega el invierno\ny te vas,\nlas mesas quedan\nun poco más grises,\nesperando\nque vuelvas a sentarte\ncon nosotros."
+    }
+   ],
+   "glossary": [
+    [
+     "oda",
+     "poema que expresa admiración o elogio hacia algo o alguien"
+    ],
+    [
+     "mástil",
+     "palo alto donde se iza una bandera"
+    ],
+    [
+     "flamear",
+     "ondear una bandera movida por el viento"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L06-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "Según el poema, ¿de dónde viene el tomate?",
+     "why": "Estrofa 2: «Viene del campo de Limache».",
+     "options": [
+      "Del campo de Limache.",
+      "De un supermercado de Santiago.",
+      "Del huerto de la abuela.",
+      "De otro país."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El poema dice Limache.",
+      "No se menciona.",
+      "Viene de Limache."
+     ]
+    },
+    {
+     "id": "L06-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Con qué ingredientes se prepara la ensalada chilena en el poema?",
+     "why": "La estrofa 3 los nombra.",
+     "options": [
+      "Solo tomate y sal.",
+      "Tomate, palta y sal.",
+      "Tomate, cebolla, cilantro y aceite.",
+      "Tomate, lechuga y limón."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Se nombran más ingredientes.",
+      "No se menciona palta.",
+      "",
+      "No se menciona lechuga."
+     ]
+    },
+    {
+     "id": "L06-T006-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué recurso aparece en «el tomate / se sienta a la mesa / como un vecino rojo»?",
+     "why": "El tomate «se sienta» (persona) y es «como un vecino».",
+     "options": [
+      "Una pregunta retórica.",
+      "Solo una rima.",
+      "Personificación y comparación.",
+      "Una onomatopeya."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No hay preguntas.",
+      "Hay más que rima.",
+      "",
+      "No imita sonidos."
+     ]
+    },
+    {
+     "id": "L06-T006-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Por qué se llama a la ensalada chilena «bandera sin mástil»?",
+     "why": "Tomate rojo y cebolla blanca evocan la bandera.",
+     "options": [
+      "Porque se sirve con un palito.",
+      "Porque solo se come en fiestas patrias.",
+      "Porque se pone sobre una mesa alta.",
+      "Porque sus colores rojo y blanco recuerdan la bandera de Chile."
+     ],
+     "answer": 3,
+     "distractors": [
+      "«Sin mástil».",
+      "Dice «en todas las casas».",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T006-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué imagen sugiere que el tomate se abre «como una pequeña puesta de sol»?",
+     "why": "Compara el color del tomate abierto con el atardecer.",
+     "options": [
+      "Su interior rojo y anaranjado se parece al color del atardecer.",
+      "Que el tomate se pone duro.",
+      "Que el tomate es redondo como la Tierra.",
+      "Que el tomate se come de noche."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Se habla del color.",
+      "Es una imagen visual."
+     ]
+    },
+    {
+     "id": "L06-T006-Q6",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "para": 4,
+     "stem": "¿Qué actitud tiene el hablante hacia el tomate?",
+     "why": "«Oh tomate, / humilde y generoso».",
+     "options": [
+      "Temor.",
+      "Admiración y gratitud.",
+      "Indiferencia.",
+      "Desprecio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No hay temor.",
+      "",
+      "Le dedica una oda.",
+      "Lo llama «humilde y generoso»."
+     ]
+    },
+    {
+     "id": "L06-T006-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 5,
+     "stem": "¿Por qué las mesas quedan «más grises» en invierno?",
+     "why": "El tomate es un fruto de verano; sin él, la mesa pierde color.",
+     "options": [
+      "Porque en invierno se pintan las mesas.",
+      "Porque no es temporada de tomates y falta su color y sabor.",
+      "Porque la gente no come en invierno.",
+      "Porque llueve sobre las mesas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es figurado.",
+      "",
+      "No es el sentido.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L06-T006-Q8",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Por qué este poema es una oda?",
+     "why": "La oda celebra algo; aquí, el tomate.",
+     "options": [
+      "Porque tiene rimas en todos los versos.",
+      "Porque cuenta una historia con conflicto.",
+      "Porque da instrucciones para cocinar.",
+      "Porque elogia un objeto cotidiano con admiración."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es lo que define a una oda.",
+      "No es un cuento.",
+      "No es un instructivo.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06-T007",
+   "n": 7,
+   "title": "¿Deben los colegios tener huertos escolares?",
+   "type": "Artículo de opinión",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En muchas escuelas de Chile, el patio es solo cemento. Sin embargo, cada vez más comunidades educativas están transformando un rincón en huerto. Creo firmemente que todos los colegios deberían tener uno, y no como un adorno, sino como una sala de clases más.",
+    "En primer lugar, el huerto permite aprender ciencias de forma concreta. Observar cómo germina una semilla, medir el crecimiento de una planta o descubrir qué insectos ayudan al cultivo es mucho más significativo que memorizar estas ideas de un libro. Los profesores que trabajan con huertos aseguran que sus estudiantes recuerdan mejor los contenidos.",
+    "En segundo lugar, el huerto mejora la alimentación. Los niños que cultivan sus propias verduras tienen más disposición a probarlas. No es lo mismo una lechuga del supermercado que una lechuga que uno mismo vio crecer durante semanas.",
+    "En tercer lugar, el huerto enseña responsabilidad y trabajo en equipo. Las plantas necesitan riego constante, y eso obliga a organizar turnos, a ponerse de acuerdo y a cumplir compromisos.",
+    "Algunos dirán que no hay espacio o que no hay tiempo en el horario. Es cierto que no todos los colegios tienen grandes patios, pero un huerto puede hacerse en cajones, en maceteros reciclados o incluso en muros verticales. Y no se trata de agregar horas, sino de usar el huerto dentro de las asignaturas que ya existen.",
+    "Un huerto escolar es mucho más que unas cuantas lechugas: es una forma de aprender, de comer mejor y de convivir. Por eso, invito a directores, apoderados y estudiantes a sembrar esta idea en sus colegios."
+   ],
+   "glossary": [
+    [
+     "germinar",
+     "empezar a brotar una semilla"
+    ],
+    [
+     "significativo",
+     "que tiene sentido o importancia para quien aprende"
+    ],
+    [
+     "vertical",
+     "que va de arriba hacia abajo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L06-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué propone el autor del texto?",
+     "why": "El párrafo 1: «todos los colegios deberían tener uno».",
+     "options": [
+      "Que se compren verduras en el supermercado.",
+      "Que todos los colegios tengan un huerto escolar.",
+      "Que los patios sean de cemento.",
+      "Que se agreguen más horas de clases."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es su propuesta.",
+      "",
+      "Critica el patio de cemento.",
+      "Dice que no se trata de agregar horas."
+     ]
+    },
+    {
+     "id": "L06-T007-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según el autor, ¿qué enseña el riego constante de las plantas?",
+     "why": "El párrafo 4 lo explica.",
+     "options": [
+      "Matemáticas avanzadas.",
+      "A competir con otros cursos.",
+      "Responsabilidad y trabajo en equipo.",
+      "A cocinar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "Habla de ponerse de acuerdo.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L06-T007-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "¿Qué solución propone el autor para los colegios sin espacio?",
+     "why": "El párrafo 5 lo propone.",
+     "options": [
+      "Usar las salas de clases como huerto.",
+      "No hacer huertos.",
+      "Arrendar un terreno fuera del colegio.",
+      "Hacer huertos en cajones, maceteros reciclados o muros verticales."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "Propone alternativas.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T007-Q4",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 2,
+     "stem": "¿Cuál es el argumento del párrafo 2?",
+     "why": "«el huerto permite aprender ciencias de forma concreta».",
+     "options": [
+      "El huerto permite aprender ciencias de manera concreta.",
+      "El huerto es un adorno bonito.",
+      "El huerto mejora la alimentación.",
+      "El huerto ocupa mucho espacio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El autor dice que no es un adorno.",
+      "Es el párrafo 3.",
+      "Es una objeción."
+     ]
+    },
+    {
+     "id": "L06-T007-Q5",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Qué hace el autor en el párrafo 5?",
+     "why": "«Algunos dirán que…» introduce una objeción que luego rebate.",
+     "options": [
+      "Cambia de opinión.",
+      "Resume todos los argumentos.",
+      "Presenta una posible objeción y la responde.",
+      "Cuenta una anécdota personal."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Mantiene su postura.",
+      "Eso ocurre en el párrafo 6.",
+      "",
+      "No es una anécdota."
+     ]
+    },
+    {
+     "id": "L06-T007-Q6",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 2,
+     "stem": "¿Qué función cumplen las expresiones «En primer lugar», «En segundo lugar» y «En tercer lugar»?",
+     "why": "Son conectores de orden.",
+     "options": [
+      "Comparar dos colegios.",
+      "Ordenar los argumentos del texto.",
+      "Indicar el tiempo en que ocurren los hechos.",
+      "Introducir ejemplos de otros países."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No comparan.",
+      "",
+      "Ordenan ideas, no hechos.",
+      "No hay otros países."
+     ]
+    },
+    {
+     "id": "L06-T007-Q7",
+     "skill": "interpretar",
+     "task": "hecho_opinion",
+     "para": 1,
+     "stem": "¿Cuál de estas oraciones expresa una opinión?",
+     "why": "«Creo» y «deberían» marcan una opinión.",
+     "options": [
+      "«Las plantas necesitan riego constante».",
+      "«Un huerto puede hacerse en cajones».",
+      "«En muchas escuelas de Chile, el patio es solo cemento».",
+      "«Creo firmemente que todos los colegios deberían tener uno»."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es un hecho.",
+      "Es un hecho.",
+      "Es un hecho comprobable.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T007-Q8",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 6,
+     "stem": "¿A quién dirige el autor su invitación final?",
+     "why": "El párrafo 6: «invito a directores, apoderados y estudiantes».",
+     "options": [
+      "A directores, apoderados y estudiantes.",
+      "Al Ministerio de Agricultura.",
+      "A los vendedores de verduras.",
+      "Solo a los profesores de ciencias."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No se menciona.",
+      "Nombra a más personas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06-T008",
+   "n": 8,
+   "title": "El día que salvé al gato (diario de un niño)",
+   "type": "Fragmento de novela",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Hoy mi mamá dijo que yo era un desastre, y yo creo que tiene un poco de razón, pero solo un poco. El desastre empezó porque yo quería ayudar, que es lo que siempre dicen que uno tiene que hacer.",
+    "Resulta que el gato de la vecina se subió al techo y no podía bajar. Maullaba tan fuerte que parecía que lo estaban pellizcando. Yo pensé: «Si nadie lo baja, se va a morir de hambre allá arriba». Entonces saqué la escalera del patio, que es más alta que yo y pesa como un elefante chico, y la apoyé contra la pared.",
+    "Subí con mucho cuidado, como un bombero. El gato me miró con cara de no confiar en mí, cosa que me pareció bastante injusta, considerando que yo estaba arriesgando mi vida por él. Cuando estiré la mano, el gato saltó solito al árbol, bajó por el tronco y se fue caminando tranquilo, como si nada.",
+    "Yo me quedé arriba. Y la escalera se quedó abajo, porque con el salto del gato se movió y cayó encima de los cardenales de mi mamá.",
+    "Estuve una hora en el techo. Vi pasar al cartero, a tres perros, a un vendedor de helados y a la señora Rosita, que me saludó como si fuera lo más normal del mundo ver a un niño sentado en un techo.",
+    "Cuando llegó mi mamá, me bajó con ayuda del vecino, me miró los cardenales aplastados y dijo eso del desastre. Yo le expliqué todo, pero creo que no me escuchó bien, porque igual me castigó sin postre.",
+    "Lo que más rabia me da es que el gato ahora está en la ventana de la vecina, lamiéndose una pata, y nadie lo castigó a él."
+   ],
+   "glossary": [
+    [
+     "cardenal",
+     "planta de flores rojas muy común en los jardines chilenos"
+    ],
+    [
+     "injusto",
+     "que no es justo o razonable"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L06-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Por qué el narrador decidió subir al techo?",
+     "why": "El párrafo 2 lo explica.",
+     "options": [
+      "Para ver pasar al vendedor de helados.",
+      "Porque su mamá se lo pidió.",
+      "Para recuperar una pelota.",
+      "Para bajar al gato de la vecina, que no podía bajar solo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo vio después, sin quererlo.",
+      "Lo hizo por su cuenta.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T008-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 4,
+     "stem": "¿Qué ocurrió con la escalera?",
+     "why": "El párrafo 4 lo cuenta.",
+     "options": [
+      "El vecino se la llevó.",
+      "Se rompió en dos.",
+      "El gato la usó para bajar.",
+      "Se movió con el salto del gato y cayó sobre los cardenales."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El vecino ayudó después.",
+      "No se dice.",
+      "El gato bajó por el árbol.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T008-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Qué castigo recibió el narrador?",
+     "why": "El párrafo 6: «me castigó sin postre».",
+     "options": [
+      "Quedarse sin postre.",
+      "Pedir disculpas a la vecina.",
+      "Ordenar el patio.",
+      "No salir a jugar."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No se menciona.",
+      "El castigo fue sin postre."
+     ]
+    },
+    {
+     "id": "L06-T008-Q4",
+     "skill": "interpretar",
+     "task": "narrador",
+     "para": 1,
+     "stem": "¿Qué tipo de narrador tiene este texto?",
+     "why": "Usa «yo» y cuenta su propia experiencia.",
+     "options": [
+      "El gato de la vecina.",
+      "Un narrador protagonista, que cuenta en primera persona lo que le pasó.",
+      "Un narrador que no participa en la historia.",
+      "La mamá del protagonista."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El gato no habla.",
+      "",
+      "Usa «yo».",
+      "Habla el niño."
+     ]
+    },
+    {
+     "id": "L06-T008-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué efecto tiene decir que la escalera «pesa como un elefante chico»?",
+     "why": "Es una comparación exagerada con tono humorístico.",
+     "options": [
+      "Muestra que la escalera era muy pequeña.",
+      "Indica que había un elefante en el patio.",
+      "Informa el peso exacto de la escalera.",
+      "Exagera de manera graciosa lo pesada que era para él."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Dice que es pesada.",
+      "No es literal.",
+      "Es una exageración.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T008-Q6",
+     "skill": "interpretar",
+     "task": "ironia",
+     "para": 7,
+     "stem": "¿Por qué resulta gracioso el final del texto?",
+     "why": "Es una situación irónica: el «culpable» queda libre.",
+     "options": [
+      "Porque el niño se quedó a vivir en el techo.",
+      "Porque la mamá se rió del niño.",
+      "Porque el gato, que causó el problema, está tranquilo y el niño fue castigado.",
+      "Porque el gato también fue castigado."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Lo bajaron.",
+      "No se dice.",
+      "",
+      "«nadie lo castigó a él»."
+     ]
+    },
+    {
+     "id": "L06-T008-Q7",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 3,
+     "stem": "¿Cómo es el narrador, según lo que hace y dice?",
+     "why": "Quiso ayudar, actuó rápido y lo cuenta con gracia.",
+     "options": [
+      "Bien intencionado, impulsivo y con mucho sentido del humor.",
+      "Malvado y desobediente a propósito.",
+      "Tímido y callado.",
+      "Muy cuidadoso y planificado."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Quería ayudar.",
+      "Cuenta todo con humor.",
+      "Actuó sin pensar en las consecuencias."
+     ]
+    },
+    {
+     "id": "L06-T008-Q8",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 6,
+     "stem": "¿Te parece justo el castigo del narrador? ¿Qué respuesta está mejor fundamentada en el texto?",
+     "why": "Una opinión fundamentada considera la intención y las consecuencias.",
+     "options": [
+      "Es justo porque el niño siempre se porta mal.",
+      "Puede parecer injusto, porque quería ayudar, aunque se arriesgó y dañó las plantas.",
+      "Es justo porque la señora Rosita lo acusó.",
+      "Es injusto porque el gato rompió la escalera."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El texto no dice eso.",
+      "",
+      "Rosita solo lo saludó.",
+      "El gato no rompió la escalera."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06-T009",
+   "n": 9,
+   "title": "Gabriela Mistral: maestra antes que poeta",
+   "type": "Biografía",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Lucila Godoy Alcayaga nació el 7 de abril de 1889 en Vicuña, en el valle de Elqui. Creció en Montegrande, un pequeño pueblo rodeado de cerros, donde su hermana Emelina, que era profesora, le enseñó a leer. Ese paisaje de montañas, viñas y cielos limpios aparecerá una y otra vez en su poesía.",
+    "A los quince años ya trabajaba como ayudante de profesora en una escuela rural. No pudo estudiar en la Escuela Normal, donde se formaban los maestros, pero rindió exámenes y logró obtener su título. Durante años enseñó en escuelas y liceos de distintas ciudades de Chile, desde Antofagasta hasta Punta Arenas.",
+    "En 1914 ganó los Juegos Florales de Santiago con sus «Sonetos de la muerte». Para firmar sus poemas eligió un seudónimo: Gabriela Mistral. Con ese nombre se haría conocida en todo el mundo.",
+    "Su prestigio como educadora creció tanto que, en 1922, el gobierno de México la invitó a colaborar en una reforma educativa. Allí trabajó en la creación de bibliotecas y escuelas rurales. Ese mismo año publicó «Desolación», su primer libro de poemas. Más tarde vendrían «Ternura», «Tala» y «Lagar».",
+    "En 1945, Gabriela Mistral recibió el Premio Nobel de Literatura. Fue la primera persona de América Latina en obtenerlo. En Chile, el Premio Nacional de Literatura llegó recién en 1951, seis años después.",
+    "Aunque pasó gran parte de su vida fuera de Chile, como cónsul en distintos países, nunca dejó de escribir sobre los niños, la naturaleza, las mujeres y los pueblos originarios de América. Murió en Nueva York en 1957. Por su voluntad, sus restos descansan en Montegrande, el pueblo de su infancia."
+   ],
+   "glossary": [
+    [
+     "seudónimo",
+     "nombre que usa un autor en lugar del suyo verdadero"
+    ],
+    [
+     "Escuela Normal",
+     "institución donde antes se formaba a los profesores en Chile"
+    ],
+    [
+     "cónsul",
+     "persona que representa a su país en una ciudad extranjera"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L06-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuál era el verdadero nombre de Gabriela Mistral?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "Emelina Godoy.",
+      "Lucila Godoy Alcayaga.",
+      "Lucila Montegrande.",
+      "Gabriela Elqui."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Era su hermana.",
+      "",
+      "Montegrande es un pueblo.",
+      "No es su nombre."
+     ]
+    },
+    {
+     "id": "L06-T009-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "¿En qué año recibió el Premio Nobel de Literatura?",
+     "why": "El párrafo 5 lo dice.",
+     "options": [
+      "En 1945.",
+      "En 1922.",
+      "En 1951.",
+      "En 1914."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es el año en que viajó a México.",
+      "Es el año del Premio Nacional.",
+      "Es el año de los Juegos Florales."
+     ]
+    },
+    {
+     "id": "L06-T009-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿Qué hizo Gabriela Mistral en México?",
+     "why": "El párrafo 4 lo describe.",
+     "options": [
+      "Recibió el Premio Nobel.",
+      "Colaboró en una reforma educativa creando bibliotecas y escuelas rurales.",
+      "Trabajó como ayudante en una escuela de Elqui.",
+      "Estudió en la Escuela Normal."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Fue en 1945, no en México.",
+      "",
+      "Eso fue en Chile.",
+      "No pudo estudiar allí."
+     ]
+    },
+    {
+     "id": "L06-T009-Q4",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Qué ocurrió primero?",
+     "why": "1914 es la fecha más temprana.",
+     "options": [
+      "Recibió el Premio Nacional de Literatura.",
+      "Ganó los Juegos Florales con los «Sonetos de la muerte».",
+      "Recibió el Premio Nobel.",
+      "Publicó «Desolación»."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Fue en 1951.",
+      "",
+      "Fue en 1945.",
+      "Fue en 1922."
+     ]
+    },
+    {
+     "id": "L06-T009-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Qué sugiere el dato de que el Premio Nacional llegó «recién» en 1951?",
+     "why": "«Recién» indica tardanza respecto del Nobel.",
+     "options": [
+      "Que no le interesaban los premios.",
+      "Que en Chile ganó primero que en el extranjero.",
+      "Que el Premio Nacional es más importante que el Nobel.",
+      "Que Chile la reconoció oficialmente después que el mundo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se dice.",
+      "Fue al revés.",
+      "No es lo que sugiere.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T009-Q6",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿Por qué el título dice «maestra antes que poeta»?",
+     "why": "A los 15 ya enseñaba; su labor educativa llegó hasta México.",
+     "options": [
+      "Porque sus poemas eran para enseñar matemáticas.",
+      "Porque su trabajo como profesora comenzó antes que su fama como poeta y fue muy importante en su vida.",
+      "Porque dejó de escribir para enseñar.",
+      "Porque solo fue conocida como profesora."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se dice.",
+      "",
+      "Siguió escribiendo.",
+      "Ganó el Nobel."
+     ]
+    },
+    {
+     "id": "L06-T009-Q7",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 6,
+     "stem": "¿Por qué sus restos descansan en Montegrande?",
+     "why": "El párrafo 6: «Por su voluntad…».",
+     "options": [
+      "Porque allí trabajó como cónsul.",
+      "Porque fue su voluntad volver al pueblo de su infancia.",
+      "Porque allí recibió el Nobel.",
+      "Porque murió en Montegrande."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Fue cónsul en otros países.",
+      "",
+      "No se dice.",
+      "Murió en Nueva York."
+     ]
+    },
+    {
+     "id": "L06-T009-Q8",
+     "skill": "evaluar",
+     "task": "funcion_parrafo",
+     "para": 6,
+     "stem": "¿Qué aporta el último párrafo a la biografía?",
+     "why": "Cierra la vida con sus temas y su regreso simbólico a Elqui.",
+     "options": [
+      "Explica qué son los Juegos Florales.",
+      "Cuenta cómo aprendió a leer.",
+      "Enumera todos sus libros.",
+      "Muestra que, aunque vivió lejos, mantuvo su vínculo con Chile y sus temas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo explica.",
+      "Eso está en el párrafo 1.",
+      "Eso está en el párrafo 4.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L06-T010",
+   "n": 10,
+   "title": "Cómo leer el pronóstico del tiempo",
+   "type": "Texto discontinuo",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Pronóstico para el fin de semana en Concepción"
+    },
+    "Antes de planificar un paseo, conviene revisar el pronóstico del tiempo. Este tipo de texto combina íconos, números y palabras para entregar mucha información en poco espacio.",
+    {
+     "type": "table",
+     "caption": "Pronóstico",
+     "headers": [
+      "Día",
+      "Estado",
+      "Mínima",
+      "Máxima",
+      "Probabilidad de lluvia",
+      "Viento"
+     ],
+     "rows": [
+      [
+       "|Viernes",
+       "⛅ Parcial",
+       "8 °C",
+       "16 °C",
+       "20 %",
+       "Suave del sur"
+      ],
+      [
+       "Sábado",
+       "🌧️ Lluvia",
+       "9 °C",
+       "13 °C",
+       "90 %",
+       "Fuerte del norte"
+      ],
+      [
+       "Domingo",
+       "☀️ Despejado",
+       "6 °C",
+       "18 °C",
+       "0 %",
+       "Suave del suroeste|Servicio meteorológico (datos de ejemplo)"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "boxes",
+     "caption": "Cómo interpretar",
+     "items": [
+      {
+       "icon": "🌡️",
+       "title": "Temperatura",
+       "text": "La mínima suele darse en la madrugada y la máxima a media tarde."
+      },
+      {
+       "icon": "☔",
+       "title": "Probabilidad",
+       "text": "Un 90 % significa que es muy probable que llueva, no que lloverá el 90 % del día."
+      },
+      {
+       "icon": "🌬️",
+       "title": "Viento",
+       "text": "El viento del norte suele traer lluvia a la zona centro-sur; el del sur trae cielos despejados y frío."
+      }
+     ]
+    },
+    "Recuerda: un pronóstico es una predicción basada en datos, no una certeza. Puede cambiar de un día para otro, por eso es útil revisarlo nuevamente antes de salir."
+   ],
+   "glossary": [
+    [
+     "pronóstico",
+     "anuncio de lo que probablemente ocurrirá"
+    ],
+    [
+     "probabilidad",
+     "posibilidad de que algo suceda, expresada a veces en porcentaje"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L06-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué día se espera la temperatura máxima más alta?",
+     "why": "Domingo: 18 °C.",
+     "options": [
+      "El viernes.",
+      "El sábado.",
+      "El domingo.",
+      "Los tres días tienen la misma."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Su máxima es 16 °C.",
+      "Su máxima es 13 °C.",
+      "",
+      "Son distintas."
+     ]
+    },
+    {
+     "id": "L06-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué probabilidad de lluvia hay el viernes?",
+     "why": "Columna «Probabilidad de lluvia» del viernes.",
+     "options": [
+      "90 %.",
+      "0 %.",
+      "16 %.",
+      "20 %."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es la del sábado.",
+      "Es la del domingo.",
+      "16 es la máxima en grados.",
+      ""
+     ]
+    },
+    {
+     "id": "L06-T010-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué día se espera la temperatura más baja?",
+     "why": "La mínima del domingo es la más baja.",
+     "options": [
+      "El domingo, con 6 °C de mínima.",
+      "El sábado, con 13 °C.",
+      "El sábado, con 9 °C.",
+      "El viernes, con 8 °C."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "13 °C es su máxima.",
+      "9 °C es más alto que 6 °C.",
+      "8 °C es más alto que 6 °C."
+     ]
+    },
+    {
+     "id": "L06-T010-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "Según la sección «Cómo interpretar», ¿qué significa el 90 % del sábado?",
+     "why": "La caja «Probabilidad» lo explica.",
+     "options": [
+      "Que es muy probable que llueva ese día.",
+      "Que caerán 90 milímetros de agua.",
+      "Que lloverá el 90 % de las horas del día.",
+      "Que el 90 % de la ciudad estará mojada."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es una medida de agua.",
+      "El texto aclara que no significa eso.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L06-T010-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué tiene sentido que llueva el sábado, según la información?",
+     "why": "Relaciona la tabla con la caja «Viento».",
+     "options": [
+      "Porque es fin de semana.",
+      "Porque la máxima es muy alta.",
+      "Porque ese día se espera viento fuerte del norte, que suele traer lluvia.",
+      "Porque el viernes llovió."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es una causa.",
+      "Es la más baja de las máximas.",
+      "",
+      "El viernes se espera parcial."
+     ]
+    },
+    {
+     "id": "L06-T010-Q6",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 2,
+     "stem": "¿Qué día tiene la mayor diferencia entre la mínima y la máxima?",
+     "why": "18 − 6 = 12, la mayor diferencia.",
+     "options": [
+      "El domingo: 12 grados de diferencia.",
+      "Todos tienen la misma diferencia.",
+      "El viernes: 8 grados de diferencia.",
+      "El sábado: 4 grados de diferencia."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son distintas.",
+      "Es menor que la del domingo.",
+      "Es la menor."
+     ]
+    },
+    {
+     "id": "L06-T010-Q7",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 2,
+     "stem": "Si quieres ir a la playa con buen tiempo, ¿qué día te conviene más?",
+     "why": "Domingo: despejado, 0 % de lluvia y 18 °C.",
+     "options": [
+      "Cualquiera, porque el pronóstico nunca cambia.",
+      "El domingo, porque estará despejado y sin probabilidad de lluvia.",
+      "El sábado, porque tendrá viento fuerte.",
+      "El viernes, porque es el más caluroso."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Puede cambiar.",
+      "",
+      "Lloverá muy probablemente.",
+      "El domingo es más caluroso."
+     ]
+    },
+    {
+     "id": "L06-T010-Q8",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 4,
+     "stem": "¿Por qué el último párrafo recomienda revisar el pronóstico nuevamente?",
+     "why": "«un pronóstico es una predicción basada en datos, no una certeza».",
+     "options": [
+      "Porque los datos están mal escritos.",
+      "Porque el pronóstico es una certeza.",
+      "Porque es una predicción que puede cambiar.",
+      "Porque los íconos son difíciles de entender."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es eso.",
+      "Dice que no es certeza.",
+      "",
+      "No es la razón."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

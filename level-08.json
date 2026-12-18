@@ -706,6 +706,1785 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L08-T004",
+   "n": 4,
+   "title": "Ulises y el cíclope (versión en prosa)",
+   "type": "Epopeya",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Después de la guerra de Troya, Ulises, rey de Ítaca, emprendió el regreso a casa con sus compañeros. El viaje, que debía durar semanas, se transformó en diez años de aventuras. Una de las más peligrosas ocurrió en la isla de los cíclopes, gigantes con un solo ojo en medio de la frente que vivían sin leyes ni respeto por los visitantes.",
+    "Ulises y doce de sus hombres entraron en una enorme cueva llena de quesos y corderos. Sus compañeros le rogaron que tomaran lo necesario y huyeran, pero Ulises, curioso, quiso conocer al dueño. Al atardecer llegó Polifemo, hijo del dios del mar, Poseidón. Tras hacer entrar a su rebaño, cerró la entrada con una roca que ni veinte carros habrían podido mover.",
+    "Cuando descubrió a los extranjeros, el cíclope no les ofreció hospitalidad, como era costumbre sagrada entre los griegos. Al contrario: tomó a dos de ellos y los devoró. Los demás comprendieron que estaban atrapados. No podían matar al gigante mientras dormía, porque entonces nadie podría mover la roca y morirían encerrados.",
+    "Ulises ideó entonces un plan. Primero ofreció a Polifemo un vino muy fuerte que llevaba consigo. El gigante, complacido, le preguntó su nombre. —Me llamo Nadie —respondió Ulises. Polifemo, embriagado, cayó dormido. Entonces Ulises y sus hombres calentaron en el fuego una estaca de olivo y se la clavaron en el único ojo.",
+    "Los gritos del cíclope despertaron a sus vecinos, que acudieron a preguntar qué le ocurría. —¡Nadie me ataca! ¡Nadie me hace daño! —gritaba Polifemo. —Si nadie te hace daño —respondieron ellos—, será una enfermedad enviada por los dioses—, y se marcharon.",
+    "Al amanecer, el cíclope ciego movió la roca para dejar salir a sus ovejas, pero se sentó en la entrada tocando el lomo de cada animal. Ulises había atado a cada uno de sus hombres bajo el vientre de tres carneros, y él mismo se aferró a la lana del más grande. Así salieron todos sin ser descubiertos.",
+    "Ya en el barco, sin embargo, Ulises no resistió la tentación de burlarse y gritó su verdadero nombre. Polifemo pidió entonces a su padre Poseidón que castigara al héroe. Desde ese día, el dios del mar se convirtió en su enemigo, y el regreso a Ítaca se volvió aún más largo."
+   ],
+   "glossary": [
+    [
+     "hospitalidad",
+     "buena acogida que se da a los visitantes"
+    ],
+    [
+     "embriagado",
+     "que ha tomado demasiado alcohol y perdió el control"
+    ],
+    [
+     "estaca",
+     "palo con punta en uno de sus extremos"
+    ],
+    [
+     "epopeya",
+     "relato extenso en verso que narra las hazañas de un héroe y su pueblo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L08-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cómo eran los cíclopes, según el texto?",
+     "why": "El párrafo 1 los describe.",
+     "options": [
+      "Dioses del mar con forma humana.",
+      "Guerreros troyanos.",
+      "Pastores amables con los viajeros.",
+      "Gigantes con un solo ojo en la frente que vivían sin leyes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Polifemo era hijo de un dios, pero los cíclopes son gigantes.",
+      "No se los describe así.",
+      "No respetaban a los visitantes.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Por qué Ulises no huyó al ver la cueva vacía, como le pedían sus compañeros?",
+     "why": "El párrafo 2: «Ulises, curioso, quiso conocer al dueño».",
+     "options": [
+      "Porque esperaba el amanecer.",
+      "Porque quería robar el vino.",
+      "Porque, por curiosidad, quiso conocer al dueño.",
+      "Porque estaba herido."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la razón.",
+      "El vino era suyo.",
+      "",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L08-T004-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué nombre falso dio Ulises al cíclope?",
+     "why": "«Me llamo Nadie».",
+     "options": [
+      "Nadie.",
+      "Poseidón.",
+      "Ítaca.",
+      "Polifemo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es el dios del mar.",
+      "Es su reino.",
+      "Es el nombre del cíclope."
+     ]
+    },
+    {
+     "id": "L08-T004-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué no mataron al cíclope mientras dormía?",
+     "why": "El párrafo 3 lo explica.",
+     "options": [
+      "Porque no tenían armas.",
+      "Porque Ulises le tenía compasión.",
+      "Porque solo él podía mover la roca y habrían quedado encerrados.",
+      "Porque los dioses lo protegían en la cueva."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Usaron una estaca.",
+      "No es la razón.",
+      "",
+      "No es lo que dice el texto."
+     ]
+    },
+    {
+     "id": "L08-T004-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Por qué el falso nombre «Nadie» resultó una estrategia inteligente?",
+     "why": "El juego de palabras confundió a los otros cíclopes.",
+     "options": [
+      "Porque así el cíclope no podía pronunciarlo.",
+      "Porque significaba «amigo» en su idioma.",
+      "Porque engañó a Poseidón.",
+      "Porque cuando Polifemo pidió ayuda, sus vecinos entendieron que nadie lo atacaba."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Sí lo pronunció.",
+      "No se dice.",
+      "Engañó a los vecinos.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T004-Q6",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "para": 6,
+     "stem": "¿Cómo lograron salir de la cueva?",
+     "why": "El párrafo 6 lo explica.",
+     "options": [
+      "Atados bajo el vientre de los carneros cuando el cíclope dejó salir al rebaño.",
+      "Disfrazados con pieles de oveja.",
+      "Escalando por un agujero del techo.",
+      "Moviendo la roca entre todos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Se ataron bajo los carneros.",
+      "No se menciona.",
+      "Era imposible de mover."
+     ]
+    },
+    {
+     "id": "L08-T004-Q7",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 7,
+     "stem": "¿Qué rasgo de Ulises provoca la ira de Poseidón?",
+     "why": "«no resistió la tentación de burlarse».",
+     "options": [
+      "Su falta de inteligencia.",
+      "Su generosidad con los cíclopes.",
+      "Su orgullo, que lo lleva a revelar su nombre para burlarse.",
+      "Su cobardía frente al cíclope."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Su plan fue astuto.",
+      "No hay generosidad.",
+      "",
+      "Fue valiente."
+     ]
+    },
+    {
+     "id": "L08-T004-Q8",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 3,
+     "stem": "¿Qué contraste se establece entre los griegos y el cíclope?",
+     "why": "La hospitalidad era «costumbre sagrada» para los griegos.",
+     "options": [
+      "Los griegos eran gigantes y el cíclope pequeño.",
+      "Los griegos vivían sin leyes.",
+      "Los griegos valoraban la hospitalidad; el cíclope la desprecia.",
+      "El cíclope era más astuto que Ulises."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es al revés.",
+      "Son los cíclopes.",
+      "",
+      "Ulises lo engaña."
+     ]
+    },
+    {
+     "id": "L08-T004-Q9",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué característica de la epopeya se observa en el relato?",
+     "why": "Héroe, viaje, monstruos y dioses son rasgos épicos.",
+     "options": [
+      "Es un texto breve en primera persona sobre la vida cotidiana.",
+      "Busca convencer al lector de una opinión.",
+      "Presenta datos científicos sobre la isla.",
+      "Narra las hazañas de un héroe que enfrenta pruebas con la intervención de dioses."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una hazaña heroica.",
+      "No es argumentativo.",
+      "Es literario.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T004-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 7,
+     "stem": "¿Qué juicio sobre Ulises está mejor fundamentado en el texto?",
+     "why": "Su ingenio lo salva; su orgullo alarga su viaje.",
+     "options": [
+      "Es cruel porque abandona a sus compañeros.",
+      "Es cobarde porque huye de la cueva.",
+      "Es astuto para resolver problemas, pero su orgullo le trae consecuencias.",
+      "Es perfecto y nunca se equivoca."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Salva a sus compañeros.",
+      "Huir era lo sensato.",
+      "",
+      "Comete errores por curiosidad y orgullo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08-T005",
+   "n": 5,
+   "title": "Lo que el celular se llevó",
+   "type": "Columna",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "El otro día, en la micro, hice un experimento: conté cuántas personas miraban por la ventana. De veintitrés pasajeros, solo dos. Uno era un niño de unos cinco años, con la nariz pegada al vidrio. El otro era yo, que estaba contando. El resto miraba su celular.",
+    "No pretendo escribir una columna contra la tecnología. Uso el celular para trabajar, para hablar con mi familia y, lo confieso, para ver videos de gatos. Pero ese día me pregunté qué estamos perdiendo cuando ya no miramos por la ventana.",
+    "Perdemos, por ejemplo, el aburrimiento. Suena extraño defenderlo, pero muchos psicólogos sostienen que el aburrimiento es el terreno donde crece la creatividad. Cuando la mente no recibe estímulos externos, empieza a divagar, a imaginar, a conectar ideas. Grandes inventos y obras nacieron de alguien que miraba el techo sin hacer nada aparentemente útil.",
+    "Perdemos también la ciudad. Hay murales, árboles que florecen, vendedores con historias, perros que cruzan con dignidad la calle. Todo eso sigue ahí, pero pasa frente a nosotros como un paisaje que no vemos.",
+    "Y perdemos, quizás, a los demás. El celular nos conecta con quienes están lejos, pero a veces nos desconecta de quienes están al lado. ¿Cuántas conversaciones no ocurrieron porque los dos estaban mirando pantallas?",
+    "Alguien dirá que exagero, que la gente siempre leyó diarios o libros en el transporte público. Es verdad. Pero un diario se termina; el celular no. Está diseñado para que siempre haya algo más que ver.",
+    "No propongo botar el teléfono al río. Propongo algo más modesto: un viaje a la semana mirando por la ventana. Puede que sea aburrido. Ojalá lo sea."
+   ],
+   "glossary": [
+    [
+     "estímulo",
+     "algo que provoca una reacción o despierta interés"
+    ],
+    [
+     "divagar",
+     "dejar que el pensamiento vaya libremente de una idea a otra"
+    ],
+    [
+     "modesto",
+     "sencillo, sin grandes pretensiones"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L08-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "En el experimento del autor, ¿cuántas personas miraban por la ventana?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "Cinco.",
+      "Ninguna.",
+      "Veintitrés.",
+      "Dos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es la edad aproximada del niño.",
+      "Había dos.",
+      "Es el total de pasajeros.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según los psicólogos citados, ¿qué favorece el aburrimiento?",
+     "why": "«el aburrimiento es el terreno donde crece la creatividad».",
+     "options": [
+      "La creatividad.",
+      "La tristeza.",
+      "La memoria de corto plazo.",
+      "El uso del celular."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es lo que dice.",
+      "No se menciona.",
+      "Es al revés."
+     ]
+    },
+    {
+     "id": "L08-T005-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 7,
+     "stem": "¿Qué propone concretamente el autor?",
+     "why": "El último párrafo presenta la propuesta.",
+     "options": [
+      "Prohibir los celulares en el transporte público.",
+      "Leer diarios en lugar de usar el celular.",
+      "Hacer un viaje a la semana mirando por la ventana.",
+      "Botar el celular al río."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo propone.",
+      "No es su propuesta.",
+      "",
+      "Dice que no propone eso."
+     ]
+    },
+    {
+     "id": "L08-T005-Q4",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 2,
+     "stem": "¿Para qué aclara el autor que usa el celular para trabajar y ver videos?",
+     "why": "Matiza su postura antes de argumentar.",
+     "options": [
+      "Para demostrar que es experto en tecnología.",
+      "Para recomendar videos de gatos.",
+      "Para mostrar que no está en contra de la tecnología y ganar credibilidad.",
+      "Para cambiar de tema."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el propósito.",
+      "Es un detalle humorístico.",
+      "",
+      "Sigue el mismo tema."
+     ]
+    },
+    {
+     "id": "L08-T005-Q5",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 2,
+     "stem": "¿Cuál es la tesis de la columna?",
+     "why": "Desarrolla lo que «estamos perdiendo».",
+     "options": [
+      "El uso constante del celular nos hace perder experiencias valiosas.",
+      "El celular es un invento inútil.",
+      "Los niños usan menos el celular que los adultos.",
+      "Las micros deberían tener ventanas más grandes."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El autor reconoce su utilidad.",
+      "No es la tesis.",
+      "No es la tesis."
+     ]
+    },
+    {
+     "id": "L08-T005-Q6",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 4,
+     "stem": "¿Qué argumento desarrolla el párrafo 4?",
+     "why": "Murales, árboles, vendedores y perros que no vemos.",
+     "options": [
+      "Que dejamos de percibir la ciudad y lo que ocurre en ella.",
+      "Que el celular está diseñado para no terminar.",
+      "Que perdemos conversaciones con los demás.",
+      "Que el aburrimiento favorece la creatividad."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es el párrafo 6.",
+      "Es el párrafo 5.",
+      "Es el párrafo 3."
+     ]
+    },
+    {
+     "id": "L08-T005-Q7",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 6,
+     "stem": "¿Cómo responde el autor a quienes dicen que siempre se leyó en el transporte?",
+     "why": "Concede y luego refuta con una diferencia clave.",
+     "options": [
+      "Cambia de opinión.",
+      "Niega que la gente leyera diarios.",
+      "Acepta el hecho, pero señala que un diario se termina y el celular no.",
+      "Dice que leer diarios también es malo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Mantiene su postura.",
+      "Dice «Es verdad».",
+      "",
+      "No lo dice."
+     ]
+    },
+    {
+     "id": "L08-T005-Q8",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 4,
+     "stem": "¿Qué efecto produce la expresión «perros que cruzan con dignidad la calle»?",
+     "why": "Personifica a los perros con una imagen simpática.",
+     "options": [
+      "Informa sobre la conducta científica de los perros.",
+      "Muestra que la calle es peligrosa.",
+      "Critica a los perros callejeros.",
+      "Aporta humor y muestra la riqueza de detalles cotidianos que se pierden."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una imagen literaria.",
+      "No es el sentido.",
+      "No hay crítica.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T005-Q9",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 7,
+     "stem": "¿Qué efecto tiene el cierre «Puede que sea aburrido. Ojalá lo sea»?",
+     "why": "El deseo paradójico recuerda el argumento del aburrimiento.",
+     "options": [
+      "Retoma con ironía la idea de que el aburrimiento es valioso.",
+      "Cambia el tema de la columna.",
+      "Indica que la propuesta no sirve.",
+      "Muestra que el autor se arrepiente de su propuesta."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Conecta con el párrafo 3.",
+      "Desea que sea aburrido porque lo valora.",
+      "No se arrepiente."
+     ]
+    },
+    {
+     "id": "L08-T005-Q10",
+     "skill": "evaluar",
+     "task": "estructura",
+     "para": 1,
+     "stem": "¿Por qué el autor comienza con una anécdota personal?",
+     "why": "La anécdota introduce el tema de manera concreta.",
+     "options": [
+      "Para captar la atención del lector y presentar el problema de forma cercana.",
+      "Para dar un dato estadístico oficial.",
+      "Para presumir de su capacidad de contar.",
+      "Porque la columna es un cuento."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una observación personal.",
+      "No es el propósito.",
+      "Es un texto de opinión."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08-T006",
+   "n": 6,
+   "title": "Dos textos sobre los zoológicos",
+   "type": "Dos textos sobre un tema",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Texto A: Los zoológicos modernos salvan especies"
+    },
+    "Los zoológicos han cambiado radicalmente en las últimas décadas. Ya no son colecciones de animales exóticos para entretener al público, sino centros de conservación, investigación y educación. Muchas especies que hoy existen en estado silvestre sobrevivieron gracias a programas de reproducción en zoológicos: el cóndor de California y el bisonte europeo son ejemplos conocidos.",
+    "En Chile, el Zoológico Nacional ha participado en la rehabilitación del cóndor andino y la reproducción de especies amenazadas. Además, millones de niños y niñas tienen allí su primer contacto con la fauna, algo que difícilmente lograrían de otra manera. Conocer a un animal despierta el deseo de protegerlo.",
+    "Cerrar los zoológicos no devolvería a los animales a la naturaleza: muchos nacieron en cautiverio y no sobrevivirían solos. Lo responsable es exigir que funcionen con altos estándares de bienestar animal.",
+    {
+     "type": "heading",
+     "text": "Texto B: Los zoológicos ya no tienen justificación"
+    },
+    "Por muy amplios que sean sus recintos, los zoológicos siguen siendo lugares donde los animales viven encerrados para ser observados. Un elefante recorre en libertad decenas de kilómetros al día; un oso polar, cientos. Ningún recinto puede reemplazar eso. Muchos animales en cautiverio desarrollan conductas repetitivas, como caminar en círculos, que los especialistas relacionan con el estrés.",
+    "Es cierto que algunos programas de reproducción han tenido éxito, pero representan una fracción mínima de las especies exhibidas. La mayoría de los animales de un zoológico no está en peligro de extinción y está allí, simplemente, porque atrae visitantes.",
+    "La conservación debe hacerse donde los animales viven: protegiendo sus hábitats, combatiendo la caza ilegal y creando santuarios. Hoy, gracias a los documentales y la tecnología, podemos conocer la vida salvaje sin necesidad de encerrarla."
+   ],
+   "glossary": [
+    [
+     "conservación",
+     "protección de las especies y de los ambientes naturales"
+    ],
+    [
+     "cautiverio",
+     "situación de estar encerrado, sin libertad"
+    ],
+    [
+     "santuario",
+     "área protegida donde los animales viven con mínima intervención humana"
+    ],
+    [
+     "hábitat",
+     "lugar natural donde vive una especie"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L08-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "Según el texto A, ¿qué especies sobrevivieron gracias a programas de reproducción?",
+     "why": "El párrafo 1 del texto A los nombra.",
+     "options": [
+      "El cóndor andino y el pingüino.",
+      "El cóndor de California y el bisonte europeo.",
+      "El huemul y el pudú.",
+      "El elefante y el oso polar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El cóndor andino se menciona por rehabilitación.",
+      "",
+      "No se mencionan.",
+      "Son ejemplos del texto B."
+     ]
+    },
+    {
+     "id": "L08-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según el texto B, ¿qué conducta muestran algunos animales en cautiverio?",
+     "why": "El primer párrafo del texto B lo indica.",
+     "options": [
+      "Volverse más amistosos con las personas.",
+      "Caminar en círculos de forma repetitiva.",
+      "Dormir todo el día.",
+      "Comer más de lo habitual."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No se menciona.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T006-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 6,
+     "stem": "¿Qué propone el texto B para conservar las especies?",
+     "why": "El último párrafo del texto B lo propone.",
+     "options": [
+      "Construir zoológicos más grandes.",
+      "Exigir estándares de bienestar en los zoológicos.",
+      "Proteger sus hábitats, combatir la caza ilegal y crear santuarios.",
+      "Reproducir a los animales en cautiverio."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Rechaza los zoológicos.",
+      "Es la propuesta del texto A.",
+      "",
+      "Lo considera insuficiente."
+     ]
+    },
+    {
+     "id": "L08-T006-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 1,
+     "stem": "¿Cuál es la tesis del texto A?",
+     "why": "El texto A defiende su rol de conservación y educación.",
+     "options": [
+      "Los zoológicos modernos cumplen una función importante en la conservación.",
+      "Los documentales reemplazan a los zoológicos.",
+      "Los zoológicos deben cerrarse.",
+      "Los animales de zoológico son felices."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es un argumento del texto B.",
+      "Es la tesis del texto B.",
+      "No lo afirma así."
+     ]
+    },
+    {
+     "id": "L08-T006-Q5",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 3,
+     "stem": "¿Qué responde el texto A a la idea de cerrar los zoológicos?",
+     "why": "El párrafo 3 del texto A lo plantea.",
+     "options": [
+      "Que muchos animales nacidos en cautiverio no sobrevivirían en libertad.",
+      "Que los zoológicos generan muchos empleos.",
+      "Que los animales prefieren vivir encerrados.",
+      "Que la caza ilegal ya no existe."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No lo dice.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T006-Q6",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Cómo responde el texto B al argumento de los programas de reproducción?",
+     "why": "Concede parcialmente y luego relativiza.",
+     "options": [
+      "Propone ampliar esos programas.",
+      "Niega que algún programa haya tenido éxito.",
+      "Reconoce que algunos funcionan, pero dice que son una fracción mínima.",
+      "Dice que todos los animales están en peligro."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo propone.",
+      "Dice «Es cierto que…».",
+      "",
+      "Dice que la mayoría no lo está."
+     ]
+    },
+    {
+     "id": "L08-T006-Q7",
+     "skill": "interpretar",
+     "task": "comparar",
+     "stem": "¿En qué punto coinciden ambos textos?",
+     "why": "Discrepan en el medio, no en el objetivo de conservar.",
+     "options": [
+      "En que los documentales son suficientes.",
+      "En que los animales viven mejor encerrados.",
+      "En que es importante proteger a las especies animales.",
+      "En que los zoológicos deben cerrar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Solo lo dice el texto B.",
+      "Ninguno lo dice.",
+      "",
+      "Solo el texto B lo plantea."
+     ]
+    },
+    {
+     "id": "L08-T006-Q8",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 1,
+     "stem": "¿Qué diferencia hay en la forma en que cada texto ve a los visitantes?",
+     "why": "A: «Conocer a un animal despierta el deseo de protegerlo»; B: están «porque atrae visitantes».",
+     "options": [
+      "Ninguno menciona a los visitantes.",
+      "El A los ve como personas que aprenden a proteger; el B, como la razón comercial de exhibir animales.",
+      "El A critica a los visitantes y el B los defiende.",
+      "Ambos piensan que los visitantes dañan a los animales."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Ambos lo hacen.",
+      "",
+      "Es al revés.",
+      "El A los valora."
+     ]
+    },
+    {
+     "id": "L08-T006-Q9",
+     "skill": "evaluar",
+     "task": "postura",
+     "stem": "¿Qué recurso usan ambos textos para respaldar sus posturas?",
+     "why": "Bisonte, cóndor, elefante, oso polar: ejemplos concretos.",
+     "options": [
+      "Anécdotas personales de los autores.",
+      "Citas de poemas.",
+      "Preguntas sin respuesta.",
+      "Datos y ejemplos concretos sobre animales."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hay anécdotas.",
+      "No hay poemas.",
+      "Afirman con datos.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T006-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué condición debe cumplir una opinión bien fundamentada sobre este tema después de leer ambos textos?",
+     "why": "Leer textos con posturas distintas exige contrastarlas.",
+     "options": [
+      "Considerar los argumentos de ambos lados y justificar con información de los textos.",
+      "Evitar mencionar los textos leídos.",
+      "Basarse solo en si los zoológicos son entretenidos.",
+      "Repetir solo el título del texto que más gusta."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Hay que usarlos como evidencia.",
+      "Es un criterio insuficiente.",
+      "Eso no fundamenta."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08-T007",
+   "n": 7,
+   "title": "El caso del violín desaparecido",
+   "type": "Relato policial",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "El viernes a las siete de la tarde, el violín de la profesora Inés desapareció de la sala de música del Liceo Bicentenario de Talca. Era un instrumento antiguo, heredado de su abuelo, y valía mucho más por su historia que por su precio. A las ocho comenzaba el concierto de fin de año.",
+    "El inspector Sepúlveda reunió a los cuatro sospechosos en la biblioteca: Daniel, el alumno más talentoso de la orquesta, que tocaría el solo principal; Fernanda, la segunda violinista, que había ensayado ese solo durante meses por si Daniel se enfermaba; don Ramiro, el auxiliar, que tenía la llave de la sala; y Valentina, la presidenta del centro de estudiantes, encargada de la decoración del escenario.",
+    "Pero quien realmente investigó fue Paula, de octavo básico, que estaba en la biblioteca devolviendo un libro y no tenía ninguna intención de irse. Mientras el inspector interrogaba, ella observaba.",
+    "—Yo estuve todo el tiempo en el escenario —dijo Valentina—. Puedo probarlo: tengo las manos llenas de escarcha.",
+    "—Yo abrí la sala a las seis y media y la cerré a las siete menos cuarto —dijo don Ramiro—. El violín estaba en su estuche.",
+    "—Yo estuve en el baño, nervioso —dijo Daniel—. Siempre me pasa antes de tocar.",
+    "—Y yo estaba afinando en el pasillo —dijo Fernanda, y añadió rápidamente—: aunque no sé por qué me preguntan a mí; yo no tengo ningún motivo.",
+    "Paula se acercó al inspector y le susurró algo. Sepúlveda frunció el ceño, luego asintió. —Fernanda —dijo—, ¿podría decirnos cómo sabía que la sala estaba cerrada con llave a las siete?",
+    "—Porque… intenté entrar a buscar resina para el arco —respondió ella.",
+    "—Curioso —intervino Paula—. Porque el estuche de su violín, el que tiene en la mano, está abierto y tiene dos arcos. Y usted dijo que estaba afinando en el pasillo, pero las cuerdas de su violín tienen polvo de resina nuevo, como si las hubiera frotado hace muy poco con un arco recién preparado. ¿No sería que entró antes de las siete menos cuarto, mientras don Ramiro estaba en la sala, y escondió el violín para que Daniel no pudiera tocar el solo?",
+    "Fernanda bajó la vista. Minutos después, el violín apareció envuelto en una cortina detrás del piano. Daniel tocó el solo esa noche. Y Fernanda, para sorpresa de todos, fue la primera en aplaudir. Más tarde le contaría a Paula que lo había hecho porque, al escuchar a Daniel, entendió que el problema nunca había sido él."
+   ],
+   "glossary": [
+    [
+     "resina",
+     "sustancia que se frota en el arco del violín para que suene"
+    ],
+    [
+     "auxiliar",
+     "funcionario que ayuda en el aseo y mantención de un establecimiento"
+    ],
+    [
+     "escarcha",
+     "polvo brillante usado en decoraciones"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L08-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué el violín era tan valioso para la profesora Inés?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "Porque era el más caro del país.",
+      "Porque lo había comprado para el concierto.",
+      "Porque era de Daniel.",
+      "Porque lo había heredado de su abuelo y tenía una historia familiar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Valía más por su historia que por su precio.",
+      "Era heredado.",
+      "Era de la profesora.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T007-Q2",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Cuál de los sospechosos tenía la llave de la sala?",
+     "why": "El párrafo 2 lo indica.",
+     "options": [
+      "Valentina.",
+      "Daniel.",
+      "Don Ramiro.",
+      "Fernanda."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Estaba en el escenario.",
+      "Estaba en el baño.",
+      "",
+      "No tenía la llave."
+     ]
+    },
+    {
+     "id": "L08-T007-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 9,
+     "stem": "¿Qué excusa dio Fernanda para explicar que sabía que la sala estaba cerrada?",
+     "why": "«intenté entrar a buscar resina para el arco».",
+     "options": [
+      "Que intentó entrar a buscar resina para el arco.",
+      "Que Paula se lo contó.",
+      "Que don Ramiro se lo dijo.",
+      "Que vio la llave en el escenario."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se dice.",
+      "No da esa excusa.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L08-T007-Q4",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 2,
+     "stem": "¿Qué motivo podía tener Fernanda para esconder el violín?",
+     "why": "Había ensayado el solo «por si Daniel se enfermaba».",
+     "options": [
+      "Venderlo a un coleccionista.",
+      "Ayudar a don Ramiro.",
+      "Tocar ella el solo principal si Daniel no podía hacerlo.",
+      "Vengarse de la profesora Inés."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se insinúa.",
+      "No se relaciona.",
+      "",
+      "No hay conflicto con la profesora."
+     ]
+    },
+    {
+     "id": "L08-T007-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 7,
+     "stem": "¿Qué revela la frase de Fernanda «yo no tengo ningún motivo»?",
+     "why": "Defenderse sin ser acusada es un indicio en el relato policial.",
+     "options": [
+      "Que no conocía a Daniel.",
+      "Su nerviosismo, porque nadie la había acusado y se defiende antes de tiempo.",
+      "Su seguridad total de ser inocente.",
+      "Que no sabía tocar violín."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Lo conocía.",
+      "",
+      "La anticipación resulta sospechosa.",
+      "Era segunda violinista."
+     ]
+    },
+    {
+     "id": "L08-T007-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 10,
+     "stem": "¿Qué pistas permiten a Paula resolver el caso?",
+     "why": "Paula relaciona detalles físicos y contradicciones.",
+     "options": [
+      "La hora en que comenzaba el concierto.",
+      "Las manos con escarcha de Valentina.",
+      "El nerviosismo de Daniel.",
+      "La resina reciente en las cuerdas, el segundo arco y la contradicción sobre la sala cerrada."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es una pista del culpable.",
+      "Sirve para descartar a Valentina.",
+      "Es su costumbre antes de tocar.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T007-Q7",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 3,
+     "stem": "¿Qué rasgo de Paula la convierte en una buena detective?",
+     "why": "«Mientras el inspector interrogaba, ella observaba».",
+     "options": [
+      "Su capacidad de observación atenta y silenciosa.",
+      "Su autoridad como inspectora.",
+      "Que conocía el lugar del violín de antemano.",
+      "Su amistad con Fernanda."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es inspectora.",
+      "Lo deduce.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T007-Q8",
+     "skill": "interpretar",
+     "task": "cambio_personaje",
+     "para": 11,
+     "stem": "¿Qué cambio experimenta Fernanda al final?",
+     "why": "Aplaude primero y luego se lo explica a Paula.",
+     "options": [
+      "Culpa a Paula por descubrirla.",
+      "Reconoce el talento de Daniel y comprende que el problema no era él.",
+      "Se enoja y abandona la orquesta.",
+      "Toca el solo en lugar de Daniel."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No ocurre.",
+      "",
+      "Aplaude.",
+      "Daniel tocó el solo."
+     ]
+    },
+    {
+     "id": "L08-T007-Q9",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué elementos propios del relato policial aparecen en este texto?",
+     "why": "Enigma, interrogatorio, indicios y solución.",
+     "options": [
+      "Versos con rima.",
+      "Un héroe con poderes mágicos.",
+      "Un misterio, sospechosos, pistas y una investigadora que resuelve el caso.",
+      "Datos estadísticos y tablas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Está en prosa.",
+      "No hay magia.",
+      "",
+      "Es narrativo."
+     ]
+    },
+    {
+     "id": "L08-T007-Q10",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 11,
+     "stem": "¿Qué aporta el final del relato, más allá de resolver el misterio?",
+     "why": "«entendió que el problema nunca había sido él».",
+     "options": [
+      "Una crítica al inspector Sepúlveda.",
+      "Un nuevo misterio por resolver.",
+      "Una reflexión sobre la envidia y el reconocimiento del talento ajeno.",
+      "Una explicación de cómo se toca el violín."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No hay crítica.",
+      "El caso queda cerrado.",
+      "",
+      "No es lo central."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08-T008",
+   "n": 8,
+   "title": "Carta al director: los audífonos también enferman",
+   "type": "Carta al director",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Señor director:",
+    "Como fonoaudióloga que trabaja hace quince años en un centro de salud familiar de Valparaíso, quiero alertar sobre un problema que crece silenciosamente entre los adolescentes: la pérdida auditiva provocada por el uso de audífonos a volumen excesivo.",
+    "Cada semana atiendo a jóvenes de entre 13 y 18 años que llegan con zumbidos persistentes en los oídos o con dificultad para entender conversaciones en lugares con ruido. Muchos de ellos usan audífonos más de cuatro horas diarias, a menudo al máximo volumen para tapar el ruido de la micro o de la calle.",
+    "La Organización Mundial de la Salud ha advertido que más de mil millones de jóvenes en el mundo están en riesgo de sufrir pérdida auditiva por prácticas de escucha inseguras. Lo más preocupante es que este daño es acumulativo e irreversible: las células del oído interno que se destruyen no se regeneran.",
+    "Algunos dirán que siempre ha existido la música fuerte, en discotecas y conciertos. Es cierto, pero la diferencia es la exposición diaria y prolongada. Antes, un concierto era una ocasión especial; hoy, el concierto va dentro de la mochila todo el día.",
+    "La solución no es prohibir los audífonos, sino educar. Propongo que los colegios incluyan una unidad sobre salud auditiva y que se difunda la regla del 60-60: no superar el 60 % del volumen máximo ni escuchar más de 60 minutos seguidos. También sería útil que los celulares vendidos en Chile activaran por defecto las alertas de volumen.",
+    "Cuidar los oídos hoy es asegurar que nuestros jóvenes puedan seguir escuchando la música que aman durante toda su vida.",
+    "Atentamente, Macarena Rojas Vidal, fonoaudióloga."
+   ],
+   "glossary": [
+    [
+     "fonoaudiólogo",
+     "profesional de la salud que trata problemas de la audición, la voz y el lenguaje"
+    ],
+    [
+     "acumulativo",
+     "que se va sumando con el tiempo"
+    ],
+    [
+     "irreversible",
+     "que no se puede volver al estado anterior"
+    ],
+    [
+     "zumbido",
+     "sonido continuo y molesto, como el de un insecto"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L08-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué profesión tiene la autora de la carta?",
+     "why": "Lo dice en el párrafo 2 y en la firma.",
+     "options": [
+      "Profesora de música.",
+      "Directora de un colegio.",
+      "Periodista.",
+      "Fonoaudióloga."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es fonoaudióloga.",
+      "Es fonoaudióloga.",
+      "Es fonoaudióloga.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿En qué consiste la regla del 60-60?",
+     "why": "El párrafo 6 la explica.",
+     "options": [
+      "No superar el 60 % del volumen ni escuchar más de 60 minutos seguidos.",
+      "Usar audífonos solo después de los 60 años.",
+      "Bajar el volumen 60 veces al día.",
+      "Escuchar 60 canciones al día como máximo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es la regla.",
+      "No es la regla.",
+      "No es la regla."
+     ]
+    },
+    {
+     "id": "L08-T008-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿Qué síntomas presentan los jóvenes que atiende la autora?",
+     "why": "El párrafo 3 los describe.",
+     "options": [
+      "Zumbidos persistentes y dificultad para entender conversaciones con ruido.",
+      "Mareos al escuchar música.",
+      "Pérdida total de la audición.",
+      "Dolor de cabeza y fiebre."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se mencionan.",
+      "No se dice que sea total.",
+      "No se mencionan."
+     ]
+    },
+    {
+     "id": "L08-T008-Q4",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 2,
+     "stem": "¿Por qué la autora menciona su profesión y sus años de experiencia?",
+     "why": "Su experiencia la autoriza a hablar del tema.",
+     "options": [
+      "Para criticar a otros profesionales.",
+      "Para buscar nuevos pacientes.",
+      "Para dar credibilidad a su opinión.",
+      "Para contar su biografía completa."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No critica a nadie.",
+      "No es el propósito.",
+      "",
+      "Es solo una presentación."
+     ]
+    },
+    {
+     "id": "L08-T008-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué la pérdida auditiva es especialmente preocupante, según la carta?",
+     "why": "«daño… acumulativo e irreversible».",
+     "options": [
+      "Porque solo afecta a adultos mayores.",
+      "Porque se cura con medicamentos caros.",
+      "Porque el daño se acumula y las células dañadas no se regeneran.",
+      "Porque produce problemas en la vista."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Afecta a jóvenes.",
+      "Es irreversible.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T008-Q6",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué quiere decir que «el concierto va dentro de la mochila todo el día»?",
+     "why": "Contrasta la ocasión especial con el uso diario.",
+     "options": [
+      "Que hoy la exposición a música fuerte es constante gracias a los audífonos.",
+      "Que los conciertos se hacen en los colegios.",
+      "Que las mochilas tienen parlantes.",
+      "Que los jóvenes llevan instrumentos al colegio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Es figurado.",
+      "Es una metáfora."
+     ]
+    },
+    {
+     "id": "L08-T008-Q7",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Qué estrategia usa la autora en el párrafo 5?",
+     "why": "«Algunos dirán… Es cierto, pero…».",
+     "options": [
+      "Presenta su propuesta de solución.",
+      "Cuenta una anécdota de su infancia.",
+      "Anticipa una objeción, la acepta en parte y muestra la diferencia clave.",
+      "Cita a la Organización Mundial de la Salud."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso ocurre en el párrafo 6.",
+      "No es una anécdota.",
+      "",
+      "Eso ocurre en el párrafo 4."
+     ]
+    },
+    {
+     "id": "L08-T008-Q8",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 2,
+     "stem": "¿Cuál es la tesis de la carta?",
+     "why": "Alerta un problema y propone educar.",
+     "options": [
+      "Los audífonos deben prohibirse.",
+      "El uso excesivo de audífonos está dañando la audición de los adolescentes y hay que educar para prevenirlo.",
+      "La música actual es peor que la de antes.",
+      "Los conciertos deberían ser más silenciosos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Dice que la solución no es prohibir.",
+      "",
+      "No lo afirma.",
+      "No es su tesis."
+     ]
+    },
+    {
+     "id": "L08-T008-Q9",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 6,
+     "stem": "¿Por qué la autora propone educar en vez de prohibir?",
+     "why": "El cierre muestra que quiere que sigan disfrutando la música.",
+     "options": [
+      "Porque no le interesan los jóvenes.",
+      "Porque la ley prohíbe prohibir audífonos.",
+      "Porque cree que la música no hace daño.",
+      "Porque busca cambiar hábitos sin quitar a los jóvenes algo que valoran."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Le preocupan.",
+      "No se menciona.",
+      "Dice que sí puede hacer daño.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T008-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 4,
+     "stem": "¿Qué elemento fortalece más la argumentación de la carta?",
+     "why": "Una fuente de autoridad mundial respalda su experiencia local.",
+     "options": [
+      "El saludo «Señor director».",
+      "La mención de la ciudad de Valparaíso.",
+      "La firma al final de la carta.",
+      "El dato de la OMS sobre más de mil millones de jóvenes en riesgo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una fórmula.",
+      "Es contexto.",
+      "Identifica, pero no argumenta.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08-T009",
+   "n": 9,
+   "title": "Poema: «Inventario de mi pieza»",
+   "type": "Poema",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "En mi pieza hay una cama\nque sabe todos mis sueños,\nuna ventana que da al cerro\ny un póster de un río pequeño."
+    },
+    {
+     "type": "verse",
+     "text": "Hay una repisa con libros\nque leí cuando era niña,\ny otros que todavía esperan\ncomo semillas en la tierra fría."
+    },
+    {
+     "type": "verse",
+     "text": "Hay una caja de zapatos\ndonde guardo lo que no se dice:\nuna entrada de cine, una piedra,\nla carta de alguien que ya no existe."
+    },
+    {
+     "type": "verse",
+     "text": "Hay un espejo que me mira\ncada día un poco distinta,\ncomo si alguien desde adentro\nme fuera cambiando la tinta."
+    },
+    {
+     "type": "verse",
+     "text": "Y hay un silencio, a veces,\ntan grande como una casa,\ndonde aprendo a escucharme\ncuando todo lo demás pasa."
+    },
+    {
+     "type": "verse",
+     "text": "Mi pieza no es muy grande,\npero en ella cabe entera\nla que fui, la que soy,\ny la que algún día sea."
+    }
+   ],
+   "glossary": [
+    [
+     "inventario",
+     "lista ordenada de las cosas que hay en un lugar"
+    ],
+    [
+     "repisa",
+     "tabla fijada a la pared para poner objetos"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L08-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Hacia dónde da la ventana de la pieza?",
+     "why": "Primera estrofa.",
+     "options": [
+      "Hacia el cerro.",
+      "Hacia el mar.",
+      "Hacia la calle.",
+      "Hacia un río."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Dice «al cerro».",
+      "Dice «al cerro».",
+      "El río está en un póster."
+     ]
+    },
+    {
+     "id": "L08-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué objetos guarda la hablante en la caja de zapatos?",
+     "why": "Tercera estrofa.",
+     "options": [
+      "Libros que leyó de niña.",
+      "Una entrada de cine, una piedra y una carta.",
+      "Zapatos viejos y calcetines.",
+      "Fotografías y dinero."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Están en la repisa.",
+      "",
+      "Guarda objetos personales.",
+      "No se mencionan."
+     ]
+    },
+    {
+     "id": "L08-T009-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué significa comparar los libros no leídos con «semillas en la tierra fría»?",
+     "why": "Como semillas, guardan algo que crecerá a su tiempo.",
+     "options": [
+      "Que los libros tratan de jardinería.",
+      "Que esperan su momento para ser leídos y «germinar» en la lectora.",
+      "Que la hablante no quiere leerlos nunca.",
+      "Que los libros están estropeados por el frío."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el sentido.",
+      "",
+      "«todavía esperan».",
+      "Es una comparación."
+     ]
+    },
+    {
+     "id": "L08-T009-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué sugiere la expresión «lo que no se dice»?",
+     "why": "Los objetos representan recuerdos personales.",
+     "options": [
+      "Que la caja contiene secretos de otras personas.",
+      "Que los objetos están rotos.",
+      "Que la caja guarda recuerdos íntimos y emociones privadas.",
+      "Que la hablante no sabe hablar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Son sus recuerdos.",
+      "No es el sentido.",
+      "",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L08-T009-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 4,
+     "stem": "¿Qué expresa la estrofa del espejo?",
+     "why": "Cada día «un poco distinta».",
+     "options": [
+      "Que alguien vive dentro del espejo.",
+      "Que la hablante percibe que está cambiando y creciendo.",
+      "Que la hablante no se reconoce porque está enferma.",
+      "Que el espejo está roto."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es una imagen poética.",
+      "",
+      "Se refiere al crecimiento.",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L08-T009-Q6",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "para": 5,
+     "stem": "¿Qué valor le da la hablante al silencio?",
+     "why": "El silencio le permite escucharse.",
+     "options": [
+      "Lo valora como un espacio para conocerse a sí misma.",
+      "Le resulta aburrido.",
+      "Le molesta y le da miedo.",
+      "Lo evita poniendo música."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo expresa así.",
+      "«aprendo a escucharme».",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T009-Q7",
+     "skill": "interpretar",
+     "task": "recursos",
+     "stem": "¿Qué efecto tiene la repetición de «Hay» al comienzo de varias estrofas?",
+     "why": "La anáfora estructura el poema como lista.",
+     "options": [
+      "Muestra que la hablante está confundida.",
+      "Marca el paso de las horas.",
+      "Refuerza la idea de inventario, como si enumerara objetos.",
+      "Indica que el poema es una receta."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es un recurso intencionado.",
+      "No es el sentido.",
+      "",
+      "Es una enumeración poética."
+     ]
+    },
+    {
+     "id": "L08-T009-Q8",
+     "skill": "interpretar",
+     "task": "tema",
+     "para": 6,
+     "stem": "¿Cuál es el tema del poema?",
+     "why": "«cabe entera / la que fui, la que soy, / y la que algún día sea».",
+     "options": [
+      "La decoración de habitaciones.",
+      "La lectura de libros infantiles.",
+      "La falta de espacio en las casas.",
+      "La identidad en construcción a través del espacio propio."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es solo el punto de partida.",
+      "Es un detalle.",
+      "No es el tema.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T009-Q9",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Por qué la última estrofa dice que en una pieza pequeña «cabe entera» la hablante?",
+     "why": "Contraste entre tamaño físico y significado personal.",
+     "options": [
+      "Porque el lugar guarda su pasado, su presente y su futuro.",
+      "Porque la pieza es en realidad muy grande.",
+      "Porque se mudará pronto.",
+      "Porque la hablante es muy pequeña."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Dice que no lo es.",
+      "No se menciona.",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L08-T009-Q10",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Por qué el título «Inventario de mi pieza» es adecuado para el poema?",
+     "why": "El título juega con un género no literario para hablar de sí misma.",
+     "options": [
+      "Porque cuenta una historia de misterio.",
+      "Porque enumera objetos, pero cada uno revela algo de la identidad de la hablante.",
+      "Porque es una lista de compras.",
+      "Porque describe con precisión técnica la pieza."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es narrativo policial.",
+      "",
+      "Es poesía.",
+      "Usa lenguaje figurado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L08-T010",
+   "n": 10,
+   "title": "Reportaje: la segunda vida de la ropa",
+   "type": "Reportaje",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "El desierto de la ropa"
+    },
+    "En el desierto de Atacama, cerca de Alto Hospicio, se acumulan miles de toneladas de ropa en vertederos ilegales. Las imágenes de estas montañas de prendas recorrieron el mundo en 2021 y convirtieron a Chile en un símbolo de los efectos de la llamada «moda rápida». Cada año ingresan al país, a través de la zona franca de Iquique, cerca de 60 mil toneladas de ropa usada o sin vender desde otros países; una parte importante no se comercializa y termina abandonada.",
+    {
+     "type": "heading",
+     "text": "¿Qué es la moda rápida?"
+    },
+    "La moda rápida es un modelo de negocio que produce grandes cantidades de ropa barata, con nuevas colecciones cada pocas semanas. Esto incentiva a comprar más de lo necesario y a desechar prendas que se usaron poco. Según estimaciones internacionales, la industria textil es responsable de una parte considerable de las emisiones de gases de efecto invernadero y es una de las que más agua consume en el mundo.",
+    {
+     "type": "heading",
+     "text": "Un problema que tarda siglos"
+    },
+    "Muchas prendas actuales están hechas de fibras sintéticas derivadas del petróleo, como el poliéster. En un vertedero pueden tardar más de 200 años en degradarse y, cuando se queman ilegalmente, liberan gases tóxicos que afectan a las comunidades cercanas. Vecinos de Alto Hospicio han denunciado incendios frecuentes y humo constante.",
+    {
+     "type": "heading",
+     "text": "Las respuestas"
+    },
+    "En 2025, la Ley de Responsabilidad Extendida del Productor (REP) incorporó los textiles como producto prioritario, lo que obligará a importadores y fabricantes a hacerse cargo de la ropa que ponen en el mercado. Al mismo tiempo, han surgido emprendimientos que transforman ropa desechada en paneles aislantes para viviendas, en nuevas prendas o en materiales para muebles.",
+    "«Lo más sustentable es la ropa que ya tienes», afirma Daniela, fundadora de una tienda de ropa de segunda mano en Antofagasta. «Antes la gente me decía que comprar usado era para quienes no tenían dinero. Hoy, muchos jóvenes lo ven como una forma de cuidar el planeta y tener un estilo propio».",
+    {
+     "type": "table",
+     "caption": "Algunas cifras de la ropa",
+     "headers": [
+      "Dato",
+      "Cifra aproximada"
+     ],
+     "rows": [
+      [
+       "|Ropa usada o sin vender que ingresa por Iquique al año",
+       "60 mil toneladas"
+      ],
+      [
+       "Tiempo de degradación del poliéster",
+       "Más de 200 años"
+      ],
+      [
+       "Litros de agua para producir una polera de algodón",
+       "2.700 litros|Estimaciones de organismos internacionales y prensa"
+      ]
+     ],
+     "source": ""
+    },
+    "El reportaje deja una pregunta abierta: ¿cuántas prendas tenemos en el clóset que casi no usamos? Quizás la próxima vez que pensemos en comprar algo nuevo, valga la pena revisar primero lo que ya tenemos."
+   ],
+   "glossary": [
+    [
+     "vertedero",
+     "lugar donde se deposita basura"
+    ],
+    [
+     "zona franca",
+     "área donde las mercancías pueden ingresar con menos impuestos"
+    ],
+    [
+     "fibra sintética",
+     "material textil fabricado artificialmente, a menudo a partir del petróleo"
+    ],
+    [
+     "sustentable",
+     "que puede mantenerse en el tiempo sin dañar el medio ambiente"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L08-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por dónde ingresa al país gran parte de la ropa usada o sin vender?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "Por el puerto de Valparaíso.",
+      "Por la frontera con Argentina.",
+      "Por el aeropuerto de Santiago.",
+      "Por la zona franca de Iquique."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto dice Iquique.",
+      "No se menciona.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "Según la tabla, ¿cuántos litros de agua se necesitan para producir una polera de algodón?",
+     "why": "Tercera fila de la tabla.",
+     "options": [
+      "60 mil litros.",
+      "Alrededor de 2.700 litros.",
+      "27 litros.",
+      "200 litros."
+     ],
+     "answer": 1,
+     "distractors": [
+      "60 mil son toneladas de ropa.",
+      "",
+      "La tabla dice 2.700.",
+      "200 son años del poliéster."
+     ]
+    },
+    {
+     "id": "L08-T010-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué cambió en 2025 con la Ley REP?",
+     "why": "El párrafo 4 lo explica.",
+     "options": [
+      "Incorporó los textiles, obligando a importadores y fabricantes a hacerse cargo de la ropa.",
+      "Prohibió la venta de ropa usada.",
+      "Creó tiendas de segunda mano estatales.",
+      "Cerró la zona franca de Iquique."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No la prohíbe.",
+      "No se menciona.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L08-T010-Q4",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 2,
+     "stem": "¿Qué características tiene la «moda rápida»?",
+     "why": "El párrafo 2 la define.",
+     "options": [
+      "Ropa diseñada para durar muchos años.",
+      "Ropa de alta calidad hecha a mano.",
+      "Producción masiva de ropa barata con colecciones que cambian cada pocas semanas.",
+      "Ropa que se vende solo en el desierto."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Se desecha rápido.",
+      "Es lo contrario.",
+      "",
+      "No es su definición."
+     ]
+    },
+    {
+     "id": "L08-T010-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué la quema ilegal de ropa es un problema para Alto Hospicio?",
+     "why": "El párrafo 3 lo explica.",
+     "options": [
+      "Porque hace subir el precio de la ropa.",
+      "Porque elimina definitivamente la contaminación.",
+      "Porque aumenta el turismo.",
+      "Porque libera gases tóxicos que afectan a las comunidades cercanas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "Genera otra contaminación.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T010-Q6",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 5,
+     "stem": "¿Qué aporta el testimonio de Daniela al reportaje?",
+     "why": "Da una voz humana y un ejemplo de alternativa.",
+     "options": [
+      "Explica la Ley REP en detalle.",
+      "Muestra un cambio cultural en la valoración de la ropa de segunda mano.",
+      "Critica a los jóvenes por comprar ropa.",
+      "Entrega datos estadísticos oficiales."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No la explica.",
+      "",
+      "Valora su cambio.",
+      "Es un testimonio."
+     ]
+    },
+    {
+     "id": "L08-T010-Q7",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 1,
+     "stem": "¿Qué relación hay entre la moda rápida y los vertederos del desierto?",
+     "why": "El exceso de consumo explica el exceso de residuos.",
+     "options": [
+      "La moda rápida limpia los vertederos.",
+      "Los vertederos producen la ropa de moda rápida.",
+      "La producción excesiva genera ropa que no se vende o se desecha y termina acumulada.",
+      "No existe relación entre ambos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es así.",
+      "Es al revés.",
+      "",
+      "El texto los conecta."
+     ]
+    },
+    {
+     "id": "L08-T010-Q8",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué función cumplen los subtítulos en este reportaje?",
+     "why": "Guían la lectura de un texto extenso.",
+     "options": [
+      "Indicar las fuentes de cada dato.",
+      "Organizar el tema en problema, explicación, consecuencias y respuestas.",
+      "Presentar a los entrevistados.",
+      "Dar la opinión de la autora en cada sección."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Las fuentes van al pie de la tabla.",
+      "",
+      "Solo hay una entrevistada.",
+      "Organizan contenidos."
+     ]
+    },
+    {
+     "id": "L08-T010-Q9",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 7,
+     "stem": "¿Con qué propósito el reportaje termina con una pregunta al lector?",
+     "why": "El cierre conecta el problema global con la vida del lector.",
+     "options": [
+      "Pedir que el lector responda por correo.",
+      "Demostrar que el lector compra demasiado.",
+      "Anunciar una segunda parte del reportaje.",
+      "Invitar a reflexionar sobre los propios hábitos de consumo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una pregunta retórica.",
+      "Invita, no acusa.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L08-T010-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué afirmación sobre el tema está mejor respaldada por el reportaje?",
+     "why": "Datos y testimonio apoyan la reutilización.",
+     "options": [
+      "Reutilizar la ropa que ya tenemos reduce el problema de los residuos textiles.",
+      "El problema se resolvió con la Ley REP.",
+      "Comprar ropa nueva cada semana ayuda a la economía sin costos ambientales.",
+      "La ropa sintética es mejor porque dura más en el vertedero."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Dice que «obligará»; está en proceso.",
+      "El texto muestra costos.",
+      "Eso es un problema."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

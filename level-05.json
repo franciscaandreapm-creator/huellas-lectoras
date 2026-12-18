@@ -451,6 +451,1243 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L05-T004",
+   "n": 4,
+   "title": "El mito de Tentén y Caicai",
+   "type": "Mito",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Los antiguos habitantes de Chiloé y del sur de Chile contaban que, hace muchísimo tiempo, en el mar vivía una serpiente enorme llamada Caicai Vilu. Era la dueña de las aguas y estaba furiosa con los seres humanos, porque no respetaban el mar ni agradecían lo que les daba.",
+    "Un día, Caicai golpeó el agua con su cola y las olas comenzaron a crecer. El mar subió y subió, inundó los valles y cubrió los campos. Las personas, aterradas, no sabían adónde huir.",
+    "Entonces despertó Tentén Vilu, la serpiente de la tierra, que protegía a los seres humanos. Les gritó que subieran a los cerros. Cada vez que Caicai hacía subir el agua, Tentén elevaba los cerros un poco más, para que la gente siguiera a salvo.",
+    "La lucha duró muchos días. Las dos serpientes se enfrentaron con toda su fuerza, hasta que Caicai, agotada, se rindió y volvió a las profundidades. El agua bajó lentamente, pero ya nada fue igual: algunas tierras quedaron separadas del continente y se transformaron en islas.",
+    "Así, según el mito, nació el archipiélago de Chiloé. Y desde entonces, los pueblos del sur recuerdan que la naturaleza tiene fuerzas que merecen respeto."
+   ],
+   "glossary": [
+    [
+     "archipiélago",
+     "conjunto de islas cercanas entre sí"
+    ],
+    [
+     "profundidades",
+     "lugares muy hondos, en este caso, del mar"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L05-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué Caicai Vilu estaba furiosa con los seres humanos?",
+     "why": "El párrafo 1 explica el enojo de Caicai.",
+     "options": [
+      "Porque Tentén Vilu la había atacado primero.",
+      "Porque los humanos cazaban serpientes.",
+      "Porque no respetaban el mar ni agradecían lo que les daba.",
+      "Porque querían ocupar su lugar en el océano."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Tentén despierta después.",
+      "No se menciona.",
+      "",
+      "El texto no menciona eso."
+     ]
+    },
+    {
+     "id": "L05-T004-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Qué hacía Tentén Vilu cada vez que el agua subía?",
+     "why": "El párrafo 3: «Tentén elevaba los cerros un poco más».",
+     "options": [
+      "Se escondía bajo la tierra.",
+      "Bebía el agua del mar.",
+      "Llevaba a las personas a otra tierra.",
+      "Elevaba los cerros un poco más."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Al contrario, lucha.",
+      "No es lo que hace.",
+      "Les dice que suban a los cerros.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T004-Q3",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 3,
+     "stem": "¿Qué papel cumple Tentén Vilu en el mito?",
+     "why": "«la serpiente de la tierra, que protegía a los seres humanos».",
+     "options": [
+      "Es una pescadora de Chiloé.",
+      "Es la hermana de las personas.",
+      "Es la causante de la inundación.",
+      "Es la protectora de los seres humanos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una serpiente.",
+      "No se dice eso.",
+      "La causante es Caicai.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T004-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "Según el mito, ¿cómo se formaron las islas de Chiloé?",
+     "why": "El párrafo 4 lo explica.",
+     "options": [
+      "Las personas las construyeron con piedras.",
+      "Algunas tierras quedaron separadas del continente cuando el agua bajó.",
+      "Tentén las trajo desde el mar.",
+      "Caicai las creó como regalo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se dice.",
+      "",
+      "No se dice.",
+      "Caicai estaba enojada."
+     ]
+    },
+    {
+     "id": "L05-T004-Q5",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "stem": "¿Cuál es el tema central del mito?",
+     "why": "Narra el enfrentamiento y su consecuencia: el archipiélago.",
+     "options": [
+      "La vida diaria de los pescadores.",
+      "La lucha entre las fuerzas del mar y la tierra, que explica el origen de Chiloé.",
+      "Cómo construir casas en los cerros.",
+      "La amistad entre dos serpientes."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No trata de eso.",
+      "",
+      "No es el tema.",
+      "Se enfrentan."
+     ]
+    },
+    {
+     "id": "L05-T004-Q6",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué enseñanza podría tener sentido hoy a partir de este mito?",
+     "why": "El último párrafo dice que la naturaleza «merece respeto».",
+     "options": [
+      "Vivir siempre en los cerros.",
+      "Evitar acercarse a las serpientes.",
+      "No viajar nunca en barco.",
+      "Respetar la naturaleza, porque sus fuerzas pueden afectarnos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una interpretación literal.",
+      "No es la enseñanza.",
+      "No se relaciona con el mito.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05-T005",
+   "n": 5,
+   "title": "Entrevista a una guardaparques",
+   "type": "Entrevista",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Carolina trabaja hace doce años como guardaparques en el Parque Nacional Torres del Paine. Conversamos con ella sobre su trabajo y sobre cómo podemos cuidar los parques.",
+    "—¿Qué hace un guardaparques?",
+    "—Muchas cosas. Recorremos los senderos, revisamos que los visitantes respeten las reglas, ayudamos a quienes se pierden o se lesionan y registramos qué animales vemos. También educamos: explicamos por qué no se puede hacer fuego o alimentar a los animales.",
+    "—¿Por qué no se debe alimentar a los animales?",
+    "—Porque se acostumbran a pedir comida a las personas y dejan de buscarla por sí mismos. Además, la comida humana les hace daño. Un zorro que come galletas puede enfermarse, y uno que se acerca a la carretera buscando comida puede ser atropellado.",
+    "—¿Cuál ha sido el momento más difícil de su trabajo?",
+    "—El incendio de 2011. Un visitante encendió un fuego donde no estaba permitido y se quemaron miles de hectáreas. Ver el bosque negro fue muy triste. Todavía hoy estamos reforestando.",
+    "—¿Y el más feliz?",
+    "—Cada vez que veo un huemul. Es un ciervo en peligro de extinción y es muy tímido. Cuando aparece, siento que todo nuestro trabajo vale la pena.",
+    "—¿Qué consejo les daría a los niños que visitan un parque?",
+    "—Que miren, escuchen y no dejen huellas: que se lleven su basura y solo fotos de recuerdo."
+   ],
+   "glossary": [
+    [
+     "sendero",
+     "camino angosto, sobre todo en el campo o el bosque"
+    ],
+    [
+     "hectárea",
+     "medida de superficie: un cuadrado de 100 metros por lado"
+    ],
+    [
+     "reforestar",
+     "volver a plantar árboles donde se perdieron"
+    ],
+    [
+     "huemul",
+     "ciervo nativo del sur de Chile, que aparece en el escudo nacional"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L05-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde trabaja Carolina?",
+     "why": "La introducción lo indica.",
+     "options": [
+      "En un hospital de animales.",
+      "En un zoológico de Santiago.",
+      "En una escuela rural.",
+      "En el Parque Nacional Torres del Paine."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Trabaja en un parque.",
+      "El texto nombra Torres del Paine.",
+      "Es guardaparques.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T005-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "Según Carolina, ¿qué puede pasarle a un zorro al que alimentan los visitantes?",
+     "why": "El párrafo 5 menciona ambos peligros.",
+     "options": [
+      "Volverse más grande y fuerte.",
+      "Aprender a cazar mejor.",
+      "Hacerse amigo de los guardaparques.",
+      "Enfermarse o ser atropellado al buscar comida cerca de la carretera."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Dice que la comida le hace daño.",
+      "Deja de buscar comida solo.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T005-Q3",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 2,
+     "stem": "¿Qué función cumplen las líneas que empiezan con una pregunta?",
+     "why": "En una entrevista se alternan preguntas y respuestas.",
+     "options": [
+      "Son opiniones de los visitantes.",
+      "Son las respuestas de Carolina.",
+      "Son las preguntas del entrevistador.",
+      "Son títulos de capítulos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No hablan visitantes.",
+      "Las respuestas van después.",
+      "",
+      "Es una entrevista."
+     ]
+    },
+    {
+     "id": "L05-T005-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 7,
+     "stem": "¿Qué causó el incendio de 2011?",
+     "why": "El párrafo 7 lo explica.",
+     "options": [
+      "Un huemul derribó una fogata.",
+      "Los guardaparques quemaron basura.",
+      "Un visitante encendió fuego en un lugar no permitido.",
+      "Un rayo cayó sobre el bosque."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No tiene sentido en el texto.",
+      "Fue un visitante.",
+      "",
+      "No es lo que dice el texto."
+     ]
+    },
+    {
+     "id": "L05-T005-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 9,
+     "stem": "¿Por qué ver un huemul hace feliz a Carolina?",
+     "why": "Es un ciervo en peligro; verlo confirma que su trabajo vale la pena.",
+     "options": [
+      "Porque puede alimentarlo.",
+      "Porque es su mascota.",
+      "Porque los huemules son muy ruidosos.",
+      "Porque es un animal escaso y verlo muestra que el parque protege la vida silvestre."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Ella dice que no se debe alimentar a los animales.",
+      "Es un animal silvestre.",
+      "Dice que es tímido.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T005-Q6",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 11,
+     "stem": "Si un niño sigue el consejo de Carolina en un parque, ¿qué haría?",
+     "why": "«que se lleven su basura y solo fotos de recuerdo».",
+     "options": [
+      "Guardar su basura en la mochila y llevarla de vuelta.",
+      "Dar pan a los patos de la laguna.",
+      "Llevarse una piedra bonita de recuerdo.",
+      "Hacer una fogata pequeña."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se debe alimentar a los animales.",
+      "Solo fotos.",
+      "El fuego no está permitido."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05-T006",
+   "n": 6,
+   "title": "Los secretos del sueño",
+   "type": "Artículo informativo",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "¿Para qué dormimos?"
+    },
+    "Pasamos cerca de un tercio de nuestra vida durmiendo. Aunque parezca tiempo perdido, mientras dormimos el cuerpo y el cerebro trabajan intensamente. Durante el sueño se reparan los músculos, se fortalecen las defensas contra las enfermedades y, en los niños, se libera la hormona que ayuda a crecer.",
+    {
+     "type": "heading",
+     "text": "El cerebro ordena la información"
+    },
+    "El cerebro aprovecha la noche para ordenar lo que aprendimos durante el día. Los científicos han comprobado que los estudiantes que duermen bien después de estudiar recuerdan mejor la materia que quienes se quedan despiertos hasta tarde. Es como si el cerebro guardara los archivos importantes en carpetas y botara los que no sirven.",
+    {
+     "type": "heading",
+     "text": "Los ladrones del sueño"
+    },
+    "Las pantallas de celulares, tablets y computadores emiten una luz azul que engaña al cerebro: le hace creer que todavía es de día. Por eso, usar pantallas antes de dormir hace que cueste más conciliar el sueño. También lo dificultan las bebidas con cafeína y las comidas abundantes en la noche.",
+    {
+     "type": "table",
+     "caption": "¿Cuántas horas se recomienda dormir?",
+     "headers": [
+      "Edad",
+      "Horas recomendadas"
+     ],
+     "rows": [
+      [
+       "|3 a 5 años",
+       "10 a 13 horas"
+      ],
+      [
+       "6 a 12 años",
+       "9 a 12 horas"
+      ],
+      [
+       "13 a 18 años",
+       "8 a 10 horas"
+      ],
+      [
+       "Adultos",
+       "7 a 9 horas|Recomendaciones de especialistas en sueño"
+      ]
+     ],
+     "source": ""
+    },
+    "Dormir bien no es un lujo: es una necesidad tan importante como comer o respirar."
+   ],
+   "glossary": [
+    [
+     "hormona",
+     "sustancia que produce el cuerpo para regular su funcionamiento"
+    ],
+    [
+     "conciliar el sueño",
+     "lograr quedarse dormido"
+    ],
+    [
+     "cafeína",
+     "sustancia del café, el té y algunas bebidas que quita el sueño"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L05-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué ocurre en el cuerpo de los niños mientras duermen?",
+     "why": "El párrafo 1 lo menciona.",
+     "options": [
+      "Se detiene por completo el cerebro.",
+      "Se pierde la memoria del día.",
+      "Se debilitan las defensas.",
+      "Se libera la hormona que ayuda a crecer."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El cerebro trabaja intensamente.",
+      "Se ordena la información.",
+      "Se fortalecen.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según la tabla, ¿cuántas horas debería dormir un niño de 10 años?",
+     "why": "La fila «6 a 12 años» indica 9 a 12 horas.",
+     "options": [
+      "Entre 9 y 12 horas.",
+      "Entre 10 y 13 horas.",
+      "Entre 8 y 10 horas.",
+      "Entre 7 y 9 horas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es para 3 a 5 años.",
+      "Es para 13 a 18 años.",
+      "Es para adultos."
+     ]
+    },
+    {
+     "id": "L05-T006-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué quiere decir la comparación del cerebro con alguien que guarda archivos en carpetas?",
+     "why": "La comparación explica cómo el cerebro ordena información.",
+     "options": [
+      "Que hay que estudiar con carpetas.",
+      "Que el cerebro organiza lo aprendido y descarta lo que no importa.",
+      "Que el cerebro funciona como un computador real.",
+      "Que el cerebro olvida todo durante la noche."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el sentido.",
+      "",
+      "Es una comparación.",
+      "Guarda lo importante."
+     ]
+    },
+    {
+     "id": "L05-T006-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué las pantallas dificultan dormir?",
+     "why": "El párrafo 3 explica el efecto de la luz azul.",
+     "options": [
+      "Porque hacen mucho ruido.",
+      "Porque cansan los ojos y duelen.",
+      "Porque su luz azul le hace creer al cerebro que todavía es de día.",
+      "Porque tienen cafeína."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El texto habla de luz.",
+      "No se menciona.",
+      "",
+      "La cafeína está en bebidas."
+     ]
+    },
+    {
+     "id": "L05-T006-Q5",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Por qué el subtítulo «Los ladrones del sueño» es adecuado para la tercera parte?",
+     "why": "Pantallas, cafeína y comidas abundantes «roban» el sueño.",
+     "options": [
+      "Porque esa parte presenta cosas que nos quitan el sueño.",
+      "Porque cuenta un robo ocurrido de noche.",
+      "Porque explica la tabla de horas.",
+      "Porque habla de personas que no duermen."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una metáfora.",
+      "La tabla viene después.",
+      "Habla de pantallas, cafeína y comidas."
+     ]
+    },
+    {
+     "id": "L05-T006-Q6",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 5,
+     "stem": "¿Qué postura tiene el autor sobre dormir?",
+     "why": "«Dormir bien no es un lujo: es una necesidad».",
+     "options": [
+      "Cree que solo los niños necesitan dormir.",
+      "Opina que las pantallas ayudan a dormir.",
+      "Considera que dormir bien es una necesidad fundamental.",
+      "Piensa que dormir es tiempo perdido."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La tabla incluye adultos.",
+      "Dice lo contrario.",
+      "",
+      "Dice «aunque parezca»."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05-T007",
+   "n": 7,
+   "title": "Antonia y los dueños de casa",
+   "type": "Fragmento de novela",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "La lancha se alejó del muelle y Antonia se quedó mirando cómo su pueblo se hacía cada vez más pequeño, hasta convertirse en un puñado de casas de colores pegadas al cerro. Era la primera vez que acompañaba a su tío Rigoberto a la isla Choros, y aunque había fingido tranquilidad frente a su madre, ahora sentía el estómago revuelto, y no precisamente por el oleaje.",
+    "—¿Falta mucho? —preguntó, tratando de que no le temblara la voz.",
+    "—Lo suficiente para que te mojes entera si no te pones la parka —respondió el tío, sin dejar de mirar el horizonte.",
+    "Antonia obedeció. El mar estaba gris y el cielo también, y por un momento no supo dónde terminaba uno y empezaba el otro. Entonces, a lo lejos, vio unas manchas oscuras que se movían sobre el agua.",
+    "—¿Qué es eso?",
+    "El tío sonrió por primera vez en todo el viaje. —Esos, sobrina, son los dueños de casa.",
+    "Eran pingüinos de Humboldt. Decenas de ellos nadaban junto a la lancha, saltando fuera del agua como si quisieran mostrar quién era más rápido. Antonia se olvidó del miedo, del frío y del estómago. Sacó su cuaderno, el que su profesora le había regalado para «anotar las cosas que valen la pena», y escribió con letra temblorosa: «Hoy conocí a los dueños de casa».",
+    "Lo que Antonia no sabía era que, al llegar a la isla, encontraría algo que no estaba en ningún libro: un pingüino con una pata atrapada en un trozo de red de pesca, que la miraba como si la estuviera esperando."
+   ],
+   "glossary": [
+    [
+     "oleaje",
+     "movimiento continuo de las olas"
+    ],
+    [
+     "horizonte",
+     "línea donde parecen juntarse el cielo y el mar"
+    ],
+    [
+     "pingüino de Humboldt",
+     "pingüino que vive en las costas de Chile y Perú, en peligro"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L05-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Adónde viajaba Antonia?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "A su escuela en otro pueblo.",
+      "A la isla Choros, con su tío Rigoberto.",
+      "A la casa de su madre.",
+      "A pescar en alta mar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Viajaba a una isla.",
+      "",
+      "Su madre se quedó en el pueblo.",
+      "Iba a la isla."
+     ]
+    },
+    {
+     "id": "L05-T007-Q2",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 1,
+     "stem": "¿Qué significa que Antonia tenía el estómago revuelto «y no precisamente por el oleaje»?",
+     "why": "Había fingido tranquilidad: el malestar venía de los nervios.",
+     "options": [
+      "Que había comido demasiado.",
+      "Que estaba nerviosa por el viaje, no mareada.",
+      "Que el mar estaba muy tranquilo.",
+      "Que tenía hambre."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona comida.",
+      "",
+      "No es el sentido.",
+      "Es una sensación de nervios."
+     ]
+    },
+    {
+     "id": "L05-T007-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 6,
+     "stem": "¿Por qué el tío llama a los pingüinos «los dueños de casa»?",
+     "why": "Es una expresión que reconoce que ese lugar les pertenece.",
+     "options": [
+      "Porque el tío es dueño de los pingüinos.",
+      "Porque los pingüinos viven en casas del pueblo.",
+      "Porque la isla y el mar son el hogar de los pingüinos, y ellos son los visitantes.",
+      "Porque los pingüinos compraron la isla."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No tiene sentido.",
+      "Viven en la isla.",
+      "",
+      "Es una forma figurada de hablar."
+     ]
+    },
+    {
+     "id": "L05-T007-Q4",
+     "skill": "interpretar",
+     "task": "cambio_personaje",
+     "para": 7,
+     "stem": "¿Cómo cambia el estado de ánimo de Antonia al ver los pingüinos?",
+     "why": "«Antonia se olvidó del miedo, del frío y del estómago».",
+     "options": [
+      "Pasa del nerviosismo al asombro y la alegría.",
+      "Sigue igual de asustada.",
+      "Se enoja con su tío.",
+      "Pasa de la alegría al miedo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "«se olvidó del miedo».",
+      "No ocurre.",
+      "Es al revés."
+     ]
+    },
+    {
+     "id": "L05-T007-Q5",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 3,
+     "stem": "¿Cómo es el tío Rigoberto, según sus respuestas?",
+     "why": "Responde corto, sin mirarla, pero la cuida y le sonríe al final.",
+     "options": [
+      "Serio y de pocas palabras, pero cariñoso a su manera.",
+      "Asustado del mar.",
+      "Cruel y desinteresado por su sobrina.",
+      "Charlatán y bromista todo el tiempo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Mira el horizonte con calma.",
+      "Le aconseja la parka.",
+      "Sonríe «por primera vez»."
+     ]
+    },
+    {
+     "id": "L05-T007-Q6",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 8,
+     "stem": "¿Qué efecto tiene el último párrafo en el lector?",
+     "why": "Termina anticipando un conflicto: es un fragmento que invita a seguir leyendo.",
+     "options": [
+      "Explica cómo se pesca con red.",
+      "Crea suspenso y ganas de saber qué pasará con el pingüino.",
+      "Cierra la historia con un final feliz.",
+      "Resume todo lo que ocurrió."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No explica eso.",
+      "",
+      "Deja la historia abierta.",
+      "Anuncia algo nuevo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05-T008",
+   "n": 8,
+   "title": "Infografía: el viaje de un plástico",
+   "type": "Infografía",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "El viaje de una botella plástica"
+    },
+    "Cada año llegan al océano millones de toneladas de plástico. Pero ¿cómo llega una botella desde nuestra mano hasta el mar? Esta infografía muestra su recorrido.",
+    {
+     "type": "boxes",
+     "caption": "Etapas del viaje",
+     "items": [
+      {
+       "icon": "1️⃣",
+       "title": "En la calle",
+       "text": "Alguien bota una botella en la vereda en lugar de reciclarla."
+      },
+      {
+       "icon": "2️⃣",
+       "title": "En la lluvia",
+       "text": "La lluvia la arrastra hasta un canal o una alcantarilla."
+      },
+      {
+       "icon": "3️⃣",
+       "title": "En el río",
+       "text": "El canal desemboca en un río que la lleva corriente abajo."
+      },
+      {
+       "icon": "4️⃣",
+       "title": "En el mar",
+       "text": "La botella llega al océano. Allí puede flotar durante años."
+      },
+      {
+       "icon": "5️⃣",
+       "title": "Microplásticos",
+       "text": "Con el sol y las olas se rompe en pedacitos diminutos que los peces confunden con comida."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Datos para pensar",
+     "headers": [
+      "Dato",
+      "Cifra aproximada"
+     ],
+     "rows": [
+      [
+       "|Tiempo que tarda una botella en degradarse",
+       "450 años"
+      ],
+      [
+       "Porcentaje del plástico que se recicla en el mundo",
+       "menos de 10 %"
+      ],
+      [
+       "Especies marinas afectadas por plásticos",
+       "más de 800|Organizaciones ambientales internacionales"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "boxes",
+     "caption": "Tú puedes cortar el viaje",
+     "items": [
+      {
+       "icon": "♻️",
+       "title": "Recicla",
+       "text": "Lleva tus botellas a un punto limpio."
+      },
+      {
+       "icon": "🚰",
+       "title": "Rellena",
+       "text": "Usa una botella reutilizable."
+      },
+      {
+       "icon": "🧹",
+       "title": "Recoge",
+       "text": "Participa en limpiezas de playas, ríos y plazas."
+      }
+     ]
+    }
+   ],
+   "glossary": [
+    [
+     "degradarse",
+     "descomponerse poco a poco hasta desaparecer"
+    ],
+    [
+     "microplástico",
+     "trozo de plástico muy pequeño, de menos de 5 milímetros"
+    ],
+    [
+     "desembocar",
+     "llegar un río o canal a otro río, a un lago o al mar"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L05-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué ocurre en la etapa 2 del viaje?",
+     "why": "La caja 2 lo describe.",
+     "options": [
+      "Alguien bota la botella.",
+      "La botella se rompe en pedacitos.",
+      "La lluvia arrastra la botella hasta un canal o una alcantarilla.",
+      "La botella llega al océano."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es la etapa 1.",
+      "Es la etapa 5.",
+      "",
+      "Es la etapa 4."
+     ]
+    },
+    {
+     "id": "L05-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según la tabla, ¿qué porcentaje del plástico se recicla en el mundo?",
+     "why": "Segunda fila de la tabla.",
+     "options": [
+      "La mitad.",
+      "450 %.",
+      "Menos del 10 %.",
+      "Más del 80 %."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La tabla dice menos del 10 %.",
+      "450 son años.",
+      "",
+      "Son más de 800 especies."
+     ]
+    },
+    {
+     "id": "L05-T008-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Por qué los microplásticos son peligrosos para los peces?",
+     "why": "La caja 5 lo explica.",
+     "options": [
+      "Porque los peces los confunden con comida.",
+      "Porque son muy pesados y los aplastan.",
+      "Porque los peces se enredan en ellos.",
+      "Porque cambian el color del agua."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son diminutos.",
+      "Los confunden con comida.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L05-T008-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 2,
+     "stem": "¿Qué relación muestra la infografía entre la ciudad y el mar?",
+     "why": "Las etapas conectan la vereda con el océano.",
+     "options": [
+      "Lo que botamos en la calle puede llegar al mar a través del agua.",
+      "Solo la basura de la playa llega al mar.",
+      "No hay relación porque el mar está lejos.",
+      "El mar trae basura a la ciudad."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Muestra cómo llega desde la calle.",
+      "La infografía muestra el recorrido.",
+      "Es al revés."
+     ]
+    },
+    {
+     "id": "L05-T008-Q5",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "para": 2,
+     "stem": "¿Por qué las etapas están numeradas?",
+     "why": "Los números ordenan la secuencia del viaje.",
+     "options": [
+      "Para dar puntaje a cada etapa.",
+      "Para indicar los años que pasan.",
+      "Para indicar cuántas botellas hay.",
+      "Para mostrar el orden en que ocurre el recorrido."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No son puntajes.",
+      "Indican orden.",
+      "Son etapas.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T008-Q6",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 4,
+     "stem": "¿Por qué la sección final se titula «Tú puedes cortar el viaje»?",
+     "why": "Reciclar, rellenar y recoger interrumpen el recorrido.",
+     "options": [
+      "Porque explica cómo cortar botellas.",
+      "Porque cuenta un viaje en barco.",
+      "Porque resume los datos de la tabla.",
+      "Porque propone acciones para que la botella no llegue al mar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una expresión figurada.",
+      "No hay viaje en barco.",
+      "Propone acciones.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05-T009",
+   "n": 9,
+   "title": "Violeta Parra, la voz de la tierra",
+   "type": "Biografía",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Violeta Parra nació en 1917 en San Carlos, en la región de Ñuble. Creció en una familia numerosa y con pocos recursos. Su padre era profesor de música y su madre, costurera y cantora campesina. Desde muy pequeña, Violeta tomó la guitarra de su padre a escondidas y aprendió a tocarla sola.",
+    "Cuando su padre murió, la familia pasó momentos muy difíciles. Violeta y sus hermanos cantaban en circos, trenes y plazas para ganar algo de dinero. Esa experiencia la acercó a la música popular y a las personas sencillas del campo y la ciudad.",
+    "En la década de 1950, Violeta decidió recorrer Chile para recopilar las canciones, décimas y tradiciones que se estaban perdiendo. Viajaba a pueblos lejanos, grababa a cantoras y cantores ancianos y anotaba cada verso en sus cuadernos. Gracias a ese trabajo, miles de canciones que solo existían en la memoria de la gente quedaron registradas.",
+    "Pero Violeta no solo recopiló: también creó. Compuso canciones que hoy son conocidas en todo el mundo, como «Gracias a la vida», «Volver a los 17» y «Run Run se fue pa'l norte». Además fue pintora, bordadora y ceramista. En 1964 se convirtió en la primera artista latinoamericana en exponer sus obras de forma individual en el Museo del Louvre, en París.",
+    "Violeta Parra murió en 1967, pero su obra sigue viva. Sus canciones han sido interpretadas por cientos de artistas de distintos países, y su trabajo de recopilación permitió que una parte importante del patrimonio cultural de Chile no se perdiera. Hoy, el 4 de octubre, día de su nacimiento, se celebra en Chile el Día de la Música y de los Músicos Chilenos."
+   ],
+   "glossary": [
+    [
+     "recopilar",
+     "juntar y ordenar cosas dispersas, como canciones o textos"
+    ],
+    [
+     "décima",
+     "estrofa de diez versos, muy usada en el canto popular chileno"
+    ],
+    [
+     "patrimonio cultural",
+     "tradiciones, obras y conocimientos que un pueblo hereda y debe cuidar"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L05-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cómo aprendió Violeta a tocar guitarra?",
+     "why": "El párrafo 1 lo cuenta.",
+     "options": [
+      "En un conservatorio de música.",
+      "En el circo donde trabajaba.",
+      "Con clases que le dio su madre.",
+      "Sola, usando a escondidas la guitarra de su padre."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto dice que aprendió sola.",
+      "Aprendió antes, de pequeña.",
+      "Fue a escondidas, sola.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T009-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué logro tuvo Violeta en 1964?",
+     "why": "El párrafo 4 lo menciona.",
+     "options": [
+      "Se creó el Día de la Música en su honor.",
+      "Fue la primera artista latinoamericana con una exposición individual en el Louvre.",
+      "Comenzó a recorrer Chile.",
+      "Compuso su primera canción."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es posterior.",
+      "",
+      "Eso fue en los años 50.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L05-T009-Q3",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "para": 2,
+     "stem": "¿Qué ocurrió después de la muerte del padre de Violeta?",
+     "why": "El párrafo 2 lo cuenta.",
+     "options": [
+      "Violeta viajó a París.",
+      "La familia se fue a vivir al extranjero.",
+      "La familia pasó dificultades y los hermanos cantaron en lugares públicos para ganar dinero.",
+      "Violeta dejó de cantar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Fue muchos años después.",
+      "No se dice.",
+      "",
+      "Siguió cantando."
+     ]
+    },
+    {
+     "id": "L05-T009-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué fue importante el trabajo de recopilación de Violeta?",
+     "why": "Quedaron registradas miles de canciones que podían perderse.",
+     "options": [
+      "Porque así aprendió a tocar guitarra.",
+      "Porque permitió registrar canciones que solo existían en la memoria de la gente.",
+      "Porque inventó las décimas.",
+      "Porque la hizo rica y famosa."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Aprendió de niña.",
+      "",
+      "Las recopiló, no las inventó.",
+      "El texto no lo plantea así."
+     ]
+    },
+    {
+     "id": "L05-T009-Q5",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 4,
+     "stem": "¿Qué idea agrega el párrafo 4 respecto del párrafo 3?",
+     "why": "Comienza con «Pero Violeta no solo recopiló: también creó».",
+     "options": [
+      "Que Violeta vivía en París.",
+      "Que Violeta dejó de recopilar canciones.",
+      "Que Violeta solo cantaba canciones de otros.",
+      "Que Violeta, además de recopilar, fue una gran creadora en distintas artes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Solo expuso allí.",
+      "Agrega, no contradice.",
+      "Dice que compuso las suyas.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T009-Q6",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué hecho del texto apoya mejor la idea de que «su obra sigue viva»?",
+     "why": "Que hoy se sigan interpretando sus canciones muestra su vigencia.",
+     "options": [
+      "Sus canciones son interpretadas por cientos de artistas de distintos países.",
+      "Cantaba en trenes y plazas.",
+      "Su madre era costurera.",
+      "Nació en San Carlos en 1917."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es parte de su pasado.",
+      "No muestra vigencia.",
+      "No muestra vigencia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L05-T010",
+   "n": 10,
+   "title": "Mi barrio a la hora del pan",
+   "type": "Poema",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "A las siete de la tarde\nmi barrio huele a pan,\nla panadería de la esquina\nabre su boca de sol y de sal."
+    },
+    {
+     "type": "verse",
+     "text": "Sale don Pedro con su bolsa,\nsale la Juanita con su hermano,\ntodos con las manos tibias\ny una marraqueta en cada mano."
+    },
+    {
+     "type": "verse",
+     "text": "Las ventanas se iluminan\nuna a una, como estrellas,\ny en cada mesa se reparte\nla tarde en pedazos de miga y de huellas."
+    },
+    {
+     "type": "verse",
+     "text": "Mi abuela dice que el pan\nse comparte y no se bota,\nque es la tierra convertida\nen algo que el cariño brota."
+    },
+    {
+     "type": "verse",
+     "text": "Por eso, cuando cae la tarde\ny el barrio se pone a cenar,\nsiento que todo Chile\nse sienta en la misma mesa a conversar."
+    }
+   ],
+   "glossary": [
+    [
+     "marraqueta",
+     "pan chileno crujiente, formado por cuatro partes unidas"
+    ],
+    [
+     "miga",
+     "parte blanda del interior del pan"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L05-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A qué hora huele a pan el barrio?",
+     "why": "Primer verso del poema.",
+     "options": [
+      "A las siete de la tarde.",
+      "A mediodía.",
+      "A las siete de la mañana.",
+      "A medianoche."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "Dice «de la tarde».",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L05-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según la abuela, ¿qué no se debe hacer con el pan?",
+     "why": "«el pan / se comparte y no se bota».",
+     "options": [
+      "Comprarlo en la esquina.",
+      "Comerlo caliente.",
+      "Compartirlo.",
+      "Botarlo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo prohíbe.",
+      "No se menciona.",
+      "Dice que se comparte.",
+      ""
+     ]
+    },
+    {
+     "id": "L05-T010-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué significa que la panadería «abre su boca de sol y de sal»?",
+     "why": "Se personifica la panadería: su puerta es una «boca» cálida.",
+     "options": [
+      "Que la panadería abre su puerta, cálida y llena de pan recién hecho.",
+      "Que venden sal y protector solar.",
+      "Que la panadería está cerrada.",
+      "Que la panadería tiene una boca de verdad."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es literal.",
+      "Al contrario, abre.",
+      "Es personificación."
+     ]
+    },
+    {
+     "id": "L05-T010-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué recurso se usa en «Las ventanas se iluminan / una a una, como estrellas»?",
+     "why": "Usa «como» para comparar ventanas con estrellas.",
+     "options": [
+      "Comparación: las ventanas encendidas se parecen a estrellas.",
+      "Onomatopeya.",
+      "Exageración: hay millones de ventanas.",
+      "Pregunta retórica."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No imita sonidos.",
+      "No exagera.",
+      "No hay pregunta."
+     ]
+    },
+    {
+     "id": "L05-T010-Q5",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "para": 5,
+     "stem": "¿Qué siente el hablante lírico por su barrio?",
+     "why": "Imagina a todo Chile en «la misma mesa».",
+     "options": [
+      "Aburrimiento por la rutina.",
+      "Miedo de salir de noche.",
+      "Cariño y sentido de comunidad.",
+      "Molestia por el olor."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Lo describe con ternura.",
+      "No hay miedo.",
+      "",
+      "El olor a pan es agradable."
+     ]
+    },
+    {
+     "id": "L05-T010-Q6",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 5,
+     "stem": "¿Qué idea transmite la última estrofa?",
+     "why": "«todo Chile / se sienta en la misma mesa a conversar».",
+     "options": [
+      "Que en Chile se come demasiado pan.",
+      "Que hay que cenar solo.",
+      "Que la panadería cierra temprano.",
+      "Que compartir el pan une a las personas como una gran familia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la idea.",
+      "Habla de compartir.",
+      "No se menciona.",
+      ""
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

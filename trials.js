@@ -10,14 +10,14 @@ import { askQuestion, textHTML, metaHTML } from './reader.js';
 
 export const TRIAL_PLAN = [
   { key: 'idea', label: 'Idea principal', icon: '💡', tasks: ['idea_principal', 'inferencia_global', 'sintesis'] },
-  { key: 'personaje', label: 'Personajes', icon: '🧑‍🤝‍🧑', tasks: ['personaje', 'narrador', 'hablante_lirico', 'dato_explicito'] },
+  { key: 'personaje', label: 'Personajes', icon: '🧑‍🤝‍🧑', tasks: ['personaje', 'narrador', 'hablante_lirico', 'dato_explicito', 'cambio_personaje'] },
   { key: 'motivacion', label: 'Motivaciones', icon: '❤️', tasks: ['motivacion', 'causa_efecto', 'inferencia_local'] },
-  { key: 'parrafo', label: 'Función de párrafo', icon: '🧱', tasks: ['funcion_parrafo', 'proposito', 'recursos'] },
+  { key: 'parrafo', label: 'Función de párrafo', icon: '🧱', tasks: ['funcion_parrafo', 'proposito', 'recursos', 'estructura', 'genero'] },
   { key: 'paratexto', label: 'Título, subtítulo o imagen', icon: '🖼️', tasks: ['funcion_paratexto', 'proposito', 'postura'] },
   { key: 'vocab', label: 'Vocabulario', icon: '📚', type: 'vocab' },
   { key: 'orto', label: 'Ortografía', icon: '✏️', type: 'orto' },
   { key: 'sopa', label: 'Sopa de letras', icon: '🔤', type: 'sopa' },
-  { key: 'final', label: 'Reto final', icon: '🗝️', tasks: ['info_compite', 'inferencia_global', 'lenguaje_figurado', 'hecho_opinion', 'valoracion', 'argumentos', 'aplicacion', 'secuencia'] },
+  { key: 'final', label: 'Reto final', icon: '🗝️', tasks: ['info_compite', 'inferencia_global', 'lenguaje_figurado', 'hecho_opinion', 'valoracion', 'argumentos', 'aplicacion', 'secuencia', 'tesis', 'contraargumento', 'comparar', 'sentido_final', 'ironia', 'contraste'] },
 ];
 
 /** Dificultad del desafío k (1..10) */
