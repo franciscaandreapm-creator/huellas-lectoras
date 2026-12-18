@@ -473,6 +473,1232 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L04-T004",
+   "n": 4,
+   "title": "La hormiga y la paloma",
+   "type": "Fábula",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Un día de mucho calor, una hormiga bajó al estero a tomar agua. Se acercó tanto a la orilla que una pequeña ola la arrastró. La corriente la llevaba de un lado a otro y la hormiga, agotada, ya no podía nadar.",
+    "Desde la rama de un sauce, una paloma vio lo que ocurría. Sin pensarlo dos veces, arrancó una hoja con el pico y la dejó caer junto a la hormiga. La hormiga se subió a la hoja y, flotando, llegó sana y salva a la orilla.",
+    "Pocos días después, un cazador se escondió entre los arbustos y apuntó su honda hacia la paloma, que descansaba tranquila. La hormiga lo vio y, recordando lo que la paloma había hecho por ella, le mordió el tobillo con todas sus fuerzas.",
+    "—¡Ay! —gritó el cazador, y la piedra salió desviada. La paloma escuchó el grito y voló lejos, a salvo.",
+    "Moraleja: un favor hecho con generosidad suele volver cuando menos lo esperamos. Nadie es tan pequeño que no pueda ayudar."
+   ],
+   "glossary": [
+    [
+     "estero",
+     "pequeño río o arroyo"
+    ],
+    [
+     "honda",
+     "tira de cuero o elástico para lanzar piedras"
+    ],
+    [
+     "generosidad",
+     "actitud de dar y ayudar sin esperar nada a cambio"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué la hormiga fue arrastrada por el agua?",
+     "why": "El párrafo 1: «Se acercó tanto a la orilla que una pequeña ola la arrastró».",
+     "options": [
+      "Porque la paloma la empujó.",
+      "Porque llovía muy fuerte.",
+      "Porque se acercó mucho a la orilla y una ola la llevó.",
+      "Porque quería cruzar el estero nadando."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La paloma la ayudó.",
+      "Era un día de calor.",
+      "",
+      "Solo fue a tomar agua."
+     ]
+    },
+    {
+     "id": "L04-T004-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 2,
+     "stem": "¿Qué hizo la paloma para salvar a la hormiga?",
+     "why": "El párrafo 2: «arrancó una hoja con el pico y la dejó caer».",
+     "options": [
+      "La tomó con sus patas.",
+      "Se lanzó al agua a buscarla.",
+      "Dejó caer una hoja junto a ella.",
+      "Llamó a otras hormigas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Le tiró una hoja.",
+      "Usó una hoja.",
+      "",
+      "No pidió ayuda."
+     ]
+    },
+    {
+     "id": "L04-T004-Q3",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 3,
+     "stem": "¿Por qué la hormiga mordió al cazador?",
+     "why": "Lo hizo «recordando lo que la paloma había hecho por ella».",
+     "options": [
+      "Porque el cazador la pisó.",
+      "Porque tenía hambre.",
+      "Para quedarse con la honda.",
+      "Para devolverle el favor a la paloma."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se dice eso.",
+      "Fue para proteger a la paloma.",
+      "Quería salvar a la paloma.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T004-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Qué consecuencia tuvo la mordida de la hormiga?",
+     "why": "El párrafo 4: «la piedra salió desviada» y la paloma «voló lejos».",
+     "options": [
+      "La paloma mordió al cazador.",
+      "La piedra se desvió y la paloma escapó.",
+      "El cazador atrapó a la paloma.",
+      "La hormiga cayó al agua otra vez."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Fue la hormiga.",
+      "",
+      "La paloma voló a salvo.",
+      "No ocurre eso."
+     ]
+    },
+    {
+     "id": "L04-T004-Q5",
+     "skill": "interpretar",
+     "task": "vocabulario_contexto",
+     "para": 1,
+     "stem": "En la oración «la hormiga, agotada, ya no podía nadar», ¿qué significa «agotada»?",
+     "why": "Si «ya no podía nadar», es porque estaba sin fuerzas.",
+     "options": [
+      "Muy cansada, sin fuerzas.",
+      "Muy mojada.",
+      "Muy enojada.",
+      "Muy contenta."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Agotada se refiere al cansancio.",
+      "No expresa enojo.",
+      "No podía nadar: estaba sin fuerzas."
+     ]
+    },
+    {
+     "id": "L04-T004-Q6",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "¿Qué situación se parece a la enseñanza de esta fábula?",
+     "why": "La moraleja: un favor suele volver.",
+     "options": [
+      "Un niño le pide plata a su hermano y nunca se la devuelve.",
+      "Un niño ayuda a un compañero a estudiar y luego ese compañero lo ayuda a él.",
+      "Una niña juega sola en el recreo.",
+      "Un niño se burla de alguien más pequeño."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No hay favor devuelto.",
+      "",
+      "No hay ayuda entre personas.",
+      "La fábula valora ayudar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04-T005",
+   "n": 5,
+   "title": "El cóndor de los Andes",
+   "type": "Artículo informativo",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "El rey de la cordillera"
+    },
+    "El cóndor andino es una de las aves voladoras más grandes del mundo. Con las alas abiertas puede medir más de tres metros de punta a punta, casi el largo de un auto pequeño. Vive en la cordillera de los Andes, desde Venezuela hasta el sur de Chile, y aparece en nuestro escudo nacional.",
+    {
+     "type": "heading",
+     "text": "Un experto en planear"
+    },
+    "Aunque pesa entre 11 y 15 kilos, el cóndor casi no mueve las alas cuando vuela. Aprovecha las corrientes de aire caliente que suben desde los cerros y planea en círculos durante horas. Así gasta muy poca energía y puede recorrer más de 200 kilómetros en un día.",
+    {
+     "type": "heading",
+     "text": "El limpiador de la naturaleza"
+    },
+    "El cóndor se alimenta de animales muertos. Aunque esto pueda parecer desagradable, cumple una tarea muy importante: limpia el ambiente y evita que se propaguen enfermedades.",
+    {
+     "type": "heading",
+     "text": "Un ave que necesita protección"
+    },
+    "Los cóndores tienen un solo polluelo cada dos años, por lo que su población crece lentamente. Los venenos que algunas personas ponen para otros animales y la caza ilegal los ponen en peligro. Por eso, en Chile existen centros de rehabilitación que cuidan cóndores heridos y luego los devuelven a la libertad.",
+    {
+     "type": "table",
+     "caption": "Ficha del cóndor",
+     "headers": [
+      "Característica",
+      "Dato"
+     ],
+     "rows": [
+      [
+       "|Envergadura (alas abiertas)",
+       "Más de 3 metros"
+      ],
+      [
+       "Peso",
+       "11 a 15 kilos"
+      ],
+      [
+       "Crías",
+       "1 cada 2 años"
+      ],
+      [
+       "Alimentación",
+       "Animales muertos|Elaboración propia"
+      ]
+     ],
+     "source": ""
+    }
+   ],
+   "glossary": [
+    [
+     "planear",
+     "volar sin mover las alas, sostenido por el aire"
+    ],
+    [
+     "propagarse",
+     "extenderse, llegar a más lugares o seres"
+    ],
+    [
+     "rehabilitación",
+     "cuidados para que un ser vivo recupere su salud"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuánto puede medir el cóndor con las alas abiertas?",
+     "why": "El párrafo 1 y la tabla: más de 3 metros.",
+     "options": [
+      "Doscientos metros.",
+      "Un metro.",
+      "Quince metros.",
+      "Más de tres metros."
+     ],
+     "answer": 3,
+     "distractors": [
+      "200 son kilómetros recorridos.",
+      "El texto dice más de tres.",
+      "15 corresponde a kilos de peso.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T005-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Cómo logra el cóndor volar tanto sin cansarse?",
+     "why": "El párrafo 2 explica que planea con el aire caliente.",
+     "options": [
+      "Vuela solo de noche.",
+      "Mueve las alas muy rápido.",
+      "Descansa en cada cerro.",
+      "Aprovecha las corrientes de aire caliente para planear."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo dice.",
+      "Casi no las mueve.",
+      "Planea durante horas.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T005-Q3",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué el texto dice que el cóndor es un «limpiador de la naturaleza»?",
+     "why": "El párrafo 3 lo explica.",
+     "options": [
+      "Porque al comer animales muertos evita que se propaguen enfermedades.",
+      "Porque recoge basura de los cerros.",
+      "Porque sus plumas son muy limpias.",
+      "Porque se baña en los ríos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Come animales muertos.",
+      "No se habla de plumas.",
+      "No se habla de bañarse."
+     ]
+    },
+    {
+     "id": "L04-T005-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué la población de cóndores crece lentamente?",
+     "why": "El párrafo 4: «un solo polluelo cada dos años».",
+     "options": [
+      "Porque vuelan muy lejos.",
+      "Porque comen demasiado.",
+      "Porque tienen un solo polluelo cada dos años.",
+      "Porque viven muy pocos años."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la razón.",
+      "No es la razón.",
+      "",
+      "El texto no dice eso."
+     ]
+    },
+    {
+     "id": "L04-T005-Q5",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Para qué sirven los subtítulos del artículo?",
+     "why": "Cada subtítulo presenta de qué trata la parte que sigue.",
+     "options": [
+      "Para contar un cuento sobre el cóndor.",
+      "Para indicar las fuentes.",
+      "Para dar la opinión del autor.",
+      "Para anunciar el tema de cada parte del texto."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es un artículo informativo.",
+      "Las fuentes van al pie de la tabla.",
+      "Ordenan la información.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T005-Q6",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 4,
+     "stem": "¿Por qué el autor menciona los centros de rehabilitación?",
+     "why": "Después de los peligros, cuenta lo que se hace para protegerlo.",
+     "options": [
+      "Para explicar cómo vuela.",
+      "Para describir qué come.",
+      "Para invitar a cazar cóndores.",
+      "Para mostrar que hay acciones para proteger al cóndor."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Eso está en otra parte.",
+      "Eso está en el párrafo 3.",
+      "Al contrario, se busca protegerlo.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04-T006",
+   "n": 6,
+   "title": "Carta al alcalde",
+   "type": "Carta formal",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Valdivia, 20 de agosto de 2026.",
+    "Señor alcalde de Valdivia: Presente.",
+    "Junto con saludarlo, los estudiantes del 4° básico B de la Escuela Los Avellanos le escribimos para solicitar la instalación de un paso de cebra y un semáforo frente a nuestra escuela, en la calle Los Robles.",
+    "Todos los días, a las 8 de la mañana, más de 300 estudiantes cruzamos esa calle. Los autos pasan muy rápido porque es una bajada, y no hay ninguna señal que les indique que deben detenerse. La semana pasada, un compañero de primero casi fue atropellado cuando corría para no llegar tarde.",
+    "Hemos conversado con nuestros apoderados y con la directora, y todos están de acuerdo en que esta medida haría más seguro el camino a la escuela. Además, adjuntamos una lista con 250 firmas de vecinos que apoyan nuestra petición.",
+    "Esperamos que pueda considerar nuestra solicitud. Agradecemos de antemano su atención.",
+    "Atentamente, Estudiantes del 4° básico B, Escuela Los Avellanos."
+   ],
+   "glossary": [
+    [
+     "solicitar",
+     "pedir algo de manera formal"
+    ],
+    [
+     "apoderado",
+     "adulto responsable de un estudiante ante la escuela"
+    ],
+    [
+     "adjuntar",
+     "enviar algo junto con una carta o mensaje"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué piden los estudiantes en la carta?",
+     "why": "El párrafo 3 dice qué solicitan.",
+     "options": [
+      "Que cierren la calle Los Robles.",
+      "Más buses escolares.",
+      "Una nueva sala de clases.",
+      "Un paso de cebra y un semáforo frente a la escuela."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Piden señales, no cerrarla.",
+      "No piden buses.",
+      "Piden un paso de cebra y un semáforo.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A quién va dirigida la carta?",
+     "why": "El saludo: «Señor alcalde de Valdivia».",
+     "options": [
+      "Al alcalde de Valdivia.",
+      "A los apoderados.",
+      "A los vecinos.",
+      "A la directora de la escuela."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Ellos están de acuerdo, pero no son el destinatario.",
+      "Los vecinos firmaron.",
+      "La directora aparece como apoyo."
+     ]
+    },
+    {
+     "id": "L04-T006-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué es peligroso cruzar la calle Los Robles?",
+     "why": "El párrafo 4 lo explica: bajada, autos rápidos, sin señales.",
+     "options": [
+      "Porque la calle está en reparación.",
+      "Porque los autos bajan rápido y no hay señales para que se detengan.",
+      "Porque hay mucha niebla en las mañanas.",
+      "Porque no hay veredas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No se menciona.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L04-T006-Q4",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 4,
+     "stem": "¿Para qué cuentan que un compañero casi fue atropellado?",
+     "why": "Un ejemplo real hace más fuerte la petición.",
+     "options": [
+      "Para cambiar de tema.",
+      "Para demostrar con un hecho real que el peligro existe.",
+      "Para culpar al compañero por correr.",
+      "Para contar una historia divertida."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Sigue siendo el mismo tema.",
+      "",
+      "No buscan culpar a nadie.",
+      "Es un hecho grave."
+     ]
+    },
+    {
+     "id": "L04-T006-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Para qué adjuntan las 250 firmas de vecinos?",
+     "why": "Las firmas prueban que la comunidad está de acuerdo.",
+     "options": [
+      "Para pedir dinero al alcalde.",
+      "Para invitar a los vecinos a la escuela.",
+      "Para que el alcalde conozca sus nombres.",
+      "Para mostrar que mucha gente apoya la petición."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No piden dinero.",
+      "Las firmas son apoyo.",
+      "El objetivo es mostrar apoyo.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T006-Q6",
+     "skill": "evaluar",
+     "task": "genero",
+     "para": 7,
+     "stem": "¿Qué características muestran que es una carta formal?",
+     "why": "«Presente», «Junto con saludarlo», «Atentamente» son fórmulas formales.",
+     "options": [
+      "Cuenta un cuento inventado.",
+      "Usa un lenguaje respetuoso, saludo y despedida formales, y una petición clara.",
+      "Usa palabras de amigos como «hola» y «chao».",
+      "Está escrita en verso."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Presenta hechos reales.",
+      "",
+      "Usa «Atentamente».",
+      "Está en prosa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04-T007",
+   "n": 7,
+   "title": "La niña que hablaba con los árboles",
+   "type": "Cuento",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Amanda vivía en un pueblo de la Araucanía, rodeado de bosques de robles y araucarias. Cada tarde, al volver de la escuela, se detenía junto a un roble viejo que había en la entrada del pueblo, apoyaba la mano en su tronco y le contaba cómo le había ido.",
+    "Los demás niños se reían de ella. —¡Los árboles no escuchan! —le gritaban. Pero Amanda no les hacía caso. Su abuela le había enseñado que los árboles guardan la memoria del lugar y que merecen respeto.",
+    "Un día llegaron unos hombres con máquinas. Iban a cortar el roble para ensanchar el camino. Amanda corrió a su casa, tomó un cuaderno y empezó a escribir todo lo que sabía del árbol: que tenía más de doscientos años, que en sus ramas anidaban chucaos, que su sombra había protegido a varias generaciones de vecinos.",
+    "Al día siguiente, leyó su cuaderno frente a la junta de vecinos. Hubo un largo silencio. Luego, un anciano se levantó y dijo que bajo ese roble le había pedido matrimonio a su esposa. Una mujer contó que allí esperaba a su hijo cuando volvía del liceo. Poco a poco, todos tenían una historia.",
+    "El camino se ensanchó, pero hacia el otro lado. Desde entonces, los niños que antes se reían también se detienen junto al roble. Ninguno dice que le habla, pero todos apoyan la mano en su corteza al pasar."
+   ],
+   "glossary": [
+    [
+     "ensanchar",
+     "hacer algo más ancho"
+    ],
+    [
+     "chucao",
+     "pájaro pequeño de los bosques del sur de Chile"
+    ],
+    [
+     "corteza",
+     "capa exterior y dura del tronco de un árbol"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Para qué iban a cortar el roble?",
+     "why": "El párrafo 3: «Iban a cortar el roble para ensanchar el camino».",
+     "options": [
+      "Para ensanchar el camino.",
+      "Para hacer leña.",
+      "Porque estaba enfermo.",
+      "Para construir una escuela."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El texto dice ensanchar el camino.",
+      "No se menciona.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L04-T007-Q2",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Quién le enseñó a Amanda a respetar a los árboles?",
+     "why": "El párrafo 2: «Su abuela le había enseñado…».",
+     "options": [
+      "Su abuela.",
+      "El anciano de la junta de vecinos.",
+      "Su profesora.",
+      "Los niños del pueblo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Él cuenta su historia después.",
+      "Fue su abuela.",
+      "Ellos se reían."
+     ]
+    },
+    {
+     "id": "L04-T007-Q3",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 3,
+     "stem": "¿Qué rasgo de Amanda se muestra cuando escribe en su cuaderno?",
+     "why": "En vez de rendirse, reúne información para defender el árbol.",
+     "options": [
+      "Es tímida y se esconde.",
+      "Es descuidada con la naturaleza.",
+      "Es decidida y busca soluciones.",
+      "Es egoísta."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Actúa y habla en público.",
+      "Protege el árbol.",
+      "",
+      "Piensa en todo el pueblo."
+     ]
+    },
+    {
+     "id": "L04-T007-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué la junta de vecinos cambió de opinión?",
+     "why": "Tras la lectura, «todos tenían una historia» con el roble.",
+     "options": [
+      "Porque Amanda los amenazó.",
+      "Porque las máquinas se rompieron.",
+      "Porque el alcalde lo ordenó.",
+      "Porque recordaron que el roble era parte de sus propias historias."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hubo amenaza.",
+      "No se dice eso.",
+      "No aparece el alcalde.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T007-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 5,
+     "stem": "¿Qué significa que los niños ahora apoyan la mano en la corteza?",
+     "why": "Hacen el mismo gesto que Amanda: cambiaron su actitud.",
+     "options": [
+      "Que aprendieron a valorar y respetar el árbol.",
+      "Que quieren trepar el árbol.",
+      "Que se siguen burlando de Amanda.",
+      "Que el árbol está sucio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es un gesto de respeto.",
+      "Ahora la imitan.",
+      "No tiene que ver."
+     ]
+    },
+    {
+     "id": "L04-T007-Q6",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué opinión se puede defender mejor con este cuento?",
+     "why": "Amanda, sola al principio, logra que el pueblo proteja el roble.",
+     "options": [
+      "Hay que cortar los árboles viejos.",
+      "Una sola persona puede ayudar a que su comunidad cuide su entorno.",
+      "Los caminos no son necesarios.",
+      "Los niños nunca deben opinar frente a adultos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El cuento defiende al árbol.",
+      "",
+      "El camino se ensanchó igual.",
+      "Amanda habló y logró un cambio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04-T008",
+   "n": 8,
+   "title": "Los colores del agua",
+   "type": "Texto dramático breve",
+   "genre": "dramático",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Personajes: LUCAS (10 años), CATALINA (10 años), DON HUGO (el conserje).",
+    "(Un patio de escuela. Hay un lavamanos con la llave abierta. Lucas y Catalina se acercan.)",
+    "CATALINA: — ¡Lucas, mira! Alguien dejó la llave corriendo otra vez.",
+    "LUCAS: (encogiéndose de hombros) — ¿Y qué? Hay mucha agua en el mundo. Los océanos están llenos.",
+    "CATALINA: — Pero esa agua es salada. ¿Sabías que solo una parte muy pequeña del agua del planeta sirve para tomar?",
+    "LUCAS: (sorprendido) — ¿En serio? Yo pensaba que nunca se iba a acabar.",
+    "(Entra DON HUGO con un balde.)",
+    "DON HUGO: — Catalina tiene razón, muchacho. En mi pueblo, en el norte, hay años en que los camiones tienen que llevar agua a las casas porque los pozos se secan.",
+    "LUCAS: (cierra la llave lentamente) — Entonces… cada gota cuenta.",
+    "CATALINA: — ¡Exacto! ¿Y si hacemos carteles para ponerlos en todos los baños?",
+    "DON HUGO: (sonriendo) — Yo les consigo cartulinas.",
+    "(Los tres salen juntos. Se apaga la luz.)"
+   ],
+   "glossary": [
+    [
+     "conserje",
+     "persona que cuida y mantiene un edificio"
+    ],
+    [
+     "pozo",
+     "hoyo profundo en la tierra para sacar agua"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T008-Q1",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 1,
+     "stem": "¿Cuántos personajes participan en la obra?",
+     "why": "La lista de personajes nombra a tres.",
+     "options": [
+      "Cuatro.",
+      "Cinco.",
+      "Dos.",
+      "Tres."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Son Lucas, Catalina y Don Hugo.",
+      "Son tres.",
+      "También está Don Hugo.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Qué pensaba Lucas al comienzo sobre el agua?",
+     "why": "Lucas: «Yo pensaba que nunca se iba a acabar».",
+     "options": [
+      "Que había que cuidarla.",
+      "Que los pozos se secan.",
+      "Que había tanta que nunca se iba a acabar.",
+      "Que el agua de mar sirve para tomar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso lo aprende después.",
+      "Eso lo cuenta Don Hugo.",
+      "",
+      "Eso no lo dice."
+     ]
+    },
+    {
+     "id": "L04-T008-Q3",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "para": 2,
+     "stem": "¿Para qué sirven los textos entre paréntesis?",
+     "why": "En el teatro, las acotaciones orientan la actuación.",
+     "options": [
+      "Para dar la opinión del público.",
+      "Para traducir palabras difíciles.",
+      "Para que los personajes los digan en voz alta.",
+      "Para indicar el lugar, los movimientos y gestos de los personajes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Son indicaciones del autor.",
+      "Describen acciones.",
+      "Son acotaciones, no se dicen.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T008-Q4",
+     "skill": "interpretar",
+     "task": "cambio_personaje",
+     "para": 9,
+     "stem": "¿Cómo cambia Lucas durante la obra?",
+     "why": "Al inicio dice «¿Y qué?»; al final, «cada gota cuenta».",
+     "options": [
+      "Se enoja con Catalina y se va.",
+      "Pasa de no darle importancia al agua a querer cuidarla.",
+      "Pasa de cuidar el agua a desperdiciarla.",
+      "No cambia en nada."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Salen juntos.",
+      "",
+      "Es al revés.",
+      "Cierra la llave y dice «cada gota cuenta»."
+     ]
+    },
+    {
+     "id": "L04-T008-Q5",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 8,
+     "stem": "¿Para qué sirve lo que cuenta Don Hugo sobre su pueblo?",
+     "why": "El ejemplo convence a Lucas.",
+     "options": [
+      "Para presumir de su pueblo.",
+      "Para dar un ejemplo real de lo que pasa cuando falta el agua.",
+      "Para cambiar de tema.",
+      "Para retar a Catalina."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Da un ejemplo de escasez.",
+      "",
+      "Sigue hablando del agua.",
+      "Le da la razón."
+     ]
+    },
+    {
+     "id": "L04-T008-Q6",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal de esta obra?",
+     "why": "Todo el diálogo lleva a la idea de que «cada gota cuenta».",
+     "options": [
+      "Explicar cómo se construye un lavamanos.",
+      "Mostrar cómo se hacen carteles.",
+      "Hacer reflexionar sobre la importancia de cuidar el agua.",
+      "Contar la vida de un conserje."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el tema.",
+      "Los carteles son una idea final.",
+      "",
+      "Don Hugo es secundario."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04-T009",
+   "n": 9,
+   "title": "Infografía: la basura que producimos",
+   "type": "Tabla e infografía",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "¿Cuánta basura producimos?"
+    },
+    "Cada persona en Chile produce, en promedio, más de un kilo de basura al día. En un año, eso equivale a más de 400 kilos: ¡como el peso de un caballo!",
+    {
+     "type": "boxes",
+     "caption": "¿De qué está hecha nuestra basura?",
+     "items": [
+      {
+       "icon": "🍎",
+       "title": "Restos de comida",
+       "text": "Aproximadamente la mitad de la basura de una casa."
+      },
+      {
+       "icon": "📦",
+       "title": "Papel y cartón",
+       "text": "Cerca de una de cada diez partes."
+      },
+      {
+       "icon": "🧴",
+       "title": "Plásticos",
+       "text": "Cerca de una de cada diez partes."
+      },
+      {
+       "icon": "🫙",
+       "title": "Vidrio y latas",
+       "text": "Una parte más pequeña."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "¿Cuánto tarda en desaparecer?",
+     "headers": [
+      "Residuo",
+      "Tiempo aproximado"
+     ],
+     "rows": [
+      [
+       "|Cáscara de fruta",
+       "2 a 4 semanas"
+      ],
+      [
+       "Diario",
+       "6 semanas"
+      ],
+      [
+       "Lata de bebida",
+       "200 años"
+      ],
+      [
+       "Botella plástica",
+       "450 años"
+      ],
+      [
+       "Botella de vidrio",
+       "Más de 1.000 años|Datos de referencia ambiental"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "boxes",
+     "caption": "¿Qué puedes hacer?",
+     "items": [
+      {
+       "icon": "♻️",
+       "title": "Reciclar",
+       "text": "Separa papel, plástico, vidrio y latas."
+      },
+      {
+       "icon": "🌱",
+       "title": "Compostar",
+       "text": "Los restos de comida pueden transformarse en abono para plantas."
+      },
+      {
+       "icon": "🛍️",
+       "title": "Reducir",
+       "text": "Usa bolsas reutilizables y botellas que se puedan rellenar."
+      }
+     ]
+    }
+   ],
+   "glossary": [
+    [
+     "compostar",
+     "convertir restos de comida en abono para la tierra"
+    ],
+    [
+     "reutilizable",
+     "que se puede usar muchas veces"
+    ],
+    [
+     "residuo",
+     "lo que sobra o se bota después de usar algo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuánta basura produce cada persona al día, en promedio?",
+     "why": "El primer párrafo: «más de un kilo de basura al día».",
+     "options": [
+      "400 kilos.",
+      "Diez kilos.",
+      "Más de un kilo.",
+      "Medio kilo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso es en un año.",
+      "El texto dice más de un kilo.",
+      "",
+      "El texto dice más de un kilo."
+     ]
+    },
+    {
+     "id": "L04-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "stem": "Según la tabla, ¿qué residuo tarda más en desaparecer?",
+     "why": "La tabla indica «Más de 1.000 años» para el vidrio.",
+     "options": [
+      "La botella plástica.",
+      "El diario.",
+      "La lata de bebida.",
+      "La botella de vidrio."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Tarda 450 años; el vidrio, más de 1.000.",
+      "Tarda 6 semanas.",
+      "Tarda 200 años.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T009-Q3",
+     "skill": "interpretar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Qué tipo de basura es el más abundante en una casa?",
+     "why": "Los restos de comida son «aproximadamente la mitad».",
+     "options": [
+      "Los restos de comida.",
+      "El vidrio y las latas.",
+      "El papel y el cartón.",
+      "Los plásticos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son la parte más pequeña.",
+      "Son una de cada diez partes.",
+      "Son una de cada diez partes."
+     ]
+    },
+    {
+     "id": "L04-T009-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 1,
+     "stem": "¿Para qué se compara la basura de un año con el peso de un caballo?",
+     "why": "La comparación ayuda a imaginar 400 kilos.",
+     "options": [
+      "Para decir que los caballos producen basura.",
+      "Para que el lector imagine lo grande que es esa cantidad.",
+      "Para hablar de animales de campo.",
+      "Para enseñar cuánto pesa un caballo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es una comparación.",
+      "",
+      "El tema es la basura.",
+      "Busca dimensionar la basura."
+     ]
+    },
+    {
+     "id": "L04-T009-Q5",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 4,
+     "stem": "Según la infografía, ¿qué acción ayudaría a reducir la mayor parte de la basura de una casa?",
+     "why": "La comida es la mitad de la basura, y se puede compostar.",
+     "options": [
+      "Comprar más botellas de vidrio.",
+      "Usar bolsas reutilizables.",
+      "Reciclar solo las latas.",
+      "Compostar los restos de comida."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El vidrio tarda mucho en desaparecer.",
+      "Ayuda, pero no a la mayor parte.",
+      "Son la parte más pequeña.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T009-Q6",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 4,
+     "stem": "¿Cuál es el propósito de la sección «¿Qué puedes hacer?»?",
+     "why": "Da acciones concretas para el lector.",
+     "options": [
+      "Contar cuánto tarda la basura en desaparecer.",
+      "Mostrar el peso de un caballo.",
+      "Explicar de qué está hecha la basura.",
+      "Invitar al lector a actuar para producir menos basura."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Eso está en la tabla.",
+      "Es la comparación inicial.",
+      "Eso está en otra sección.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L04-T010",
+   "n": 10,
+   "title": "El origen de las estrellas, mito mapuche",
+   "type": "Mito",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Los antiguos mapuche contaban que, al principio, el cielo de la noche era completamente oscuro. No había estrellas que guiaran a los viajeros ni luz que acompañara a los que cuidaban el ganado. Solo la luna, Küyen, aparecía de vez en cuando, y muchas veces se ocultaba durante días.",
+    "En aquel tiempo vivía una familia que había perdido a su hijo pequeño en una noche sin luna. Lo buscaron por los cerros durante horas, llamándolo a gritos, pero la oscuridad era tan profunda que no pudieron encontrarlo hasta el amanecer.",
+    "Ngenechen, el ser que cuida a la gente de la tierra, escuchó la tristeza de los padres. Entonces tomó las chispas de los fogones de todas las rukas, que subían cada noche hacia el cielo, y las fijó allá arriba para que nunca se apagaran.",
+    "Desde entonces, cada vez que una familia enciende su fogón, una pequeña parte de su luz sube a acompañar a las estrellas. Por eso, dicen los abuelos, las estrellas son el fuego de todos los hogares, y nunca nadie vuelve a estar completamente a oscuras.",
+    "Los mapuche también aprendieron a leer el cielo: el grupo de estrellas que llamaban Ngaw indicaba la época de siembra, y el Wüñelfe, el lucero del amanecer, anunciaba el comienzo del día."
+   ],
+   "glossary": [
+    [
+     "ruka",
+     "casa tradicional mapuche"
+    ],
+    [
+     "fogón",
+     "lugar donde se enciende el fuego para cocinar y abrigarse"
+    ],
+    [
+     "lucero",
+     "estrella muy brillante, como Venus, que se ve al amanecer o al atardecer"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L04-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cómo era el cielo nocturno al principio, según el mito?",
+     "why": "El párrafo 1: «el cielo de la noche era completamente oscuro».",
+     "options": [
+      "Siempre iluminado por la luna.",
+      "Lleno de estrellas de colores.",
+      "Completamente oscuro, sin estrellas.",
+      "Cubierto de nubes rojas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La luna se ocultaba muchas veces.",
+      "No había estrellas.",
+      "",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L04-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Con qué hizo Ngenechen las estrellas?",
+     "why": "El párrafo 3 lo dice.",
+     "options": [
+      "Con piedras brillantes del río.",
+      "Con gotas de lluvia.",
+      "Con pedazos de la luna.",
+      "Con las chispas de los fogones de las rukas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Usó chispas.",
+      "Usó chispas.",
+      "Usó chispas de los fogones.",
+      ""
+     ]
+    },
+    {
+     "id": "L04-T010-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Qué hecho provocó que Ngenechen creara las estrellas?",
+     "why": "Ngenechen «escuchó la tristeza de los padres».",
+     "options": [
+      "La tristeza de una familia que no encontraba a su hijo en la oscuridad.",
+      "Que los viajeros le pidieron un mapa.",
+      "Que la luna se enojó con la gente.",
+      "Que los fogones se estaban apagando."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No se menciona.",
+      "Los fogones seguían encendidos."
+     ]
+    },
+    {
+     "id": "L04-T010-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 4,
+     "stem": "¿Qué quiere decir que «las estrellas son el fuego de todos los hogares»?",
+     "why": "El mito presenta las estrellas como luz compartida por todos.",
+     "options": [
+      "Que las estrellas unen a todas las familias, como si cada una aportara su luz.",
+      "Que solo algunas familias tienen estrella.",
+      "Que las estrellas queman las casas.",
+      "Que hay que apagar los fogones."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Dice «todos los hogares».",
+      "Es una imagen simbólica.",
+      "Al contrario."
+     ]
+    },
+    {
+     "id": "L04-T010-Q5",
+     "skill": "interpretar",
+     "task": "genero",
+     "stem": "¿Por qué este texto es un mito?",
+     "why": "Los mitos explican el origen del mundo con seres sagrados.",
+     "options": [
+      "Da instrucciones para encender un fogón.",
+      "Cuenta una noticia reciente.",
+      "Explica el origen de algo de la naturaleza con la acción de un ser sagrado.",
+      "Describe con datos científicos las estrellas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es instructivo.",
+      "Es un relato tradicional.",
+      "",
+      "No usa datos científicos."
+     ]
+    },
+    {
+     "id": "L04-T010-Q6",
+     "skill": "evaluar",
+     "task": "funcion_parrafo",
+     "para": 5,
+     "stem": "¿Qué aporta el último párrafo al texto?",
+     "why": "Habla de la siembra y el inicio del día guiados por las estrellas.",
+     "options": [
+      "Explica cómo se construye una ruka.",
+      "Cuenta el final de la historia del niño perdido.",
+      "Repite exactamente lo del primer párrafo.",
+      "Muestra que el pueblo mapuche usaba las estrellas para organizar su vida."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No habla de rukas.",
+      "El niño ya se encontró al amanecer.",
+      "Agrega información nueva.",
+      ""
+     ]
+    }
+   ]
   }
  ],
  "vocab": [
@@ -723,7 +1949,8 @@
     "bicileta"
    ],
    "Bicicleta se escribe con c antes de i y e.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Ando en bicicleta los domingos."
   ],
   [
    "rey",
@@ -732,7 +1959,8 @@
     "ray"
    ],
    "Las palabras que terminan en sonido /i/ después de vocal se escriben con y: rey, ley, hoy.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El rey estaba enfermo."
   ],
   [
    "basurero",
@@ -741,7 +1969,8 @@
     "basurrero"
    ],
    "Basura y basurero se escriben con b.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Bota los papeles en el basurero."
   ],
   [
    "—¿Y cómo va a curarme? —preguntó el rey.",
@@ -750,7 +1979,8 @@
     "—¿Y cómo va a curarme?, preguntó el rey"
    ],
    "En los diálogos, la raya separa lo que dice el personaje de lo que dice el narrador.",
-   "¿Qué diálogo está bien puntuado?"
+   "¿Qué diálogo está bien puntuado?",
+   ""
   ],
   [
    "también",
@@ -759,7 +1989,8 @@
     "tanbién"
    ],
    "También es aguda terminada en n: lleva tilde; antes de b va m.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Yo también quiero ir."
   ],
   [
    "recogieron",
@@ -768,7 +1999,8 @@
     "recogieran"
    ],
    "Los verbos terminados en -ger se escriben con g antes de e e i.",
-   "Los niños ___ basura. ¿Qué palabra va?"
+   "Los niños ___ basura. ¿Qué palabra va?",
+   ""
   ],
   [
    "lápiz",
@@ -777,7 +2009,8 @@
     "lápis"
    ],
    "Lápiz es grave terminada en z: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Escribí mi nombre con lápiz."
   ],
   [
    "haber",
@@ -786,7 +2019,8 @@
     "a ver"
    ],
    "«Haber» con h es un verbo: «Va a haber una fiesta».",
-   "Mañana va a ___ una limpieza de playa. ¿Qué palabra va?"
+   "Mañana va a ___ una limpieza de playa. ¿Qué palabra va?",
+   ""
   ],
   [
    "mañana",
@@ -795,7 +2029,8 @@
     "mañána"
    ],
    "Mañana es grave terminada en vocal: sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Mañana tenemos prueba."
   ],
   [
    "canción",
@@ -804,7 +2039,8 @@
     "canzión"
    ],
    "Canción es aguda terminada en n: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Cantamos una canción en el acto."
   ],
   [
    "ratón",
@@ -813,7 +2049,8 @@
     "rratón"
    ],
    "Ratón es aguda terminada en n: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El ratón corrió por la cocina."
   ],
   [
    "difícil",
@@ -822,7 +2059,8 @@
     "difísil"
    ],
    "Difícil es grave terminada en l: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El problema era difícil."
   ],
   [
    "fácil",
@@ -831,7 +2069,8 @@
     "fásil"
    ],
    "Fácil es grave terminada en l: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La adivinanza fue fácil."
   ],
   [
    "papá",
@@ -840,7 +2079,8 @@
     "pápa"
    ],
    "Papá (padre) es aguda terminada en vocal: lleva tilde.",
-   "Mi ___ me lleva al colegio. ¿Qué palabra va?"
+   "Mi ___ me lleva al colegio. ¿Qué palabra va?",
+   ""
   ],
   [
    "escribió",
@@ -849,7 +2089,8 @@
     "escrivió"
    ],
    "Escribió lleva b y tilde (aguda en vocal).",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Gabriela escribió muchos poemas."
   ],
   [
    "hay",
@@ -858,7 +2099,8 @@
     "ay"
    ],
    "«Hay» es del verbo haber: «hay basura en la playa».",
-   "En la playa ___ mucha basura. ¿Qué palabra va?"
+   "En la playa ___ mucha basura. ¿Qué palabra va?",
+   ""
   ],
   [
    "iba",
@@ -867,7 +2109,8 @@
     "íba"
    ],
    "Las formas del verbo ir terminadas en -aba se escriben con b: iba, íbamos.",
-   "Martina ___ en bicicleta. ¿Qué palabra va?"
+   "Martina ___ en bicicleta. ¿Qué palabra va?",
+   ""
   ],
   [
    "cantaba",
@@ -876,7 +2119,8 @@
     "cantába"
    ],
    "Los verbos en -aba se escriben con b.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Mi abuela cantaba al cocinar."
   ],
   [
    "Josefa, ven a ver las tapitas.",
@@ -885,7 +2129,8 @@
     "Josefa ven, a ver las tapitas."
    ],
    "Cuando llamamos a alguien por su nombre, va coma (vocativo).",
-   "¿Qué oración está bien puntuada?"
+   "¿Qué oración está bien puntuada?",
+   ""
   ]
  ]
 }

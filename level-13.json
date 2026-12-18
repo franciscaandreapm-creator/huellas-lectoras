@@ -894,7 +894,8 @@
     "análisiz"
    ],
    "Esdrújula: siempre lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El análisis de los datos tomó semanas."
   ],
   [
    "hipótesis",
@@ -903,7 +904,8 @@
     "hipótezis"
    ],
    "Esdrújula: siempre lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La hipótesis no se confirmó."
   ],
   [
    "exhaustivo",
@@ -912,7 +914,8 @@
     "exahustivo"
    ],
    "Exhaustivo lleva h después de x.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Hicieron un estudio exhaustivo."
   ],
   [
    "No leemos menos —de hecho, leemos más—, pero leemos de otra manera.",
@@ -921,7 +924,8 @@
     "No leemos menos de hecho, leemos más, pero leemos de otra manera."
    ],
    "La coma que corresponde va después de la raya de cierre.",
-   "¿Cuál oración está bien puntuada?"
+   "¿Cuál oración está bien puntuada?",
+   ""
   ],
   [
    "cohorte",
@@ -930,7 +934,8 @@
     "cohórte"
    ],
    "Cohorte lleva h intercalada.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Siguieron a una cohorte de estudiantes durante años."
   ],
   [
    "sino",
@@ -939,7 +944,8 @@
     "cino"
    ],
    "«Sino» contrapone ideas tras una negación.",
-   "El problema no es tecnológico, ___ atencional."
+   "El problema no es tecnológico, ___ atencional.",
+   ""
   ],
   [
    "transversal",
@@ -948,7 +954,8 @@
     "transbersal"
    ],
    "Trans- + versal: con ns y v.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Es un estudio transversal, de un solo momento."
   ],
   [
    "adquiere",
@@ -957,7 +964,8 @@
     "adquiére"
    ],
    "Adquirir: adquiere, sin tilde.",
-   "Leer despacio ___ una dimensión política."
+   "Leer despacio ___ una dimensión política.",
+   ""
   ],
   [
    "psicología",
@@ -966,7 +974,8 @@
     "psicologia"
    ],
    "Lleva tilde en el hiato (í); la forma con ps es la preferida.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Estudia psicología en la universidad."
   ],
   [
    "autorregulación",
@@ -975,7 +984,8 @@
     "autorregulacion"
    ],
    "Prefijo + palabra con r inicial: se duplica la r.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La lectura lenta favorece la autorregulación."
   ],
   [
    "analogía",
@@ -984,7 +994,8 @@
     "analogia"
    ],
    "Analogía: g y tilde en el hiato.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Usó una analogía entre leer y caminar."
   ],
   [
    "empatía",
@@ -993,7 +1004,8 @@
     "enpatía"
    ],
    "Tilde en el hiato; antes de p, m.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La literatura desarrolla la empatía."
   ],
   [
    "inherente",
@@ -1002,7 +1014,8 @@
     "inherénte"
    ],
    "Inherente lleva h intercalada.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La duda es inherente a la investigación."
   ],
   [
    "a sí mismo",
@@ -1011,7 +1024,8 @@
     "asimismo"
    ],
    "«A sí mismo» es reflexivo.",
-   "El lector se pregunta ___ por qué lee."
+   "El lector se pregunta ___ por qué lee.",
+   ""
   ],
   [
    "asimismo",
@@ -1020,7 +1034,8 @@
     "asímismo"
    ],
    "«Asimismo» significa «también».",
-   "___, se recomienda un seguimiento longitudinal."
+   "___, se recomienda un seguimiento longitudinal.",
+   ""
   ],
   [
    "sinnúmero",
@@ -1029,7 +1044,8 @@
     "sinúmero"
    ],
    "«Sinnúmero» (muchos) se escribe junto.",
-   "Un ___ de notificaciones."
+   "Un ___ de notificaciones.",
+   ""
   ],
   [
    "cohesión",
@@ -1038,7 +1054,8 @@
     "cohesion"
    ],
    "Cohesión con h intercalada y tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Los conectores dan cohesión al texto."
   ],
   [
    "Wolf advierte que la lectura profunda podría debilitarse.",
@@ -1047,7 +1064,8 @@
     "Wolf, advierte que la lectura profunda podría debilitarse."
    ],
    "No va coma entre el verbo y su complemento con «que».",
-   "¿Cuál oración está bien puntuada?"
+   "¿Cuál oración está bien puntuada?",
+   ""
   ],
   [
    "paradigma",
@@ -1056,7 +1074,8 @@
     "parádigma"
    ],
    "Paradigma con g, grave sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Ese descubrimiento cambió el paradigma."
   ]
  ]
 }

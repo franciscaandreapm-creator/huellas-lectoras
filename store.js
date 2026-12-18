@@ -31,7 +31,7 @@ export function emptyState() {
     avatar: null, level: 'L01', points: 0, earned: 0,
     texts: {}, challenges: {}, groups: {}, gym: {},
     skills: { localizar: { ok: 0, n: 0 }, interpretar: { ok: 0, n: 0 }, evaluar: { ok: 0, n: 0 }, vocabulario: { ok: 0, n: 0 }, ortografia: { ok: 0, n: 0 } },
-    tachados: 0, highlights: {}, inventory: [], badges: [],
+    tachados: 0, highlights: {}, inventory: [], badges: [], palabras: [],
     streak: { count: 0, last: null, best: 0 }, days: {}, minutes: 0,
     settings: { music: false, volume: 0.35, theme: 'calma', sfx: true },
   };
@@ -58,6 +58,7 @@ export function mergeStates(local, remote) {
   const base = (remote.rev || 0) > (local.rev || 0) ? normalize(remote) : normalize(local);
   const other = base === local ? remote : local;
   base.texts = bestMap(base.texts, other.texts);
+  { const seen = new Set((base.palabras || []).map((p) => p.w)); base.palabras = [...(base.palabras || []), ...((other.palabras || []).filter((p) => !seen.has(p.w)))]; }
   base.challenges = bestMap(base.challenges, other.challenges, 'stars');
   base.groups = bestMap(base.groups, other.groups, 'stars');
   base.gym = bestMap(base.gym, other.gym);

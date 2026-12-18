@@ -913,7 +913,8 @@
     "liquidacion"
    ],
    "Aguda terminada en n: lleva tilde; -ción.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Revisa tu liquidación de sueldo cada mes."
   ],
   [
    "cotización",
@@ -922,7 +923,8 @@
     "cotisación"
    ],
    "Cotización: z y -ción con tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La cotización de salud se descuenta del sueldo."
   ],
   [
    "haberes",
@@ -931,7 +933,8 @@
     "havéres"
    ],
    "Haber se escribe con h y b.",
-   "Los ___ del mes suman $ 1.040.000."
+   "Los ___ del mes suman $ 1.040.000.",
+   ""
   ],
   [
    "enhebrar",
@@ -940,7 +943,8 @@
     "enheblar"
    ],
    "Enhebrar lleva h intercalada.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Le costaba enhebrar la aguja."
   ],
   [
    "descosido",
@@ -949,7 +953,8 @@
     "deskosido"
    ],
    "Descoser: con s (coser = unir con hilo).",
-   "Un pantalón ___."
+   "Un pantalón ___.",
+   ""
   ],
   [
    "coser",
@@ -958,7 +963,8 @@
     "cozer"
    ],
    "Coser (con hilo) se escribe con s; cocer (cocinar), con c.",
-   "La muchacha aprendió a ___ en el taller."
+   "La muchacha aprendió a ___ en el taller.",
+   ""
   ],
   [
    "Al día siguiente, cada persona del barrio cosió un botón.",
@@ -967,7 +973,8 @@
     "Al día siguiente, cada persona del barrio, cosió un botón."
    ],
    "No se separa el sujeto del verbo con coma.",
-   "¿Cuál oración está bien puntuada?"
+   "¿Cuál oración está bien puntuada?",
+   ""
   ],
   [
    "remuneración",
@@ -976,7 +983,8 @@
     "remuneracion"
    ],
    "Remuneración (no «renumeración»).",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La remuneración bruta es antes de descuentos."
   ],
   [
    "previsional",
@@ -985,7 +993,8 @@
     "prebisional"
    ],
    "Previsional con v y s.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El descuento previsional va a tu fondo de pensiones."
   ],
   [
    "cesantía",
@@ -994,7 +1003,8 @@
     "cesantia"
    ],
    "Cesantía con c y tilde en el hiato.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El seguro de cesantía protege si pierdes el empleo."
   ],
   [
    "extraordinario",
@@ -1003,7 +1013,8 @@
     "extraordinário"
    ],
    "Extra- con x.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Recibió un pago extraordinario por las horas extra."
   ],
   [
    "préstamo",
@@ -1012,7 +1023,8 @@
     "préztamo"
    ],
    "Esdrújula (sustantivo): lleva tilde.",
-   "Pidió un ___ al banco."
+   "Pidió un ___ al banco.",
+   ""
   ],
   [
    "asignación",
@@ -1021,7 +1033,8 @@
     "asignacion"
    ],
    "Asignación: gn y tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Recibe una asignación de movilización."
   ],
   [
    "haya",
@@ -1030,7 +1043,8 @@
     "aya"
    ],
    "Haya (haber); halla (hallar).",
-   "Revise que no ___ errores en su liquidación."
+   "Revise que no ___ errores en su liquidación.",
+   ""
   ],
   [
    "halla",
@@ -1039,7 +1053,8 @@
     "aya"
    ],
    "Halla (encontrar).",
-   "Si se ___ un error, converse con remuneraciones."
+   "Si se ___ un error, converse con remuneraciones.",
+   ""
   ],
   [
    "a ver",
@@ -1048,7 +1063,8 @@
     "aver"
    ],
    "«A ver» = mirar o comprobar.",
-   "Vamos ___ si coinciden las horas extra."
+   "Vamos ___ si coinciden las horas extra.",
+   ""
   ],
   [
    "Estimado señor:",
@@ -1058,7 +1074,8 @@
     ""
    ],
    "En cartas formales, el saludo va seguido de dos puntos.",
-   "¿Cómo comienza una carta de reclamo?"
+   "¿Cómo comienza una carta de reclamo?",
+   ""
   ],
   [
    "vigente",
@@ -1067,7 +1084,8 @@
     "vijente"
    ],
    "Vigente con v y g.",
-   "La normativa ___."
+   "La normativa ___.",
+   ""
   ],
   [
    "efectivamente",
@@ -1076,7 +1094,8 @@
     "efectívamente"
    ],
    "Adverbio en -mente sin tilde si el adjetivo no la lleva.",
-   "La cifra que ___ llega a la cuenta."
+   "La cifra que ___ llega a la cuenta.",
+   ""
   ],
   [
    "colación",
@@ -1085,7 +1104,8 @@
     "colacion"
    ],
    "Colación: c y tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La empresa paga la colación."
   ]
  ]
 }

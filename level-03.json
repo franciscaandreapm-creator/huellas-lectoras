@@ -391,6 +391,1091 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L03-T004",
+   "n": 4,
+   "title": "El zorro y las uvas",
+   "type": "Fábula",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Una tarde de verano, un zorro hambriento caminaba por un campo cerca de Rancagua. De pronto vio una parra llena de racimos de uvas moradas, brillantes y jugosas.",
+    "—¡Qué suerte! Esas uvas serán mi almuerzo —dijo, relamiéndose.",
+    "Dio un salto, pero no alcanzó los racimos. Retrocedió, tomó impulso y saltó otra vez. Tampoco llegó. Lo intentó muchas veces, hasta que quedó cansado y con las patas adoloridas.",
+    "Entonces levantó la nariz y se alejó diciendo: —Bah, total, esas uvas están verdes. No me gustan las uvas ácidas.",
+    "Moraleja: cuando no logramos algo, a veces decimos que no lo queríamos, para no aceptar que no pudimos."
+   ],
+   "glossary": [
+    [
+     "parra",
+     "planta trepadora que da uvas"
+    ],
+    [
+     "racimo",
+     "grupo de uvas unidas a un mismo tallo"
+    ],
+    [
+     "ácido",
+     "de sabor agrio, como el limón"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L03-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué vio el zorro en el campo?",
+     "why": "El párrafo 1: «vio una parra llena de racimos de uvas moradas».",
+     "options": [
+      "Un gallinero con gallinas.",
+      "Una parra con racimos de uvas.",
+      "Un árbol lleno de manzanas.",
+      "Un río con peces."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No aparece un gallinero.",
+      "",
+      "El texto habla de uvas.",
+      "No aparece un río."
+     ]
+    },
+    {
+     "id": "L03-T004-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Qué hizo el zorro después de fallar el primer salto?",
+     "why": "El párrafo 3: «Retrocedió, tomó impulso y saltó otra vez».",
+     "options": [
+      "Trepó por la parra.",
+      "Retrocedió, tomó impulso y saltó otra vez.",
+      "Se fue a dormir.",
+      "Pidió ayuda a un pájaro."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Solo saltó.",
+      "",
+      "Siguió intentándolo.",
+      "No pidió ayuda."
+     ]
+    },
+    {
+     "id": "L03-T004-Q3",
+     "skill": "interpretar",
+     "task": "vocabulario_contexto",
+     "para": 2,
+     "stem": "En la oración «dijo, relamiéndose», ¿qué hacía el zorro?",
+     "why": "Relamerse es pasar la lengua por los labios cuando algo se ve sabroso.",
+     "options": [
+      "Se reía a carcajadas.",
+      "Se lavaba las patas en el agua.",
+      "Lloraba de tristeza.",
+      "Se pasaba la lengua por los labios porque tenía ganas de comer."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Relamerse no es reír.",
+      "Relamerse es con la lengua, por el apetito.",
+      "Estaba feliz pensando en su almuerzo.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T004-Q4",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 4,
+     "stem": "¿Por qué el zorro dijo que las uvas estaban verdes?",
+     "why": "Las uvas eran moradas y jugosas; el zorro se excusa porque no pudo.",
+     "options": [
+      "Para no reconocer que no había podido alcanzarlas.",
+      "Porque realmente las había probado.",
+      "Porque prefería las uvas verdes.",
+      "Porque el dueño del campo se lo dijo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Nunca llegó a probarlas.",
+      "Dice que no le gustan las ácidas.",
+      "No aparece ningún dueño."
+     ]
+    },
+    {
+     "id": "L03-T004-Q5",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "¿En cuál situación alguien actúa como el zorro?",
+     "why": "Como el zorro, el niño dice que no quería algo que no logró.",
+     "options": [
+      "Un niño practica hasta lograr andar en bicicleta.",
+      "Un niño pierde una carrera y dice: «No me importaba ganar».",
+      "Una niña pide ayuda para alcanzar un libro alto.",
+      "Una niña felicita al ganador de un concurso."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Él no se rinde ni se excusa.",
+      "",
+      "Ella busca ayuda, no se excusa.",
+      "Ella reconoce el logro del otro."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03-T005",
+   "n": 5,
+   "title": "¿Cómo se forma un arcoíris?",
+   "type": "Artículo informativo",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Un puente de colores"
+    },
+    "Seguramente has visto un arcoíris después de la lluvia. Parece un puente de colores en el cielo, pero en realidad está hecho de luz.",
+    {
+     "type": "heading",
+     "text": "La luz esconde colores"
+    },
+    "La luz del sol parece blanca, pero está formada por muchos colores juntos. Cuando la luz atraviesa una gota de agua, se desvía y se separa en colores, igual que cuando pasa por un vidrio.",
+    {
+     "type": "heading",
+     "text": "¿Cuándo podemos verlo?"
+    },
+    "Para ver un arcoíris se necesitan dos cosas: que haya gotas de agua en el aire y que el sol esté a nuestra espalda. Por eso aparecen más en días de lluvia con sol, o cerca de una cascada o de una manguera.",
+    {
+     "type": "table",
+     "caption": "Los colores del arcoíris (de arriba hacia abajo)",
+     "headers": [
+      "Orden",
+      "Color"
+     ],
+     "rows": [
+      [
+       "|1",
+       "Rojo"
+      ],
+      [
+       "2",
+       "Naranjo"
+      ],
+      [
+       "3",
+       "Amarillo"
+      ],
+      [
+       "4",
+       "Verde"
+      ],
+      [
+       "5",
+       "Azul"
+      ],
+      [
+       "6",
+       "Añil"
+      ],
+      [
+       "7",
+       "Violeta|Elaboración propia"
+      ]
+     ],
+     "source": ""
+    }
+   ],
+   "glossary": [
+    [
+     "desviarse",
+     "cambiar de dirección"
+    ],
+    [
+     "añil",
+     "azul oscuro"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L03-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué dos cosas se necesitan para ver un arcoíris?",
+     "why": "El párrafo 3 nombra las dos condiciones.",
+     "options": [
+      "Nubes negras y viento fuerte.",
+      "Mucho frío y nieve.",
+      "Que sea de noche y haya luna.",
+      "Gotas de agua en el aire y el sol a nuestra espalda."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto no menciona viento.",
+      "Se necesitan gotas de agua y sol.",
+      "Se necesita la luz del sol.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "stem": "Según la tabla, ¿qué color está en el cuarto lugar?",
+     "why": "La fila 4 de la tabla dice «Verde».",
+     "options": [
+      "Azul.",
+      "Rojo.",
+      "Verde.",
+      "Amarillo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Azul es el 5.",
+      "Rojo es el 1.",
+      "",
+      "Amarillo es el 3."
+     ]
+    },
+    {
+     "id": "L03-T005-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Qué pasa cuando la luz atraviesa una gota de agua?",
+     "why": "El párrafo 2: «se desvía y se separa en colores».",
+     "options": [
+      "Se desvía y se separa en colores.",
+      "Se vuelve completamente blanca.",
+      "Se apaga y deja de brillar.",
+      "Se convierte en lluvia."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Ya era blanca; se separa en colores.",
+      "La luz no se apaga.",
+      "La luz no se convierte en agua."
+     ]
+    },
+    {
+     "id": "L03-T005-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué se puede ver un arcoíris cerca de una manguera en un día de sol?",
+     "why": "Se cumplen las dos condiciones: gotas en el aire y sol.",
+     "options": [
+      "Porque siempre llueve cerca de una manguera.",
+      "Porque la manguera tira gotas de agua al aire.",
+      "Porque las mangueras producen luz.",
+      "Porque las mangueras tienen colores."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es lluvia, son gotas de la manguera.",
+      "",
+      "La luz viene del sol.",
+      "Los colores vienen de la luz."
+     ]
+    },
+    {
+     "id": "L03-T005-Q5",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 1,
+     "stem": "¿Para qué se escribió este texto?",
+     "why": "Es un artículo informativo: explica un fenómeno de la naturaleza.",
+     "options": [
+      "Para vender mangueras.",
+      "Para invitar a jugar con agua.",
+      "Para explicar cómo se forma el arcoíris.",
+      "Para contar una leyenda sobre el arcoíris."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es publicidad.",
+      "No es una invitación.",
+      "",
+      "Explica con datos, no es leyenda."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03-T006",
+   "n": 6,
+   "title": "Cómo plantar un poroto en un frasco",
+   "type": "Instructivo",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "¿Quieres ver cómo crece una planta desde adentro? Con este experimento podrás observar sus raíces día a día.",
+    {
+     "type": "boxes",
+     "caption": "Materiales",
+     "items": [
+      {
+       "icon": "🫙",
+       "title": "Frasco",
+       "text": "Un frasco de vidrio limpio."
+      },
+      {
+       "icon": "🧻",
+       "title": "Papel",
+       "text": "Algodón o papel absorbente."
+      },
+      {
+       "icon": "🫘",
+       "title": "Semilla",
+       "text": "Dos o tres porotos."
+      },
+      {
+       "icon": "💧",
+       "title": "Agua",
+       "text": "Un vaso con agua."
+      }
+     ]
+    },
+    {
+     "type": "boxes",
+     "caption": "Pasos",
+     "items": [
+      {
+       "icon": "1️⃣",
+       "title": "Paso 1",
+       "text": "Cubre el interior del frasco con el algodón o el papel."
+      },
+      {
+       "icon": "2️⃣",
+       "title": "Paso 2",
+       "text": "Pon los porotos entre el vidrio y el algodón, para que se vean desde afuera."
+      },
+      {
+       "icon": "3️⃣",
+       "title": "Paso 3",
+       "text": "Moja el algodón, sin llenar el frasco de agua."
+      },
+      {
+       "icon": "4️⃣",
+       "title": "Paso 4",
+       "text": "Deja el frasco cerca de una ventana."
+      },
+      {
+       "icon": "5️⃣",
+       "title": "Paso 5",
+       "text": "Riega un poco cada dos días y anota lo que ves."
+      }
+     ]
+    },
+    "Consejo: si echas demasiada agua, los porotos pueden pudrirse. Después de unos cinco días verás aparecer la raíz, y luego un tallo verde que sube buscando la luz."
+   ],
+   "glossary": [
+    [
+     "absorbente",
+     "que chupa o recoge el agua"
+    ],
+    [
+     "pudrirse",
+     "echarse a perder, descomponerse"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L03-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué se puede observar con este experimento?",
+     "why": "El párrafo inicial: «podrás observar sus raíces día a día».",
+     "options": [
+      "Cómo se cocinan los porotos.",
+      "Cómo se derrite el hielo.",
+      "Cómo crecen las raíces de una planta.",
+      "Cómo vuelan las semillas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se cocinan.",
+      "No hay hielo.",
+      "",
+      "Las semillas quedan en el frasco."
+     ]
+    },
+    {
+     "id": "L03-T006-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Qué se hace justo después de poner los porotos?",
+     "why": "El paso 3 sigue al 2: «Moja el algodón».",
+     "options": [
+      "Mojar el algodón.",
+      "Dejar el frasco cerca de la ventana.",
+      "Anotar lo que se ve.",
+      "Cubrir el frasco con algodón."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso es el paso 4.",
+      "Eso es el paso 5.",
+      "Eso es el paso 1."
+     ]
+    },
+    {
+     "id": "L03-T006-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué no hay que echar demasiada agua?",
+     "why": "El consejo: «si echas demasiada agua, los porotos pueden pudrirse».",
+     "options": [
+      "Porque el poroto crecería muy rápido.",
+      "Porque los porotos pueden pudrirse.",
+      "Porque el agua es cara.",
+      "Porque el frasco se puede romper."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El consejo dice que se pudren.",
+      "",
+      "No se habla del precio.",
+      "El texto no lo menciona."
+     ]
+    },
+    {
+     "id": "L03-T006-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué se deja el frasco cerca de una ventana?",
+     "why": "El tallo «sube buscando la luz»: la planta necesita luz.",
+     "options": [
+      "Para que nadie lo bote.",
+      "Para que el agua se evapore rápido.",
+      "Porque la planta necesita luz para crecer.",
+      "Porque ahí hace más frío."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No se busca evaporar el agua.",
+      "",
+      "La idea es la luz."
+     ]
+    },
+    {
+     "id": "L03-T006-Q5",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "para": 3,
+     "stem": "¿Para qué sirven los números 1, 2, 3, 4 y 5?",
+     "why": "En un instructivo, los números ordenan los pasos.",
+     "options": [
+      "Para contar los porotos.",
+      "Para poner nota al experimento.",
+      "Para decir cuántos días dura.",
+      "Para indicar el orden en que se hacen los pasos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Indican pasos, no porotos.",
+      "No son notas.",
+      "Son pasos, no días.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03-T007",
+   "n": 7,
+   "title": "El volantín de Tomás",
+   "type": "Cuento",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En septiembre, todo el barrio de Tomás se llenaba de volantines. Ese año, su abuela le enseñó a fabricar uno con papel de seda, dos varillas de colihue y un poco de engrudo.",
+    "Tomás lo pintó de azul y rojo y le puso una cola larga hecha de tiras de diario. Estaba muy orgulloso. Pero cuando lo llevó al cerro, el volantín daba vueltas y caía de cabeza una y otra vez.",
+    "—Es feo y no sirve —dijo, a punto de llorar—. Mejor compro uno.",
+    "La abuela lo miró con calma. —Los volantines no fallan por feos, sino porque algo está desequilibrado. Mira la cola: es muy corta para tanto viento.",
+    "Juntos le agregaron más tiras de diario. Tomás corrió contra el viento, soltó hilo y el volantín subió, subió, hasta quedar quieto como una estrella de colores sobre el cerro.",
+    "Esa tarde, Tomás aprendió que antes de rendirse hay que buscar qué se puede arreglar."
+   ],
+   "glossary": [
+    [
+     "colihue",
+     "planta chilena parecida a la caña, de tallo delgado y firme"
+    ],
+    [
+     "engrudo",
+     "pegamento casero hecho con harina y agua"
+    ],
+    [
+     "desequilibrado",
+     "que no está parejo, que se carga más hacia un lado"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L03-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Con qué materiales hizo Tomás su volantín?",
+     "why": "El párrafo 1 nombra los materiales.",
+     "options": [
+      "Papel de seda, varillas de colihue y engrudo.",
+      "Cartón, palos de helado y pegamento.",
+      "Tela, madera y clavos.",
+      "Plástico, alambre y cinta adhesiva."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No son los materiales del texto.",
+      "No son los materiales del texto.",
+      "El texto nombra otros materiales."
+     ]
+    },
+    {
+     "id": "L03-T007-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según la abuela, ¿cuál era el problema del volantín?",
+     "why": "«Mira la cola: es muy corta para tanto viento».",
+     "options": [
+      "Era feo.",
+      "La cola era muy corta para tanto viento.",
+      "El hilo era muy corto.",
+      "El papel estaba roto."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La abuela dice que no fallan por feos.",
+      "",
+      "La abuela habla de la cola.",
+      "No se dice eso."
+     ]
+    },
+    {
+     "id": "L03-T007-Q3",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 3,
+     "stem": "¿Cómo se sentía Tomás cuando el volantín caía?",
+     "why": "Dice que «no sirve» y está «a punto de llorar».",
+     "options": [
+      "Asustado del viento.",
+      "Frustrado y desanimado.",
+      "Aburrido de su abuela.",
+      "Tranquilo y contento."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No le tenía miedo al viento.",
+      "",
+      "No se habla de aburrimiento.",
+      "Estaba a punto de llorar."
+     ]
+    },
+    {
+     "id": "L03-T007-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué significa que el volantín quedó «quieto como una estrella de colores»?",
+     "why": "La comparación muestra que el volantín estaba arriba y estable.",
+     "options": [
+      "Que se cayó al suelo.",
+      "Que se hizo de noche.",
+      "Que se transformó en una estrella.",
+      "Que se veía alto, estable y brillante en el cielo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Subió y quedó quieto arriba.",
+      "Era de tarde.",
+      "Es una comparación.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T007-Q5",
+     "skill": "evaluar",
+     "task": "idea_principal",
+     "para": 6,
+     "stem": "¿Qué enseñanza deja el cuento?",
+     "why": "El último párrafo dice la enseñanza.",
+     "options": [
+      "Antes de rendirse hay que buscar qué se puede arreglar.",
+      "Los volantines feos no vuelan.",
+      "Es mejor comprar las cosas que fabricarlas.",
+      "Solo los adultos saben hacer volantines."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La abuela dice lo contrario.",
+      "Tomás lo arregla y funciona.",
+      "Tomás lo hizo y lo arregló con ayuda."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03-T008",
+   "n": 8,
+   "title": "Canción del mar de Chile",
+   "type": "Poema",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "El mar de Chile es largo,\nlargo como una cinta,\nde norte a sur nos canta\ncon su voz de agua y tinta."
+    },
+    {
+     "type": "verse",
+     "text": "En el norte es tibio y quieto,\njuega con los lobos marinos;\nen el sur es frío y bravo,\ny despeina a los pingüinos."
+    },
+    {
+     "type": "verse",
+     "text": "Las gaviotas lo saludan,\nlos botes duermen en él,\ny en la arena las conchitas\nguardan su secreto de sal y miel."
+    },
+    {
+     "type": "verse",
+     "text": "Mar de Chile, mar amigo,\ncuando me voy, te echo de menos;\nte llevo en el bolsillo\nen un caracol pequeño."
+    }
+   ],
+   "glossary": [
+    [
+     "bravo",
+     "agitado, con olas fuertes"
+    ],
+    [
+     "tinta",
+     "líquido de color; aquí, el color oscuro del mar"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L03-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "stem": "¿Cuántas estrofas tiene el poema?",
+     "why": "El poema tiene cuatro grupos de versos separados.",
+     "options": [
+      "Seis.",
+      "Cuatro.",
+      "Dos.",
+      "Tres."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Cuenta los grupos de versos: son cuatro.",
+      "",
+      "Cuenta los grupos de versos: son cuatro.",
+      "Cuenta los grupos de versos: son cuatro."
+     ]
+    },
+    {
+     "id": "L03-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cómo es el mar en el sur, según el poema?",
+     "why": "La estrofa 2: «en el sur es frío y bravo».",
+     "options": [
+      "Dulce y tranquilo.",
+      "Verde y pequeño.",
+      "Tibio y quieto.",
+      "Frío y bravo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo dice así.",
+      "No lo dice así.",
+      "Así es en el norte.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T008-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Por qué dice que el mar es «largo como una cinta»?",
+     "why": "Chile es largo y su mar lo acompaña de norte a sur.",
+     "options": [
+      "Porque el mar está hecho de tela.",
+      "Porque se puede amarrar.",
+      "Porque el mar es muy angosto.",
+      "Porque recorre todo Chile de norte a sur."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una comparación.",
+      "Es una comparación.",
+      "Habla del largo, no del ancho.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T008-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué recurso aparece en «despeina a los pingüinos»?",
+     "why": "Despeinar es una acción humana: es personificación.",
+     "options": [
+      "Se cuenta un hecho real de una peluquería.",
+      "Se le da al mar una acción de persona.",
+      "Se compara al mar con un pingüino.",
+      "Se repite la misma palabra."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es literal.",
+      "",
+      "No hay comparación.",
+      "No hay repetición."
+     ]
+    },
+    {
+     "id": "L03-T008-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 4,
+     "stem": "¿Qué siente el hablante por el mar?",
+     "why": "Lo llama «mar amigo» y dice «te echo de menos».",
+     "options": [
+      "Cariño; lo extraña cuando se va.",
+      "Miedo, porque es bravo.",
+      "Enojo con las gaviotas.",
+      "Aburrimiento."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo llama «mar amigo».",
+      "No hay enojo.",
+      "Le canta con cariño."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03-T009",
+   "n": 9,
+   "title": "Estudiantes de Chiloé construyen un invernadero",
+   "type": "Noticia",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Estudiantes de Chiloé construyen un invernadero con botellas recicladas"
+    },
+    "Castro, 12 de octubre. Los estudiantes de tercero básico de una escuela rural de Chiloé inauguraron ayer un invernadero construido con más de 1.500 botellas plásticas recicladas.",
+    "El proyecto comenzó en marzo, cuando los niños se dieron cuenta de que muchas botellas terminaban en la playa. Durante meses, las juntaron en sus casas y en la comunidad, las lavaron y las ensartaron en varillas de madera para formar las paredes.",
+    "«Las botellas dejan pasar la luz y guardan el calor, como un invernadero de vidrio», explicó la profesora a cargo.",
+    "Hoy en el invernadero crecen lechugas, cilantro y frutillas, que se usarán en el almuerzo escolar. Los estudiantes esperan que otras escuelas copien la idea.",
+    {
+     "type": "table",
+     "caption": "Datos del proyecto",
+     "headers": [
+      "Dato",
+      "Cantidad"
+     ],
+     "rows": [
+      [
+       "|Botellas usadas",
+       "1.500"
+      ],
+      [
+       "Meses de trabajo",
+       "7"
+      ],
+      [
+       "Tipos de plantas",
+       "3|Información de la escuela"
+      ]
+     ],
+     "source": ""
+    }
+   ],
+   "glossary": [
+    [
+     "invernadero",
+     "lugar cerrado y luminoso donde se cultivan plantas protegidas del frío"
+    ],
+    [
+     "inaugurar",
+     "abrir o empezar a usar algo por primera vez"
+    ],
+    [
+     "ensartar",
+     "pasar un hilo o varilla por el agujero de varias cosas"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L03-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Con qué construyeron el invernadero?",
+     "why": "El párrafo 1: «construido con más de 1.500 botellas plásticas recicladas».",
+     "options": [
+      "Con vidrios nuevos.",
+      "Con cartón y papel.",
+      "Con botellas plásticas recicladas.",
+      "Con latas de bebida."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Usaron botellas recicladas.",
+      "Usaron botellas.",
+      "",
+      "Usaron botellas."
+     ]
+    },
+    {
+     "id": "L03-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "stem": "Según la tabla, ¿cuántos meses duró el trabajo?",
+     "why": "La fila «Meses de trabajo» dice 7.",
+     "options": [
+      "12 meses.",
+      "1.500 meses.",
+      "7 meses.",
+      "3 meses."
+     ],
+     "answer": 2,
+     "distractors": [
+      "12 es el día de la noticia.",
+      "1.500 son las botellas.",
+      "",
+      "3 son los tipos de plantas."
+     ]
+    },
+    {
+     "id": "L03-T009-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Qué motivó a los niños a comenzar el proyecto?",
+     "why": "El párrafo 2 explica cómo comenzó.",
+     "options": [
+      "Que ganaron un concurso.",
+      "Ver que muchas botellas terminaban en la playa.",
+      "Que la profesora quería vender verduras.",
+      "Que no tenían almuerzo en la escuela."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona concurso.",
+      "",
+      "No se dice eso.",
+      "Las verduras son para el almuerzo, pero no fue el motivo."
+     ]
+    },
+    {
+     "id": "L03-T009-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué las botellas sirven para un invernadero?",
+     "why": "La cita de la profesora lo explica.",
+     "options": [
+      "Porque no dejan entrar el aire.",
+      "Porque dejan pasar la luz y guardan el calor.",
+      "Porque son muy pesadas.",
+      "Porque tienen colores bonitos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La profesora habla de luz y calor.",
+      "",
+      "No se habla de peso.",
+      "Lo importante es luz y calor."
+     ]
+    },
+    {
+     "id": "L03-T009-Q5",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 4,
+     "stem": "¿Qué esperan los estudiantes al final de la noticia?",
+     "why": "Último párrafo: «esperan que otras escuelas copien la idea».",
+     "options": [
+      "Que el invernadero se cierre.",
+      "Vender las frutillas en el pueblo.",
+      "Que otras escuelas copien la idea.",
+      "Que les regalen más botellas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Quieren que la idea se difunda.",
+      "Son para el almuerzo escolar.",
+      "",
+      "No lo dicen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L03-T010",
+   "n": 10,
+   "title": "La leyenda del Caleuche",
+   "type": "Leyenda",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En los mares de Chiloé, cuentan los pescadores, navega un barco que no es como los demás. Se llama Caleuche y aparece en las noches de niebla, todo iluminado y con música de fiesta a bordo.",
+    "Dicen que su tripulación está formada por brujos y por marineros que se perdieron en el mar. Cuando alguien se acerca demasiado, el barco se esconde: puede transformarse en una roca, en un tronco flotando o hundirse sin dejar rastro.",
+    "Los ancianos cuentan que el Caleuche castiga a quienes maltratan el mar o pescan más de lo necesario. En cambio, a quienes lo respetan, a veces les deja regalos en la orilla.",
+    "Por eso, cuando una noche de neblina se escucha música lejana sobre el agua, los pescadores guardan silencio y miran hacia otro lado. Nadie quiere que el Caleuche lo vea con malos ojos.",
+    "Hasta hoy, esta leyenda se cuenta de abuelos a nietos, y recuerda a los chilotes que el mar no es solo un lugar de trabajo: también es un lugar que hay que cuidar."
+   ],
+   "glossary": [
+    [
+     "tripulación",
+     "personas que trabajan en un barco"
+    ],
+    [
+     "rastro",
+     "señal o huella que queda de algo"
+    ],
+    [
+     "chilote",
+     "persona nacida en Chiloé"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L03-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuándo aparece el Caleuche?",
+     "why": "El párrafo 1: «aparece en las noches de niebla».",
+     "options": [
+      "En las noches de niebla.",
+      "Cuando hay fiesta en el pueblo.",
+      "En los días de sol.",
+      "Solo en invierno al mediodía."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La música está en el barco.",
+      "Aparece de noche.",
+      "El texto habla de noches de niebla."
+     ]
+    },
+    {
+     "id": "L03-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿En qué puede transformarse el Caleuche para esconderse?",
+     "why": "El párrafo 2 nombra la roca y el tronco.",
+     "options": [
+      "En una casa de la orilla.",
+      "En una ballena o un delfín.",
+      "En una roca o en un tronco flotando.",
+      "En una nube."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo dice.",
+      "El texto no nombra animales.",
+      "",
+      "No lo dice."
+     ]
+    },
+    {
+     "id": "L03-T010-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "Según la leyenda, ¿a quiénes castiga el Caleuche?",
+     "why": "El párrafo 3: «castiga a quienes maltratan el mar».",
+     "options": [
+      "A los que cantan de noche.",
+      "A todos los pescadores.",
+      "A los niños que no hacen tareas.",
+      "A quienes maltratan el mar o pescan de más."
+     ],
+     "answer": 3,
+     "distractors": [
+      "La música es del barco.",
+      "A los que lo respetan les deja regalos.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L03-T010-Q4",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 4,
+     "stem": "¿Por qué los pescadores guardan silencio al oír la música?",
+     "why": "«Nadie quiere que el Caleuche lo vea con malos ojos».",
+     "options": [
+      "Porque la música no les gusta.",
+      "Porque no quieren llamar la atención del Caleuche.",
+      "Porque quieren subir al barco.",
+      "Porque están durmiendo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Lo hacen por respeto y temor.",
+      "",
+      "Prefieren que no los vea.",
+      "Están escuchando."
+     ]
+    },
+    {
+     "id": "L03-T010-Q5",
+     "skill": "evaluar",
+     "task": "idea_principal",
+     "para": 5,
+     "stem": "¿Qué mensaje transmite esta leyenda a los chilotes?",
+     "why": "El último párrafo lo dice: el mar «es un lugar que hay que cuidar».",
+     "options": [
+      "Que los barcos iluminados son peligrosos para nadar.",
+      "Que el mar hay que respetarlo y cuidarlo.",
+      "Que los brujos son buenos marineros.",
+      "Que no se debe salir de noche nunca."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El mensaje habla de cuidar el mar.",
+      "",
+      "No es la enseñanza.",
+      "No dice eso."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [
@@ -655,7 +1740,8 @@
     "pingüíno"
    ],
    "La diéresis (ü) indica que la u se pronuncia: güe, güi.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El pingüino nada muy rápido."
   ],
   [
    "volcán",
@@ -664,7 +1750,8 @@
     "bolcán"
    ],
    "Volcán es aguda terminada en n: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El volcán Villarrica echa humo."
   ],
   [
    "Vicuña",
@@ -673,7 +1760,8 @@
     "Vicuna"
    ],
    "Los nombres de ciudades empiezan con mayúscula.",
-   "¿Cómo se escribe el nombre de la ciudad?"
+   "¿Cómo se escribe el nombre de la ciudad?",
+   "Gabriela Mistral vivió en Vicuña."
   ],
   [
    "hizo",
@@ -682,7 +1770,8 @@
     "hiso"
    ],
    "Hizo lleva h y z.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Mi mamá hizo pan amasado."
   ],
   [
    "bucear",
@@ -691,7 +1780,8 @@
     "busear"
    ],
    "Bucear se escribe con b y c.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Me gustaría bucear entre los peces."
   ],
   [
    "Los pingüinos comen peces, anchovetas y sardinas.",
@@ -700,7 +1790,8 @@
     "Los pingüinos, comen peces anchovetas, y sardinas."
    ],
    "En una enumeración se usan comas antes del último elemento unido con «y».",
-   "¿Qué oración usa bien la coma?"
+   "¿Qué oración usa bien la coma?",
+   ""
   ],
   [
    "árbol",
@@ -709,7 +1800,8 @@
     "árvol"
    ],
    "Árbol es grave terminada en l: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Subimos al árbol del patio."
   ],
   [
    "caballo",
@@ -718,7 +1810,8 @@
     "cavallo"
    ],
    "Caballo se escribe con b y ll.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El caballo galopa por el cerro."
   ],
   [
    "hábito",
@@ -727,7 +1820,8 @@
     "ábito"
    ],
    "Hábito es esdrújula: siempre lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Leer cada noche es un buen hábito."
   ],
   [
    "música",
@@ -736,7 +1830,8 @@
     "múzica"
    ],
    "Música es esdrújula: siempre lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Escucho música mientras dibujo."
   ],
   [
    "pájaro",
@@ -745,7 +1840,8 @@
     "pájarro"
    ],
    "Pájaro es esdrújula: siempre lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Un pájaro canta en la ventana."
   ],
   [
    "cigüeña",
@@ -754,7 +1850,8 @@
     "ciguena"
    ],
    "La diéresis hace sonar la u en güe.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La cigüeña hizo su nido en la torre."
   ],
   [
    "vergüenza",
@@ -763,7 +1860,8 @@
     "bergüenza"
    ],
    "La diéresis hace sonar la u en güe.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Me dio vergüenza cantar solo."
   ],
   [
    "bosque",
@@ -772,7 +1870,8 @@
     "bosqe"
    ],
    "Bosque se escribe con b y que.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Caminamos por el bosque de coigües."
   ],
   [
    "nubes",
@@ -781,7 +1880,8 @@
     "nubez"
    ],
    "Nube se escribe con b; el plural termina en s.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Las nubes tapan el sol."
   ],
   [
    "Pedro, Ana y Luis fueron al cerro.",
@@ -790,7 +1890,8 @@
     "Pedro, Ana, y Luis, fueron al cerro."
    ],
    "En una enumeración se separan los nombres con coma, sin coma antes de «y».",
-   "¿Qué oración está bien puntuada?"
+   "¿Qué oración está bien puntuada?",
+   ""
   ],
   [
    "cazar",
@@ -799,7 +1900,8 @@
     "kazar"
    ],
    "Cazar (atrapar animales) se escribe con z; casar es unir en matrimonio.",
-   "El puma sale a ___ de noche. ¿Qué palabra va?"
+   "El puma sale a ___ de noche. ¿Qué palabra va?",
+   ""
   ],
   [
    "nieve",
@@ -808,7 +1910,8 @@
     "niebe"
    ],
    "Nieve se escribe con v.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "En invierno hay nieve en la cordillera."
   ],
   [
    "lechuza",
@@ -817,7 +1920,8 @@
     "lechuzza"
    ],
    "Lechuza se escribe con z.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La lechuza caza de noche."
   ],
   [
    "aves",
@@ -826,7 +1930,8 @@
     "avez"
    ],
    "Ave se escribe con v.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Las aves migran en otoño."
   ]
  ]
 }

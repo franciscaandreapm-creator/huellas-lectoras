@@ -670,7 +670,8 @@
     "feriánte"
    ],
    "Feriante viene de feria: conserva la i y es grave sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El feriante grita sus ofertas."
   ],
   [
    "algoritmo",
@@ -679,7 +680,8 @@
     "algorítmo"
    ],
    "Algoritmo es grave terminada en vocal: no lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El algoritmo decide qué videos vemos."
   ],
   [
    "deliberadamente",
@@ -688,7 +690,8 @@
     "deliberadámente"
    ],
    "Los adverbios en -mente conservan la tilde del adjetivo; deliberada no lleva.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Lo hizo deliberadamente, no por error."
   ],
   [
    "desarme",
@@ -697,7 +700,8 @@
     "desharme"
    ],
    "Desarme se escribe con s.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Al final de la feria comienza el desarme de los puestos."
   ],
   [
    "Hay quienes sostienen que esta preocupación es exagerada.",
@@ -706,7 +710,8 @@
     "Hay quienes sostienen, que esta preocupación es exagerada."
    ],
    "No se separa con coma el verbo de su complemento.",
-   "¿Cuál oración está bien puntuada?"
+   "¿Cuál oración está bien puntuada?",
+   ""
   ],
   [
    "cáscaras",
@@ -715,7 +720,8 @@
     "cáscarass"
    ],
    "Esdrújula: siempre lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Las cáscaras de naranja quedaron en el suelo."
   ],
   [
    "por qué",
@@ -724,7 +730,8 @@
     "porqué"
    ],
    "En preguntas (directas o indirectas) se escribe «por qué».",
-   "Preguntarse ___ un contenido aparece en la pantalla. ¿Qué va?"
+   "Preguntarse ___ un contenido aparece en la pantalla. ¿Qué va?",
+   ""
   ],
   [
    "asfalto",
@@ -733,7 +740,8 @@
     "azfalto"
    ],
    "Grave terminada en vocal: sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El asfalto quema en verano."
   ],
   [
    "crónica",
@@ -742,7 +750,8 @@
     "crónika"
    ],
    "Esdrújula: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La crónica retrata la feria del barrio."
   ],
   [
    "exageración",
@@ -751,7 +760,8 @@
     "exageracion"
    ],
    "Exageración con g; aguda en n con tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Decir que hay un millón de puestos es una exageración."
   ],
   [
    "plataforma",
@@ -760,7 +770,8 @@
     "plataforrma"
    ],
    "Grave en vocal: sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La plataforma recomienda videos parecidos."
   ],
   [
    "desconfianza",
@@ -769,7 +780,8 @@
     "desconfiánza"
    ],
    "-anza con z.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Sentí desconfianza ante esa noticia."
   ],
   [
    "contradice",
@@ -778,7 +790,8 @@
     "contradíce"
    ],
    "Decir: dice con c.",
-   "Su nieta lo ___ con cariño."
+   "Su nieta lo ___ con cariño.",
+   ""
   ],
   [
    "indignación",
@@ -787,7 +800,8 @@
     "indignacion"
    ],
    "Indignación: gn y tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La noticia provocó indignación."
   ],
   [
    "sí",
@@ -796,7 +810,8 @@
     "cí"
    ],
    "«Sí» con tilde cuando es afirmación.",
-   "—¿Leíste la columna? —___, la leí."
+   "—¿Leíste la columna? —___, la leí.",
+   ""
   ],
   [
    "si",
@@ -805,7 +820,8 @@
     "ci"
    ],
    "«Si» sin tilde cuando es condicional.",
-   "___ alguna vez vimos tres videos, nos ofrecerá más."
+   "___ alguna vez vimos tres videos, nos ofrecerá más.",
+   ""
   ],
   [
    "él",
@@ -814,7 +830,8 @@
     "èl"
    ],
    "«Él» con tilde cuando es pronombre.",
-   "Don Raúl dice que ___ conoce a la gente por la cara."
+   "Don Raúl dice que ___ conoce a la gente por la cara.",
+   ""
   ],
   [
    "más",
@@ -823,7 +840,8 @@
     "máss"
    ],
    "«Más» con tilde indica cantidad.",
-   "Nos mostrará ___ noticias que provoquen rabia."
+   "Nos mostrará ___ noticias que provoquen rabia.",
+   ""
   ],
   [
    "tú",
@@ -832,7 +850,8 @@
     "tù"
    ],
    "«Tú» con tilde es pronombre personal.",
-   "¿___ sabes por qué aparece ese video?"
+   "¿___ sabes por qué aparece ese video?",
+   ""
   ],
   [
    "aún",
@@ -841,7 +860,8 @@
     "aúnn"
    ],
    "«Aún» con tilde equivale a «todavía».",
-   "___ no sabemos quién elige lo que leemos."
+   "___ no sabemos quién elige lo que leemos.",
+   ""
   ]
  ]
 }

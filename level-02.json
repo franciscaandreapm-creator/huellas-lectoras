@@ -327,6 +327,788 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L02-T004",
+   "n": 4,
+   "title": "Querida tía Rosa",
+   "type": "Carta",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Puerto Montt, 3 de mayo.",
+    "Querida tía Rosa: Te escribo para contarte que ayer perdí mi primer diente. Lo puse debajo de la almohada y en la mañana encontré una moneda y un dibujo de un ratón.",
+    "En el colegio estamos aprendiendo a leer cuentos. Mi favorito es el del zorro y la gaviota.",
+    "¿Cuándo vienes a visitarnos? Te echo de menos.",
+    "Un abrazo grande, Martina."
+   ],
+   "glossary": [
+    [
+     "almohada",
+     "cojín donde apoyamos la cabeza para dormir"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Desde qué ciudad escribe Martina?",
+     "why": "La primera línea de la carta: «Puerto Montt, 3 de mayo».",
+     "options": [
+      "Desde Santiago.",
+      "Desde Puerto Montt.",
+      "Desde Valparaíso."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La carta dice Puerto Montt.",
+      "",
+      "La carta dice Puerto Montt."
+     ]
+    },
+    {
+     "id": "L02-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué encontró Martina debajo de la almohada?",
+     "why": "El párrafo 2: «encontré una moneda y un dibujo de un ratón».",
+     "options": [
+      "Un cuento del zorro.",
+      "Una moneda y un dibujo de un ratón.",
+      "Su diente."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El cuento es su favorito del colegio.",
+      "",
+      "El diente ya no estaba."
+     ]
+    },
+    {
+     "id": "L02-T004-Q3",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 5,
+     "stem": "¿Quién escribe la carta?",
+     "why": "La carta termina con la firma: «Martina».",
+     "options": [
+      "La tía Rosa.",
+      "Martina.",
+      "El ratón."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La tía Rosa es quien recibe la carta.",
+      "",
+      "El ratón aparece en el dibujo."
+     ]
+    },
+    {
+     "id": "L02-T004-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Qué siente Martina por su tía?",
+     "why": "Dice «Te echo de menos» y le manda «un abrazo grande».",
+     "options": [
+      "No la conoce.",
+      "Está enojada con ella.",
+      "La extraña y la quiere mucho."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La llama «querida tía».",
+      "Le manda un abrazo grande.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02-T005",
+   "n": 5,
+   "title": "El copihue",
+   "type": "Leyenda",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Hace mucho tiempo, en el sur de Chile, vivían dos jóvenes que se querían mucho: Hues y Copih.",
+    "Sus familias estaban peleadas y no querían que estuvieran juntos. Un día, los dos desaparecieron en el bosque.",
+    "Al tiempo, la gente encontró en ese lugar una enredadera con flores rojas y blancas, que colgaban como gotas.",
+    "Desde entonces, dicen que el copihue nació de ellos, y que su flor nos recuerda que el cariño es más fuerte que las peleas."
+   ],
+   "glossary": [
+    [
+     "enredadera",
+     "planta que crece subiendo y enrollándose en los árboles"
+    ],
+    [
+     "copihue",
+     "flor nacional de Chile, roja o blanca"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde ocurre la leyenda?",
+     "why": "El párrafo 1: «en el sur de Chile».",
+     "options": [
+      "En el desierto.",
+      "En el sur de Chile.",
+      "En una ciudad grande."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La leyenda dice «en el sur de Chile».",
+      "",
+      "Ocurre en un bosque del sur."
+     ]
+    },
+    {
+     "id": "L02-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿De qué colores eran las flores?",
+     "why": "El párrafo 3: «flores rojas y blancas».",
+     "options": [
+      "Amarillas y azules.",
+      "Solo verdes.",
+      "Rojas y blancas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El texto dice rojas y blancas.",
+      "Verde no es el color de las flores.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T005-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Por qué Hues y Copih no podían estar juntos?",
+     "why": "El párrafo 2: «Sus familias estaban peleadas».",
+     "options": [
+      "Porque no se querían.",
+      "Porque vivían muy lejos.",
+      "Porque sus familias estaban peleadas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Dice que se querían mucho.",
+      "No dice eso.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T005-Q4",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "para": 4,
+     "stem": "¿Qué explica esta leyenda?",
+     "why": "Las leyendas explican el origen de algo: aquí, del copihue.",
+     "options": [
+      "Por qué llueve en el sur.",
+      "Cómo se hace un bosque.",
+      "Cómo nació el copihue."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No habla de la lluvia.",
+      "No habla de eso.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02-T006",
+   "n": 6,
+   "title": "Las abejas trabajadoras",
+   "type": "Artículo informativo breve",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "¿Qué hacen las abejas?"
+    },
+    "Las abejas son insectos pequeños que viven en grupos llamados colmenas. En una colmena pueden vivir miles de abejas.",
+    "Las abejas vuelan de flor en flor buscando néctar, un jugo dulce. Con el néctar fabrican la miel.",
+    {
+     "type": "heading",
+     "text": "¿Por qué son importantes?"
+    },
+    "Cuando una abeja se posa en una flor, se le pega el polen en las patas. Al visitar otra flor, lo deja allí. Así ayudan a que nazcan frutas como la manzana y la frutilla."
+   ],
+   "glossary": [
+    [
+     "néctar",
+     "jugo dulce que tienen las flores"
+    ],
+    [
+     "polen",
+     "polvito amarillo que tienen las flores"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cómo se llaman los grupos donde viven las abejas?",
+     "why": "El párrafo 1: «viven en grupos llamados colmenas».",
+     "options": [
+      "Cuevas.",
+      "Colmenas.",
+      "Nidos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El texto dice colmenas.",
+      "",
+      "Los nidos son de los pájaros."
+     ]
+    },
+    {
+     "id": "L02-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué fabrican las abejas con el néctar?",
+     "why": "El párrafo 2: «Con el néctar fabrican la miel».",
+     "options": [
+      "Leche.",
+      "Polen.",
+      "Miel."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No dice eso.",
+      "El polen ya está en las flores.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T006-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Dónde se le pega el polen a la abeja?",
+     "why": "El párrafo 3: «se le pega el polen en las patas».",
+     "options": [
+      "En las patas.",
+      "En la cabeza.",
+      "En las alas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El texto dice en las patas.",
+      "El texto dice en las patas."
+     ]
+    },
+    {
+     "id": "L02-T006-Q4",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "para": 3,
+     "stem": "¿Por qué las abejas son importantes?",
+     "why": "Al llevar polen de flor en flor ayudan a que nazcan frutas.",
+     "options": [
+      "Porque son muy pequeñas.",
+      "Porque ayudan a que nazcan frutas.",
+      "Porque pican a las personas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Ser pequeñas no las hace importantes.",
+      "",
+      "El texto no habla de picaduras."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02-T007",
+   "n": 7,
+   "title": "Mi abuelo y yo",
+   "type": "Poema",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "Mi abuelo tiene manos\ngrandes como dos panes,\ncon ellas me hace volantines\ny me arregla los zapatos."
+    },
+    {
+     "type": "verse",
+     "text": "Mi abuelo tiene ojos\nque se arrugan al reír,\nme cuenta cuentos de barcos\nantes de irme a dormir."
+    },
+    {
+     "type": "verse",
+     "text": "Cuando sea grande,\nquiero ser como él:\ntener manos de pan tibio\ny una risa de papel."
+    }
+   ],
+   "glossary": [
+    [
+     "volantín",
+     "juguete de papel que se eleva con el viento"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué le hace el abuelo con sus manos?",
+     "why": "La estrofa 1: «me hace volantines / y me arregla los zapatos».",
+     "options": [
+      "Dibujos de barcos.",
+      "Pasteles y sopaipillas.",
+      "Volantines y le arregla los zapatos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Los barcos aparecen en los cuentos.",
+      "El poema no habla de comida para cocinar.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T007-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cuándo le cuenta cuentos el abuelo?",
+     "why": "La estrofa 2: «antes de irme a dormir».",
+     "options": [
+      "Antes de irse a dormir.",
+      "En el colegio.",
+      "En el desayuno."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo dice.",
+      "El poema dice antes de dormir."
+     ]
+    },
+    {
+     "id": "L02-T007-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué quiere decir que las manos son «grandes como dos panes»?",
+     "why": "Se compara con el pan para mostrar unas manos grandes y cálidas.",
+     "options": [
+      "Que el abuelo es panadero.",
+      "Que son grandes, suaves y dan cariño.",
+      "Que sus manos huelen a pan."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es una comparación, no su trabajo.",
+      "",
+      "La comparación habla del tamaño y la ternura."
+     ]
+    },
+    {
+     "id": "L02-T007-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 3,
+     "stem": "¿Qué siente el niño por su abuelo?",
+     "why": "Dice «quiero ser como él»: lo admira.",
+     "options": [
+      "Le da lo mismo.",
+      "Lo admira y lo quiere mucho.",
+      "Le tiene miedo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Habla de él con mucho cariño.",
+      "",
+      "Quiere ser como él."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02-T008",
+   "n": 8,
+   "title": "La tortuga y el conejo",
+   "type": "Fábula",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Un conejo se burlaba de la tortuga porque caminaba muy lento. —¡Te desafío a una carrera! —le dijo la tortuga.",
+    "Empezó la carrera. El conejo corrió tan rápido que dejó a la tortuga muy atrás. Como se sentía seguro de ganar, se acostó a dormir bajo un árbol.",
+    "La tortuga siguió caminando, paso a paso, sin detenerse nunca.",
+    "Cuando el conejo despertó, corrió con todas sus fuerzas, pero ya era tarde: la tortuga había cruzado la meta.",
+    "Moraleja: el que es constante llega lejos, aunque vaya despacio."
+   ],
+   "glossary": [
+    [
+     "constante",
+     "que sigue y no se rinde"
+    ],
+    [
+     "meta",
+     "lugar donde termina una carrera"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué se burlaba el conejo de la tortuga?",
+     "why": "El párrafo 1: «porque caminaba muy lento».",
+     "options": [
+      "Porque era muy pequeña.",
+      "Porque caminaba muy lento.",
+      "Porque no sabía nadar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El texto dice que caminaba lento.",
+      "",
+      "No dice eso."
+     ]
+    },
+    {
+     "id": "L02-T008-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 2,
+     "stem": "¿Qué hizo el conejo cuando dejó atrás a la tortuga?",
+     "why": "El párrafo 2: «se acostó a dormir bajo un árbol».",
+     "options": [
+      "Siguió corriendo sin parar.",
+      "Se acostó a dormir bajo un árbol.",
+      "Volvió a buscarla."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Se detuvo a dormir.",
+      "",
+      "No la esperó."
+     ]
+    },
+    {
+     "id": "L02-T008-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué perdió el conejo?",
+     "why": "Se sentía seguro de ganar, se durmió y llegó tarde.",
+     "options": [
+      "Porque la tortuga hizo trampa.",
+      "Porque se lastimó una pata.",
+      "Porque se confió y se quedó dormido."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La tortuga caminó sin parar.",
+      "No dice eso.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T008-Q4",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "para": 5,
+     "stem": "¿Qué nos enseña la fábula?",
+     "why": "La moraleja: «el que es constante llega lejos».",
+     "options": [
+      "Que si eres constante puedes lograr tus metas.",
+      "Que los conejos son malos.",
+      "Que hay que dormir mucho."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La enseñanza habla de ser constante.",
+      "Dormir hizo perder al conejo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02-T009",
+   "n": 9,
+   "title": "Panqueques de plátano",
+   "type": "Receta",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Una receta fácil para hacer con un adulto.",
+    {
+     "type": "boxes",
+     "caption": "Ingredientes",
+     "items": [
+      {
+       "icon": "🍌",
+       "title": "Fruta",
+       "text": "1 plátano maduro."
+      },
+      {
+       "icon": "🥚",
+       "title": "Huevos",
+       "text": "2 huevos."
+      },
+      {
+       "icon": "🥄",
+       "title": "Extra",
+       "text": "1 cucharada de avena."
+      }
+     ]
+    },
+    {
+     "type": "boxes",
+     "caption": "Preparación",
+     "items": [
+      {
+       "icon": "1️⃣",
+       "title": "Paso 1",
+       "text": "Aplasta el plátano con un tenedor."
+      },
+      {
+       "icon": "2️⃣",
+       "title": "Paso 2",
+       "text": "Agrega los huevos y la avena, y revuelve."
+      },
+      {
+       "icon": "3️⃣",
+       "title": "Paso 3",
+       "text": "Un adulto cocina la mezcla en un sartén, por los dos lados."
+      }
+     ]
+    },
+    "¡Cuidado! El sartén se pone muy caliente: pide siempre ayuda."
+   ],
+   "glossary": [
+    [
+     "maduro",
+     "fruta lista para comer, blanda y dulce"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cuántos huevos necesitas?",
+     "why": "Los ingredientes dicen: «2 huevos».",
+     "options": [
+      "Tres.",
+      "Uno.",
+      "Dos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La receta dice 2 huevos.",
+      "Uno es el plátano.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T009-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Qué haces con el plátano?",
+     "why": "El paso 1: «Aplasta el plátano con un tenedor».",
+     "options": [
+      "Lo cortas en rodajas.",
+      "Lo pones entero en el sartén.",
+      "Lo aplastas con un tenedor."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La receta dice aplastar.",
+      "Primero se aplasta.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T009-Q3",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Quién debe cocinar la mezcla?",
+     "why": "El paso 3: «Un adulto cocina la mezcla en un sartén».",
+     "options": [
+      "Un adulto.",
+      "Nadie, se come cruda.",
+      "El niño solo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La mezcla se cocina en el sartén.",
+      "Hay que pedir ayuda a un adulto."
+     ]
+    },
+    {
+     "id": "L02-T009-Q4",
+     "skill": "interpretar",
+     "task": "proposito",
+     "para": 4,
+     "stem": "¿Por qué la receta dice «¡Cuidado!»?",
+     "why": "Explica que el sartén se pone muy caliente.",
+     "options": [
+      "Para decir que los huevos se rompen.",
+      "Para que no te comas los panqueques.",
+      "Para avisar que el sartén puede quemar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El aviso habla del sartén.",
+      "El aviso es sobre el calor.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L02-T010",
+   "n": 10,
+   "title": "El cómic de Ona y la pelota",
+   "type": "Cómic",
+   "genre": "narrativo",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "image",
+     "emoji": "🐶⚽",
+     "caption": "Viñeta 1: Ona ve una pelota roja en el parque."
+    },
+    "Ona: —¡Una pelota! ¡Qué bonita!",
+    {
+     "type": "image",
+     "emoji": "🐶💨",
+     "caption": "Viñeta 2: Ona corre con la pelota en la boca."
+    },
+    "Niño: —¡Ey! ¡Esa pelota es mía!",
+    {
+     "type": "image",
+     "emoji": "🐶🤔",
+     "caption": "Viñeta 3: Ona se detiene y mira al niño."
+    },
+    "Ona piensa: «Si fuera mía, me pondría triste perderla».",
+    {
+     "type": "image",
+     "emoji": "🐶🧒⚽",
+     "caption": "Viñeta 4: Ona le devuelve la pelota y juegan juntos."
+    },
+    "Niño: —¡Gracias, Ona! ¿Jugamos los dos?"
+   ],
+   "glossary": [
+    [
+     "viñeta",
+     "cada cuadro de un cómic"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L02-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿De qué color es la pelota?",
+     "why": "La viñeta 1: «una pelota roja».",
+     "options": [
+      "Azul.",
+      "Verde.",
+      "Roja."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La viñeta 1 dice roja.",
+      "La viñeta 1 dice roja.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T010-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Qué hace Ona en la viñeta 2?",
+     "why": "La viñeta 2: «Ona corre con la pelota en la boca».",
+     "options": [
+      "Corre con la pelota en la boca.",
+      "Duerme bajo un árbol.",
+      "Devuelve la pelota."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "En la viñeta 2 corre.",
+      "Eso pasa en la viñeta 4."
+     ]
+    },
+    {
+     "id": "L02-T010-Q3",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 6,
+     "stem": "¿Por qué Ona devuelve la pelota?",
+     "why": "Piensa: «Si fuera mía, me pondría triste perderla».",
+     "options": [
+      "Porque la pelota estaba rota.",
+      "Porque ya no le gustaba.",
+      "Porque piensa en cómo se sentiría el niño."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No dice que estuviera rota.",
+      "Dijo que era bonita.",
+      ""
+     ]
+    },
+    {
+     "id": "L02-T010-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 7,
+     "stem": "¿Cómo termina la historia?",
+     "why": "La viñeta 4: «juegan juntos».",
+     "options": [
+      "Ona y el niño se hacen amigos y juegan juntos.",
+      "El niño se va enojado.",
+      "Ona se queda con la pelota."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El niño le da las gracias.",
+      "La devuelve."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [
@@ -598,7 +1380,8 @@
     "AManda"
    ],
    "Los nombres de personas empiezan con mayúscula.",
-   "¿Cómo se escribe el nombre?"
+   "¿Cómo se escribe el nombre?",
+   "Amanda plantó una semilla."
   ],
   [
    "gaviota",
@@ -607,7 +1390,8 @@
     "gaviyota"
    ],
    "Gaviota se escribe con v.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La gaviota vuela sobre el mar."
   ],
   [
    "zorro",
@@ -616,7 +1400,8 @@
     "zoro"
    ],
    "Zorro se escribe con z y rr.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El zorro es un animal astuto."
   ],
   [
    "guinda",
@@ -625,7 +1410,8 @@
     "quinda"
    ],
    "Para el sonido /gin/ suave escribimos «guin».",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Sobre el pastel pusimos una guinda."
   ],
   [
    "hoja",
@@ -634,7 +1420,8 @@
     "hojja"
    ],
    "Hoja lleva h al comienzo.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Una hoja seca cayó del árbol."
   ],
   [
    "¿Dónde está la roca?",
@@ -643,7 +1430,8 @@
     "¿Dónde está la roca"
    ],
    "Las preguntas llevan signo al inicio (¿) y al final (?).",
-   "¿Qué pregunta está bien escrita?"
+   "¿Qué pregunta está bien escrita?",
+   ""
   ],
   [
    "plátano",
@@ -652,7 +1440,8 @@
     "plátanno"
    ],
    "Plátano lleva tilde en la primera a.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "De colación llevo un plátano."
   ],
   [
    "embudo",
@@ -661,7 +1450,8 @@
     "embuto"
    ],
    "Antes de b se escribe m.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Usamos un embudo para llenar la botella."
   ],
   [
    "hielo",
@@ -670,7 +1460,8 @@
     "ielo"
    ],
    "Hielo empieza con hie.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El agua se convirtió en hielo."
   ],
   [
    "huevo",
@@ -679,7 +1470,8 @@
     "uevo"
    ],
    "Las palabras que empiezan con hue se escriben con h.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La gallina puso un huevo."
   ],
   [
    "jirafa",
@@ -688,7 +1480,8 @@
     "jiraffa"
    ],
    "Jirafa se escribe con j.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La jirafa tiene el cuello largo."
   ],
   [
    "gente",
@@ -697,7 +1490,8 @@
     "guente"
    ],
    "Gente se escribe con g.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Había mucha gente en la feria."
   ],
   [
    "lluvia",
@@ -706,7 +1500,8 @@
     "lluvía"
    ],
    "Lluvia se escribe con ll y v.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La lluvia mojó el patio."
   ],
   [
    "bombero",
@@ -715,7 +1510,8 @@
     "bonbero"
    ],
    "Antes de b se escribe m.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El bombero apagó el incendio."
   ],
   [
    "Los niños juegan en el patio.",
@@ -724,7 +1520,8 @@
     "Los niños juegan en el patio"
    ],
    "Mayúscula al inicio, punto al final.",
-   "¿Qué oración está bien escrita?"
+   "¿Qué oración está bien escrita?",
+   ""
   ],
   [
    "¡Qué lindo día!",
@@ -733,7 +1530,8 @@
     "¡Qué lindo día"
    ],
    "Las exclamaciones llevan ¡ al inicio y ! al final.",
-   "¿Qué exclamación está bien escrita?"
+   "¿Qué exclamación está bien escrita?",
+   ""
   ],
   [
    "cielo",
@@ -742,7 +1540,8 @@
     "zielo"
    ],
    "Cielo se escribe con c.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El cielo está despejado."
   ],
   [
    "taza",
@@ -751,7 +1550,8 @@
     "tazza"
    ],
    "Taza (para tomar té) se escribe con z.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Tomo leche en mi taza azul."
   ],
   [
    "yema",
@@ -760,7 +1560,8 @@
     "iema"
    ],
    "Yema se escribe con y.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La yema del huevo es amarilla."
   ],
   [
    "hormiga",
@@ -769,7 +1570,8 @@
     "hormija"
    ],
    "Hormiga lleva h.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Una hormiga carga una miga de pan."
   ],
   [
    "cumpleaños",
@@ -778,7 +1580,8 @@
     "cumpleanos"
    ],
    "Antes de p se escribe m.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Mañana es mi cumpleaños."
   ]
  ]
 }

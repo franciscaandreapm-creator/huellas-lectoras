@@ -817,7 +817,8 @@
     "ezcalones"
    ],
    "Escalones es grave terminada en s: no lleva tilde (escalón sí).",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Subí los escalones del faro."
   ],
   [
    "automático",
@@ -826,7 +827,8 @@
     "automátiko"
    ],
    "Automático es esdrújula: siempre lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El faro ahora tiene un sistema automático."
   ],
   [
    "técnicos",
@@ -835,7 +837,8 @@
     "técnicoz"
    ],
    "Técnicos es esdrújula: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Llegaron dos técnicos a revisar la luz."
   ],
   [
    "sequía",
@@ -844,7 +847,8 @@
     "sekía"
    ],
    "Sequía lleva tilde para romper el diptongo (hiato).",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La sequía secó el río."
   ],
   [
    "país",
@@ -853,7 +857,8 @@
     "paiz"
    ],
    "País lleva tilde en la í por hiato.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Chile es un país largo y angosto."
   ],
   [
    "porque",
@@ -862,7 +867,8 @@
     "porqué"
    ],
    "«Porque» (junto, sin tilde) introduce una causa.",
-   "Ahorro agua ___ hay sequía. ¿Qué palabra va?"
+   "Ahorro agua ___ hay sequía. ¿Qué palabra va?",
+   ""
   ],
   [
    "por qué",
@@ -871,7 +877,8 @@
     "porqué"
    ],
    "«Por qué» (separado y con tilde) se usa para preguntar.",
-   "¿___ el abuelo estaba triste? ¿Qué palabra va?"
+   "¿___ el abuelo estaba triste? ¿Qué palabra va?",
+   ""
   ],
   [
    "tuvo",
@@ -880,7 +887,8 @@
     "tuvó"
    ],
    "«Tuvo» viene de tener; «tubo» es un cilindro hueco.",
-   "Zezé ___ una infancia difícil. ¿Qué palabra va?"
+   "Zezé ___ una infancia difícil. ¿Qué palabra va?",
+   ""
   ],
   [
    "haya",
@@ -889,7 +897,8 @@
     "aya"
    ],
    "«Haya» viene de haber; «halla» viene de hallar (encontrar).",
-   "Ojalá ___ lluvia este invierno. ¿Qué palabra va?"
+   "Ojalá ___ lluvia este invierno. ¿Qué palabra va?",
+   ""
   ],
   [
    "halla",
@@ -898,7 +907,8 @@
     "aya"
    ],
    "«Halla» viene de hallar (encontrar).",
-   "Catalina ___ el cuaderno del abuelo. ¿Qué palabra va?"
+   "Catalina ___ el cuaderno del abuelo. ¿Qué palabra va?",
+   ""
   ],
   [
    "Don Aurelio, el farero, subía cada noche.",
@@ -907,7 +917,8 @@
     "Don Aurelio, el farero subía cada noche."
    ],
    "La aposición (el farero) va entre comas.",
-   "¿Qué oración está bien puntuada?"
+   "¿Qué oración está bien puntuada?",
+   ""
   ],
   [
    "reseña",
@@ -916,7 +927,8 @@
     "rezeña"
    ],
    "Reseña es grave terminada en vocal: no lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Escribí una reseña del libro."
   ],
   [
    "Vasconcelos",
@@ -925,7 +937,8 @@
     "Vasconselos"
    ],
    "Los apellidos se escriben como su dueño los escribe.",
-   "¿Cómo se escribe el apellido del autor?"
+   "¿Cómo se escribe el apellido del autor?",
+   "José Mauro de Vasconcelos escribió esa novela."
   ],
   [
    "lavatorio",
@@ -934,7 +947,8 @@
     "lavatório"
    ],
    "Lavatorio se escribe con v y sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Me lavé las manos en el lavatorio."
   ]
  ]
 }

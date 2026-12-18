@@ -44,6 +44,27 @@ function bankSlice(bank, tier) {
   return tier === 1 ? bank.slice(0, third * 2) : tier === 2 ? bank.slice(third / 2) : bank.slice(third);
 }
 
+// ---------------- contexto ----------------
+// Busca la palabra (o una forma conjugada o en plural) dentro de la oración.
+function findWord(sentence, w) {
+  if (!sentence || !w) return null;
+  const base = w.replace(/\s*\(.*\)\s*/, '').trim();
+  const stem = norm(base).slice(0, Math.max(3, Math.min(base.length - 2, 6)));
+  const words = [...sentence.matchAll(/[\p{L}]+/gu)];
+  const m = words.find((x) => norm(x[0]) === norm(base)) || words.find((x) => norm(x[0]).startsWith(stem));
+  return m ? { i: m.index, len: m[0].length, text: m[0] } : null;
+}
+/** Oración con la palabra destacada: «…». */
+export function ctxMark(sentence, w) {
+  const m = findWord(sentence, w); if (!m) return sentence || '';
+  return sentence.slice(0, m.i) + '«' + m.text + '»' + sentence.slice(m.i + m.len);
+}
+/** Oración con un espacio en blanco donde va la palabra. */
+export function ctxBlank(sentence, w) {
+  const m = findWord(sentence, w); if (!m) return '';
+  return sentence.slice(0, m.i) + '_____' + sentence.slice(m.i + m.len);
+}
+
 // ---------------- construcción de ítems ----------------
 function vocabQ(type, it, bank, R) {
   const [w, def, syn, ex, ant] = it;
@@ -53,24 +74,26 @@ function vocabQ(type, it, bank, R) {
     const options = shuffle([correct, ...wrong], R);
     return { id: `g-${type}-${w}`, skill: 'vocabulario', task: 'vocabulario_contexto', stem, context, options, answer: options.indexOf(correct), why };
   };
-  if (type === 'sinonimo' && syn) return mk(`¿Qué palabra significa casi lo mismo que «${w}»?`, syn, others.map((x) => x[2]), `«${w}» y «${syn}» son sinónimos: ${def}`);
-  if (type === 'antonimo' && ant) return mk(`¿Qué palabra significa lo CONTRARIO de «${w}»?`, ant, [syn, ...others.map((x) => x[4] || x[2])], `«${ant}» es antónimo de «${w}» (${def.toLowerCase()}).`);
-  if (type === 'contexto' && ex && norm(ex).includes(norm(w).slice(0, Math.max(4, w.length - 2)))) {
-    const re = new RegExp(w.slice(0, Math.max(4, w.length - 2)).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\p{L}*', 'iu');
-    const blank = ex.replace(re, '_____');
-    if (blank !== ex) return mk('¿Qué palabra completa mejor la oración?', w, others.map((x) => x[0]), `La oración original es: «${ex}»`, blank);
+  const enCtx = ex ? `📝 Lee la oración: ${ctxMark(ex, w)}` : '';
+  if (type === 'sinonimo' && syn) return mk(`En esta oración, ¿qué palabra significa casi lo mismo que «${w}»?`, syn, others.map((x) => x[2]), `«${w}» y «${syn}» son sinónimos: ${def} Prueba a reemplazarla en la oración: tiene sentido.`, enCtx);
+  if (type === 'antonimo' && ant) return mk(`En esta oración, ¿qué palabra significa lo CONTRARIO de «${w}»?`, ant, [syn, ...others.map((x) => x[4] || x[2])], `«${ant}» es antónimo de «${w}» (${def.toLowerCase()}).`, enCtx);
+  if (type === 'contexto' && ex) {
+    const blank = ctxBlank(ex, w);
+    if (blank) return mk('¿Qué palabra completa mejor la oración?', w, others.map((x) => x[0]), `La oración original es: «${ex}»`, `📝 ${blank}`);
   }
-  return mk(`¿Qué significa «${w}»?`, def, others.map((x) => x[1]), `«${w}»: ${def}${syn ? ` (sinónimo: ${syn})` : ''}.`, ex ? `Ejemplo: ${ex}` : '');
+  return mk(`En esta oración, ¿qué significa «${w}»?`, def, others.map((x) => x[1]), `«${w}»: ${def}${syn ? ` (sinónimo: ${syn})` : ''}.`, enCtx);
 }
 
 function orthoQ(type, it, R) {
-  const [ok, bad, rule, stem] = it;
+  const [ok, bad, rule, stem, ctx] = it;
   const options = shuffle([ok, ...bad], R);
+  const blank = ctx ? ctxBlank(ctx, ok) : '';
+  const context = blank ? `📝 En la oración: ${blank}` : (ctx ? `📝 ${ctx}` : '');
   // Si el enunciado tiene un espacio para completar (___), la respuesta depende
   // del contexto (hay/ahí, tuvo/tubo…): siempre se muestra con su oración.
   if (stem && stem.includes('___')) type = 'elige';
   if (type === 'detecta' && ok.includes(' ')) {
-    return { id: 'g-det-' + ok, skill: 'ortografia', stem: '¿Cuál oración NO tiene errores?', options, answer: options.indexOf(ok), why: rule };
+    return { id: 'g-det-' + ok, skill: 'ortografia', stem: '¿Cuál oración NO tiene errores?', options, answer: options.indexOf(ok), why: rule, context };
   }
   if (type === 'letra' && !ok.includes(' ')) {
     const b = bad.find((x) => x.length === ok.length && !x.includes(' ')) || bad[0];
@@ -80,10 +103,11 @@ function orthoQ(type, it, R) {
     if (right && right.length <= 3 && wrong !== right) {
       const masked = ok.slice(0, i) + '_'.repeat(Math.max(1, right.length)) + ok.slice(j + 1);
       const opts = shuffle([right, wrong || '(nada)', ...bad.slice(1).map(() => null)].filter(Boolean), R);
-      return { id: 'g-let-' + ok, skill: 'ortografia', stem: `Completa: ${masked}`, options: opts, answer: opts.indexOf(right), why: `Se escribe «${ok}». ${rule}` };
+      return { id: 'g-let-' + ok, skill: 'ortografia', stem: `Completa: ${masked}`, options: opts, answer: opts.indexOf(right), why: `Se escribe «${ok}». ${rule}${ctx ? ` Ejemplo: ${ctx}` : ''}`, context: blank ? `📝 En la oración: ${blank.replace('_____', masked)}` : context };
     }
   }
-  return { id: 'g-eli-' + ok, skill: 'ortografia', stem: stem || '¿Cuál opción está escrita correctamente?', options, answer: options.indexOf(ok), why: rule };
+  const st = blank && !(stem || '').includes('___') ? '¿Qué palabra completa bien la oración?' : (stem || '¿Cuál opción está escrita correctamente?');
+  return { id: 'g-eli-' + ok, skill: 'ortografia', stem: st, options, answer: options.indexOf(ok), why: rule + (ctx ? ` Ejemplo: ${ctx}` : ''), context: (stem || '').includes('___') ? '' : context };
 }
 
 export function buildGym(content, levelId, kind, n) {
@@ -124,8 +148,8 @@ async function playSpecial(el, g, onReact) {
     let sel = null; const done = new Set(); let errors = 0;
     return new Promise((resolve) => {
       const draw = () => {
-        el.innerHTML = `<h3>🔗 Une cada palabra con su significado</h3><p class="small muted">Toca una palabra y luego su significado.</p>
-          <div class="grid" style="grid-template-columns:1fr 1.6fr"><div class="stack">${items.map((x, i) => `<button class="btn ${done.has(i) ? 'verde' : sel === i ? 'azul' : 'suave'}" data-w="${i}" ${done.has(i) ? 'disabled' : ''}>${esc(x[0])}</button>`).join('')}</div>
+        el.innerHTML = `<h3>🔗 Une cada palabra con su significado</h3><p class="small muted">Toca una palabra (lee cómo se usa en la oración) y luego su significado.</p>
+          <div class="grid" style="grid-template-columns:1fr 1.6fr"><div class="stack">${items.map((x, i) => `<button class="btn ${done.has(i) ? 'verde' : sel === i ? 'azul' : 'suave'}" data-w="${i}" ${done.has(i) ? 'disabled' : ''}>${esc(x[0])}${x[3] ? `<br><span class="small" style="font-weight:400">${esc(ctxMark(x[3], x[0]))}</span>` : ''}</button>`).join('')}</div>
           <div class="stack">${defs.map((d, j) => `<button class="opt" style="display:block;width:100%;text-align:left" data-d="${j}" ${[...done].some((i) => items[i][1] === d) ? 'disabled style="opacity:.5"' : ''}>${esc(d)}</button>`).join('')}</div></div><p class="small">Errores: ${errors}</p>`;
         $$('[data-w]', el).forEach((b) => (b.onclick = () => { sel = +b.dataset.w; draw(); }));
         $$('[data-d]', el).forEach((b) => (b.onclick = () => {
@@ -152,7 +176,7 @@ async function playSpecial(el, g, onReact) {
         const draw = () => {
           const shown = [...word].map((ch, k) => (guessed.has(target[k]) || !/[a-zñ]/i.test(target[k]) ? ch : '_')).join(' ');
           const win = [...target].every((c) => guessed.has(c) || !/[a-zñ]/.test(c));
-          el.innerHTML = `${head}<h3>🕵️ Descubre la palabra escondida</h3><p><b>Pista:</b> ${esc(it[1])}</p><p style="font-size:1.8rem;letter-spacing:4px;font-weight:900">${esc(shown)}</p><p>Vidas: ${'❤️'.repeat(lives)}${'🤍'.repeat(5 - lives)}</p>
+          el.innerHTML = `${head}<h3>🕵️ Descubre la palabra escondida</h3><p><b>Pista:</b> ${esc(it[1])}</p>${it[3] && ctxBlank(it[3], word) ? `<p class="box-info">📝 ${esc(ctxBlank(it[3], word))}</p>` : ''}<p style="font-size:1.8rem;letter-spacing:4px;font-weight:900">${esc(shown)}</p><p>Vidas: ${'❤️'.repeat(lives)}${'🤍'.repeat(5 - lives)}</p>
             <div class="row">${'abcdefghijklmnñopqrstuvwxyz'.split('').map((c) => `<button class="icon-btn" data-c="${c}" ${guessed.has(c) ? 'disabled style="opacity:.4"' : ''}>${c}</button>`).join('')}</div><div class="fb"></div>`;
           if (win || lives <= 0) {
             onReact(win ? 'celebra' : 'triste'); audio.sfx(win ? 'ok' : 'bad');
@@ -166,9 +190,9 @@ async function playSpecial(el, g, onReact) {
       const R = rng(word + g.info.n);
       let scr = word; for (let t = 0; t < 6 && scr === word; t++) scr = shuffle([...word], R).join('');
       el.innerHTML = `${head}<h3>${g.special === 'dictado' ? '🔊 Escucha y escribe la palabra' : '🔀 Ordena las letras'}</h3>
-        ${g.special === 'dictado' ? `<p><button class="btn azul" data-say>🔊 Escuchar</button> <span class="small muted">Cuida tildes y letras difíciles.</span></p>` : `<p style="font-size:2rem;letter-spacing:6px;font-weight:900">${esc(scr.toUpperCase())}</p><p><b>Pista:</b> ${esc(it[1])}</p>`}
+        ${g.special === 'dictado' ? `<p><button class="btn azul" data-say>🔊 Escuchar</button> <span class="small muted">Cuida tildes y letras difíciles.</span></p>${it[4] && ctxBlank(it[4], word) ? `<p class="box-info">📝 ${esc(ctxBlank(it[4], word))}</p>` : ''}` : `<p style="font-size:2rem;letter-spacing:6px;font-weight:900">${esc(scr.toUpperCase())}</p><p><b>Pista:</b> ${esc(it[1])}</p>${it[3] && ctxBlank(it[3], word) ? `<p class="box-info">📝 ${esc(ctxBlank(it[3], word))}</p>` : ''}`}
         <input data-in autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Escribe aquí" style="max-width:320px"><div class="row" style="margin-top:8px"><button class="btn verde" data-ok>Comprobar</button></div><div class="fb"></div>`;
-      if (g.special === 'dictado') { speak(word); $('[data-say]', el).onclick = () => speak(word); }
+      if (g.special === 'dictado') { const say = it[4] ? `${word}. Como en: ${it[4]}` : word; speak(say); $('[data-say]', el).onclick = () => speak(say); }
       const input = $('[data-in]', el); input.focus();
       const check = () => {
         const v = input.value.trim();

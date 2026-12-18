@@ -15,6 +15,7 @@ import { textHTML, metaHTML, enableHighlighter, askQuestion, textWords, setGuide
 import { pautaHTML, answerKeyHTML } from './pauta.js';
 import { renderRanking } from './ranking.js';
 import { renderContenidos } from './contenidos.js';
+import { renderPalabras, wordPopup } from './palabras.js';
 import { PLAYERS, FORMATS, challengeFormat, stars as starsFor } from './games.js';
 import { groupLobby, GROUP_NAMES } from './group.js';
 import { renderDashboard } from './dashboard.js';
@@ -69,6 +70,7 @@ function topbarHTML() {
     <button class="icon-btn" data-nav="contenidos" title="Contenidos por curso, habilidades, estrategias y glosario">📘 <span class="lbl">Contenidos</span></button>
     <button class="icon-btn" data-nav="nivel" title="Cambiar nivel">🎓 <span>${esc(L.short)}</span></button>
     <button class="icon-btn" data-nav="progreso" title="Mapa de progreso">🗺️ <span class="lbl">Progreso</span> ⭐${s.points} 🔥${s.streak.count}</button>
+    <button class="icon-btn" data-nav="palabras" title="Mis palabras: significado, sinónimos y antónimos">📒 <span class="lbl">Mis palabras</span></button>
     <button class="icon-btn" data-nav="ranking" title="Ranking: todo el juego, por nivel y por curso">🏆 <span class="lbl">Ranking</span></button>
     <button class="icon-btn" data-nav="tienda" title="Tienda de premios">🎁 <span class="lbl">Tienda</span></button>
     <button class="icon-btn" data-nav="musica" title="Música">${s.settings.music ? '🎵' : '🔇'}</button>
@@ -99,6 +101,7 @@ async function nav(to) {
   if (to === 'saber') return saberScreen();
   if (to === 'contenidos') return contenidosScreen();
   if (to === 'ranking') return rankingScreen();
+  if (to === 'palabras') return palabrasScreen();
   if (to === 'nivel') return levelPicker();
   if (to === 'progreso') return progressModal();
   if (to === 'tienda') return shopScreen();
@@ -291,11 +294,12 @@ async function home() {
       <button class="mode card rosa" data-go="gimnasio"><span class="em">🏋️</span><h3>Gimnasio de palabras</h3><span class="small">100 juegos de vocabulario y 100 de ortografía: sinónimos, antónimos, contexto, letras difíciles y más.</span></button>
       ${staff() ? '<button class="mode card amarillo" data-go="revisar"><span class="em">👀</span><h3>Revisar contenido y pautas</h3><span class="small">Todos los textos, preguntas, desafíos y juegos con sus respuestas correctas, tal como los ven tus estudiantes.</span></button>' : ''}
       <button class="mode card celeste" data-go="contenidos"><span class="em">📘</span><h3>Contenidos</h3><span class="small">Lo que se aprende en cada curso (red de contenidos), habilidades, estrategias, SIMCE y PAES, y un glosario por tipo de texto.</span></button>
+      <button class="mode card amarillo" data-go="palabras"><span class="em">📒</span><h3>Mis palabras</h3><span class="small">Las palabras que guardaste al leer, con su significado, 3 sinónimos y 3 antónimos.</span></button>
       <button class="mode card verde" data-go="ranking"><span class="em">🏆</span><h3>Ranking</h3><span class="small">De todo el juego, por nivel y por curso.</span></button>
       <button class="mode card amarillo" data-go="tienda"><span class="em">🎁</span><h3>Tienda de premios</h3><span class="small">Canjea tus puntos por cosas para tu avatar.</span></button>
     </div>
     ${user.role === 'student' && !user.class_code ? `<div class="card" style="margin-top:16px"><b>¿Tu docente te dio un código de curso?</b><div class="row" style="margin-top:6px"><input data-cc placeholder="Código de curso" style="max-width:220px;text-transform:uppercase"><button class="btn peq azul" data-join>Unirme</button></div></div>` : ''}`);
-  $$('[data-go]', main).forEach((b) => (b.onclick = () => ({ textos: textsMap, desafios: challengesScreen, grupo: groupScreen, tienda: shopScreen, gimnasio: () => gymScreen('vocab'), revisar: viewerScreen, saber: () => saberScreen(), contenidos: () => contenidosScreen(), ranking: () => rankingScreen() }[b.dataset.go]())));
+  $$('[data-go]', main).forEach((b) => (b.onclick = () => ({ textos: textsMap, desafios: challengesScreen, grupo: groupScreen, tienda: shopScreen, gimnasio: () => gymScreen('vocab'), revisar: viewerScreen, saber: () => saberScreen(), contenidos: () => contenidosScreen(), ranking: () => rankingScreen(), palabras: () => palabrasScreen() }[b.dataset.go]())));
   const j = $('[data-join]', main);
   if (j) j.onclick = async () => { try { const n = await backend.joinClass(user.id, $('[data-cc]', main).value.trim()); user.class_code = $('[data-cc]', main).value.trim().toUpperCase(); toast(`¡Te uniste al curso ${esc(n.name || n)}!`); home(); } catch (e) { toast(esc(e.message)); } };
   if (kudos.length) {
@@ -355,7 +359,7 @@ async function readText(t) {
   $('[data-back]', main).onclick = textsMap;
   const pb = $('[data-pauta]', main);
   if (pb) pb.onclick = () => { const qEl = $('[data-q]', main); const open = !qEl.dataset.pauta; qEl.dataset.pauta = open ? '1' : ''; pb.textContent = open ? '🙈 Ocultar pauta' : '🔑 Ver pauta completa'; qEl.innerHTML = open ? `<h3>🔑 Pauta docente</h3><p class="small muted">Solo la ven docentes y creadora.</p><p class="small"><b>Hoja de respuestas:</b></p>${answerKeyHTML(t)}${t.questions.map((q, i) => `<div class="card" style="margin:8px 0"><b>${i + 1}. ${esc(q.stem)}</b>${pautaHTML(q, t)}</div>`).join('')}` : ''; };
-  enableHighlighter($('[data-text]', main), hl, () => store.persist());
+  enableHighlighter($('[data-text]', main), hl, () => store.persist(), { onWord: (w) => wordPopup(w, { store, source: t.title }) });
   $('[data-start]', main).onclick = async () => {
     $('[data-start]', main).remove(); $('[data-pauta]', main)?.remove();
     const qEl = $('[data-q]', main);
@@ -596,6 +600,10 @@ function contenidosScreen(tab, curso) {
   const main = screen('<div data-cont></div>');
   renderContenidos($('[data-cont]', main), { levelId: store.state.level, tab, curso, onSaber: (q) => saberScreen(SABER[0].id, q || '') });
 }
+function palabrasScreen() {
+  const main = screen('<div data-pal></div>');
+  renderPalabras($('[data-pal]', main), { store });
+}
 function rankingScreen() {
   const main = screen('<div data-rank></div>');
   renderRanking($('[data-rank]', main), { me: user, backend, levelId: store.state.level });
@@ -634,6 +642,13 @@ onboarding = tracked(onboarding, 'instrucciones');
 saberScreen = tracked(saberScreen, 'saber');
 contenidosScreen = tracked(contenidosScreen, 'contenidos');
 rankingScreen = tracked(rankingScreen, 'ranking');
+palabrasScreen = tracked(palabrasScreen, 'palabras');
+
+// doble toque sobre una palabra en textos de desafíos → ficha de la palabra
+document.addEventListener('dblclick', (e) => {
+  const c = e.target.closest('[data-wordable]'); if (!c || !user) return;
+  import('./palabras.js').then(({ wordAt }) => { const w = wordAt(e.clientX, e.clientY); if (w) { window.getSelection()?.removeAllRanges(); wordPopup(w, { store, source: c.dataset.wordable }); } });
+});
 
 // ---------------- arranque ----------------
 store.on((ev, data) => {

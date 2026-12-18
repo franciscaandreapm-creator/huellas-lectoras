@@ -72,18 +72,30 @@ export function metaHTML(text, spec) {
 }
 
 /** Activa el destacador sobre un contenedor de texto. */
-export function enableHighlighter(root, highlights, onChange) {
-  let color = 'amarillo'; let erase = false;
+export function enableHighlighter(root, highlights, onChange, { onWord } = {}) {
+  let color = 'amarillo'; let erase = false; let wordMode = false;
   const tools = document.createElement('div');
   tools.className = 'hl-tools';
   tools.innerHTML = `🖍️ <b>Destacar:</b> ${['amarillo', 'verde', 'lila', 'celeste'].map((c, i) => `<button class="c ${i === 0 ? 'on' : ''}" data-c="${c}" style="background:${{ amarillo: '#fff0a3', verde: '#c9f2d8', lila: '#e3d9ff', celeste: '#cfe9ff' }[c]}" aria-label="Color ${c}"></button>`).join('')}
     <button class="icon-btn" data-erase style="padding:4px 10px">🧽 Borrar</button>
+    ${onWord ? '<button class="icon-btn" data-wordmode style="padding:4px 10px" title="Toca una palabra para ver su significado y guardarla">📒 Guardar palabra</button>' : ''}
     <span class="small muted">Selecciona palabras o una frase con el dedo o el mouse.</span>`;
   root.prepend(tools);
   tools.addEventListener('click', (e) => {
     const c = e.target.closest('[data-c]');
     if (c) { color = c.dataset.c; erase = false; $$('.c', tools).forEach((b) => b.classList.toggle('on', b === c)); tools.querySelector('[data-erase]').classList.remove('on'); tools.querySelector('[data-erase]').style.background = '#fff'; }
     if (e.target.closest('[data-erase]')) { erase = !erase; tools.querySelector('[data-erase]').style.background = erase ? 'var(--rosa)' : '#fff'; }
+    if (e.target.closest('[data-wordmode]')) {
+      wordMode = !wordMode; const b = tools.querySelector('[data-wordmode]');
+      b.style.background = wordMode ? 'var(--amarillo, #ffe08a)' : '#fff';
+      b.textContent = wordMode ? '📒 Toca una palabra… (activo)' : '📒 Guardar palabra';
+      root.classList.toggle('word-mode', wordMode);
+    }
+  });
+  if (onWord) root.addEventListener('click', (e) => {
+    if (!wordMode || !e.target.closest('p[data-i], .text-body, td, .box-info')) return;
+    const sel = window.getSelection(); if (sel && !sel.isCollapsed) sel.removeAllRanges();
+    import('./palabras.js').then(({ wordAt }) => { const w = wordAt(e.clientX, e.clientY); if (w) onWord(w); });
   });
 
   const offsetIn = (p, node, off) => {
@@ -97,7 +109,7 @@ export function enableHighlighter(root, highlights, onChange) {
   };
   const handle = () => {
     const sel = window.getSelection();
-    if (!sel || sel.isCollapsed || erase) return;
+    if (!sel || sel.isCollapsed || erase || wordMode) return;
     const r = sel.getRangeAt(0);
     const p1 = r.startContainer.parentElement && r.startContainer.parentElement.closest('p[data-i]');
     const p2 = r.endContainer.parentElement && r.endContainer.parentElement.closest('p[data-i]');

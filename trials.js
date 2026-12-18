@@ -123,7 +123,7 @@ export async function runTrial(el, trial, { onReact } = {}) {
   let extraTop = top;
   if (trial.type === 'pregunta') {
     const t = trial.data.text;
-    extraTop += `<details class="card" style="margin-bottom:10px" ${t.paragraphs.length <= 6 ? 'open' : ''}><summary style="cursor:pointer;font-weight:800">📖 ${esc(t.title)} (toca para ${t.paragraphs.length <= 6 ? 'ocultar' : 'leer'})</summary><div class="text-card" style="margin-top:10px">${metaHTML(t)}${textHTML(t)}</div></details>`;
+    extraTop += `<details class="card" style="margin-bottom:10px" ${t.paragraphs.length <= 6 ? 'open' : ''}><summary style="cursor:pointer;font-weight:800">📖 ${esc(t.title)} (toca para ${t.paragraphs.length <= 6 ? 'ocultar' : 'leer'})</summary><div class="text-card" data-wordable="${esc(t.title)}" style="margin-top:10px"><p class="small muted" style="margin:0 0 6px">📒 Toca dos veces una palabra difícil para ver su significado y guardarla.</p>${metaHTML(t)}${textHTML(t)}</div></details>`;
   }
   if (trial.diff.seconds) extraTop += `<div class="pill amarillo" data-clock>⏱️ ${trial.diff.seconds}s</div>`;
   const p = askQuestion(el, q, { hint: trial.diff.hints, onReact, extraTop, text: trial.type === 'pregunta' ? trial.data.text : null });

@@ -332,6 +332,755 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L01-T004",
+   "n": 4,
+   "title": "¿Quién soy?",
+   "type": "Adivinanza",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "Tengo orejas largas\ny una cola de algodón.\nSalto, salto por el campo\ny me como la zanahoria.\n¿Quién soy yo?"
+    },
+    {
+     "type": "verse",
+     "text": "Respuesta: ¡el conejo!"
+    }
+   ],
+   "glossary": [
+    [
+     "algodón",
+     "material blanco y muy suave"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cómo son las orejas del animal?",
+     "why": "El verso 1 dice: «Tengo orejas largas».",
+     "options": [
+      "Cortas.",
+      "Largas.",
+      "Redondas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La adivinanza dice «orejas largas».",
+      "",
+      "No dice redondas, dice largas."
+     ]
+    },
+    {
+     "id": "L01-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué come el animal?",
+     "why": "El verso 4 dice: «me como la zanahoria».",
+     "options": [
+      "Zanahoria.",
+      "Pan.",
+      "Queso."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El pan no aparece en la adivinanza.",
+      "El queso no aparece en la adivinanza."
+     ]
+    },
+    {
+     "id": "L01-T004-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde salta el animal?",
+     "why": "El verso 3 dice: «Salto, salto por el campo».",
+     "options": [
+      "En el mar.",
+      "Por el campo.",
+      "En la casa."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La adivinanza no habla del mar.",
+      "",
+      "Dice que salta por el campo."
+     ]
+    },
+    {
+     "id": "L01-T004-Q4",
+     "skill": "interpretar",
+     "task": "genero",
+     "stem": "¿Para qué sirve este texto?",
+     "why": "Una adivinanza da pistas para que descubras qué es.",
+     "options": [
+      "Para contar una noticia.",
+      "Para enseñar una receta.",
+      "Para jugar a adivinar un animal."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No cuenta algo que pasó.",
+      "No tiene pasos ni ingredientes.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L01-T005",
+   "n": 5,
+   "title": "El gato Lolo",
+   "type": "Cuento breve",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Lolo es un gato gris. Vive con Tomás en una casa azul.",
+    "Un día, Lolo subió a un árbol muy alto. Después no podía bajar. ¡Miau, miau!",
+    "Tomás trajo una escalera y lo bajó con cuidado. Lolo le dio un beso con su nariz fría."
+   ],
+   "glossary": [
+    [
+     "escalera",
+     "objeto con peldaños para subir y bajar"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T005-Q1",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 1,
+     "stem": "¿De qué color es Lolo?",
+     "why": "El párrafo 1 dice: «Lolo es un gato gris».",
+     "options": [
+      "Gris.",
+      "Azul.",
+      "Negro."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Azul es el color de la casa.",
+      "El cuento dice que Lolo es gris."
+     ]
+    },
+    {
+     "id": "L01-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿A dónde subió Lolo?",
+     "why": "El párrafo 2 dice: «Lolo subió a un árbol muy alto».",
+     "options": [
+      "Al techo de la casa.",
+      "A una escalera.",
+      "A un árbol muy alto."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El cuento dice que subió a un árbol.",
+      "La escalera la trajo Tomás.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T005-Q3",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Qué hizo Tomás para ayudar a Lolo?",
+     "why": "El párrafo 3: «Tomás trajo una escalera y lo bajó con cuidado».",
+     "options": [
+      "Lo llamó con comida.",
+      "Trajo una escalera y lo bajó.",
+      "Llamó a los bomberos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No aparece comida en el cuento.",
+      "",
+      "Tomás lo bajó él mismo."
+     ]
+    },
+    {
+     "id": "L01-T005-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Cómo se sintió Lolo al final?",
+     "why": "Lolo le da un beso a Tomás: eso muestra cariño y agradecimiento.",
+     "options": [
+      "Agradecido y contento.",
+      "Enojado con Tomás.",
+      "Asustado del árbol otra vez."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Le dio un beso: no está enojado.",
+      "Ya estaba a salvo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L01-T006",
+   "n": 6,
+   "title": "Un collar de fideos",
+   "type": "Instructivo simple",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Con este instructivo puedes hacer un collar de colores.",
+    {
+     "type": "boxes",
+     "caption": "Necesitas",
+     "items": [
+      {
+       "icon": "🍝",
+       "title": "Materiales",
+       "text": "Fideos con hoyito, lana y témpera."
+      },
+      {
+       "icon": "1️⃣",
+       "title": "Paso 1",
+       "text": "Pinta los fideos y déjalos secar."
+      },
+      {
+       "icon": "2️⃣",
+       "title": "Paso 2",
+       "text": "Pasa la lana por el hoyito de cada fideo."
+      },
+      {
+       "icon": "3️⃣",
+       "title": "Paso 3",
+       "text": "Amarra las puntas de la lana. ¡Listo!"
+      }
+     ]
+    }
+   ],
+   "glossary": [
+    [
+     "témpera",
+     "pintura espesa que se usa en el colegio"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué materiales necesitas?",
+     "why": "El recuadro de materiales nombra fideos, lana y témpera.",
+     "options": [
+      "Fideos con hoyito, lana y témpera.",
+      "Papel, tijeras y pegamento.",
+      "Botones y aguja."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No aparecen en los materiales.",
+      "No aparecen en los materiales."
+     ]
+    },
+    {
+     "id": "L01-T006-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 2,
+     "stem": "¿Qué haces primero?",
+     "why": "El paso 1 dice: «Pinta los fideos y déjalos secar».",
+     "options": [
+      "Amarrar las puntas de la lana.",
+      "Pasar la lana por los fideos.",
+      "Pintar los fideos y dejarlos secar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Ese es el último paso.",
+      "Ese es el paso 2.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T006-Q3",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 2,
+     "stem": "¿Cuál es el último paso?",
+     "why": "El paso 3 dice: «Amarra las puntas de la lana».",
+     "options": [
+      "Pintar los fideos.",
+      "Comprar los fideos.",
+      "Amarrar las puntas de la lana."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es el paso 1.",
+      "No es un paso del texto.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T006-Q4",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Para qué sirve este texto?",
+     "why": "Tiene materiales y pasos: es un instructivo que enseña a hacer algo.",
+     "options": [
+      "Para invitar a una fiesta.",
+      "Para enseñar a hacer un collar.",
+      "Para contar un cuento."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No invita a nada.",
+      "",
+      "No tiene personajes ni historia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L01-T007",
+   "n": 7,
+   "title": "El caracol apurado",
+   "type": "Fábula",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Un caracol quería llegar primero a la fiesta del jardín. Salió muy temprano, con su casita en la espalda.",
+    "En el camino, una hormiga cargaba una hoja enorme. —¿Me ayudas? —le pidió. El caracol se detuvo y la ayudó.",
+    "Llegaron tarde a la fiesta, pero llegaron juntos. Todos los aplaudieron.",
+    "Ayudar a otros vale más que llegar primero."
+   ],
+   "glossary": [
+    [
+     "caracol",
+     "animal pequeño y lento que lleva una concha en la espalda"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A dónde quería llegar el caracol?",
+     "why": "El párrafo 1 dice: «quería llegar primero a la fiesta del jardín».",
+     "options": [
+      "A la casa de la hormiga.",
+      "A la fiesta del jardín.",
+      "A la escuela."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Iba a la fiesta del jardín.",
+      "",
+      "El texto habla de una fiesta."
+     ]
+    },
+    {
+     "id": "L01-T007-Q2",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Qué cargaba la hormiga?",
+     "why": "El párrafo 2: «una hormiga cargaba una hoja enorme».",
+     "options": [
+      "Una hoja enorme.",
+      "Una casita.",
+      "Un pastel."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La casita la lleva el caracol.",
+      "La hormiga cargaba una hoja."
+     ]
+    },
+    {
+     "id": "L01-T007-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué llegaron tarde a la fiesta?",
+     "why": "Se detuvo para ayudar, por eso llegaron tarde.",
+     "options": [
+      "Porque el caracol se quedó dormido.",
+      "Porque el caracol se detuvo a ayudar a la hormiga.",
+      "Porque se perdieron en el camino."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Salió muy temprano.",
+      "",
+      "No dice que se perdieran."
+     ]
+    },
+    {
+     "id": "L01-T007-Q4",
+     "skill": "interpretar",
+     "task": "idea_principal",
+     "para": 4,
+     "stem": "¿Qué enseña la fábula?",
+     "why": "La moraleja está en el párrafo 4.",
+     "options": [
+      "Que ayudar a otros vale más que llegar primero.",
+      "Que las hormigas son muy fuertes.",
+      "Que hay que llegar siempre primero."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es la enseñanza.",
+      "La fábula dice lo contrario."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L01-T008",
+   "n": 8,
+   "title": "La lluvia en mi ventana",
+   "type": "Poema y rima",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "verse",
+     "text": "Tic, tac, cae la lluvia\nen el vidrio de mi ventana.\nLas gotas juegan carreras\ndesde la noche a la mañana."
+    },
+    {
+     "type": "verse",
+     "text": "Mi perrita mira el agua\ncon su nariz pegada.\nMañana, si sale el sol,\n¡saldremos a la pasada!"
+    }
+   ],
+   "glossary": [
+    [
+     "vidrio",
+     "material duro y transparente de las ventanas"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Dónde cae la lluvia?",
+     "why": "La estrofa 1: «en el vidrio de mi ventana».",
+     "options": [
+      "En el vidrio de la ventana.",
+      "En el techo de la escuela.",
+      "En el jardín de la abuela."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El poema habla de la ventana.",
+      "Dice «el vidrio de mi ventana»."
+     ]
+    },
+    {
+     "id": "L01-T008-Q2",
+     "skill": "localizar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Quién mira el agua?",
+     "why": "La estrofa 2: «Mi perrita mira el agua».",
+     "options": [
+      "La perrita.",
+      "El gato.",
+      "La mamá."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No hay un gato en el poema.",
+      "El poema nombra a la perrita."
+     ]
+    },
+    {
+     "id": "L01-T008-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué quiere decir «las gotas juegan carreras»?",
+     "why": "Se dice que las gotas juegan para mostrar cómo corren por el vidrio.",
+     "options": [
+      "Que la lluvia se detuvo.",
+      "Que las gotas son niños de verdad.",
+      "Que las gotas bajan rápido por el vidrio, como si compitieran."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Las gotas siguen cayendo.",
+      "Es una forma divertida de decirlo.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T008-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué quieren hacer cuando salga el sol?",
+     "why": "El último verso dice «¡saldremos a la pasada!»: quieren salir.",
+     "options": [
+      "Quedarse en la casa.",
+      "Dormir todo el día.",
+      "Salir a pasear."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Dicen «¡saldremos!».",
+      "No dice eso.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L01-T009",
+   "n": 9,
+   "title": "¡Ven al cumpleaños de Ema!",
+   "type": "Invitación",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "¡Hola! Te invito a mi cumpleaños número 7.",
+    {
+     "type": "boxes",
+     "caption": "Datos de la fiesta",
+     "items": [
+      {
+       "icon": "📅",
+       "title": "Día",
+       "text": "Sábado 12 de abril."
+      },
+      {
+       "icon": "⏰",
+       "title": "Hora",
+       "text": "A las 4 de la tarde."
+      },
+      {
+       "icon": "🏠",
+       "title": "Lugar",
+       "text": "Calle Los Aromos 25, La Serena."
+      },
+      {
+       "icon": "🎈",
+       "title": "Trae",
+       "text": "Tu traje de baño: ¡habrá piscina!"
+      }
+     ]
+    },
+    "Te espero. Con cariño, Ema."
+   ],
+   "glossary": [
+    [
+     "invitación",
+     "mensaje para pedirle a alguien que venga a algo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuántos años cumple Ema?",
+     "why": "El párrafo 1 dice: «mi cumpleaños número 7».",
+     "options": [
+      "Cuatro años.",
+      "Doce años.",
+      "Siete años."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Las 4 es la hora.",
+      "El 12 es el día de la fiesta.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T009-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿A qué hora es la fiesta?",
+     "why": "El recuadro «Hora» dice: «A las 4 de la tarde».",
+     "options": [
+      "A las 7.",
+      "A las 12.",
+      "A las 4 de la tarde."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El 7 son los años de Ema.",
+      "El 12 es el día de abril.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T009-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué debes llevar?",
+     "why": "El recuadro «Trae» dice: «Tu traje de baño».",
+     "options": [
+      "Un paraguas.",
+      "Un regalo grande.",
+      "Traje de baño."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo pide.",
+      "La invitación pide el traje de baño.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T009-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Por qué hay que llevar traje de baño?",
+     "why": "La invitación dice: «¡habrá piscina!».",
+     "options": [
+      "Porque habrá piscina en la fiesta.",
+      "Porque va a llover.",
+      "Porque la fiesta es en la playa."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se habla de lluvia.",
+      "Es en una casa de La Serena."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L01-T010",
+   "n": 10,
+   "title": "El nido de la diuca",
+   "type": "Cuento breve",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En el patio de la escuela hay un árbol de limón. Allí, una diuca hizo su nido con pasto y plumas.",
+    "Un día, los niños vieron tres huevitos celestes. La profesora les dijo: —No los toquen. La mamá los cuida.",
+    "Los niños miraban el nido de lejos, en silencio, cada recreo.",
+    "Una mañana escucharon: ¡pío, pío, pío! Habían nacido tres pollitos. Todos aplaudieron muy despacito para no asustarlos."
+   ],
+   "glossary": [
+    [
+     "diuca",
+     "pájaro chileno de color gris con el pecho blanco"
+    ],
+    [
+     "nido",
+     "casita que hacen los pájaros para poner sus huevos"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L01-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿De qué hizo su nido la diuca?",
+     "why": "El párrafo 1: «hizo su nido con pasto y plumas».",
+     "options": [
+      "De ramas y barro.",
+      "De pasto y plumas.",
+      "De papel y lana."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El cuento dice pasto y plumas.",
+      "",
+      "No dice eso."
+     ]
+    },
+    {
+     "id": "L01-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cuántos huevitos vieron los niños?",
+     "why": "El párrafo 2: «tres huevitos celestes».",
+     "options": [
+      "Tres.",
+      "Cinco.",
+      "Dos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El cuento dice tres.",
+      "El cuento dice tres."
+     ]
+    },
+    {
+     "id": "L01-T010-Q3",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué los niños miraban el nido de lejos y en silencio?",
+     "why": "La profesora pidió no tocarlos: los niños cuidaron el nido.",
+     "options": [
+      "Porque no les gustaban los pájaros.",
+      "Porque tenían miedo del árbol.",
+      "Para no molestar a la diuca y sus huevitos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Los miraban cada recreo con interés.",
+      "No dice que tuvieran miedo.",
+      ""
+     ]
+    },
+    {
+     "id": "L01-T010-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué aplaudieron «muy despacito»?",
+     "why": "El párrafo 4 dice: «para no asustarlos».",
+     "options": [
+      "Para no asustar a los pollitos.",
+      "Porque estaban cansados.",
+      "Porque no les gustó."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El texto da otra razón.",
+      "Aplaudieron porque estaban contentos."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [
@@ -603,7 +1352,8 @@
     "Ona come"
    ],
    "Las oraciones empiezan con mayúscula y terminan con punto.",
-   "¿Qué oración está bien escrita?"
+   "¿Qué oración está bien escrita?",
+   ""
   ],
   [
    "queso",
@@ -612,7 +1362,8 @@
     "cueso"
    ],
    "Para el sonido /ke/ escribimos «que».",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Me comí un pan con queso."
   ],
   [
    "perro",
@@ -621,7 +1372,8 @@
     "perrro"
    ],
    "Entre dos vocales, el sonido fuerte de la r se escribe «rr».",
-   "Ona es un ___ juguetón. ¿Qué palabra va?"
+   "Ona es un ___ juguetón. ¿Qué palabra va?",
+   ""
   ],
   [
    "campo",
@@ -630,7 +1382,8 @@
     "cambo"
    ],
    "Antes de p y b se escribe m.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Los caballos corren por el campo."
   ],
   [
    "guitarra",
@@ -639,7 +1392,8 @@
     "guitara"
    ],
    "Para el sonido /gui/ escribimos «gui» y entre vocales «rr».",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Mi tío toca la guitarra."
   ],
   [
    "Chile",
@@ -648,7 +1402,8 @@
     "Chiles"
    ],
    "Los nombres de países empiezan con mayúscula.",
-   "¿Cómo se escribe el nombre de nuestro país?"
+   "¿Cómo se escribe el nombre de nuestro país?",
+   "Yo vivo en Chile."
   ],
   [
    "mariposa",
@@ -657,7 +1412,8 @@
     "marriposa"
    ],
    "Mariposa se escribe con s y una sola r.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Una mariposa se posó en la flor."
   ],
   [
    "llave",
@@ -666,7 +1422,8 @@
     "lave"
    ],
    "Llave se escribe con ll.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Papá abrió la puerta con la llave."
   ],
   [
    "casa",
@@ -675,7 +1432,8 @@
     "caza"
    ],
    "Casa (donde vivimos) se escribe con c y s.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Mi casa tiene un patio grande."
   ],
   [
    "queque",
@@ -684,7 +1442,8 @@
     "quequé"
    ],
    "El sonido /ke/ se escribe «que».",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La abuela hizo un queque de naranja."
   ],
   [
    "quince",
@@ -693,7 +1452,8 @@
     "cuince"
    ],
    "El sonido /ki/ se escribe «qui».",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Mi hermana tiene quince años."
   ],
   [
    "ratón",
@@ -702,7 +1462,8 @@
     "rratón"
    ],
    "Al comienzo de palabra, la r suena fuerte con una sola r.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El ratón se escondió en su cueva."
   ],
   [
    "carro",
@@ -711,7 +1472,8 @@
     "carrro"
    ],
    "Carro lleva rr entre vocales.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Empujé el carro del supermercado."
   ],
   [
    "hombre",
@@ -720,7 +1482,8 @@
     "honbre"
    ],
    "Hombre lleva h y m antes de b.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Un hombre vende helados en la plaza."
   ],
   [
    "tambor",
@@ -729,7 +1492,8 @@
     "tamborr"
    ],
    "Antes de b se escribe m.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Toco el tambor en la banda."
   ],
   [
    "gato",
@@ -738,7 +1502,8 @@
     "gatto"
    ],
    "Ga, go, gu suenan suave con g.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El gato duerme al sol."
   ],
   [
    "gigante",
@@ -747,7 +1512,8 @@
     "guigante"
    ],
    "Gi suena como ji en gigante.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El cuento tiene un gigante bueno."
   ],
   [
    "yate",
@@ -756,7 +1522,8 @@
     "iate"
    ],
    "Yate se escribe con y.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Un yate blanco navega en el mar."
   ],
   [
    "pollito",
@@ -765,7 +1532,8 @@
     "polito"
    ],
    "Pollito se escribe con ll.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El pollito sigue a la gallina."
   ],
   [
    "Sofía",
@@ -774,7 +1542,8 @@
     "Sofia"
    ],
    "Los nombres de personas empiezan con mayúscula.",
-   "¿Cómo se escribe el nombre?"
+   "¿Cómo se escribe el nombre?",
+   "Sofía es mi compañera de banco."
   ],
   [
    "El sol brilla.",
@@ -783,7 +1552,8 @@
     "El sol brilla"
    ],
    "Mayúscula al inicio y punto al final.",
-   "¿Qué oración está bien escrita?"
+   "¿Qué oración está bien escrita?",
+   ""
   ],
   [
    "zapato",
@@ -792,7 +1562,8 @@
     "zapatto"
    ],
    "Zapato se escribe con z.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Se me desató el zapato."
   ],
   [
    "helado",
@@ -801,7 +1572,8 @@
     "jelado"
    ],
    "Helado lleva h al comienzo.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Quiero un helado de frutilla."
   ],
   [
    "vaca",
@@ -810,7 +1582,8 @@
     "vacca"
    ],
    "Vaca (el animal) se escribe con v.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La vaca nos da leche."
   ],
   [
    "burro",
@@ -819,7 +1592,8 @@
     "buro"
    ],
    "Burro se escribe con b y rr.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El burro lleva la carga."
   ],
   [
    "chancho",
@@ -828,7 +1602,8 @@
     "shancho"
    ],
    "Chancho se escribe con ch.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El chancho se revuelca en el barro."
   ]
  ]
 }

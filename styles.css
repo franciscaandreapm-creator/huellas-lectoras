@@ -308,3 +308,10 @@ ol.pasos li{margin:6px 0}
 .topbar{flex-wrap:wrap;row-gap:6px}
 @media (max-width:1320px){.topbar .icon-btn .lbl{display:none}.topbar .icon-btn[data-nav="salir"] .lbl,.topbar .icon-btn[data-nav="contenidos"] .lbl,.topbar .icon-btn[data-nav="ranking"] .lbl{display:inline}}
 .rank tr.yo td{outline:none;background:#e2f7ee}
+
+/* Mis palabras */
+.word-mode p[data-i], .word-mode .text-body{cursor:help}
+.word-mode p[data-i]:hover{background:#fffbe6;border-radius:6px}
+.pal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+.chip.syn{background:#e2f7ee;border-color:#9fe0c4}.chip.ant{background:#ffe9f1;border-color:#ffb3cf}
+[data-wordable] p[data-i]{cursor:help}

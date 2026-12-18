@@ -872,7 +872,8 @@
     "inspetora"
    ],
    "Inspector se escribe con ns y ct.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La inspectora habló con el curso."
   ],
   [
    "policial",
@@ -881,7 +882,8 @@
     "policíal"
    ],
    "Policial se escribe con c y sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Leí un relato policial muy entretenido."
   ],
   [
    "neumático",
@@ -890,7 +892,8 @@
     "nehumático"
    ],
    "Neumático es esdrújula: lleva tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "El neumático estaba pinchado."
   ],
   [
    "huella",
@@ -899,7 +902,8 @@
     "uella"
    ],
    "Las palabras que empiezan con hue llevan h.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Había una huella en el barro."
   ],
   [
    "Según un catastro municipal, viven 3.000 perros.",
@@ -908,7 +912,8 @@
     "Según, un catastro municipal viven 3.000 perros."
    ],
    "Cuando la oración empieza con un complemento largo, va coma antes del verbo principal.",
-   "¿Qué oración está bien puntuada?"
+   "¿Qué oración está bien puntuada?",
+   ""
   ],
   [
    "Señor director:",
@@ -918,7 +923,8 @@
     ""
    ],
    "En las cartas, el saludo va seguido de dos puntos.",
-   "¿Cómo se escribe el saludo de una carta formal?"
+   "¿Cómo se escribe el saludo de una carta formal?",
+   ""
   ],
   [
    "llegó",
@@ -927,7 +933,8 @@
     "llego"
    ],
    "Llegó (pasado) es aguda en vocal: lleva tilde.",
-   "La tía ___ un día antes. ¿Qué palabra va?"
+   "La tía ___ un día antes. ¿Qué palabra va?",
+   ""
   ],
   [
    "abrigo",
@@ -936,7 +943,8 @@
     "abrijo"
    ],
    "Abrigo se escribe con b y g.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Ponte el abrigo, que hace frío."
   ],
   [
    "esconde",
@@ -945,7 +953,8 @@
     "ezconde"
    ],
    "Esconde va sin tilde (grave terminada en vocal).",
-   "Hija, ___ al perro. ¿Qué palabra va?"
+   "Hija, ___ al perro. ¿Qué palabra va?",
+   ""
   ],
   [
    "ahí",
@@ -954,7 +963,8 @@
     "hay"
    ],
    "«Ahí» indica lugar.",
-   "El candado estaba ___, en el suelo. ¿Qué palabra va?"
+   "El candado estaba ___, en el suelo. ¿Qué palabra va?",
+   ""
   ],
   [
    "bicicleta",
@@ -963,7 +973,8 @@
     "vicicleta"
    ],
    "Bicicleta: b inicial y c.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La bicicleta roja desapareció."
   ],
   [
    "investigar",
@@ -972,7 +983,8 @@
     "imvestigar"
    ],
    "Antes de v se escribe n.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La detective decidió investigar el caso."
   ],
   [
    "comedia",
@@ -981,7 +993,8 @@
     "komedia"
    ],
    "Grave terminada en vocal: sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La comedia hizo reír a todo el público."
   ],
   [
    "acotación",
@@ -990,7 +1003,8 @@
     "acotacion"
    ],
    "Acotación: c y tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La acotación indica que el actor entra corriendo."
   ],
   [
    "carcajadas",
@@ -999,7 +1013,8 @@
     "carcajádas"
    ],
    "Grave terminada en s: sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Todos soltaron carcajadas con el chiste."
   ],
   [
    "comunitario",
@@ -1008,7 +1023,8 @@
     "konunitario"
    ],
    "Comunitario: sin tilde.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "Los vecinos cuidan a un perro comunitario."
   ],
   [
    "esterilizar",
@@ -1017,7 +1033,8 @@
     "ezterilizar"
    ],
    "Los verbos en -izar se escriben con z.",
-   "¿Cuál palabra está bien escrita?"
+   "¿Cuál palabra está bien escrita?",
+   "La municipalidad decidió esterilizar a los perros."
   ],
   [
    "vacunado",
@@ -1026,7 +1043,8 @@
     "vacunádo"
    ],
    "Vacuna se escribe con v.",
-   "Un perro esterilizado y ___."
+   "Un perro esterilizado y ___.",
+   ""
   ],
   [
    "echo",
@@ -1035,7 +1053,8 @@
     "ehco"
    ],
    "«Echo» (de echar) va sin h.",
-   "Le ___ la culpa al perro. ¿Qué palabra va?"
+   "Le ___ la culpa al perro. ¿Qué palabra va?",
+   ""
   ],
   [
    "hecho",
@@ -1044,7 +1063,8 @@
     "ecjo"
    ],
    "«Hecho» (de hacer) lleva h.",
-   "Lo que ha ___ la municipalidad es valioso."
+   "Lo que ha ___ la municipalidad es valioso.",
+   ""
   ]
  ]
 }
