@@ -466,6 +466,2026 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L09-T003",
+   "n": 3,
+   "title": "Rima LIII, de Gustavo Adolfo Bécquer",
+   "type": "Poesía romántica",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Gustavo Adolfo Bécquer (Sevilla, 1836-1870) es uno de los poetas más importantes del Romanticismo español. Sus «Rimas», publicadas después de su muerte, expresan el amor, la soledad y el desengaño con un lenguaje sencillo y musical.",
+    {
+     "type": "verse",
+     "text": "Volverán las oscuras golondrinas\nen tu balcón sus nidos a colgar,\ny otra vez con el ala a sus cristales\njugando llamarán."
+    },
+    {
+     "type": "verse",
+     "text": "Pero aquellas que el vuelo refrenaban\ntu hermosura y mi dicha a contemplar,\naquellas que aprendieron nuestros nombres…\n¡esas… no volverán!"
+    },
+    {
+     "type": "verse",
+     "text": "Volverán las tupidas madreselvas\nde tu jardín las tapias a escalar,\ny otra vez a la tarde aún más hermosas\nsus flores se abrirán."
+    },
+    {
+     "type": "verse",
+     "text": "Pero aquellas cuajadas de rocío\ncuyas gotas mirábamos temblar\ny caer como lágrimas del día…\n¡esas… no volverán!"
+    },
+    {
+     "type": "verse",
+     "text": "Volverán del amor en tus oídos\nlas palabras ardientes a sonar;\ntu corazón de su profundo sueño\ntal vez despertará."
+    },
+    {
+     "type": "verse",
+     "text": "Pero mudo y absorto y de rodillas,\ncomo se adora a Dios ante su altar,\ncomo yo te he querido…, desengáñate,\n¡así… no te querrán!"
+    }
+   ],
+   "glossary": [
+    [
+     "refrenar",
+     "contener, detener un impulso"
+    ],
+    [
+     "madreselva",
+     "planta trepadora de flores olorosas"
+    ],
+    [
+     "tapia",
+     "muro o pared que rodea un terreno"
+    ],
+    [
+     "absorto",
+     "completamente concentrado en algo"
+    ],
+    [
+     "desengañarse",
+     "reconocer la verdad y abandonar una ilusión"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L09-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué harán las golondrinas, según la primera estrofa?",
+     "why": "Primera estrofa: «Volverán… en tu balcón sus nidos a colgar».",
+     "options": [
+      "Volverán a colgar sus nidos en el balcón.",
+      "Aprenderán los nombres de los amantes.",
+      "Se irán para siempre del jardín.",
+      "Romperán los cristales del balcón."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso lo hicieron «aquellas» del pasado.",
+      "Dice que volverán.",
+      "Llamarán jugando con el ala."
+     ]
+    },
+    {
+     "id": "L09-T003-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuándo se publicaron las «Rimas» de Bécquer?",
+     "why": "La introducción lo indica.",
+     "options": [
+      "Antes de que comenzara el Romanticismo.",
+      "En 1836.",
+      "Cuando tenía veinte años.",
+      "Después de su muerte."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una obra romántica.",
+      "Es el año de su nacimiento.",
+      "No se indica.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T003-Q3",
+     "skill": "interpretar",
+     "task": "estructura",
+     "stem": "¿Cómo está organizado el poema?",
+     "why": "Cada «Volverán…» se opone a un «Pero… ¡no volverán!».",
+     "options": [
+      "En parejas de estrofas: una dice lo que volverá y la siguiente lo que no volverá.",
+      "En una sola estrofa que narra una historia.",
+      "En preguntas y respuestas entre dos personas.",
+      "En orden cronológico desde la infancia del poeta."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Tiene seis estrofas.",
+      "Habla solo el yo lírico.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L09-T003-Q4",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 3,
+     "stem": "¿Qué contraste central plantea el poema?",
+     "why": "Golondrinas y flores vuelven; el momento compartido, no.",
+     "options": [
+      "La riqueza frente a la pobreza.",
+      "El día frente a la noche.",
+      "Lo que se repite en la naturaleza frente a lo irrepetible de un amor vivido.",
+      "La ciudad frente al campo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No aparece.",
+      "No es el contraste central.",
+      "",
+      "No aparece."
+     ]
+    },
+    {
+     "id": "L09-T003-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué significa que las gotas de rocío caían «como lágrimas del día»?",
+     "why": "Comparación y personificación del día.",
+     "options": [
+      "Que esa mañana estaba lloviendo fuerte.",
+      "Que el día terminaba muy temprano.",
+      "Que la naturaleza parece compartir la emoción y la melancolía de los amantes.",
+      "Que las flores estaban secas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es una comparación poética.",
+      "No es el sentido.",
+      "",
+      "Estaban cuajadas de rocío."
+     ]
+    },
+    {
+     "id": "L09-T003-Q6",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "para": 7,
+     "stem": "¿A quién se dirige el hablante lírico?",
+     "why": "El «tú» es la amada perdida.",
+     "options": [
+      "A sus lectores en general.",
+      "A las golondrinas.",
+      "A Dios.",
+      "A la persona amada que lo dejó."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Usa «tu balcón», «tu corazón».",
+      "Habla de ellas, no les habla.",
+      "Lo menciona en una comparación.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T003-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 6,
+     "stem": "¿Qué sugiere la estrofa 5 sobre el futuro de la persona amada?",
+     "why": "«Volverán del amor… las palabras ardientes».",
+     "options": [
+      "Que podrá volver a enamorarse y recibir palabras de amor.",
+      "Que olvidará a todas las personas.",
+      "Que volverá con el hablante.",
+      "Que nunca volverá a enamorarse."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es lo que se sugiere.",
+      "No lo dice.",
+      "Dice «tal vez despertará»."
+     ]
+    },
+    {
+     "id": "L09-T003-Q8",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 7,
+     "stem": "¿Qué afirma el hablante en la última estrofa?",
+     "why": "«como yo te he querido… ¡así… no te querrán!».",
+     "options": [
+      "Que nadie la amará con la entrega y devoción con que él la amó.",
+      "Que ella nunca lo amó.",
+      "Que el amor es un engaño.",
+      "Que él también volverá a amar."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo afirma.",
+      "Afirma la singularidad de su amor.",
+      "Habla del amor que ella recibirá."
+     ]
+    },
+    {
+     "id": "L09-T003-Q9",
+     "skill": "evaluar",
+     "task": "genero",
+     "para": 1,
+     "stem": "¿Qué rasgo del Romanticismo se observa en el poema?",
+     "why": "El yo lírico expresa emociones con intensidad.",
+     "options": [
+      "El humor y la sátira social.",
+      "La descripción objetiva de datos científicos.",
+      "La expresión intensa de los sentimientos personales y del dolor amoroso.",
+      "La defensa de una tesis con argumentos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El tono es melancólico.",
+      "Es subjetivo.",
+      "",
+      "Es lírico."
+     ]
+    },
+    {
+     "id": "L09-T003-Q10",
+     "skill": "evaluar",
+     "task": "recursos",
+     "stem": "¿Qué efecto tiene la repetición de «Volverán» y «¡no volverán!»?",
+     "why": "La anáfora y el estribillo intensifican el contraste.",
+     "options": [
+      "Hace el poema más alegre.",
+      "Indica que el poeta olvidó lo que había escrito.",
+      "Crea musicalidad y refuerza la idea de pérdida irreparable.",
+      "Enumera los meses del año."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El efecto es melancólico.",
+      "Es intencional.",
+      "",
+      "No es una enumeración temporal."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L09-T004",
+   "n": 4,
+   "title": "Antígona (escena adaptada)",
+   "type": "Tragedia",
+   "genre": "dramático",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Contexto: En la tragedia de Sófocles (siglo V a. C.), los hermanos Eteocles y Polinices mueren peleando entre sí por el trono de Tebas. El nuevo rey, Creonte, ordena honrar a Eteocles y dejar el cuerpo de Polinices sin sepultura, como castigo por haber atacado la ciudad. Antígona, hermana de ambos, decide enterrarlo. Esta es una adaptación libre de su enfrentamiento con el rey.",
+    "CREONTE: — ¿Conocías mi orden? ¿Sabías que estaba prohibido dar sepultura a Polinices?",
+    "ANTÍGONA: — La conocía. ¿Cómo no conocerla, si la pregonaron por toda la ciudad?",
+    "CREONTE: — ¿Y aun así te atreviste a desobedecer la ley?",
+    "ANTÍGONA: — No fue Zeus quien dictó esa orden, ni la justicia de los dioses. No creí que tus decretos, siendo tú un mortal, pudieran estar por encima de las leyes no escritas e inquebrantables de los dioses, que no son de hoy ni de ayer, sino de siempre. Sabía que iba a morir algún día, aunque tú no lo hubieras ordenado. Si muero antes de tiempo, lo considero una ganancia. Pero si hubiera dejado insepulto al hijo de mi madre, eso sí me habría dolido.",
+    "CREONTE: — Los espíritus más obstinados son los que primero se quiebran. El hierro más duro, endurecido al fuego, es el que más fácilmente se rompe. Esta muchacha ya fue insolente al violar la ley; ahora lo es por segunda vez al jactarse de ello.",
+    "ANTÍGONA: — ¿Quieres algo más que matarme?",
+    "CREONTE: — Nada más. Con eso me basta.",
+    "ANTÍGONA: — ¿Entonces por qué esperas? Ninguna de tus palabras me agrada, ni podrá agradarme. Y, sin embargo, ¿qué gloria más grande podría obtener que la de haber dado sepultura a mi hermano? Todos estos que nos escuchan dirían que lo apruebo, si el miedo no les cerrara la boca.",
+    "CREONTE: — Tú eres la única de los tebanos que lo ve así.",
+    "ANTÍGONA: — También ellos lo ven, pero ante ti callan.",
+    "CREONTE: — Un enemigo nunca es un amigo, ni siquiera después de muerto.",
+    "ANTÍGONA: — No nací para compartir el odio, sino el amor."
+   ],
+   "glossary": [
+    [
+     "tragedia",
+     "obra teatral en que el protagonista enfrenta un conflicto que lo lleva a un destino fatal"
+    ],
+    [
+     "decreto",
+     "orden o decisión de una autoridad"
+    ],
+    [
+     "insepulto",
+     "que no ha sido enterrado"
+    ],
+    [
+     "obstinado",
+     "que mantiene su idea con terquedad"
+    ],
+    [
+     "jactarse",
+     "presumir de algo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L09-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué ordenó Creonte respecto de Polinices?",
+     "why": "El contexto lo explica.",
+     "options": [
+      "Enterrarlo con honores.",
+      "Nombrarlo heredero del trono.",
+      "Dejar su cuerpo sin sepultura.",
+      "Desterrarlo de Tebas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso ordenó para Eteocles.",
+      "No es así.",
+      "",
+      "Ya estaba muerto."
+     ]
+    },
+    {
+     "id": "L09-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Sabía Antígona que estaba prohibido enterrar a su hermano?",
+     "why": "«La conocía… la pregonaron por toda la ciudad».",
+     "options": [
+      "Lo supo después de enterrarlo.",
+      "Sí, porque la orden se pregonó por toda la ciudad.",
+      "Solo lo sospechaba.",
+      "No, nadie se lo había dicho."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La conocía antes.",
+      "",
+      "Lo sabía con certeza.",
+      "Ella dice que la conocía."
+     ]
+    },
+    {
+     "id": "L09-T004-Q3",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 5,
+     "stem": "¿Qué argumento usa Antígona para justificar su desobediencia?",
+     "why": "Opone las «leyes no escritas» al decreto del rey.",
+     "options": [
+      "Polinices era inocente del ataque.",
+      "Las leyes eternas de los dioses están por encima de los decretos de un mortal.",
+      "La ley de Creonte nunca fue publicada.",
+      "Ella también quería ser reina."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No argumenta eso.",
+      "",
+      "Sí fue publicada.",
+      "No es su motivo."
+     ]
+    },
+    {
+     "id": "L09-T004-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 6,
+     "stem": "¿Qué quiere decir Creonte con la imagen del «hierro más duro» que se rompe?",
+     "why": "Compara la obstinación con un hierro rígido que se quiebra.",
+     "options": [
+      "Que Antígona trabaja como herrera.",
+      "Que las armas de Tebas son frágiles.",
+      "Que la terquedad extrema termina por destruir a quien la tiene.",
+      "Que él mismo es débil."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es una metáfora.",
+      "No habla de armas.",
+      "",
+      "Se refiere a Antígona."
+     ]
+    },
+    {
+     "id": "L09-T004-Q5",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 9,
+     "stem": "¿Qué rasgo de Antígona se evidencia en sus respuestas?",
+     "why": "«¿qué gloria más grande…?».",
+     "options": [
+      "Indiferencia hacia su hermano.",
+      "Arrepentimiento y deseo de pedir perdón.",
+      "Cobardía ante el rey.",
+      "Firmeza en sus convicciones aun frente a la muerte."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo hace por amor a él.",
+      "No se arrepiente.",
+      "Lo enfrenta abiertamente.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T004-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 9,
+     "stem": "¿Qué insinúa Antígona sobre los ciudadanos de Tebas?",
+     "why": "«si el miedo no les cerrara la boca».",
+     "options": [
+      "Que la apoyan en silencio, pero tienen miedo del rey.",
+      "Que todos están de acuerdo con Creonte.",
+      "Que no saben lo que ocurrió.",
+      "Que quieren castigarla también."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Dice lo contrario.",
+      "Lo saben.",
+      "No lo insinúa."
+     ]
+    },
+    {
+     "id": "L09-T004-Q7",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 12,
+     "stem": "¿Qué oposición de valores muestran las dos últimas intervenciones?",
+     "why": "«Un enemigo nunca es un amigo» / «No nací para compartir el odio».",
+     "options": [
+      "La juventud frente a la vejez.",
+      "La riqueza de Creonte frente a la pobreza de Antígona.",
+      "El odio político de Creonte frente al amor familiar de Antígona.",
+      "La guerra frente al comercio."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el foco.",
+      "No es el tema.",
+      "",
+      "No es el tema."
+     ]
+    },
+    {
+     "id": "L09-T004-Q8",
+     "skill": "interpretar",
+     "task": "genero",
+     "para": 1,
+     "stem": "¿Por qué esta obra es una tragedia?",
+     "why": "Antígona elige una acción que la lleva a la muerte.",
+     "options": [
+      "Porque termina con una boda.",
+      "Porque está escrita como noticia.",
+      "Porque la protagonista enfrenta un conflicto entre deberes que la conduce a un destino fatal.",
+      "Porque busca hacer reír al público."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es así.",
+      "Es teatro.",
+      "",
+      "Es un conflicto grave."
+     ]
+    },
+    {
+     "id": "L09-T004-Q9",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué dilema planteado por la obra sigue vigente hoy?",
+     "why": "Ley humana frente a conciencia moral.",
+     "options": [
+      "Si es mejor vivir en Tebas o en Atenas.",
+      "Si hay que construir ciudades amuralladas.",
+      "Si los reyes deben usar coronas.",
+      "Si es legítimo desobedecer una ley cuando se considera injusta."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el dilema.",
+      "No es el dilema.",
+      "No es el dilema.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T004-Q10",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 6,
+     "stem": "¿Qué postura representa Creonte?",
+     "why": "Insiste en la ley violada y la insolencia.",
+     "options": [
+      "La obediencia a los dioses.",
+      "La defensa de los derechos de los muertos.",
+      "La libertad individual por sobre todo.",
+      "El respeto absoluto a la ley y la autoridad del Estado."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Antígona invoca a los dioses.",
+      "Es la postura de Antígona.",
+      "Es lo contrario.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L09-T005",
+   "n": 5,
+   "title": "El primer día en el liceo nuevo",
+   "type": "Narración",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Bastián llegó a Coyhaique en marzo, con una maleta, una mochila y la certeza de que iba a odiar todo. Su mamá había conseguido trabajo en el hospital regional, y la decisión se tomó en tres semanas: adiós a Santiago, a sus amigos de siempre, a la cancha del pasaje donde había aprendido a jugar.",
+    "El primer día en el liceo, el profesor jefe lo presentó frente al curso. —Bastián viene de Santiago —dijo—. Espero que lo hagan sentir en casa. Alguien en la última fila murmuró: «santiaguino», y varios se rieron. Bastián sintió que la palabra le caía como una piedra en el estómago.",
+    "Durante la primera semana comió solo en el recreo, con los audífonos puestos aunque no escuchara nada. Escribía mensajes largos a sus amigos de Santiago, que respondían con emojis y, cada día, un poco más tarde. Sentía que su vida anterior se alejaba como una micro que uno no alcanza.",
+    "El jueves, en clase de Educación Física, el profesor armó equipos de fútbol. Nadie lo eligió hasta el final. Pero en el segundo tiempo, cuando el partido estaba empatado, la pelota le llegó en la mitad de la cancha. No lo pensó: hizo la misma jugada que había practicado mil veces en el pasaje, una pausa, un amague, y un pase largo al compañero que corría solo por la derecha. Gol.",
+    "El que había hecho el gol era Kevin, el de la última fila. Corrió hacia Bastián y, en lugar de abrazarlo, le dio un golpe en el hombro. —Oye, santiaguino —dijo, sonriendo—. ¿Dónde aprendiste eso?",
+    "Esta vez la palabra no pesó. Sonaba distinta, casi como un apodo.",
+    "Esa tarde, Kevin lo invitó a jugar en la cancha de su población. Bastián dudó, pensó en sus amigos de Santiago, en la cancha del pasaje. Luego pensó que quizás no se trataba de reemplazar lo que había perdido, sino de agregar algo nuevo. Dijo que sí.",
+    "Mientras caminaban, comenzó a nevar. Era la primera vez que Bastián veía la nieve caer de verdad. Kevin se rió de su cara de asombro. —Ya te vas a acostumbrar —dijo. Y por primera vez desde que llegó, Bastián pensó que tal vez tenía razón."
+   ],
+   "glossary": [
+    [
+     "amague",
+     "movimiento con que se finge hacer algo para engañar al rival"
+    ],
+    [
+     "población",
+     "barrio, especialmente de viviendas populares"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L09-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué Bastián se mudó a Coyhaique?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "Porque su papá vivía allí.",
+      "Porque su mamá consiguió trabajo en el hospital regional.",
+      "Porque lo cambiaron de liceo por mala conducta.",
+      "Porque quería jugar fútbol en el sur."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No se dice.",
+      "No quería mudarse."
+     ]
+    },
+    {
+     "id": "L09-T005-Q2",
+     "skill": "localizar",
+     "task": "secuencia",
+     "para": 4,
+     "stem": "¿Qué hizo Bastián en el partido de fútbol?",
+     "why": "El párrafo 4 lo cuenta.",
+     "options": [
+      "No tocó la pelota.",
+      "Hizo un gol después de un amague.",
+      "Dio un pase largo a Kevin, que hizo el gol.",
+      "Se lesionó en el segundo tiempo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La pelota le llegó.",
+      "Dio un pase; el gol fue de Kevin.",
+      "",
+      "No ocurre."
+     ]
+    },
+    {
+     "id": "L09-T005-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué expresa la comparación «le caía como una piedra en el estómago»?",
+     "why": "La palabra «santiaguino» lo hizo sentir excluido.",
+     "options": [
+      "Que tenía hambre.",
+      "El malestar y la incomodidad de sentirse rechazado.",
+      "Que había comido algo pesado.",
+      "Que estaba feliz de ser reconocido."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el sentido.",
+      "",
+      "Es una comparación.",
+      "Sintió rechazo."
+     ]
+    },
+    {
+     "id": "L09-T005-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué significa que su vida anterior se alejaba «como una micro que uno no alcanza»?",
+     "why": "Los mensajes de respuesta llegaban cada vez más tarde.",
+     "options": [
+      "Que quería volver a Santiago en micro.",
+      "Que había perdido la micro al colegio.",
+      "Que sus amigos se habían mudado.",
+      "Que sentía que perdía el contacto con su pasado sin poder evitarlo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el sentido.",
+      "Es una comparación.",
+      "Siguen en Santiago.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T005-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué Bastián usaba audífonos «aunque no escuchara nada»?",
+     "why": "Es una forma de aislarse y disimular la soledad.",
+     "options": [
+      "Para protegerse y aparentar que no le importaba estar solo.",
+      "Porque se le había descargado el celular.",
+      "Para escuchar las clases grabadas.",
+      "Porque no le gustaba la música del sur."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se dice.",
+      "No escuchaba nada.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L09-T005-Q6",
+     "skill": "interpretar",
+     "task": "cambio_personaje",
+     "para": 6,
+     "stem": "¿Por qué la palabra «santiaguino» «no pesó» la segunda vez?",
+     "why": "El tono y el contexto cambian el sentido de la palabra.",
+     "options": [
+      "Porque el profesor prohibió burlarse.",
+      "Porque Kevin la usó con complicidad y reconocimiento, no como burla.",
+      "Porque Kevin se la dijo en otro idioma.",
+      "Porque Bastián no la escuchó."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No ocurre.",
+      "",
+      "No es así.",
+      "La escuchó."
+     ]
+    },
+    {
+     "id": "L09-T005-Q7",
+     "skill": "interpretar",
+     "task": "tema",
+     "para": 7,
+     "stem": "¿Qué idea importante descubre Bastián en el párrafo 7?",
+     "why": "«no se trataba de reemplazar… sino de agregar algo nuevo».",
+     "options": [
+      "Que el fútbol es lo único importante.",
+      "Que volverá pronto a Santiago.",
+      "Que adaptarse no es reemplazar el pasado, sino sumar experiencias nuevas.",
+      "Que debe olvidar a sus amigos de Santiago."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es más amplio.",
+      "No se menciona.",
+      "",
+      "No se trata de reemplazar."
+     ]
+    },
+    {
+     "id": "L09-T005-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 8,
+     "stem": "¿Qué simboliza la nieve en el último párrafo?",
+     "why": "Ve la nieve «por primera vez», como su nueva vida.",
+     "options": [
+      "La tristeza definitiva de Bastián.",
+      "Un peligro para el camino.",
+      "El comienzo de una etapa nueva que empieza a aceptar.",
+      "El frío que lo hace querer irse."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Piensa que «tal vez tenía razón».",
+      "No se presenta así.",
+      "",
+      "El tono es esperanzador."
+     ]
+    },
+    {
+     "id": "L09-T005-Q9",
+     "skill": "evaluar",
+     "task": "narrador",
+     "para": 1,
+     "stem": "¿Qué tipo de narrador presenta la historia?",
+     "why": "Accede a sus emociones: narrador omnisciente o de conocimiento relativo.",
+     "options": [
+      "Un narrador en tercera persona que conoce los pensamientos de Bastián.",
+      "Bastián, en primera persona.",
+      "Kevin, como protagonista.",
+      "Un narrador que solo describe lo que se ve, sin pensamientos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Se usa «él», no «yo».",
+      "No narra Kevin.",
+      "Conoce lo que siente Bastián."
+     ]
+    },
+    {
+     "id": "L09-T005-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué juicio sobre el cuento está mejor fundamentado?",
+     "why": "Un pase y una invitación cambian el sentido de la palabra y del lugar.",
+     "options": [
+      "Defiende que es mejor no cambiarse nunca de colegio.",
+      "Critica a los habitantes de Coyhaique por ser crueles.",
+      "Es poco creíble porque nadie se muda de ciudad.",
+      "Muestra de forma verosímil cómo un gesto pequeño puede cambiar la experiencia de pertenecer."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El final es esperanzador.",
+      "Kevin lo integra.",
+      "Es una situación común.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L09-T006",
+   "n": 6,
+   "title": "Discurso: «Que nuestra voz no se apague»",
+   "type": "Discurso argumentativo",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Discurso pronunciado por la presidenta del centro de estudiantes de un liceo de Temuco en la ceremonia de inicio del año escolar.",
+    "Buenos días, directora, profesores, asistentes de la educación, apoderados y, sobre todo, compañeras y compañeros.",
+    "Este año quiero hablarles de algo que muchas veces damos por perdido antes de intentarlo: nuestra capacidad de cambiar las cosas. Escucho con frecuencia frases como «da lo mismo votar en el centro de alumnos», «nadie nos va a pescar» o «siempre ha sido así». Hoy les propongo lo contrario: que la participación estudiantil no es un trámite, sino una herramienta real.",
+    "Lo digo con hechos. El año pasado, cuando reclamamos porque los baños del segundo piso llevaban meses sin funcionar, no nos quedamos en la queja. Hicimos un catastro, sacamos fotografías, presentamos una carta formal con más de cuatrocientas firmas y pedimos una reunión. Tres meses después, los baños estaban reparados. No fue magia: fue organización.",
+    "Alguno dirá que eso es poca cosa. Pero los grandes cambios casi siempre empiezan así. La historia de Chile está llena de ejemplos en que la voz de los estudiantes, organizada y respetuosa, logró poner temas importantes en la discusión pública. No tenemos que esperar a ser adultos para ser ciudadanos: ya lo somos.",
+    "Participar, eso sí, implica responsabilidades. Significa informarse antes de opinar, escuchar a quienes piensan distinto y proponer soluciones, no solo críticas. Significa también cuidar el tono: podemos ser firmes sin ser agresivos. La convivencia en nuestro liceo depende de que todos, estudiantes y adultos, nos tratemos con respeto.",
+    "Por eso los invito a tres compromisos concretos para este año: asistir a las asambleas de curso, presentar al menos una propuesta por curso al consejo escolar y evaluar juntos, en diciembre, qué logramos y qué no.",
+    "Compañeras y compañeros: el liceo no es solo el lugar donde venimos a aprender; también es el lugar donde aprendemos a convivir y a decidir. Que nuestra voz no se apague. Muchas gracias."
+   ],
+   "glossary": [
+    [
+     "catastro",
+     "registro detallado de algo, como un inventario de problemas"
+    ],
+    [
+     "consejo escolar",
+     "instancia donde representantes de la comunidad educativa discuten temas del establecimiento"
+    ],
+    [
+     "ciudadano",
+     "persona que forma parte de una comunidad política, con derechos y deberes"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L09-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿En qué ocasión se pronuncia el discurso?",
+     "why": "El texto introductorio lo indica.",
+     "options": [
+      "En la ceremonia de inicio del año escolar.",
+      "En una marcha estudiantil.",
+      "En una reunión de apoderados.",
+      "En la licenciatura de cuarto medio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es en una ceremonia.",
+      "Es una ceremonia del liceo.",
+      "Es al inicio del año."
+     ]
+    },
+    {
+     "id": "L09-T006-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué hicieron los estudiantes para lograr la reparación de los baños?",
+     "why": "El párrafo 4 enumera las acciones.",
+     "options": [
+      "Una toma del liceo.",
+      "Reparar ellos mismos los baños.",
+      "Un catastro, fotografías, una carta con firmas y una solicitud de reunión.",
+      "Una campaña en redes sociales."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "Fueron reparados por el liceo.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L09-T006-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 7,
+     "stem": "¿Cuántos compromisos concretos propone la oradora?",
+     "why": "Asambleas, propuestas y evaluación en diciembre.",
+     "options": [
+      "Cinco.",
+      "Tres.",
+      "Cuatro.",
+      "Dos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Propone tres.",
+      "",
+      "Propone tres.",
+      "Propone tres."
+     ]
+    },
+    {
+     "id": "L09-T006-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 3,
+     "stem": "¿Cuál es la tesis del discurso?",
+     "why": "«la participación estudiantil no es un trámite, sino una herramienta real».",
+     "options": [
+      "Los estudiantes no son ciudadanos.",
+      "La participación estudiantil es una herramienta real para cambiar las cosas.",
+      "Votar en el centro de alumnos da lo mismo.",
+      "Los baños del liceo deben arreglarse."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Afirma que sí lo son.",
+      "",
+      "Es la idea que rebate.",
+      "Es un ejemplo."
+     ]
+    },
+    {
+     "id": "L09-T006-Q5",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 4,
+     "stem": "¿Qué tipo de argumento usa en el párrafo 4?",
+     "why": "«Lo digo con hechos» introduce el caso de los baños.",
+     "options": [
+      "Una estadística nacional.",
+      "Un ejemplo concreto de una experiencia exitosa.",
+      "Un argumento de autoridad religiosa.",
+      "Una cita de un experto."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No hay estadística.",
+      "",
+      "No aparece.",
+      "No cita expertos."
+     ]
+    },
+    {
+     "id": "L09-T006-Q6",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Cómo responde la oradora a quien diga que arreglar baños es «poca cosa»?",
+     "why": "«los grandes cambios casi siempre empiezan así».",
+     "options": [
+      "Reconoce que tiene razón y cambia de tema.",
+      "Afirma que los grandes cambios empiezan con acciones pequeñas.",
+      "Lo descalifica personalmente.",
+      "Dice que los baños eran lo más importante del país."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo reconoce.",
+      "",
+      "No hay ataque personal.",
+      "No exagera así."
+     ]
+    },
+    {
+     "id": "L09-T006-Q7",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 6,
+     "stem": "¿Qué función cumple el párrafo 6 en el discurso?",
+     "why": "«Participar, eso sí, implica responsabilidades».",
+     "options": [
+      "Contar la historia del liceo.",
+      "Despedirse del público.",
+      "Matizar la propuesta señalando las responsabilidades que implica participar.",
+      "Criticar a los profesores."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es su contenido.",
+      "Eso ocurre al final.",
+      "",
+      "Pide respeto mutuo."
+     ]
+    },
+    {
+     "id": "L09-T006-Q8",
+     "skill": "interpretar",
+     "task": "recursos",
+     "para": 2,
+     "stem": "¿Por qué la oradora saluda a cada grupo de la comunidad educativa?",
+     "why": "Es una fórmula del discurso público que crea vínculo.",
+     "options": [
+      "Para indicar que el discurso es solo para adultos.",
+      "Para reconocer a todos los presentes y generar cercanía con la audiencia.",
+      "Para pedirles dinero.",
+      "Porque no sabe quiénes están."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Destaca a los estudiantes.",
+      "",
+      "No es el propósito.",
+      "Los nombra a todos."
+     ]
+    },
+    {
+     "id": "L09-T006-Q9",
+     "skill": "evaluar",
+     "task": "estructura",
+     "stem": "¿Qué estructura sigue el discurso?",
+     "why": "Estructura argumentativa con llamado a la acción.",
+     "options": [
+      "Solo una enumeración de reglas del liceo.",
+      "Introducción, nudo y desenlace con personajes.",
+      "Saludo, tesis, argumentos con ejemplo, responsabilidades, propuesta concreta y cierre.",
+      "Preguntas sin respuesta de principio a fin."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Argumenta.",
+      "No es un cuento.",
+      "",
+      "Responde y propone."
+     ]
+    },
+    {
+     "id": "L09-T006-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 7,
+     "stem": "¿Por qué los compromisos del párrafo 7 fortalecen el discurso?",
+     "why": "Un llamado concreto aumenta la eficacia persuasiva.",
+     "options": [
+      "Porque reemplazan todos los argumentos anteriores.",
+      "Porque transforman la idea general en acciones posibles de cumplir y evaluar.",
+      "Porque son obligatorios por ley.",
+      "Porque solo dependen de la directora."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Los complementan.",
+      "",
+      "No lo son.",
+      "Dependen de los cursos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L09-T007",
+   "n": 7,
+   "title": "Ensayo: el derecho a equivocarse",
+   "type": "Ensayo",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Desde pequeños aprendemos que equivocarse es malo. El error se marca con rojo, se descuenta en la nota y, a veces, provoca la risa de los compañeros. No es extraño que muchos estudiantes prefieran no levantar la mano antes que arriesgarse a decir algo incorrecto. Sin embargo, me pregunto si no estamos enseñando, sin querer, a temer justamente aquello que nos permite aprender.",
+    "La historia de la ciencia está llena de errores fecundos. Alexander Fleming descubrió la penicilina porque olvidó limpiar unas placas de cultivo antes de irse de vacaciones; al volver, notó que un hongo había matado a las bacterias. Thomas Edison, según una frase que se le atribuye, decía que no había fracasado mil veces, sino que había encontrado mil maneras de no hacer una ampolleta. Más allá de si la cita es exacta, la idea es poderosa: cada error descarta un camino y acerca la solución.",
+    "La psicología también ofrece pistas. Investigaciones sobre la llamada «mentalidad de crecimiento» sugieren que las personas que entienden la inteligencia como algo que se desarrolla con esfuerzo enfrentan mejor los desafíos que quienes la consideran un rasgo fijo. Para las primeras, un error es información; para las segundas, una amenaza a su identidad.",
+    "Podría objetarse que no todos los errores son inofensivos. Un cirujano o un piloto no pueden «aprender equivocándose» a costa de vidas humanas. Es cierto. Pero precisamente por eso esas profesiones entrenan con simuladores, analizan cada falla y promueven que se informen los errores sin castigo, para corregirlos antes de que causen daño. La lección no es celebrar el error, sino crear espacios seguros donde se pueda cometer y analizar.",
+    "¿Qué significaría esto en un liceo? Tal vez evaluar no solo la respuesta final, sino también el proceso. Tal vez dar la oportunidad de corregir una prueba y explicar qué se aprendió. Tal vez que los profesores también muestren sus propios errores, para que los estudiantes vean que equivocarse es parte de pensar.",
+    "No propongo eliminar las notas ni bajar las exigencias. Propongo algo más difícil: cambiar la manera en que miramos el error. Porque una persona que tiene miedo de equivocarse rara vez se atreve a intentar algo nuevo. Y sin intentos, no hay descubrimientos."
+   ],
+   "glossary": [
+    [
+     "fecundo",
+     "que produce buenos resultados o da origen a algo"
+    ],
+    [
+     "penicilina",
+     "primer antibiótico, sustancia que mata bacterias"
+    ],
+    [
+     "mentalidad de crecimiento",
+     "creencia de que las habilidades pueden mejorar con esfuerzo y práctica"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L09-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cómo descubrió Fleming la penicilina, según el ensayo?",
+     "why": "El párrafo 2 lo cuenta.",
+     "options": [
+      "Al trabajar como cirujano.",
+      "Al notar que un hongo había matado a las bacterias en placas que olvidó limpiar.",
+      "Al estudiar ampolletas eléctricas.",
+      "Al leer un libro de psicología."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se dice.",
+      "",
+      "Eso se asocia a Edison.",
+      "No es lo que dice el texto."
+     ]
+    },
+    {
+     "id": "L09-T007-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿Qué hacen las profesiones de alto riesgo para aprender de los errores?",
+     "why": "El párrafo 4 lo describe.",
+     "options": [
+      "Ignoran los errores pequeños.",
+      "Despiden a quienes se equivocan.",
+      "Prohíben hablar de los errores.",
+      "Entrenan con simuladores, analizan las fallas y promueven informarlas sin castigo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Analizan cada falla.",
+      "No es lo que dice el texto.",
+      "Promueven informarlos.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T007-Q3",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 1,
+     "stem": "¿Cuál es la tesis del ensayo?",
+     "why": "Se plantea en el párrafo 1 y se precisa en el 4 y el 6.",
+     "options": [
+      "El error es parte del aprendizaje y debe abordarse en espacios seguros en vez de temerse.",
+      "Hay que eliminar las notas en los liceos.",
+      "Equivocarse siempre es bueno.",
+      "La ciencia avanza solo por casualidad."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Dice que no lo propone.",
+      "El autor matiza esa idea.",
+      "No lo afirma."
+     ]
+    },
+    {
+     "id": "L09-T007-Q4",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 3,
+     "stem": "¿Qué aporta el párrafo 3 a la argumentación?",
+     "why": "Introduce la «mentalidad de crecimiento».",
+     "options": [
+      "Un ejemplo histórico de la ciencia.",
+      "Una propuesta para el liceo.",
+      "Respaldo desde la psicología sobre cómo la forma de entender la inteligencia influye en el error.",
+      "Una objeción al planteamiento."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso está en el párrafo 2.",
+      "Eso está en el párrafo 5.",
+      "",
+      "Eso está en el párrafo 4."
+     ]
+    },
+    {
+     "id": "L09-T007-Q5",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 4,
+     "stem": "¿Cómo maneja el autor la objeción sobre cirujanos y pilotos?",
+     "why": "«Es cierto. Pero precisamente por eso…».",
+     "options": [
+      "Cambia su postura y concluye que el error es siempre malo.",
+      "La ignora y cambia de tema.",
+      "La acepta y la usa para precisar su tesis: se necesitan espacios seguros para equivocarse.",
+      "La rechaza diciendo que los cirujanos nunca se equivocan."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Mantiene su postura.",
+      "La responde.",
+      "",
+      "No dice eso."
+     ]
+    },
+    {
+     "id": "L09-T007-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Por qué el autor aclara «Más allá de si la cita es exacta»?",
+     "why": "Muestra rigor al usar fuentes.",
+     "options": [
+      "Porque cree que Edison nunca existió.",
+      "Porque la cita es de Fleming.",
+      "Porque quiere burlarse de Edison.",
+      "Porque reconoce que la frase atribuida a Edison podría no ser textual, pero le importa la idea."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el sentido.",
+      "Se atribuye a Edison.",
+      "Valora la idea.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T007-Q7",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 3,
+     "stem": "¿Qué diferencia establece el texto entre los dos tipos de mentalidad?",
+     "why": "El párrafo 3 lo plantea.",
+     "options": [
+      "Para una, el error es información; para la otra, una amenaza a la identidad.",
+      "Ambas reaccionan igual ante el error.",
+      "Una es para científicos y la otra para estudiantes.",
+      "Una evita el esfuerzo y la otra evita los desafíos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Reaccionan distinto.",
+      "No es la diferencia.",
+      "No es lo que dice."
+     ]
+    },
+    {
+     "id": "L09-T007-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 5,
+     "stem": "¿Qué función cumple el párrafo 5?",
+     "why": "Evaluar procesos, corregir pruebas, mostrar errores docentes.",
+     "options": [
+      "Aplicar la tesis a propuestas concretas en el contexto escolar.",
+      "Concluir que las notas deben eliminarse.",
+      "Presentar ejemplos de la historia de la ciencia.",
+      "Narrar una anécdota del autor."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo descarta en el párrafo 6.",
+      "Eso es el párrafo 2.",
+      "No es una anécdota."
+     ]
+    },
+    {
+     "id": "L09-T007-Q9",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 5,
+     "stem": "¿Qué efecto tiene la repetición de «Tal vez» en el párrafo 5?",
+     "why": "Tono propositivo y prudente, propio del ensayo.",
+     "options": [
+      "Indica que las propuestas ya se aplican en todos los liceos.",
+      "Muestra que el autor no tiene ninguna opinión.",
+      "Presenta las propuestas como posibilidades abiertas a discusión, no como órdenes.",
+      "Expresa enojo hacia los profesores."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Son posibilidades.",
+      "Sí tiene postura.",
+      "",
+      "No hay enojo."
+     ]
+    },
+    {
+     "id": "L09-T007-Q10",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos de este texto corresponden a un ensayo?",
+     "why": "El ensayo combina subjetividad y argumentación.",
+     "options": [
+      "Datos sin opinión del autor.",
+      "Narración de hechos ficticios con personajes.",
+      "Reflexión personal sobre un tema, con argumentos, ejemplos y una voz propia.",
+      "Instrucciones paso a paso."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Hay una postura clara.",
+      "No es narrativo.",
+      "",
+      "No es instructivo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L09-T008",
+   "n": 8,
+   "title": "Lectura de medios: dos titulares, un mismo hecho",
+   "type": "Texto de medios",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Los medios de comunicación no solo informan qué ocurre: también eligen cómo contarlo. A continuación se presentan dos versiones ficticias de una misma noticia publicadas por dos medios distintos, seguidas de un breve análisis.",
+    {
+     "type": "boxes",
+     "caption": "Medio A",
+     "items": [
+      {
+       "icon": "📰",
+       "title": "Titular",
+       "text": "«Caos en el centro: ciclistas bloquean avenida y provocan atochamientos de hasta una hora»"
+      },
+      {
+       "icon": "📝",
+       "title": "Bajada",
+       "text": "Cientos de manifestantes en bicicleta exigieron más ciclovías. Conductores reclamaron retrasos para llegar a sus trabajos."
+      },
+      {
+       "icon": "📸",
+       "title": "Foto",
+       "text": "Una fila de autos detenidos y un conductor tocando la bocina."
+      }
+     ]
+    },
+    {
+     "type": "boxes",
+     "caption": "Medio B",
+     "items": [
+      {
+       "icon": "📰",
+       "title": "Titular",
+       "text": "«Más de 800 ciclistas pedalean por una ciudad más segura»"
+      },
+      {
+       "icon": "📝",
+       "title": "Bajada",
+       "text": "La masiva cicletada pidió ampliar la red de ciclovías tras el aumento de accidentes. La marcha fue pacífica y duró 45 minutos."
+      },
+      {
+       "icon": "📸",
+       "title": "Foto",
+       "text": "Una familia con niños pedaleando con carteles coloridos."
+      }
+     ]
+    },
+    "Ambos textos se refieren al mismo hecho: una cicletada realizada un domingo en la mañana. Ninguno de los dos miente necesariamente. Sin embargo, el Medio A destaca las molestias de los conductores y usa palabras como «caos» y «bloquean», que sugieren desorden. El Medio B, en cambio, destaca la cantidad de participantes, el motivo de la marcha y su carácter pacífico, con palabras como «seguras» y «masiva».",
+    "Esto se llama encuadre: la forma en que un medio selecciona, ordena y destaca ciertos aspectos de un hecho, influyendo en cómo lo interpretamos. Las fotografías también encuadran: no es lo mismo mostrar un atasco que mostrar a una familia.",
+    "Leer críticamente los medios no significa desconfiar de todo, sino preguntarse: ¿qué información se incluye y cuál se omite?, ¿qué palabras se eligen?, ¿a quién se le da la voz?, ¿qué imagen acompaña la noticia? Comparar varias fuentes es una de las mejores formas de acercarse a una visión más completa."
+   ],
+   "glossary": [
+    [
+     "bajada",
+     "texto breve bajo el titular que amplía la información"
+    ],
+    [
+     "encuadre",
+     "selección y énfasis que un medio hace de ciertos aspectos de un hecho"
+    ],
+    [
+     "cicletada",
+     "recorrido masivo en bicicleta, a menudo con un fin reivindicativo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L09-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según el Medio B, ¿cuántos ciclistas participaron?",
+     "why": "Titular del Medio B.",
+     "options": [
+      "45.",
+      "Cientos, sin cifra exacta.",
+      "Menos de 100.",
+      "Más de 800."
+     ],
+     "answer": 3,
+     "distractors": [
+      "45 son los minutos de duración.",
+      "Así lo dice el Medio A.",
+      "Dice más de 800.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "¿Qué es el encuadre, según el texto?",
+     "why": "El párrafo 5 lo define.",
+     "options": [
+      "La forma en que un medio selecciona, ordena y destaca aspectos de un hecho.",
+      "Una mentira deliberada de los medios.",
+      "El número de páginas de un diario.",
+      "Un marco para fotografías."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El texto dice que no mienten necesariamente.",
+      "No es eso.",
+      "Es un concepto periodístico."
+     ]
+    },
+    {
+     "id": "L09-T008-Q3",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 2,
+     "stem": "¿Qué aspecto del hecho destaca el Medio A?",
+     "why": "Habla de «caos» y «atochamientos».",
+     "options": [
+      "La duración pacífica de la marcha.",
+      "Las molestias causadas a los conductores.",
+      "La participación de familias.",
+      "La seguridad de los ciclistas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Lo destaca el Medio B.",
+      "",
+      "Lo muestra la foto del Medio B.",
+      "Lo destaca el Medio B."
+     ]
+    },
+    {
+     "id": "L09-T008-Q4",
+     "skill": "interpretar",
+     "task": "recursos",
+     "para": 2,
+     "stem": "¿Qué efecto produce la palabra «caos» en el titular del Medio A?",
+     "why": "Las palabras elegidas orientan la interpretación.",
+     "options": [
+      "Informa la cifra exacta de participantes.",
+      "Muestra neutralidad absoluta.",
+      "Genera una impresión negativa de la cicletada como algo desordenado.",
+      "Destaca el carácter pacífico de la marcha."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es una cifra.",
+      "Es una palabra valorativa.",
+      "",
+      "Sugiere lo contrario."
+     ]
+    },
+    {
+     "id": "L09-T008-Q5",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "para": 3,
+     "stem": "¿Qué diferencia hay entre las fotografías de ambos medios?",
+     "why": "Las imágenes también encuadran la noticia.",
+     "options": [
+      "La del B muestra un accidente.",
+      "Ambas muestran exactamente lo mismo.",
+      "El A muestra autos detenidos y el B una familia pedaleando, lo que transmite visiones opuestas.",
+      "La del A muestra ciclistas felices."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Muestra una familia.",
+      "Son distintas.",
+      "",
+      "Muestra un atasco."
+     ]
+    },
+    {
+     "id": "L09-T008-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué el texto afirma que «ninguno de los dos miente necesariamente»?",
+     "why": "El problema no es la mentira, sino la selección.",
+     "options": [
+      "Porque ambos pueden presentar hechos ciertos, aunque seleccionen aspectos distintos.",
+      "Porque los dos medios son el mismo.",
+      "Porque las noticias son siempre falsas.",
+      "Porque ninguno publicó un titular."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son distintos.",
+      "No lo afirma.",
+      "Ambos tienen titular."
+     ]
+    },
+    {
+     "id": "L09-T008-Q7",
+     "skill": "interpretar",
+     "task": "sintesis",
+     "stem": "¿Qué idea resume mejor el texto?",
+     "why": "Integra ejemplo, concepto y recomendación.",
+     "options": [
+      "Hay que leer solo un medio de confianza.",
+      "Las cicletadas son peligrosas.",
+      "Los medios A siempre son mejores que los B.",
+      "Un mismo hecho puede presentarse de formas distintas, por eso conviene leer críticamente y comparar fuentes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Recomienda comparar varios.",
+      "No es el tema.",
+      "No es la idea.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T008-Q8",
+     "skill": "interpretar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Cuál de estas NO es una pregunta que el texto sugiere hacerse al leer medios?",
+     "why": "El párrafo 6 enumera las preguntas.",
+     "options": [
+      "¿Qué información se incluye y cuál se omite?",
+      "¿Cuánto cuesta la suscripción al medio?",
+      "¿A quién se le da la voz?",
+      "¿Qué palabras se eligen?"
+     ],
+     "answer": 1,
+     "distractors": [
+      "Sí se sugiere.",
+      "",
+      "Sí se sugiere.",
+      "Sí se sugiere."
+     ]
+    },
+    {
+     "id": "L09-T008-Q9",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 6,
+     "stem": "¿Cuál es el propósito principal de este texto?",
+     "why": "Analiza el encuadre y entrega herramientas.",
+     "options": [
+      "Informar sobre una cicletada real.",
+      "Promover el uso de la bicicleta.",
+      "Convencer de no leer noticias.",
+      "Desarrollar una lectura crítica de los medios a partir de un ejemplo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Las versiones son ficticias.",
+      "No es su propósito.",
+      "Dice «no significa desconfiar de todo».",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T008-Q10",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 6,
+     "stem": "Si lees una noticia sobre un paro de transporte, ¿qué acción sería coherente con el texto?",
+     "why": "Aplicar las preguntas críticas a un nuevo caso.",
+     "options": [
+      "Rechazarla porque todos los medios mienten.",
+      "Creer en el primer titular que aparezca.",
+      "Compartirla sin leerla completa.",
+      "Comparar cómo informan distintos medios y a quiénes citan."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto no plantea eso.",
+      "El texto recomienda comparar.",
+      "No es lectura crítica.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L09-T009",
+   "n": 9,
+   "title": "La casa de la playa",
+   "type": "Narración",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Cada verano, desde que tenía memoria, la familia Contreras pasaba febrero en la casa de la playa de Pichilemu. Era una casa de madera azul, con el techo un poco hundido y una terraza desde donde se veían las olas romper contra las rocas. La había construido el abuelo Arturo con sus propias manos, tabla por tabla, durante tres veranos seguidos.",
+    "Ese año, sin embargo, el viaje tenía otro sentido. El abuelo había muerto en octubre, y los tíos habían decidido venderla. «Es lo más práctico», había dicho tía Marcela, «nadie tiene tiempo para mantenerla». Nadie la contradijo. Pero cuando Javiera, de quince años, escuchó la noticia, sintió que le arrancaban algo que no sabía nombrar.",
+    "Llegaron un viernes para sacar las cosas. La casa olía como siempre: a sal, a madera húmeda y a algo dulce que Javiera nunca había podido identificar. En el living, las fotografías seguían en la pared. En una de ellas aparecía ella misma, a los seis años, sobre los hombros del abuelo, con un balde rojo en la mano.",
+    "Mientras los adultos discutían sobre qué muebles llevar y cuáles dejar, Javiera subió al altillo, un lugar al que el abuelo nunca dejaba entrar a nadie. «Ahí guardo mis secretos», decía, guiñando un ojo. Ella siempre pensó que era una broma.",
+    "No lo era. Entre cajas de herramientas y redes de pesca, encontró un cuaderno de tapas gastadas. En la primera página, con la letra apretada del abuelo, decía: «Para quien suba hasta aquí». Adentro había dibujos de la casa en cada etapa de su construcción, cálculos, listas de materiales y, entre medio, pequeñas notas: «Hoy Marcela dio sus primeros pasos en la terraza». «Hoy llegó Javierita por primera vez. Lloró toda la noche por el ruido del mar. Mañana le enseñaré a escucharlo».",
+    "Javiera bajó con el cuaderno apretado contra el pecho. No dijo nada; solo lo dejó sobre la mesa, abierto en la página donde aparecía el nombre de su tía. Marcela lo leyó en silencio. Después pasó las páginas, una a una, cada vez más despacio. En algún momento se sentó.",
+    "Esa noche nadie habló de vender. Cenaron en la terraza, como cuando el abuelo vivía, y escucharon el mar. Javiera pensó que tal vez la casa terminaría vendiéndose igual, algún día. Pero ahora sabía que lo que el abuelo había construido no eran solo paredes: era un lugar donde la familia se acordaba de sí misma."
+   ],
+   "glossary": [
+    [
+     "altillo",
+     "espacio pequeño en la parte alta de una casa, bajo el techo"
+    ],
+    [
+     "living",
+     "sala de estar de una casa"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L09-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Quién construyó la casa de la playa?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "El abuelo Arturo, con sus propias manos.",
+      "El padre de Javiera.",
+      "Una empresa constructora.",
+      "La tía Marcela."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "La construyó el abuelo.",
+      "Ella quiere venderla."
+     ]
+    },
+    {
+     "id": "L09-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Por qué los tíos querían vender la casa?",
+     "why": "«Es lo más práctico… nadie tiene tiempo para mantenerla».",
+     "options": [
+      "Porque la casa se estaba cayendo.",
+      "Porque necesitaban dinero para un viaje.",
+      "Porque nadie tenía tiempo para mantenerla.",
+      "Porque Javiera se lo pidió."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El techo estaba algo hundido, pero no es la razón dada.",
+      "No se dice.",
+      "",
+      "Javiera no quería venderla."
+     ]
+    },
+    {
+     "id": "L09-T009-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "¿Qué decía la primera página del cuaderno?",
+     "why": "El párrafo 5 cita la dedicatoria.",
+     "options": [
+      "«Hoy Marcela dio sus primeros pasos».",
+      "«Para quien suba hasta aquí».",
+      "«Mañana le enseñaré a escucharlo».",
+      "«Ahí guardo mis secretos»."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es una nota interior.",
+      "",
+      "Es otra nota.",
+      "Es lo que decía el abuelo en voz alta."
+     ]
+    },
+    {
+     "id": "L09-T009-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué siente Javiera cuando dice que le «arrancaban algo que no sabía nombrar»?",
+     "why": "Expresa un vínculo afectivo difícil de explicar.",
+     "options": [
+      "Un dolor físico.",
+      "Alegría por el cambio.",
+      "Indiferencia ante la venta.",
+      "Una pérdida emocional ligada a los recuerdos de la casa y del abuelo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una expresión figurada.",
+      "Es una sensación de pérdida.",
+      "La afecta profundamente.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T009-Q5",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 3,
+     "stem": "¿Para qué se describe el olor de la casa y la fotografía del balde rojo?",
+     "why": "Los sentidos activan la memoria familiar.",
+     "options": [
+      "Para presentar a un nuevo personaje.",
+      "Para explicar cuánto cuesta la casa.",
+      "Para mostrar que la casa está sucia.",
+      "Para evocar los recuerdos sensoriales y afectivos que la casa guarda."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Son recuerdos.",
+      "No habla de precios.",
+      "Es una descripción nostálgica.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T009-Q6",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 6,
+     "stem": "¿Por qué Javiera deja el cuaderno abierto en la página que menciona a su tía?",
+     "why": "Un gesto silencioso más poderoso que un argumento.",
+     "options": [
+      "Para pedirle permiso para quedarse con el cuaderno.",
+      "Para que Marcela recuerde el valor afectivo de la casa sin necesidad de discutir.",
+      "Porque no sabía leer la letra del abuelo.",
+      "Para acusar a su tía ante la familia."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el motivo.",
+      "",
+      "Sí la leyó.",
+      "No es una acusación."
+     ]
+    },
+    {
+     "id": "L09-T009-Q7",
+     "skill": "interpretar",
+     "task": "cambio_personaje",
+     "para": 6,
+     "stem": "¿Qué revela que Marcela lea «cada vez más despacio» y se siente?",
+     "why": "Las acciones físicas muestran su emoción.",
+     "options": [
+      "Que no entiende lo que lee.",
+      "Que está apurada por irse.",
+      "Que está aburrida de leer.",
+      "Que se conmueve y reconsidera la decisión."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo entiende y la afecta.",
+      "Lee despacio.",
+      "Es emoción.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T009-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 4,
+     "stem": "¿Qué sentido adquiere la frase del abuelo «Ahí guardo mis secretos»?",
+     "why": "La «broma» se vuelve revelación.",
+     "options": [
+      "Que era una broma sin importancia.",
+      "Que guardaba herramientas peligrosas.",
+      "Que escondía dinero en el altillo.",
+      "Que el altillo guardaba la memoria íntima de la familia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Javiera descubre que no lo era.",
+      "Lo importante era el cuaderno.",
+      "Guardaba un cuaderno.",
+      ""
+     ]
+    },
+    {
+     "id": "L09-T009-Q9",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 7,
+     "stem": "¿Qué significa la idea final de que la casa era «un lugar donde la familia se acordaba de sí misma»?",
+     "why": "El final resignifica la casa como espacio de memoria.",
+     "options": [
+      "Que su valor está en la memoria y los vínculos, más que en lo material.",
+      "Que la casa tenía un sistema de alarma.",
+      "Que la familia vivía allí todo el año.",
+      "Que la casa debía venderse rápido."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es figurado.",
+      "Solo en febrero.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L09-T009-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 7,
+     "stem": "¿Por qué el final, que deja abierta la venta, resulta adecuado para el cuento?",
+     "why": "El conflicto interior se resuelve aunque el exterior quede abierto.",
+     "options": [
+      "Porque sugiere que la familia se pelea.",
+      "Porque el autor olvidó terminar la historia.",
+      "Porque así se sabe con certeza que la casa no se venderá.",
+      "Porque lo importante no es la decisión práctica, sino el cambio en la forma de mirar la casa."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Cenan juntos.",
+      "Es intencional.",
+      "Queda abierto.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L09-T010",
+   "n": 10,
+   "title": "Columna: ¿por qué seguimos leyendo ficción?",
+   "type": "Ensayo",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En un mundo donde podemos ver una serie entera en un fin de semana o informarnos de cualquier tema en segundos, cabe preguntarse para qué seguimos leyendo novelas y cuentos. ¿No es la ficción un lujo, un pasatiempo de otro siglo? Quiero sostener lo contrario: la ficción literaria es una de las formas más poderosas que tenemos para comprender a otros y a nosotros mismos.",
+    "En primer lugar, la ficción nos permite habitar vidas ajenas. Cuando leemos, no solo observamos a un personaje desde afuera, como en una película: accedemos a sus pensamientos, sus dudas y sus contradicciones. Leer un cuento narrado por una niña mapuche, un pescador de Chiloé o un inmigrante haitiano nos obliga, por unas páginas, a mirar el mundo desde otro lugar. Algunos estudios en psicología han encontrado que la lectura de ficción literaria se relaciona con una mayor capacidad para interpretar los estados mentales de otras personas, aunque los investigadores advierten que estos resultados deben seguir estudiándose.",
+    "En segundo lugar, la ficción entrena una atención que hoy escasea. Una novela no se consume en fragmentos de quince segundos: exige seguir una trama, recordar personajes, interpretar silencios. Esa lectura lenta y profunda es, en cierto modo, un ejercicio de resistencia frente a la dispersión de las pantallas.",
+    "En tercer lugar, la ficción nos permite ensayar la vida sin riesgos. En los libros enfrentamos pérdidas, injusticias, dilemas morales y amores imposibles antes de vivirlos. No es que la literatura nos prepare como un manual, pero nos da palabras e imágenes para nombrar lo que, de otro modo, quedaría mudo.",
+    "Se podría responder que las series y los videojuegos también cuentan historias. Es verdad, y muchos lo hacen de manera extraordinaria. Pero la palabra escrita tiene algo particular: obliga al lector a construir las imágenes, las voces y los rostros. En ese trabajo de imaginación, el lector deja de ser espectador y se vuelve cocreador.",
+    "No se trata, entonces, de elegir entre libros y pantallas, sino de no renunciar a una experiencia que ninguna otra reemplaza del todo. Leer ficción no nos aleja de la realidad: nos devuelve a ella con más preguntas, y quizás con un poco más de compasión."
+   ],
+   "glossary": [
+    [
+     "ficción",
+     "obra que narra hechos imaginados"
+    ],
+    [
+     "dispersión",
+     "falta de concentración, atención repartida en muchas cosas"
+    ],
+    [
+     "cocreador",
+     "persona que participa en la creación de algo junto con otro"
+    ],
+    [
+     "compasión",
+     "sentimiento de comprensión ante el sufrimiento ajeno"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L09-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué relación han encontrado algunos estudios en psicología?",
+     "why": "El párrafo 2 lo menciona, con una advertencia.",
+     "options": [
+      "Que leer ficción literaria se relaciona con una mayor capacidad para interpretar estados mentales de otros.",
+      "Que las series son más útiles que los libros.",
+      "Que leer ficción reduce el tiempo frente a pantallas.",
+      "Que leer ficción mejora las notas en matemáticas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No es el hallazgo citado.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L09-T010-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "Según el autor, ¿qué tiene de particular la palabra escrita frente a las series?",
+     "why": "El párrafo 5 lo explica.",
+     "options": [
+      "Es más rápida de consumir.",
+      "Obliga al lector a construir las imágenes, voces y rostros.",
+      "Siempre cuenta mejores historias.",
+      "Es más barata."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Exige lectura lenta.",
+      "",
+      "Reconoce que las series pueden ser extraordinarias.",
+      "No es el argumento."
+     ]
+    },
+    {
+     "id": "L09-T010-Q3",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 1,
+     "stem": "¿Cuál es la tesis del texto?",
+     "why": "Se formula al final del párrafo 1.",
+     "options": [
+      "La ficción literaria es una forma poderosa de comprender a otros y a nosotros mismos.",
+      "La ficción es un lujo de otro siglo.",
+      "Los videojuegos son dañinos.",
+      "Hay que dejar de ver series."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es la idea que rebate.",
+      "No lo afirma.",
+      "No lo propone."
+     ]
+    },
+    {
+     "id": "L09-T010-Q4",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 3,
+     "stem": "¿Qué argumento desarrolla el párrafo 3?",
+     "why": "«la ficción entrena una atención que hoy escasea».",
+     "options": [
+      "Que la ficción permite habitar otras vidas.",
+      "Que las series también cuentan historias.",
+      "Que la ficción entrena una atención profunda que hoy escasea.",
+      "Que la ficción permite ensayar la vida."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es el párrafo 2.",
+      "Es la objeción del párrafo 5.",
+      "",
+      "Es el párrafo 4."
+     ]
+    },
+    {
+     "id": "L09-T010-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Por qué el autor agrega que los resultados de los estudios «deben seguir estudiándose»?",
+     "why": "Muestra honestidad intelectual en el uso de fuentes.",
+     "options": [
+      "Para no presentar como definitiva una evidencia que aún es discutida.",
+      "Para criticar a los psicólogos.",
+      "Para mostrar que los estudios son falsos.",
+      "Para cambiar de tema."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No hay crítica.",
+      "No los descarta.",
+      "Sigue argumentando."
+     ]
+    },
+    {
+     "id": "L09-T010-Q6",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 4,
+     "stem": "¿Qué quiere decir que la literatura nos da palabras para nombrar «lo que, de otro modo, quedaría mudo»?",
+     "why": "«Mudo» alude a lo que no sabemos expresar.",
+     "options": [
+      "Que los libros tienen sonido.",
+      "Que nos ayuda a expresar emociones y experiencias difíciles de decir.",
+      "Que las personas que no leen no hablan.",
+      "Que enseña a hablar a los niños."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es literal.",
+      "",
+      "Es una exageración no planteada.",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L09-T010-Q7",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Cómo trata el autor la objeción de que las series también cuentan historias?",
+     "why": "«Es verdad… Pero la palabra escrita tiene algo particular».",
+     "options": [
+      "La rechaza diciendo que las series son malas.",
+      "La reconoce como válida, pero destaca una diferencia propia de la lectura.",
+      "Cambia su tesis para darle la razón.",
+      "La ignora."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Dice que pueden ser extraordinarias.",
+      "",
+      "Mantiene la tesis.",
+      "La responde."
+     ]
+    },
+    {
+     "id": "L09-T010-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 6,
+     "stem": "¿Qué función cumple el último párrafo?",
+     "why": "Sintetiza y matiza la postura.",
+     "options": [
+      "Contradecir todo lo anterior.",
+      "Presentar un nuevo argumento sobre videojuegos.",
+      "Concluir matizando la tesis: no se trata de elegir entre libros y pantallas.",
+      "Citar un estudio científico."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Lo sintetiza.",
+      "Es una conclusión.",
+      "",
+      "No cita estudios."
+     ]
+    },
+    {
+     "id": "L09-T010-Q9",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 1,
+     "stem": "¿Qué efecto tiene que el texto comience con preguntas?",
+     "why": "Preguntas retóricas que abren el debate.",
+     "options": [
+      "Plantea la duda que el autor va a responder y conecta con el lector.",
+      "Indica que el texto es una entrevista.",
+      "Muestra que el autor no sabe qué pensar.",
+      "Introduce un cuestionario para el lector."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es un ensayo.",
+      "Luego afirma su postura.",
+      "Son preguntas retóricas."
+     ]
+    },
+    {
+     "id": "L09-T010-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué crítica podría hacerse con fundamento a este texto?",
+     "why": "Una evaluación crítica revisa la solidez de la evidencia.",
+     "options": [
+      "Que no presenta argumentos.",
+      "Que no considera ninguna objeción.",
+      "Que la evidencia científica que cita es limitada, como el propio autor reconoce.",
+      "Que no tiene una tesis clara."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Presenta tres.",
+      "Considera la de las series.",
+      "",
+      "La tesis es explícita."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

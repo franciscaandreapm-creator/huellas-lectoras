@@ -782,6 +782,3330 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L14-T003",
+   "n": 3,
+   "title": "Cómo leer la boleta de la luz",
+   "type": "Documento de la vida diaria",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Cada mes llega a la casa una boleta de electricidad. Muchas personas solo miran el total a pagar y la fecha de vencimiento, pero la boleta contiene información útil para entender el consumo y detectar errores. A continuación se presenta una boleta de ejemplo (ficticia).",
+    {
+     "type": "table",
+     "caption": "Datos del cliente",
+     "headers": [
+      "Campo",
+      "Información"
+     ],
+     "rows": [
+      [
+       "|Número de cliente",
+       "4589-221"
+      ],
+      [
+       "Dirección",
+       "Pasaje Los Aromos 145, Rancagua"
+      ],
+      [
+       "Tarifa",
+       "BT1 (residencial)"
+      ],
+      [
+       "Período facturado",
+       "10 de mayo al 9 de junio"
+      ],
+      [
+       "Fecha de vencimiento",
+       "28 de junio|Empresa eléctrica (ejemplo)"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "table",
+     "caption": "Detalle del consumo",
+     "headers": [
+      "Concepto",
+      "Valor"
+     ],
+     "rows": [
+      [
+       "|Lectura anterior",
+       "12.430 kWh"
+      ],
+      [
+       "Lectura actual",
+       "12.640 kWh"
+      ],
+      [
+       "Consumo del período",
+       "210 kWh"
+      ],
+      [
+       "Promedio diario",
+       "7 kWh|Empresa eléctrica (ejemplo)"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "table",
+     "caption": "Detalle de cobros",
+     "headers": [
+      "Concepto",
+      "Monto"
+     ],
+     "rows": [
+      [
+       "|Cargo fijo",
+       "$1.200"
+      ],
+      [
+       "Cargo por energía (210 kWh)",
+       "$29.400"
+      ],
+      [
+       "Cargo por transporte de electricidad",
+       "$6.300"
+      ],
+      [
+       "Total a pagar",
+       "$36.900|Empresa eléctrica (ejemplo)"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "boxes",
+     "caption": "Historial de consumo (kWh)",
+     "items": [
+      {
+       "icon": "📊",
+       "title": "Enero",
+       "text": "150"
+      },
+      {
+       "icon": "📊",
+       "title": "Febrero",
+       "text": "145"
+      },
+      {
+       "icon": "📊",
+       "title": "Marzo",
+       "text": "160"
+      },
+      {
+       "icon": "📊",
+       "title": "Abril",
+       "text": "175"
+      },
+      {
+       "icon": "📊",
+       "title": "Mayo",
+       "text": "190"
+      },
+      {
+       "icon": "📊",
+       "title": "Junio",
+       "text": "210"
+      }
+     ]
+    },
+    {
+     "type": "boxes",
+     "caption": "Consejos",
+     "items": [
+      {
+       "icon": "💡",
+       "title": "Revisa la lectura",
+       "text": "Compara la lectura actual con la de tu medidor. Si no coincide, puedes reclamar a la empresa."
+      },
+      {
+       "icon": "📅",
+       "title": "Paga a tiempo",
+       "text": "El atraso puede generar intereses y, después de cierto plazo, el corte del suministro."
+      },
+      {
+       "icon": "🔌",
+       "title": "Ahorra",
+       "text": "En invierno, el consumo sube por calefactores eléctricos y más horas de luz encendida."
+      }
+     ]
+    }
+   ],
+   "glossary": [
+    [
+     "kWh (kilowatt hora)",
+     "unidad que mide la energía eléctrica consumida"
+    ],
+    [
+     "cargo fijo",
+     "monto que se cobra cada mes sin importar cuánto se consuma"
+    ],
+    [
+     "tarifa",
+     "tipo de cobro asignado según el uso del servicio"
+    ],
+    [
+     "suministro",
+     "entrega continua de un servicio, como la luz o el agua"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L14-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cuál es la fecha de vencimiento de la boleta?",
+     "why": "Tabla «Datos del cliente».",
+     "options": [
+      "10 de mayo.",
+      "9 de junio.",
+      "30 de junio.",
+      "28 de junio."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es el inicio del período.",
+      "Es el fin del período facturado.",
+      "No aparece.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T003-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿Cuánto se cobra por la energía consumida en el período?",
+     "why": "Tabla «Detalle de cobros».",
+     "options": [
+      "$29.400.",
+      "$1.200.",
+      "$6.300.",
+      "$36.900."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es el cargo fijo.",
+      "Es el transporte.",
+      "Es el total a pagar."
+     ]
+    },
+    {
+     "id": "L14-T003-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Cuántos kWh se consumieron en el período?",
+     "why": "Tabla «Detalle del consumo».",
+     "options": [
+      "12.430 kWh.",
+      "210 kWh.",
+      "12.640 kWh.",
+      "7 kWh."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es la lectura anterior.",
+      "",
+      "Es la lectura actual.",
+      "Es el promedio diario."
+     ]
+    },
+    {
+     "id": "L14-T003-Q4",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 3,
+     "stem": "¿Cómo se obtiene el consumo del período?",
+     "why": "12.640 − 12.430 = 210 kWh.",
+     "options": [
+      "Dividiendo el total a pagar por 30.",
+      "Restando la lectura anterior a la lectura actual.",
+      "Multiplicando el promedio por el cargo fijo.",
+      "Sumando ambas lecturas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No corresponde.",
+      "",
+      "No corresponde.",
+      "Daría otra cifra."
+     ]
+    },
+    {
+     "id": "L14-T003-Q5",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 4,
+     "stem": "¿Cuánto cuesta aproximadamente cada kWh de energía en esta boleta?",
+     "why": "$29.400 ÷ 210 = $140.",
+     "options": [
+      "$210 por kWh.",
+      "$36.900 por kWh.",
+      "$7 por kWh.",
+      "$140 por kWh."
+     ],
+     "answer": 3,
+     "distractors": [
+      "210 es el consumo.",
+      "Es el total.",
+      "7 es el promedio diario.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T003-Q6",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 4,
+     "stem": "¿Qué parte del total corresponde a cargos que no son energía?",
+     "why": "$1.200 + $6.300 = $7.500.",
+     "options": [
+      "$7.500, sumando cargo fijo y transporte.",
+      "$29.400.",
+      "$36.900.",
+      "$1.200."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es la energía.",
+      "Es el total.",
+      "Falta el transporte."
+     ]
+    },
+    {
+     "id": "L14-T003-Q7",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 5,
+     "stem": "¿Qué tendencia muestra el historial de consumo?",
+     "why": "De 145 a 210 kWh.",
+     "options": [
+      "El mayor consumo fue en enero.",
+      "El consumo aumentó de manera sostenida desde febrero hasta junio.",
+      "El consumo bajó todos los meses.",
+      "El consumo fue igual todos los meses."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Fue en junio.",
+      "",
+      "Subió desde febrero.",
+      "Varía."
+     ]
+    },
+    {
+     "id": "L14-T003-Q8",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 6,
+     "stem": "¿Qué explicación ofrece la boleta para el aumento del consumo en invierno?",
+     "why": "Caja «Ahorra».",
+     "options": [
+      "Un error de lectura del medidor.",
+      "El aumento del cargo fijo.",
+      "El uso de calefactores eléctricos y más horas de luz encendida.",
+      "El cambio de tarifa."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se plantea como explicación.",
+      "Es fijo.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L14-T003-Q9",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué indica el promedio diario de 7 kWh?",
+     "why": "210 ÷ 30 días = 7 kWh.",
+     "options": [
+      "Que solo se usó la luz 7 días.",
+      "Que cada día se pagan $7.",
+      "Que el medidor marcó 7 kWh en total.",
+      "Que el consumo total del período, repartido entre los días, da aproximadamente 7 kWh por día."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es un promedio.",
+      "Es energía, no dinero.",
+      "Marcó 210.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T003-Q10",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 6,
+     "stem": "¿Qué debería hacer una persona si la lectura de su medidor es 12.600 y la boleta dice 12.640?",
+     "why": "Caja «Revisa la lectura».",
+     "options": [
+      "Cambiar de tarifa.",
+      "Ignorar la diferencia.",
+      "Pagar el doble.",
+      "Reclamar a la empresa porque la lectura no coincide."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No resuelve el problema.",
+      "La caja aconseja revisar.",
+      "No tiene sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T003-Q11",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 6,
+     "stem": "¿Qué consecuencia puede tener pagar después del 28 de junio?",
+     "why": "Caja «Paga a tiempo».",
+     "options": [
+      "Intereses y, después de cierto plazo, el corte del suministro.",
+      "Un descuento por pago tardío.",
+      "La anulación de la boleta.",
+      "Un cambio automático de tarifa."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No existe.",
+      "No es así.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L14-T003-Q12",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "stem": "¿Por qué es útil que la boleta incluya un historial de consumo?",
+     "why": "Lectura de datos en el tiempo.",
+     "options": [
+      "Indica la dirección del cliente.",
+      "Sirve para calcular el cargo fijo.",
+      "Permite comparar meses y detectar aumentos o anomalías en el gasto.",
+      "Reemplaza la lectura del medidor."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso está en otra tabla.",
+      "No es su función.",
+      "",
+      "La complementa."
+     ]
+    },
+    {
+     "id": "L14-T003-Q13",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "Si en julio el consumo fuera de 260 kWh, ¿cuánto pagaría por energía aproximadamente, con el mismo precio?",
+     "why": "260 × $140 = $36.400.",
+     "options": [
+      "Alrededor de $1.200.",
+      "Alrededor de $260.",
+      "Alrededor de $29.400.",
+      "Alrededor de $36.400."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es el cargo fijo.",
+      "Falta multiplicar por el precio.",
+      "Es el cobro de junio.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T003-Q14",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 1,
+     "stem": "¿Cuál es el propósito del texto introductorio?",
+     "why": "Alfabetización funcional.",
+     "options": [
+      "Mostrar que la boleta tiene información útil más allá del total y la fecha de pago.",
+      "Explicar cómo se genera la electricidad.",
+      "Vender un medidor nuevo.",
+      "Criticar a la empresa eléctrica."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el tema.",
+      "No es publicidad.",
+      "No hay crítica."
+     ]
+    },
+    {
+     "id": "L14-T003-Q15",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué habilidad de lectura demanda principalmente este documento?",
+     "why": "Lectura de textos discontinuos funcionales.",
+     "options": [
+      "Interpretar lenguaje poético.",
+      "Localizar datos en distintas tablas y relacionarlos para tomar decisiones.",
+      "Identificar la tesis de un autor.",
+      "Reconocer personajes y narradores."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es literario.",
+      "",
+      "No es argumentativo.",
+      "No es narrativo."
+     ]
+    },
+    {
+     "id": "L14-T003-Q16",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 6,
+     "stem": "¿Qué medida concreta podría reducir el monto de la próxima boleta según la información?",
+     "why": "Caja «Ahorra».",
+     "options": [
+      "Cambiar la dirección en la boleta.",
+      "Pedir que se elimine el cargo fijo.",
+      "Reducir el uso de calefactores eléctricos y apagar luces innecesarias.",
+      "Pagar después del vencimiento."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No influye.",
+      "No depende del cliente.",
+      "",
+      "Genera intereses."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14-T004",
+   "n": 4,
+   "title": "Contrato de arriendo (extracto)",
+   "type": "Contrato o reglamento",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "CONTRATO DE ARRENDAMIENTO. En Valparaíso, a 1 de marzo de 2026, entre doña Marta Soto Pérez, en adelante «la arrendadora», y don Luis Herrera Muñoz, en adelante «el arrendatario», se ha convenido el siguiente contrato de arrendamiento (documento ficticio con fines educativos):",
+    "PRIMERO. Objeto. La arrendadora da en arriendo al arrendatario el departamento ubicado en calle Las Heras 820, depto. 34, Valparaíso, el cual se destinará exclusivamente a la habitación del arrendatario y su grupo familiar.",
+    "SEGUNDO. Plazo. El contrato tendrá una duración de un año a contar de esta fecha. Se renovará automáticamente por períodos iguales, salvo que alguna de las partes manifieste su voluntad de ponerle término mediante aviso por escrito con, a lo menos, sesenta días de anticipación al vencimiento del período respectivo.",
+    "TERCERO. Renta. La renta mensual será de $420.000, que el arrendatario pagará por mes anticipado, dentro de los primeros cinco días de cada mes, mediante transferencia a la cuenta que indique la arrendadora. La renta se reajustará cada seis meses según la variación del Índice de Precios al Consumidor (IPC).",
+    "CUARTO. Garantía. El arrendatario entrega en este acto la suma de $420.000 por concepto de garantía, la que será devuelta dentro de los treinta días siguientes a la restitución del inmueble, una vez descontados los montos correspondientes a deterioros no atribuibles al uso normal y a cuentas de servicios impagas.",
+    "QUINTO. Gastos. Serán de cargo del arrendatario los gastos comunes y los consumos de luz, agua y gas. Serán de cargo de la arrendadora las contribuciones y las reparaciones necesarias que no se deban a culpa del arrendatario.",
+    "SEXTO. Prohibiciones. Queda prohibido al arrendatario subarrendar o ceder el contrato sin autorización escrita de la arrendadora, y realizar modificaciones estructurales en el inmueble.",
+    "SÉPTIMO. Término anticipado. El no pago de dos rentas consecutivas facultará a la arrendadora para poner término al contrato, sin perjuicio de las acciones legales que correspondan.",
+    "Firman ambas partes en dos ejemplares de igual tenor."
+   ],
+   "glossary": [
+    [
+     "arrendatario",
+     "persona que toma en arriendo un inmueble y paga por usarlo"
+    ],
+    [
+     "renta",
+     "pago periódico por el arriendo"
+    ],
+    [
+     "IPC (Índice de Precios al Consumidor)",
+     "indicador que mide la variación de los precios de bienes y servicios"
+    ],
+    [
+     "contribuciones",
+     "impuesto que se paga por la propiedad de un bien raíz"
+    ],
+    [
+     "subarrendar",
+     "arrendar a otra persona lo que uno mismo arrienda"
+    ],
+    [
+     "restitución",
+     "devolución de algo a su dueño"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L14-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "¿Cuál es el monto de la renta mensual?",
+     "why": "Cláusula tercera.",
+     "options": [
+      "$420.000.",
+      "$60.000.",
+      "$840.000.",
+      "$210.000."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No aparece.",
+      "Es la suma de renta y garantía.",
+      "No aparece."
+     ]
+    },
+    {
+     "id": "L14-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Con cuánta anticipación se debe avisar para terminar el contrato al vencimiento?",
+     "why": "Cláusula segunda.",
+     "options": [
+      "Treinta días.",
+      "Seis meses.",
+      "Cinco días.",
+      "Al menos sesenta días."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es el plazo de devolución de la garantía.",
+      "Es la periodicidad del reajuste.",
+      "Es el plazo de pago mensual.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T004-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 6,
+     "stem": "¿Qué gastos corresponden a la arrendadora?",
+     "why": "Cláusula quinta.",
+     "options": [
+      "Los gastos comunes.",
+      "Las contribuciones y las reparaciones necesarias no causadas por el arrendatario.",
+      "Los consumos de luz, agua y gas.",
+      "Todos los gastos de la vivienda."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Son del arrendatario.",
+      "",
+      "Son del arrendatario.",
+      "Se reparten."
+     ]
+    },
+    {
+     "id": "L14-T004-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué ocurre si ninguna de las partes avisa nada al cumplirse el año?",
+     "why": "Cláusula segunda.",
+     "options": [
+      "El contrato termina automáticamente.",
+      "El arrendatario debe irse en cinco días.",
+      "El contrato se renueva automáticamente por otro año.",
+      "La renta se duplica."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Se renueva.",
+      "No es así.",
+      "",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L14-T004-Q5",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 4,
+     "stem": "¿Qué significa pagar «por mes anticipado»?",
+     "why": "Cláusula tercera.",
+     "options": [
+      "Pagar todo el año de una vez.",
+      "Pagar al comienzo del mes que se va a ocupar el departamento.",
+      "Pagar solo si se usa el departamento.",
+      "Pagar al final de cada mes."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es mensual.",
+      "",
+      "Es obligatorio.",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L14-T004-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué podría cambiar el monto de la renta durante el año?",
+     "why": "Cláusula tercera.",
+     "options": [
+      "Porque depende de los gastos comunes.",
+      "Porque la arrendadora puede subirla cuando quiera.",
+      "Porque depende del consumo de luz.",
+      "Porque se reajusta cada seis meses según la variación del IPC."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se relaciona.",
+      "Está regulada por el IPC.",
+      "No se relaciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T004-Q7",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "Al terminar el contrato, el departamento tiene una pared rayada por los niños y una cuenta de agua impaga de $30.000. ¿Qué puede ocurrir con la garantía?",
+     "why": "Cláusula cuarta.",
+     "options": [
+      "Debe devolverse completa en todos los casos.",
+      "Puede descontarse lo correspondiente a ese deterioro y a la cuenta impaga.",
+      "La arrendadora se queda con toda la garantía automáticamente.",
+      "El arrendatario debe pagar otra garantía."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Hay descuentos posibles.",
+      "",
+      "Solo descuenta lo que corresponde.",
+      "No se indica."
+     ]
+    },
+    {
+     "id": "L14-T004-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Qué diferencia hay entre el deterioro por «uso normal» y otros deterioros?",
+     "why": "Cláusula cuarta.",
+     "options": [
+      "Todo deterioro debe pagarse.",
+      "Solo los deterioros causados por la arrendadora se descuentan.",
+      "Ningún deterioro puede descontarse.",
+      "El desgaste natural por habitar no se descuenta; los daños más allá de ese uso sí."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El uso normal no.",
+      "No es así.",
+      "Algunos sí.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T004-Q9",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 7,
+     "stem": "El arrendatario quiere arrendar una pieza a un amigo para compartir gastos. ¿Qué dice el contrato?",
+     "why": "Cláusula sexta.",
+     "options": [
+      "Necesita autorización escrita de la arrendadora, porque está prohibido subarrendar sin ella.",
+      "Solo debe avisar por teléfono.",
+      "Puede hacerlo libremente.",
+      "Debe pagar una multa automática."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Se requiere autorización escrita.",
+      "Está prohibido sin autorización.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L14-T004-Q10",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 8,
+     "stem": "¿Qué consecuencia tiene no pagar dos rentas seguidas?",
+     "why": "Cláusula séptima.",
+     "options": [
+      "La renta se rebaja.",
+      "La arrendadora puede poner término al contrato y ejercer acciones legales.",
+      "La garantía se duplica.",
+      "El contrato se renueva automáticamente."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es así.",
+      "",
+      "No se menciona.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L14-T004-Q11",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 2,
+     "stem": "¿Por qué la cláusula primera indica que el inmueble se destinará «exclusivamente a la habitación»?",
+     "why": "Delimitación del objeto del contrato.",
+     "options": [
+      "Para indicar el número del departamento.",
+      "Para limitar el uso del departamento a vivienda y no, por ejemplo, a un negocio.",
+      "Para impedir que el arrendatario tenga visitas.",
+      "Para fijar el monto de la renta."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Eso ya se indica.",
+      "",
+      "No es el sentido.",
+      "Eso está en otra cláusula."
+     ]
+    },
+    {
+     "id": "L14-T004-Q12",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos del texto corresponden a un contrato?",
+     "why": "Estructura contractual.",
+     "options": [
+      "Opiniones personales sobre el barrio.",
+      "Lenguaje poético.",
+      "Narración de una historia con conflicto.",
+      "Identificación de las partes, cláusulas numeradas, obligaciones, plazos y firmas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No aparecen.",
+      "Es técnico-jurídico.",
+      "No es narrativo.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T004-Q13",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 1,
+     "stem": "¿Para qué se usan expresiones como «en adelante, la arrendadora»?",
+     "why": "Técnica de redacción jurídica.",
+     "options": [
+      "Para cambiar de tema.",
+      "Para indicar que la arrendadora es más importante.",
+      "Para ocultar la identidad de las partes.",
+      "Para nombrar a las partes de forma abreviada y precisa en el resto del documento."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una convención.",
+      "No es jerárquico.",
+      "Se identifican.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T004-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué cláusula conviene leer con especial atención antes de firmar si el arrendatario planea mudarse antes de un año?",
+     "why": "Lectura estratégica según el propósito.",
+     "options": [
+      "La segunda, porque regula el plazo, la renovación y el aviso de término.",
+      "La primera, porque indica la dirección.",
+      "La última línea sobre los ejemplares.",
+      "La quinta, porque habla de gastos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No regula el término.",
+      "No es relevante.",
+      "No regula el plazo."
+     ]
+    },
+    {
+     "id": "L14-T004-Q15",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "Si la renta es de $420.000 y el IPC del semestre subió un 2 %, ¿cuál sería aproximadamente la nueva renta?",
+     "why": "$420.000 × 1,02 = $428.400.",
+     "options": [
+      "$422.000.",
+      "$440.000.",
+      "$428.400.",
+      "$420.000."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es un cálculo incorrecto.",
+      "Sería un aumento cercano al 5 %.",
+      "",
+      "No refleja el reajuste."
+     ]
+    },
+    {
+     "id": "L14-T004-Q16",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué cláusula protege más directamente al arrendatario?",
+     "why": "Análisis del equilibrio contractual.",
+     "options": [
+      "La tercera, sobre el reajuste.",
+      "La sexta, sobre prohibiciones.",
+      "La quinta, al poner de cargo de la arrendadora las reparaciones necesarias no causadas por él.",
+      "La séptima, sobre el término por no pago."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Aumenta su obligación.",
+      "Limita al arrendatario.",
+      "",
+      "Protege a la arrendadora."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14-T005",
+   "n": 5,
+   "title": "Información de salud: la presión arterial alta",
+   "type": "Información de salud",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "¿Qué es la hipertensión arterial?"
+    },
+    "La presión arterial es la fuerza que ejerce la sangre contra las paredes de las arterias. Se expresa con dos números: el primero, llamado presión sistólica, corresponde al momento en que el corazón se contrae; el segundo, la presión diastólica, al momento en que se relaja. En adultos, en general se considera hipertensión cuando la presión es igual o mayor a 140/90 mmHg en mediciones repetidas, aunque algunos criterios clínicos usan valores más bajos.",
+    {
+     "type": "heading",
+     "text": "¿Por qué se le llama «enemigo silencioso»?"
+    },
+    "La mayoría de las personas con hipertensión no tiene síntomas. Por eso, muchas no saben que la padecen hasta que se produce una complicación, como un infarto, un accidente cerebrovascular o daño renal. En Chile, según la Encuesta Nacional de Salud, una proporción importante de los adultos tiene presión alta, y una parte de ellos desconoce su condición. La única forma de saberlo es medirse la presión.",
+    {
+     "type": "table",
+     "caption": "Clasificación orientativa de la presión arterial en adultos",
+     "headers": [
+      "Categoría",
+      "Sistólica (mmHg)",
+      "Diastólica (mmHg)"
+     ],
+     "rows": [
+      [
+       "|Normal",
+       "Menos de 120",
+       "Menos de 80"
+      ],
+      [
+       "Normal alta",
+       "120 a 139",
+       "80 a 89"
+      ],
+      [
+       "Hipertensión etapa 1",
+       "140 a 159",
+       "90 a 99"
+      ],
+      [
+       "Hipertensión etapa 2",
+       "160 o más",
+       "100 o más|Elaboración propia a partir de guías clínicas (los criterios pueden variar)"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "heading",
+     "text": "Factores de riesgo y prevención"
+    },
+    "Algunos factores de riesgo no pueden modificarse, como la edad o los antecedentes familiares. Otros sí: el consumo excesivo de sal, el sobrepeso, el sedentarismo, el consumo de alcohol y el tabaquismo. Reducir la sal, realizar actividad física regular, mantener un peso saludable y evitar el tabaco son medidas que ayudan a prevenir y controlar la presión alta.",
+    {
+     "type": "boxes",
+     "caption": "Recomendaciones",
+     "items": [
+      {
+       "icon": "🩺",
+       "title": "Mídete",
+       "text": "Controla tu presión al menos una vez al año, o con mayor frecuencia si tu médico lo indica. En Chile, el Examen de Medicina Preventiva del Adulto (EMPA) es gratuito en centros de salud públicos."
+      },
+      {
+       "icon": "💊",
+       "title": "No suspendas",
+       "text": "Si tienes tratamiento, no lo dejes aunque te sientas bien. La hipertensión se controla, pero no desaparece por sí sola."
+      },
+      {
+       "icon": "🧂",
+       "title": "Menos sal",
+       "text": "Evita agregar sal en la mesa y prefiere alimentos frescos en lugar de procesados."
+      },
+      {
+       "icon": "🚨",
+       "title": "Urgencia",
+       "text": "Si tienes dolor de pecho intenso, dificultad para hablar o debilidad repentina en un lado del cuerpo, consulta de inmediato en un servicio de urgencia."
+      }
+     ]
+    },
+    "Este documento es informativo y no reemplaza la evaluación de un profesional de la salud."
+   ],
+   "glossary": [
+    [
+     "arteria",
+     "vaso sanguíneo que lleva la sangre desde el corazón al resto del cuerpo"
+    ],
+    [
+     "mmHg",
+     "milímetros de mercurio, unidad para medir la presión arterial"
+    ],
+    [
+     "accidente cerebrovascular",
+     "daño cerebral por interrupción del flujo de sangre o por una hemorragia"
+    ],
+    [
+     "sedentarismo",
+     "falta de actividad física regular"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L14-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A qué momento corresponde la presión sistólica?",
+     "why": "Párrafo 1.",
+     "options": [
+      "Al momento de dormir.",
+      "Al momento en que el corazón se contrae.",
+      "Al momento en que el corazón se relaja.",
+      "Al momento en que se toma un medicamento."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es la definición.",
+      "",
+      "Es la diastólica.",
+      "No es la definición."
+     ]
+    },
+    {
+     "id": "L14-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según la tabla, ¿en qué categoría está una presión de 125/82 mmHg?",
+     "why": "Tabla.",
+     "options": [
+      "Normal.",
+      "Hipertensión etapa 1.",
+      "Hipertensión etapa 2.",
+      "Normal alta."
+     ],
+     "answer": 3,
+     "distractors": [
+      "125 supera 120.",
+      "No llega a 140/90.",
+      "Es mucho menor.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T005-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Cuál de estos factores de riesgo NO puede modificarse?",
+     "why": "Párrafo 4.",
+     "options": [
+      "El tabaquismo.",
+      "El sedentarismo.",
+      "El consumo excesivo de sal.",
+      "Los antecedentes familiares."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se puede modificar.",
+      "Se puede modificar.",
+      "Se puede modificar.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T005-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Por qué se llama a la hipertensión «enemigo silencioso»?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Porque solo afecta de noche.",
+      "Porque generalmente no produce síntomas hasta que aparece una complicación.",
+      "Porque no tiene consecuencias.",
+      "Porque provoca pérdida de la voz."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el sentido.",
+      "",
+      "Tiene consecuencias graves.",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L14-T005-Q5",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "Una persona tiene 150/95 mmHg en varias mediciones. ¿En qué categoría estaría según la tabla?",
+     "why": "Lectura de rangos.",
+     "options": [
+      "Hipertensión etapa 2.",
+      "Hipertensión etapa 1.",
+      "Normal.",
+      "Normal alta."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No llega a 160/100.",
+      "",
+      "Es elevada.",
+      "Supera 139/89."
+     ]
+    },
+    {
+     "id": "L14-T005-Q6",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "¿Cómo debería clasificarse una presión de 135/100 mmHg si se toma la categoría más alta entre ambos valores?",
+     "why": "Criterio de la cifra más alta.",
+     "options": [
+      "Hipertensión etapa 1.",
+      "Normal alta, por la sistólica.",
+      "Normal.",
+      "Hipertensión etapa 2, por la diastólica."
+     ],
+     "answer": 3,
+     "distractors": [
+      "La diastólica alcanza etapa 2.",
+      "Se considera el valor más alto.",
+      "No corresponde.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T005-Q7",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué reducir la sal ayuda a la presión arterial, según el texto?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Porque la sal aumenta el peso.",
+      "Porque la sal no tiene relación con la presión.",
+      "Porque la sal cura la hipertensión.",
+      "Porque el consumo excesivo de sal es un factor de riesgo modificable."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es lo que dice.",
+      "Sí la tiene.",
+      "Es al revés.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T005-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Por qué no se debe suspender el tratamiento al sentirse bien?",
+     "why": "Caja «No suspendas».",
+     "options": [
+      "Porque es obligatorio por ley.",
+      "Porque la hipertensión se controla, pero no desaparece por sí sola.",
+      "Porque sentirse bien significa estar curado.",
+      "Porque los remedios dan energía."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es la razón dada.",
+      "",
+      "No es así.",
+      "No es la razón."
+     ]
+    },
+    {
+     "id": "L14-T005-Q9",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 2,
+     "stem": "¿Qué relación hay entre la falta de síntomas y la recomendación de medirse la presión?",
+     "why": "Párrafos 2 y recomendación «Mídete».",
+     "options": [
+      "No hay relación.",
+      "Como no hay síntomas, la única forma de detectarla es midiéndola.",
+      "Medirse produce hipertensión.",
+      "Los síntomas aparecen al medirse."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El texto la establece.",
+      "",
+      "No tiene sentido.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L14-T005-Q10",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 1,
+     "stem": "¿Por qué el texto aclara que «algunos criterios clínicos usan valores más bajos»?",
+     "why": "Precisión responsable.",
+     "options": [
+      "Porque los umbrales de diagnóstico pueden variar según las guías médicas.",
+      "Porque los médicos no se ponen de acuerdo en nada.",
+      "Porque la presión normal es de 140/90.",
+      "Porque la tabla está equivocada."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una exageración.",
+      "No es normal.",
+      "Es una precisión."
+     ]
+    },
+    {
+     "id": "L14-T005-Q11",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Qué síntomas exigen consultar de inmediato en urgencia?",
+     "why": "Caja «Urgencia».",
+     "options": [
+      "Sed después de hacer ejercicio.",
+      "Cansancio al final del día.",
+      "Un leve dolor de cabeza después de comer.",
+      "Dolor de pecho intenso, dificultad para hablar o debilidad repentina en un lado del cuerpo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es lo que se indica.",
+      "No es lo que se indica.",
+      "No es lo que se indica.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T005-Q12",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal de este documento?",
+     "why": "Educación en salud.",
+     "options": [
+      "Vender un medicamento.",
+      "Reemplazar la consulta médica.",
+      "Narrar la historia de un paciente.",
+      "Informar a la población sobre la hipertensión y promover su detección, prevención y control."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es publicidad.",
+      "Dice lo contrario.",
+      "No es narrativo.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T005-Q13",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "stem": "¿Cómo ayudan los subtítulos formulados como preguntas?",
+     "why": "Estrategia de los textos de salud pública.",
+     "options": [
+      "Son preguntas de una prueba.",
+      "Anticipan las dudas frecuentes del lector y organizan las respuestas.",
+      "Indican las fuentes.",
+      "Muestran que el autor no sabe las respuestas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Organizan el texto.",
+      "",
+      "No lo hacen.",
+      "Las responde."
+     ]
+    },
+    {
+     "id": "L14-T005-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 6,
+     "stem": "¿Por qué es importante la advertencia final del documento?",
+     "why": "Responsabilidad informativa.",
+     "options": [
+      "Porque indica que el documento es falso.",
+      "Porque recuerda que la información general no sustituye la evaluación individual de un profesional.",
+      "Porque prohíbe consultar al médico.",
+      "Porque resume la tabla."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es así.",
+      "",
+      "Recomienda lo contrario.",
+      "No la resume."
+     ]
+    },
+    {
+     "id": "L14-T005-Q15",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "Un adulto de 45 años nunca se ha medido la presión y no tiene síntomas. ¿Qué acción es coherente con el documento?",
+     "why": "Recomendación «Mídete».",
+     "options": [
+      "No hacer nada porque no tiene síntomas.",
+      "Comenzar a tomar remedios de un familiar.",
+      "Realizarse un control, por ejemplo el EMPA en un centro de salud público.",
+      "Ir a urgencia de inmediato."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El texto advierte lo contrario.",
+      "Es automedicación.",
+      "",
+      "No hay síntomas de urgencia."
+     ]
+    },
+    {
+     "id": "L14-T005-Q16",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Por qué la tabla se presenta como «orientativa»?",
+     "why": "Prudencia en información de salud.",
+     "options": [
+      "Porque los números son inventados.",
+      "Porque los criterios pueden variar y el diagnóstico requiere evaluación profesional.",
+      "Porque no tiene relación con el texto.",
+      "Porque solo sirve para niños."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Se basan en guías clínicas.",
+      "",
+      "Se relaciona.",
+      "Es para adultos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14-T006",
+   "n": 6,
+   "title": "Columna: nunca es tarde para volver a estudiar",
+   "type": "Columna de opinión",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "El año pasado, mi tía Gladys, de 58 años, terminó cuarto medio en una escuela para adultos de Puente Alto. Fue a la ceremonia con un vestido azul que se compró para la ocasión y, cuando la llamaron a recibir su licencia, se puso a llorar antes de llegar al escenario. «Es que lo dejé a los catorce», me explicó después. «Mi mamá se enfermó y tuve que cuidar a mis hermanos. Pensé que ya no me tocaba».",
+    "Historias como la de mi tía no son excepcionales. En Chile, cientos de miles de personas adultas no completaron la educación escolar, por razones muy diversas: necesidad de trabajar desde jóvenes, maternidad o paternidad temprana, problemas de salud, migración o simplemente un sistema que no supo retenerlas. Muchas de ellas cargan con la idea de que ya es tarde, de que estudiar es «cosa de jóvenes».",
+    "Quiero discutir esa idea. Primero, porque la ciencia no la respalda. El cerebro adulto conserva una notable capacidad de aprendizaje a lo largo de la vida; si bien algunas funciones cambian con la edad, la experiencia acumulada permite relacionar conocimientos nuevos con vivencias previas de una forma que los adolescentes muchas veces no pueden. Mi tía entendía la Historia de Chile del siglo XX mejor que sus compañeros jóvenes porque la había vivido.",
+    "Segundo, porque los beneficios de completar los estudios van mucho más allá del certificado. Abren opciones laborales, permiten continuar estudios técnicos o universitarios y, sobre todo, transforman la forma en que las personas se ven a sí mismas. Mi tía dice que ahora se atreve a hablar en las reuniones de la junta de vecinos, cosa que antes no hacía «por miedo a decir algo mal».",
+    "Sé que no basta con buenas intenciones. Estudiar siendo adulto implica malabares: turnos de trabajo, hijos, nietos, cansancio, transporte. Por eso, más que discursos motivacionales, se necesitan condiciones: horarios vespertinos, modalidades flexibles, cuidado infantil, reconocimiento de aprendizajes previos y profesores formados para enseñar a adultos, que no repitan con ellos las prácticas que los alejaron de la escuela la primera vez.",
+    "Mi tía ahora quiere estudiar Técnico en Enfermería. Cuando se lo conté a un amigo, me preguntó, con buena intención, si no era «un poco tarde». Le respondí con la misma frase que ella me dijo la noche de su graduación: «Tarde habría sido no intentarlo»."
+   ],
+   "glossary": [
+    [
+     "licencia de enseñanza media",
+     "certificado que acredita haber completado la educación media en Chile"
+    ],
+    [
+     "vespertino",
+     "que ocurre en la tarde o al anochecer"
+    ],
+    [
+     "malabar",
+     "aquí, esfuerzo para equilibrar muchas responsabilidades al mismo tiempo"
+    ],
+    [
+     "reconocimiento de aprendizajes previos",
+     "proceso que valida conocimientos adquiridos fuera de la escuela"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L14-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A qué edad dejó de estudiar la tía Gladys?",
+     "why": "Párrafo 1.",
+     "options": [
+      "A los diez años.",
+      "A los dieciocho años.",
+      "A los catorce años.",
+      "A los cincuenta y ocho años."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es lo que dice.",
+      "No es lo que dice.",
+      "",
+      "Es su edad al terminar."
+     ]
+    },
+    {
+     "id": "L14-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Qué quiere estudiar ahora la tía Gladys?",
+     "why": "Párrafo 6.",
+     "options": [
+      "Pedagogía.",
+      "Historia de Chile.",
+      "Derecho.",
+      "Técnico en Enfermería."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se menciona.",
+      "Es una asignatura que entendía bien.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T006-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "¿Qué condiciones propone el autor para facilitar el estudio de los adultos?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Horarios vespertinos, modalidades flexibles, cuidado infantil, reconocimiento de aprendizajes y profesores formados.",
+      "Becas para estudiar en el extranjero.",
+      "Clases solo los domingos.",
+      "Más discursos motivacionales."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No lo propone.",
+      "Dice que no bastan."
+     ]
+    },
+    {
+     "id": "L14-T006-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 3,
+     "stem": "¿Cuál es la tesis de la columna?",
+     "why": "Título y desarrollo.",
+     "options": [
+      "Los adultos aprenden peor que los jóvenes.",
+      "Nunca es tarde para volver a estudiar, siempre que existan las condiciones adecuadas.",
+      "Estudiar es solo para jóvenes.",
+      "Hay que cerrar las escuelas para adultos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Lo cuestiona.",
+      "",
+      "Es la idea que discute.",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L14-T006-Q5",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 3,
+     "stem": "¿Qué argumento científico presenta el autor?",
+     "why": "Párrafo 3.",
+     "options": [
+      "Que solo los niños aprenden historia.",
+      "Que la edad no produce ningún cambio cerebral.",
+      "Que el cerebro adulto conserva capacidad de aprendizaje y la experiencia ayuda a relacionar conocimientos.",
+      "Que los adultos no pueden memorizar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es así.",
+      "Reconoce cambios.",
+      "",
+      "No es lo que dice."
+     ]
+    },
+    {
+     "id": "L14-T006-Q6",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 3,
+     "stem": "¿Para qué menciona que su tía entendía mejor la Historia de Chile del siglo XX?",
+     "why": "Ejemplo que concreta el argumento.",
+     "options": [
+      "Para criticar a los compañeros jóvenes.",
+      "Para cambiar de tema.",
+      "Para ilustrar cómo la experiencia vivida favorece el aprendizaje adulto.",
+      "Para mostrar que la historia es fácil."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el propósito.",
+      "Refuerza el argumento.",
+      "",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L14-T006-Q7",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 4,
+     "stem": "¿Qué beneficio no material destaca el autor?",
+     "why": "Párrafo 4.",
+     "options": [
+      "El cambio en la forma en que las personas se ven a sí mismas.",
+      "Viajes gratuitos.",
+      "La obtención de un auto.",
+      "Un aumento inmediato de sueldo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No se menciona.",
+      "No es lo destacado."
+     ]
+    },
+    {
+     "id": "L14-T006-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Qué revela que la tía ahora se atreva a hablar en la junta de vecinos?",
+     "why": "Efecto en la autoestima.",
+     "options": [
+      "Que antes no iba a las reuniones.",
+      "Que ahora es presidenta de la junta.",
+      "Que estudiar fortaleció su confianza y su participación social.",
+      "Que aprendió a hablar otro idioma."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Iba, pero no hablaba.",
+      "No se dice.",
+      "",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L14-T006-Q9",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Qué reconoce el autor en el párrafo 5?",
+     "why": "Matiza su tesis con realismo.",
+     "options": [
+      "Que los profesores son innecesarios.",
+      "Que estudiar siendo adulto es difícil y requiere condiciones concretas, no solo motivación.",
+      "Que su tía no debió estudiar.",
+      "Que estudiar de adulto es fácil."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Pide profesores formados.",
+      "",
+      "No lo dice.",
+      "Reconoce dificultades."
+     ]
+    },
+    {
+     "id": "L14-T006-Q10",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Qué critica implícitamente la frase «que no repitan con ellos las prácticas que los alejaron de la escuela»?",
+     "why": "Crítica al sistema, no a las personas.",
+     "options": [
+      "Que los profesores de adultos son mejores.",
+      "Que el sistema escolar tradicional contribuyó a que muchos abandonaran sus estudios.",
+      "Que las escuelas no deberían existir.",
+      "Que los adultos son malos estudiantes."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es lo que dice.",
+      "",
+      "No lo plantea.",
+      "No es la crítica."
+     ]
+    },
+    {
+     "id": "L14-T006-Q11",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Qué razones explican, según el texto, que muchos adultos no completaran la escuela?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Que estudiar era ilegal.",
+      "Que no existían escuelas en Chile.",
+      "Falta de interés de todos ellos.",
+      "Necesidad de trabajar, maternidad o paternidad temprana, salud, migración o un sistema que no los retuvo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No tiene sentido.",
+      "No es lo que dice.",
+      "No lo reduce a eso.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T006-Q12",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 1,
+     "stem": "¿Qué efecto tiene comenzar con la historia de la tía Gladys?",
+     "why": "Anécdota como estrategia persuasiva.",
+     "options": [
+      "Genera cercanía emocional y da un rostro humano al tema.",
+      "Aleja al lector del tema.",
+      "Presenta datos estadísticos oficiales.",
+      "Demuestra científicamente la tesis."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo introduce.",
+      "Es una anécdota.",
+      "Es un ejemplo."
+     ]
+    },
+    {
+     "id": "L14-T006-Q13",
+     "skill": "evaluar",
+     "task": "estructura",
+     "para": 6,
+     "stem": "¿Cómo se relacionan el inicio y el final de la columna?",
+     "why": "«Tarde habría sido no intentarlo».",
+     "options": [
+      "El final contradice el inicio.",
+      "No hay relación.",
+      "Ambos se centran en la tía Gladys, cerrando con una frase suya que resume la tesis.",
+      "El final introduce un personaje nuevo sin relación."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Lo refuerza.",
+      "Hay estructura circular.",
+      "",
+      "Es la misma tía."
+     ]
+    },
+    {
+     "id": "L14-T006-Q14",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Qué significa «Tarde habría sido no intentarlo»?",
+     "why": "Reformulación del concepto de «tarde».",
+     "options": [
+      "Que la tía se arrepiente de estudiar.",
+      "Que siempre hay que llegar temprano a clases.",
+      "Que ya no hay tiempo para nada.",
+      "Que lo verdaderamente perdido sería renunciar, no empezar a una edad mayor."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es lo contrario.",
+      "Es literal.",
+      "Es lo contrario.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T006-Q15",
+     "skill": "evaluar",
+     "task": "postura",
+     "stem": "¿Cómo describirías la postura del autor?",
+     "why": "Tesis matizada.",
+     "options": [
+      "A favor del estudio en la adultez, con una mirada realista sobre las condiciones necesarias.",
+      "En contra de la educación de adultos.",
+      "Neutral, sin opinión.",
+      "Ingenua, sin reconocer dificultades."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es lo contrario.",
+      "Tiene postura clara.",
+      "Las reconoce."
+     ]
+    },
+    {
+     "id": "L14-T006-Q16",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Qué debilidad podría tener el argumento científico del párrafo 3?",
+     "why": "Evaluación del sustento.",
+     "options": [
+      "Que es demasiado extenso.",
+      "No cita estudios específicos que respalden la afirmación.",
+      "Que se basa en datos falsos comprobados.",
+      "Que contradice la tesis."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es una debilidad argumentativa.",
+      "",
+      "No hay evidencia de eso.",
+      "La apoya."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14-T007",
+   "n": 7,
+   "title": "«Cultivo una rosa blanca», de José Martí",
+   "type": "Literatura",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "José Martí (La Habana, 1853 - Dos Ríos, 1895) fue poeta, periodista, pensador y líder de la independencia de Cuba. Vivió gran parte de su vida en el exilio, en países como España, México, Guatemala, Venezuela y Estados Unidos. Sus «Versos sencillos» (1891) son poemas breves, de lenguaje claro y profundo, muchos de los cuales se han convertido en canciones populares. El siguiente poema pertenece a ese libro.",
+    {
+     "type": "verse",
+     "text": "Cultivo una rosa blanca\nen junio como en enero\npara el amigo sincero\nque me da su mano franca."
+    },
+    {
+     "type": "verse",
+     "text": "Y para el cruel que me arranca\nel corazón con que vivo,\ncardo ni ortiga cultivo:\ncultivo la rosa blanca."
+    },
+    "El poema, de apenas ocho versos, plantea una actitud ética: responder de la misma manera al amigo y al enemigo. La rosa blanca, símbolo de pureza y de paz, se opone al cardo y la ortiga, plantas que pinchan o irritan la piel. Muchos lectores han visto en estos versos una expresión del pensamiento de Martí, quien, pese a haber sufrido prisión y destierro desde muy joven, insistía en que la lucha por la libertad no debía alimentarse del odio."
+   ],
+   "glossary": [
+    [
+     "franco",
+     "sincero, abierto"
+    ],
+    [
+     "cardo",
+     "planta con hojas y flores espinosas"
+    ],
+    [
+     "ortiga",
+     "planta cuyas hojas producen picazón al tocarlas"
+    ],
+    [
+     "exilio",
+     "vida fuera del propio país, generalmente por razones políticas"
+    ],
+    [
+     "destierro",
+     "expulsión de una persona de su país"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L14-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A qué libro pertenece el poema?",
+     "why": "Párrafo 1.",
+     "options": [
+      "«Campos de Castilla».",
+      "«Rimas».",
+      "«Desolación».",
+      "«Versos sencillos»."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es de Machado.",
+      "Es de Bécquer.",
+      "Es de Mistral.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T007-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Para quién cultiva la rosa blanca en la primera estrofa?",
+     "why": "Primera estrofa.",
+     "options": [
+      "Para el amigo sincero que le da su mano franca.",
+      "Para venderla en el mercado.",
+      "Para el cruel que le arranca el corazón.",
+      "Para su madre."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es literal.",
+      "Es la segunda estrofa.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L14-T007-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué simboliza la rosa blanca según el comentario final?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Odio y venganza.",
+      "Pureza y paz.",
+      "Tristeza y muerte.",
+      "Riqueza y poder."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Lo representan el cardo y la ortiga.",
+      "",
+      "No es lo que se dice.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L14-T007-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué significa cultivar la rosa «en junio como en enero»?",
+     "why": "Constancia en todo tiempo.",
+     "options": [
+      "Que el hablante es jardinero profesional.",
+      "Que la rosa florece solo dos meses.",
+      "Que la actitud del hablante es constante, en cualquier circunstancia.",
+      "Que en junio y enero hace calor."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es literal.",
+      "Es figurado.",
+      "",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L14-T007-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué expresa la imagen del cruel que le «arranca / el corazón con que vivo»?",
+     "why": "Hipérbole del sufrimiento.",
+     "options": [
+      "Una operación médica.",
+      "Un robo de flores.",
+      "Un accidente de jardinería.",
+      "El daño profundo que alguien puede causarle."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es metafórico.",
+      "No es el sentido.",
+      "No es literal.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T007-Q6",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 3,
+     "stem": "¿Qué representan el cardo y la ortiga?",
+     "why": "Plantas que hieren: símbolo de devolver el daño.",
+     "options": [
+      "El rencor o la respuesta agresiva hacia quien hace daño.",
+      "El paso de las estaciones.",
+      "La belleza del jardín.",
+      "La amistad sincera."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Son plantas que dañan.",
+      "Es la rosa."
+     ]
+    },
+    {
+     "id": "L14-T007-Q7",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 3,
+     "stem": "¿Qué contraste construye el poema entre las dos estrofas?",
+     "why": "Paralelismo que resalta la coherencia ética.",
+     "options": [
+      "Entre el día y la noche.",
+      "Entre el amigo y el cruel, frente a los cuales el hablante mantiene la misma respuesta.",
+      "Entre Cuba y España.",
+      "Entre el pasado y el futuro."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No aparece.",
+      "",
+      "No aparece en el poema.",
+      "No es el contraste."
+     ]
+    },
+    {
+     "id": "L14-T007-Q8",
+     "skill": "interpretar",
+     "task": "recursos",
+     "para": 3,
+     "stem": "¿Qué efecto tiene repetir «cultivo la rosa blanca» al final?",
+     "why": "Repetición enfática con estructura circular.",
+     "options": [
+      "Indica que cambió de planta.",
+      "Muestra que el poeta olvidó lo que escribió.",
+      "Introduce un nuevo tema.",
+      "Reafirma la decisión del hablante de responder con bondad incluso al enemigo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Mantiene la misma.",
+      "Es intencional.",
+      "Cierra el tema.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T007-Q9",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "para": 3,
+     "stem": "¿Qué actitud expresa el hablante lírico?",
+     "why": "«cardo ni ortiga cultivo».",
+     "options": [
+      "Deseo de venganza.",
+      "Indiferencia hacia los demás.",
+      "Miedo a sus enemigos.",
+      "Una ética de generosidad y no violencia frente al daño."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo rechaza.",
+      "Cultiva la rosa para ellos.",
+      "No expresa miedo.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T007-Q10",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 4,
+     "stem": "¿Qué relación establece el comentario entre el poema y la vida de Martí?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Que Martí escribió el poema en prisión.",
+      "Que el poema trata de la independencia en forma literal.",
+      "Que Martí era jardinero en Cuba.",
+      "Que, pese a la prisión y el destierro, sostuvo que la lucha por la libertad no debía alimentarse del odio."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se afirma.",
+      "Es una lectura ética.",
+      "No es así.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T007-Q11",
+     "skill": "interpretar",
+     "task": "genero",
+     "para": 1,
+     "stem": "¿Por qué estos versos se describen como «sencillos»?",
+     "why": "Sencillez formal y hondura ética.",
+     "options": [
+      "Porque no usan figuras literarias.",
+      "Porque fueron escritos por un niño.",
+      "Por su lenguaje claro y su forma breve, que no impiden una gran profundidad.",
+      "Porque no tienen ningún sentido."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Sí las usan.",
+      "Los escribió Martí adulto.",
+      "",
+      "Tienen un sentido profundo."
+     ]
+    },
+    {
+     "id": "L14-T007-Q12",
+     "skill": "evaluar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema del poema?",
+     "why": "Ética de la reconciliación.",
+     "options": [
+      "La belleza de las estaciones.",
+      "El cuidado de un jardín.",
+      "La respuesta ética al daño: elegir la bondad en lugar del rencor.",
+      "La amistad entre dos jardineros."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el tema.",
+      "Es una metáfora.",
+      "",
+      "No es literal."
+     ]
+    },
+    {
+     "id": "L14-T007-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 4,
+     "stem": "¿Por qué el comentario dice que «muchos lectores han visto» esta interpretación?",
+     "why": "Prudencia interpretativa.",
+     "options": [
+      "Para indicar que el poema es confuso.",
+      "Para criticar a los lectores.",
+      "Porque Martí lo explicó así en una carta citada.",
+      "Para presentarla como una lectura posible y difundida, no como la única verdad."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el sentido.",
+      "No hay crítica.",
+      "No se cita ninguna carta.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T007-Q14",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "stem": "¿En qué situación cotidiana podría ponerse en práctica la actitud del poema?",
+     "why": "Transferencia ética.",
+     "options": [
+      "Responder con respeto a un vecino que fue grosero, en lugar de devolverle la ofensa.",
+      "Plantar rosas blancas en el patio.",
+      "Exigir disculpas públicas a todos.",
+      "Evitar a todos los amigos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una lectura literal.",
+      "No es la actitud del poema.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L14-T007-Q15",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué crítica podría plantear un lector a la postura del poema?",
+     "why": "Evaluación crítica de una postura ética.",
+     "options": [
+      "Que responder siempre con bondad podría dejar sin límites a quien causa daño.",
+      "Que el poema es demasiado largo.",
+      "Que no usa ningún símbolo.",
+      "Que habla mal de los amigos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es breve.",
+      "Usa varios.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L14-T007-Q16",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 4,
+     "stem": "¿Qué función cumple el párrafo final en relación con el poema?",
+     "why": "Paratexto interpretativo.",
+     "options": [
+      "Reemplazar la lectura del poema.",
+      "Ofrecer claves de interpretación que relacionan símbolos, sentido y contexto del autor.",
+      "Narrar la muerte de Martí.",
+      "Contradecir el sentido del poema."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Lo complementa.",
+      "",
+      "No la narra.",
+      "Lo explica."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14-T008",
+   "n": 8,
+   "title": "Divulgación: cómo reconocer una estafa digital",
+   "type": "Divulgación",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Un delito que crece"
+    },
+    "Las estafas digitales se han vuelto uno de los delitos más frecuentes. Mensajes de texto, correos electrónicos, llamadas y publicaciones en redes sociales son usados para engañar a las personas y obtener sus datos bancarios, claves o dinero. Aunque las técnicas cambian rápidamente, casi todas se basan en los mismos principios psicológicos: urgencia, miedo, confianza y recompensa.",
+    {
+     "type": "heading",
+     "text": "Las técnicas más comunes"
+    },
+    "El «phishing» consiste en enviar mensajes que imitan a bancos, empresas de despacho o servicios públicos para que la persona ingrese a un sitio falso y escriba sus datos. El «vishing» es la misma estrategia por teléfono: alguien se hace pasar por ejecutivo del banco y pide claves o códigos «para bloquear una compra sospechosa». También son frecuentes las falsas ofertas de empleo, los premios inexistentes y el «cuento del familiar»: un mensaje de un número desconocido que dice ser un hijo o nieto que cambió de teléfono y necesita dinero con urgencia.",
+    {
+     "type": "boxes",
+     "caption": "Señales de alerta",
+     "items": [
+      {
+       "icon": "⏰",
+       "title": "Urgencia",
+       "text": "«Tu cuenta será bloqueada en 24 horas». Las instituciones serias no presionan así."
+      },
+      {
+       "icon": "🔗",
+       "title": "Enlaces raros",
+       "text": "Direcciones con letras cambiadas, dominios extraños o acortadores de enlaces."
+      },
+      {
+       "icon": "🔑",
+       "title": "Piden claves",
+       "text": "Ningún banco te pedirá por teléfono, correo o mensaje tus claves completas ni los códigos de tu tarjeta de coordenadas o de tu aplicación."
+      },
+      {
+       "icon": "🎁",
+       "title": "Demasiado bueno",
+       "text": "Premios que no pediste, ofertas imposibles, sueldos muy altos por poco trabajo."
+      },
+      {
+       "icon": "✍️",
+       "title": "Errores",
+       "text": "Faltas de ortografía, saludos genéricos como «Estimado cliente» o logos de mala calidad."
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Qué hacer"
+    },
+    "Ante la duda, lo más seguro es no responder y comunicarse directamente con la institución a través de sus canales oficiales: el número que aparece en el reverso de la tarjeta, la aplicación oficial o el sitio web escrito manualmente en el navegador. Si un familiar pide dinero desde un número nuevo, conviene llamarlo a su número habitual o hacerle una pregunta que solo esa persona sabría responder.",
+    "Si ya entregaste datos, actúa rápido: llama a tu banco para bloquear tarjetas y cuentas, cambia tus claves y denuncia ante la policía o la fiscalía. La rapidez puede marcar la diferencia para recuperar el dinero o evitar nuevos cargos.",
+    "Las estafas no le ocurren solo a personas «descuidadas»: los delincuentes son profesionales que estudian el comportamiento humano. Por eso, la mejor protección es compartir esta información con familiares y amigos, especialmente con quienes tienen menos experiencia digital."
+   ],
+   "glossary": [
+    [
+     "phishing",
+     "estafa digital que suplanta a una institución para robar datos personales"
+    ],
+    [
+     "vishing",
+     "estafa telefónica que busca obtener datos o claves"
+    ],
+    [
+     "dominio",
+     "parte de la dirección de un sitio web que lo identifica, como «.cl» o «.com»"
+    ],
+    [
+     "suplantar",
+     "hacerse pasar por otra persona o institución"
+    ],
+    [
+     "canal oficial",
+     "medio de contacto verificado y propio de una institución"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L14-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿En qué principios psicológicos se basan casi todas las estafas, según el texto?",
+     "why": "Párrafo 1.",
+     "options": [
+      "Urgencia, miedo, confianza y recompensa.",
+      "Alegría, tristeza, sorpresa y enojo.",
+      "Memoria, atención, lenguaje y razonamiento.",
+      "Curiosidad, aburrimiento y cansancio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No son los mencionados.",
+      "No son los mencionados.",
+      "No son los mencionados."
+     ]
+    },
+    {
+     "id": "L14-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué es el «vishing»?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Una estafa telefónica en que alguien se hace pasar por ejecutivo para pedir claves o códigos.",
+      "Un mensaje con un enlace a un sitio falso.",
+      "Una oferta de empleo real.",
+      "Un virus que daña el celular."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es el phishing.",
+      "No es lo que se describe.",
+      "No se describe así."
+     ]
+    },
+    {
+     "id": "L14-T008-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿Cuál de estas NO es una señal de alerta mencionada?",
+     "why": "Cajas «Señales de alerta».",
+     "options": [
+      "Que pida claves completas.",
+      "Que tenga faltas de ortografía.",
+      "Que exija actuar con urgencia.",
+      "Que el mensaje llegue en horario de oficina."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una señal.",
+      "Es una señal.",
+      "Es una señal.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T008-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Por qué el «cuento del familiar» usa un número desconocido?",
+     "why": "Párrafos 2 y 4.",
+     "options": [
+      "Porque es más barato.",
+      "Porque el banco lo exige.",
+      "Porque los familiares siempre cambian de número.",
+      "Para justificar el contacto diciendo que cambió de teléfono y evitar que se llame al número real."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la razón.",
+      "No tiene relación.",
+      "Es una excusa.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T008-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué un mensaje que dice «Tu cuenta será bloqueada en 24 horas» es sospechoso?",
+     "why": "Caja «Urgencia».",
+     "options": [
+      "Porque busca generar urgencia y presión, algo que las instituciones serias no hacen.",
+      "Porque los bancos nunca bloquean cuentas.",
+      "Porque 24 horas es muy poco tiempo para leer.",
+      "Porque está escrito sin errores."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Pueden hacerlo, pero no presionan así.",
+      "No es la razón.",
+      "No es la razón."
+     ]
+    },
+    {
+     "id": "L14-T008-Q6",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "Recibes un mensaje: «Estimado cliente, ganó un premio de $2.000.000. Ingrese sus datos en bit.ly/premio-ok». ¿Cuántas señales de alerta contiene?",
+     "why": "Aplicación de las cajas.",
+     "options": [
+      "Solo una: el monto.",
+      "Solo la falta de ortografía.",
+      "Al menos tres: saludo genérico, premio no solicitado y enlace acortado.",
+      "Ninguna."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Hay más.",
+      "No tiene faltas evidentes.",
+      "",
+      "Contiene varias."
+     ]
+    },
+    {
+     "id": "L14-T008-Q7",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 4,
+     "stem": "¿Cuál es la forma más segura de verificar un mensaje que dice venir de tu banco?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Llamar al número que aparece en el mensaje.",
+      "Hacer clic en el enlace para revisar.",
+      "Responder el mismo mensaje preguntando si es real.",
+      "Contactar al banco por su número oficial, su aplicación o su sitio escrito manualmente."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Podría ser falso.",
+      "Es el riesgo principal.",
+      "Responderías al estafador.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T008-Q8",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "para": 5,
+     "stem": "Si ya entregaste tus datos, ¿qué debes hacer primero según el texto?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Escribirle al estafador.",
+      "Esperar a ver si hay cargos.",
+      "Borrar el mensaje y olvidarlo.",
+      "Llamar al banco para bloquear tarjetas y cuentas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No tiene sentido.",
+      "El texto pide actuar rápido.",
+      "No es lo recomendado.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T008-Q9",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué sugerir una pregunta que «solo esa persona sabría responder»?",
+     "why": "Verificación de identidad.",
+     "options": [
+      "Para verificar la identidad del supuesto familiar sin depender del número que escribe.",
+      "Para hacer un juego familiar.",
+      "Para retrasar el envío de dinero sin razón.",
+      "Para conocer mejor a la familia."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una medida de seguridad.",
+      "Tiene una razón clara.",
+      "No es el propósito."
+     ]
+    },
+    {
+     "id": "L14-T008-Q10",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 6,
+     "stem": "¿Qué idea desmiente el último párrafo?",
+     "why": "Combate un prejuicio que culpa a la víctima.",
+     "options": [
+      "Que las estafas solo les ocurren a personas descuidadas.",
+      "Que hay que compartir la información.",
+      "Que las estafas son frecuentes.",
+      "Que los delincuentes son profesionales."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo recomienda.",
+      "Lo afirma.",
+      "Lo afirma."
+     ]
+    },
+    {
+     "id": "L14-T008-Q11",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 3,
+     "stem": "¿Qué relación hay entre la señal «Piden claves» y el vishing?",
+     "why": "Relación entre técnica y señal.",
+     "options": [
+      "Los bancos piden claves por teléfono regularmente.",
+      "El vishing suele pedir claves o códigos por teléfono, algo que ningún banco solicita.",
+      "No tienen relación.",
+      "El vishing solo pide la dirección."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo hacen.",
+      "",
+      "Están conectados.",
+      "Pide claves."
+     ]
+    },
+    {
+     "id": "L14-T008-Q12",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 6,
+     "stem": "¿Cuál es el propósito principal del texto?",
+     "why": "Divulgación preventiva.",
+     "options": [
+      "Criticar a las víctimas.",
+      "Explicar cómo realizar estafas.",
+      "Promover el uso de bancos sin internet.",
+      "Enseñar a reconocer y prevenir estafas digitales, y orientar qué hacer si ocurren."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo rechaza.",
+      "Es preventivo.",
+      "No es el propósito.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T008-Q13",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué ventaja tiene presentar las señales de alerta en cajas breves con íconos?",
+     "why": "Diseño para la acción.",
+     "options": [
+      "Reemplazan los consejos de qué hacer.",
+      "Ocultan información importante.",
+      "Hacen el texto más literario.",
+      "Facilitan recordar y reconocer rápidamente cada señal."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Los complementan.",
+      "La destacan.",
+      "Es informativo.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T008-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 6,
+     "stem": "¿Por qué es valiosa la recomendación de compartir la información con personas con menos experiencia digital?",
+     "why": "Protección colectiva.",
+     "options": [
+      "Porque las personas mayores siempre son descuidadas.",
+      "Porque la prevención es más eficaz cuando la comunidad está informada y protege a los más expuestos.",
+      "Porque así las estafas desaparecen por completo.",
+      "Porque no hay otra forma de protegerse."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El texto rechaza esa idea.",
+      "",
+      "Es una exageración.",
+      "Hay otras medidas."
+     ]
+    },
+    {
+     "id": "L14-T008-Q15",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 2,
+     "stem": "Tu madre recibe una llamada de un supuesto ejecutivo que le pide el código que acaba de llegarle por mensaje «para anular una compra». ¿Qué le aconsejarías?",
+     "why": "Caso típico de vishing.",
+     "options": [
+      "Darle el código rápidamente para anular la compra.",
+      "Cortar, no entregar el código y llamar al banco por su número oficial.",
+      "Pedirle al ejecutivo su nombre y luego darle el código.",
+      "Esperar a que vuelva a llamar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es exactamente la estafa.",
+      "",
+      "El nombre puede ser falso.",
+      "No es lo recomendado."
+     ]
+    },
+    {
+     "id": "L14-T008-Q16",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 1,
+     "stem": "¿Por qué el texto dice que «las técnicas cambian rápidamente»?",
+     "why": "Transferencia de criterios.",
+     "options": [
+      "Para indicar que el texto quedará obsoleto y no sirve.",
+      "Para explicar que las estafas desaparecerán.",
+      "Para recomendar no usar tecnología.",
+      "Para advertir que más que memorizar casos, conviene reconocer los principios comunes de las estafas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Ofrece principios duraderos.",
+      "No lo dice.",
+      "No es el sentido.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14-T009",
+   "n": 9,
+   "title": "Infografía: los sellos «ALTO EN»",
+   "type": "Infografía",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "¿Qué significan los sellos negros de los alimentos?"
+    },
+    "Desde 2016, en Chile los alimentos envasados que superan ciertos límites de nutrientes considerados críticos deben llevar en su envase uno o más sellos negros de advertencia con forma de octógono. Esta medida, establecida por la Ley N° 20.606 sobre composición nutricional de los alimentos y su publicidad, busca que las personas identifiquen de manera rápida los productos con alto contenido de esos nutrientes.",
+    {
+     "type": "boxes",
+     "caption": "Los cuatro sellos",
+     "items": [
+      {
+       "icon": "⬛",
+       "title": "ALTO EN AZÚCARES",
+       "text": "Exceso de azúcares totales."
+      },
+      {
+       "icon": "⬛",
+       "title": "ALTO EN GRASAS SATURADAS",
+       "text": "Exceso de grasas saturadas, asociadas a enfermedades cardiovasculares."
+      },
+      {
+       "icon": "⬛",
+       "title": "ALTO EN SODIO",
+       "text": "Exceso de sodio, principal componente de la sal."
+      },
+      {
+       "icon": "⬛",
+       "title": "ALTO EN CALORÍAS",
+       "text": "Exceso de energía."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "caption": "Comparación de dos cereales (por 100 g, ejemplo ficticio)",
+     "headers": [
+      "Nutriente",
+      "Cereal A",
+      "Cereal B"
+     ],
+     "rows": [
+      [
+       "|Energía (kcal)",
+       "410",
+       "360"
+      ],
+      [
+       "Azúcares totales (g)",
+       "28",
+       "6"
+      ],
+      [
+       "Grasas saturadas (g)",
+       "2",
+       "1"
+      ],
+      [
+       "Sodio (mg)",
+       "420",
+       "180"
+      ],
+      [
+       "Sellos",
+       "ALTO EN AZÚCARES · ALTO EN SODIO · ALTO EN CALORÍAS",
+       "Sin sellos|Datos de ejemplo"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "boxes",
+     "caption": "Para elegir mejor",
+     "items": [
+      {
+       "icon": "🔎",
+       "title": "Menos sellos",
+       "text": "Entre productos similares, prefiere el que tenga menos sellos o ninguno."
+      },
+      {
+       "icon": "📋",
+       "title": "Lee la tabla",
+       "text": "Los sellos no lo dicen todo: revisa también la tabla nutricional y la lista de ingredientes."
+      },
+      {
+       "icon": "🥕",
+       "title": "Prefiere lo natural",
+       "text": "Los alimentos frescos, como frutas y verduras, no llevan sellos porque no son envasados con nutrientes agregados."
+      }
+     ]
+    },
+    "La ley también restringe la publicidad dirigida a menores de 14 años de los productos con sellos y prohíbe su venta en establecimientos educacionales de enseñanza parvularia, básica y media. Diversos estudios han observado cambios en las compras de la población y en la reformulación de productos por parte de la industria después de su implementación."
+   ],
+   "glossary": [
+    [
+     "nutriente crítico",
+     "componente de los alimentos cuyo exceso se asocia a enfermedades, como el azúcar, la grasa saturada o el sodio"
+    ],
+    [
+     "octógono",
+     "figura geométrica de ocho lados"
+    ],
+    [
+     "reformulación",
+     "cambio en la composición de un producto"
+    ],
+    [
+     "sodio",
+     "elemento químico presente en la sal, cuyo exceso puede elevar la presión arterial"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L14-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Desde qué año se usan los sellos de advertencia en Chile?",
+     "why": "Párrafo 1.",
+     "options": [
+      "Desde 1990.",
+      "Desde 2020.",
+      "Desde 2006.",
+      "Desde 2016."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto dice 2016.",
+      "El texto dice 2016.",
+      "El texto dice 2016.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según la tabla, ¿cuántos gramos de azúcares totales tiene el cereal A por cada 100 g?",
+     "why": "Tabla.",
+     "options": [
+      "2 g.",
+      "410 g.",
+      "28 g.",
+      "6 g."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Son las grasas saturadas.",
+      "Son las kcal.",
+      "",
+      "Es el cereal B."
+     ]
+    },
+    {
+     "id": "L14-T009-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "¿A qué edad se refiere la restricción de publicidad mencionada?",
+     "why": "Párrafo final.",
+     "options": [
+      "A menores de 18 años.",
+      "A menores de 10 años.",
+      "A adultos mayores.",
+      "A menores de 14 años."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto dice 14.",
+      "El texto dice 14.",
+      "No se refiere a ellos.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T009-Q4",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 3,
+     "stem": "¿Qué diferencia principal explica que el cereal A tenga sellos y el B no?",
+     "why": "Comparación de columnas.",
+     "options": [
+      "El cereal A tiene menos calorías.",
+      "El cereal A tiene mucho más azúcar, sodio y energía.",
+      "Ambos tienen exactamente los mismos nutrientes.",
+      "El cereal B tiene más azúcar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Tiene más.",
+      "",
+      "Son distintos.",
+      "Tiene menos."
+     ]
+    },
+    {
+     "id": "L14-T009-Q5",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 3,
+     "stem": "¿Cuántos miligramos más de sodio tiene el cereal A que el B?",
+     "why": "420 − 180 = 240.",
+     "options": [
+      "180 mg.",
+      "240 mg.",
+      "600 mg.",
+      "420 mg."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es el sodio del cereal B.",
+      "",
+      "Es la suma, no la diferencia.",
+      "Es el sodio del cereal A."
+     ]
+    },
+    {
+     "id": "L14-T009-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "¿Por qué el sello «ALTO EN SODIO» es relevante para la salud?",
+     "why": "Caja y glosario.",
+     "options": [
+      "Porque el sodio es una grasa saturada.",
+      "Porque el exceso de sodio, componente de la sal, se asocia a problemas como la presión alta.",
+      "Porque el sodio aporta muchas calorías.",
+      "Porque el sodio es un azúcar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo es.",
+      "",
+      "No es su característica principal.",
+      "No lo es."
+     ]
+    },
+    {
+     "id": "L14-T009-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué el texto recomienda revisar también la tabla nutricional?",
+     "why": "Caja «Lee la tabla».",
+     "options": [
+      "Porque la tabla solo indica el precio.",
+      "Porque los sellos son falsos.",
+      "Porque la tabla reemplaza a los sellos.",
+      "Porque los sellos no entregan toda la información, como cantidades exactas o ingredientes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No indica precio.",
+      "Son obligatorios.",
+      "Se complementan.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T009-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué las frutas y verduras frescas no llevan sellos?",
+     "why": "Caja «Prefiere lo natural».",
+     "options": [
+      "Porque no son alimentos envasados con nutrientes críticos agregados.",
+      "Porque la ley prohíbe venderlas.",
+      "Porque no tienen ningún nutriente.",
+      "Porque son muy caras."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es así.",
+      "Tienen nutrientes.",
+      "No es la razón."
+     ]
+    },
+    {
+     "id": "L14-T009-Q9",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 1,
+     "stem": "¿Qué relación hay entre la forma de octógono negro y el propósito de la ley?",
+     "why": "Diseño orientado a la identificación rápida.",
+     "options": [
+      "El color negro indica que el producto está vencido.",
+      "El octógono indica el precio del producto.",
+      "Una figura llamativa y uniforme permite identificar rápidamente los productos con exceso de nutrientes críticos.",
+      "La forma indica el país de origen."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es así.",
+      "No es su función.",
+      "",
+      "No es su función."
+     ]
+    },
+    {
+     "id": "L14-T009-Q10",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 4,
+     "stem": "En el supermercado hay dos yogures similares: uno con dos sellos y otro sin sellos. ¿Qué recomienda la infografía?",
+     "why": "Caja «Menos sellos».",
+     "options": [
+      "Elegir siempre el más barato.",
+      "No comprar ningún yogur.",
+      "Preferir el que no tiene sellos, revisando también su tabla nutricional.",
+      "Elegir el que tenga más sellos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el criterio.",
+      "No es lo recomendado.",
+      "",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L14-T009-Q11",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 5,
+     "stem": "¿Qué efectos de la ley mencionan los estudios citados?",
+     "why": "Párrafo final.",
+     "options": [
+      "Aumento del precio de las verduras.",
+      "Prohibición de todos los alimentos envasados.",
+      "Cambios en las compras de la población y reformulación de productos por la industria.",
+      "Desaparición total de la obesidad."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No es así.",
+      "",
+      "Es una exageración."
+     ]
+    },
+    {
+     "id": "L14-T009-Q12",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué aporta la tabla comparativa a la infografía?",
+     "why": "Ejemplificación visual.",
+     "options": [
+      "Indica los precios de los cereales.",
+      "Explica la historia de la ley.",
+      "Reemplaza las recomendaciones.",
+      "Muestra con un ejemplo concreto cómo los valores nutricionales determinan los sellos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hay precios.",
+      "No es su función.",
+      "Las ilustra.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T009-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Por qué es importante que la tabla indique «ejemplo ficticio»?",
+     "why": "Transparencia de la fuente.",
+     "options": [
+      "Para que el lector no confunda esos datos con información de marcas reales.",
+      "Porque los sellos no existen.",
+      "Porque así la información es más exacta.",
+      "Porque la ley es ficticia."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Existen.",
+      "No es la razón.",
+      "Es real."
+     ]
+    },
+    {
+     "id": "L14-T009-Q14",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito de la infografía?",
+     "why": "Alfabetización alimentaria.",
+     "options": [
+      "Ayudar a interpretar los sellos y tomar decisiones de compra más informadas.",
+      "Promocionar un cereal específico.",
+      "Explicar cómo se fabrican los cereales.",
+      "Prohibir el consumo de azúcar."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son ejemplos ficticios.",
+      "No es el tema.",
+      "No lo propone."
+     ]
+    },
+    {
+     "id": "L14-T009-Q15",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 2,
+     "stem": "Una persona con presión alta quiere elegir un caldo en cubos. ¿Qué sello debería mirar con especial atención?",
+     "why": "Relación con el texto de salud sobre presión arterial.",
+     "options": [
+      "ALTO EN AZÚCARES.",
+      "ALTO EN CALORÍAS.",
+      "ALTO EN SODIO.",
+      "Ninguno, los sellos no importan."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es menos relevante en su caso.",
+      "No es lo prioritario.",
+      "",
+      "Son relevantes."
+     ]
+    },
+    {
+     "id": "L14-T009-Q16",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Por qué la ley restringe la venta de productos con sellos en colegios?",
+     "why": "Enfoque preventivo en la infancia.",
+     "options": [
+      "Para proteger a niños y adolescentes de un consumo frecuente de alimentos con exceso de nutrientes críticos.",
+      "Porque los colegios no pueden vender nada.",
+      "Porque los sellos asustan a los niños.",
+      "Para aumentar las ventas en supermercados."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Pueden vender otros alimentos.",
+      "No es la razón.",
+      "No es el propósito."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L14-T010",
+   "n": 10,
+   "title": "Cuento: «El último turno»",
+   "type": "Literatura",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Rosa Valdebenito trabajó treinta y un años como auxiliar de aseo en el Hospital Regional. Llegaba a las seis de la mañana, antes que los médicos, antes que las enfermeras, antes que el primer rayo de sol entrara por las ventanas del pasillo del tercer piso. Conocía el hospital mejor que nadie: qué baldosa estaba suelta, qué puerta chirriaba, en qué rincón se acumulaba el polvo aunque se limpiara dos veces.",
+    "El día de su último turno nadie le hizo una despedida. No porque no la quisieran, sino porque nadie sabía que era su último día. Ella no lo había dicho. «Pa' qué andar molestando», le explicó a su hija la noche anterior, mientras planchaba el delantal por última vez.",
+    "Hizo todo como siempre. Trapeó los pasillos, vació los basureros, limpió los vidrios de la sala de espera donde, a esa hora, dormían en las sillas los familiares de los pacientes graves. A uno de ellos, un hombre joven con la cabeza entre las manos, le dejó un vaso de té junto al pie, como había hecho cientos de veces con cientos de desconocidos. Él no despertó. Nunca sabría quién se lo dejó.",
+    "A media mañana, al limpiar la sala de pediatría, una niña de unos seis años, conectada a un suero, le preguntó por qué estaba sonriendo. Rosa no se había dado cuenta de que sonreía. «Porque hoy es un día especial», le respondió. La niña quiso saber por qué. Rosa lo pensó un momento. «Porque es el último día que limpio esta pieza», dijo, «y quiero dejarla bonita para ti».",
+    "Después de almuerzo, el doctor Fuentes, jefe de servicio, se cruzó con ella en el pasillo. La saludó con un gesto apurado, como todos los días durante veinte años. Rosa pensó en detenerlo, en decirle algo. No lo hizo. Lo vio alejarse con su delantal blanco y su celular en la oreja, y sintió algo parecido a la ternura.",
+    "A las tres de la tarde guardó sus implementos en el pequeño cuarto de aseo. Dobló el delantal, lo dejó sobre la repisa y se quedó un rato mirándolo. En el bolsillo encontró un dibujo arrugado: una mujer con escoba, un sol amarillo y una firma torpe: «Sofía, sala 3». La niña de pediatría se lo había metido sin que ella lo notara.",
+    "Salió por la puerta lateral, como siempre. Afuera, el sol de marzo caía oblicuo sobre el estacionamiento. Nadie la vio salir. Pero esa noche, en el tercer piso, una enfermera nueva comentó que el pasillo estaba más limpio que de costumbre, y una niña, antes de dormir, preguntó si mañana volvería «la señora que deja las piezas bonitas».",
+    "El hospital siguió funcionando. Las baldosas siguieron sueltas, las puertas siguieron chirriando. Durante semanas, el polvo se acumuló en el rincón de siempre, y nadie supo por qué."
+   ],
+   "glossary": [
+    [
+     "auxiliar de aseo",
+     "persona encargada de la limpieza de un establecimiento"
+    ],
+    [
+     "suero",
+     "líquido que se administra a un paciente por la vena"
+    ],
+    [
+     "implementos",
+     "herramientas o utensilios para realizar un trabajo"
+    ],
+    [
+     "oblicuo",
+     "inclinado, que no es perpendicular ni paralelo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L14-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuántos años trabajó Rosa en el hospital?",
+     "why": "Párrafo 1.",
+     "options": [
+      "Tres años.",
+      "Treinta y un años.",
+      "Seis años.",
+      "Veinte años."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es lo que dice.",
+      "",
+      "Es la edad de la niña.",
+      "Es el tiempo que se cruzó con el doctor Fuentes."
+     ]
+    },
+    {
+     "id": "L14-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Qué encontró Rosa en el bolsillo de su delantal?",
+     "why": "Párrafo 6.",
+     "options": [
+      "Una carta del doctor Fuentes.",
+      "Una tarjeta de despedida del hospital.",
+      "Un dibujo de Sofía, la niña de la sala 3.",
+      "Un vaso de té."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es así.",
+      "Nadie la despidió.",
+      "",
+      "Lo dejó para un familiar."
+     ]
+    },
+    {
+     "id": "L14-T010-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Por qué nadie le hizo una despedida a Rosa?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Porque el hospital lo prohibía.",
+      "Porque no le había contado a nadie que era su último día.",
+      "Porque estaba de vacaciones.",
+      "Porque no la querían."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "Estaba trabajando.",
+      "El texto dice que no era por eso."
+     ]
+    },
+    {
+     "id": "L14-T010-Q4",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Qué rasgo de Rosa revela la frase «Pa' qué andar molestando»?",
+     "why": "Modestia del personaje.",
+     "options": [
+      "Su humildad y su tendencia a no llamar la atención sobre sí misma.",
+      "Su deseo de una gran fiesta.",
+      "Su enojo con sus compañeros.",
+      "Su desinterés por el trabajo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es lo contrario.",
+      "No hay enojo.",
+      "Trabaja con dedicación."
+     ]
+    },
+    {
+     "id": "L14-T010-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué muestra el gesto de dejar un vaso de té al hombre dormido?",
+     "why": "«como había hecho cientos de veces».",
+     "options": [
+      "Que era una obligación de su trabajo.",
+      "Una generosidad anónima que Rosa practicó durante años sin esperar reconocimiento.",
+      "Que quería despertarlo.",
+      "Que Rosa conocía a ese hombre."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es un gesto personal.",
+      "",
+      "Lo deja junto al pie.",
+      "Era un desconocido."
+     ]
+    },
+    {
+     "id": "L14-T010-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué Rosa no se había dado cuenta de que sonreía?",
+     "why": "Emoción contenida que aflora.",
+     "options": [
+      "Porque no sabía sonreír.",
+      "Porque estaba distraída por el dolor.",
+      "Porque se burlaba de la niña.",
+      "Porque estaba emocionada por su último día, aunque no lo expresara conscientemente."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No tiene sentido.",
+      "No hay indicio.",
+      "Es tierna con ella.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T010-Q7",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 5,
+     "stem": "¿Qué contraste se presenta en el encuentro con el doctor Fuentes?",
+     "why": "Gesto apurado vs. ternura.",
+     "options": [
+      "Entre la juventud de Rosa y la vejez del doctor.",
+      "Entre la enfermedad y la salud.",
+      "Entre la prisa indiferente del médico y la mirada atenta y tierna de Rosa.",
+      "Entre la riqueza del doctor y la pobreza de Rosa como tema central."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se indica.",
+      "No es el contraste.",
+      "",
+      "No es el foco."
+     ]
+    },
+    {
+     "id": "L14-T010-Q8",
+     "skill": "interpretar",
+     "task": "ironia",
+     "para": 5,
+     "stem": "¿Qué hay de irónico en que Rosa sienta «algo parecido a la ternura» hacia el doctor?",
+     "why": "Asimetría en el reconocimiento.",
+     "options": [
+      "Que, aunque él no la ve realmente, ella lo mira con comprensión.",
+      "Que el doctor la despidió.",
+      "Que el doctor era su hijo.",
+      "Que Rosa no conocía al doctor."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No ocurre.",
+      "No se dice.",
+      "Lo conoce hace veinte años."
+     ]
+    },
+    {
+     "id": "L14-T010-Q9",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 6,
+     "stem": "¿Qué significado tiene el dibujo de Sofía?",
+     "why": "Reconocimiento humilde y verdadero.",
+     "options": [
+      "Es una queja de la niña.",
+      "Es el único reconocimiento que recibe Rosa, y viene de alguien a quien cuidó en silencio.",
+      "Es un documento del hospital.",
+      "Es una tarea escolar sin importancia."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es un regalo.",
+      "",
+      "Es un dibujo.",
+      "Tiene valor afectivo."
+     ]
+    },
+    {
+     "id": "L14-T010-Q10",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 7,
+     "stem": "¿Qué revela el comentario de la enfermera nueva sobre el pasillo?",
+     "why": "Huella del trabajo invisible.",
+     "options": [
+      "Que Rosa volverá al día siguiente.",
+      "Que el pasillo siempre estaba sucio.",
+      "Que la enfermera limpió el pasillo.",
+      "Que el trabajo de Rosa se nota, aunque nadie sepa quién lo hizo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Era su último día.",
+      "Estaba «más limpio».",
+      "No es así.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T010-Q11",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 8,
+     "stem": "¿Qué sugiere el último párrafo sobre el valor del trabajo de Rosa?",
+     "why": "«nadie supo por qué».",
+     "options": [
+      "Que su ausencia hace visible un trabajo que antes pasaba inadvertido.",
+      "Que nadie limpiaba antes de Rosa.",
+      "Que las baldosas se arreglaron.",
+      "Que el hospital mejoró sin ella."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Siguieron sueltas.",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L14-T010-Q12",
+     "skill": "evaluar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema central del cuento?",
+     "why": "Dignidad del trabajo anónimo.",
+     "options": [
+      "La administración de los hospitales públicos.",
+      "El valor del trabajo invisible y de los gestos de cuidado que no reciben reconocimiento.",
+      "La jubilación como problema económico.",
+      "La enfermedad de una niña."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es el escenario.",
+      "",
+      "No es el foco.",
+      "Es un episodio."
+     ]
+    },
+    {
+     "id": "L14-T010-Q13",
+     "skill": "evaluar",
+     "task": "narrador",
+     "stem": "¿Qué efecto tiene el narrador en tercera persona que conoce los pensamientos de Rosa?",
+     "why": "El lector es testigo privilegiado.",
+     "options": [
+      "Hace que Rosa sea un misterio total.",
+      "Permite al lector ver lo que los demás personajes no ven de Rosa.",
+      "Presenta la historia desde el punto de vista del doctor.",
+      "Impide conocer sus emociones."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Conocemos su interior.",
+      "",
+      "Es Rosa la focalizada.",
+      "Las muestra."
+     ]
+    },
+    {
+     "id": "L14-T010-Q14",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 1,
+     "stem": "¿Qué aporta la enumeración de detalles del hospital en el primer párrafo?",
+     "why": "Caracterización indirecta.",
+     "options": [
+      "Presenta a los demás personajes.",
+      "Describe la arquitectura del hospital para un plano.",
+      "Critica la mala construcción del edificio.",
+      "Muestra el conocimiento íntimo de Rosa sobre un lugar que otros apenas notan."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se centra en el espacio.",
+      "No es técnico.",
+      "No es una crítica directa.",
+      ""
+     ]
+    },
+    {
+     "id": "L14-T010-Q15",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 8,
+     "stem": "¿Por qué el cuento termina con el polvo acumulándose «en el rincón de siempre»?",
+     "why": "Cierre simbólico y sutil.",
+     "options": [
+      "Porque el hospital cerró.",
+      "Porque Rosa volvió a limpiar.",
+      "Porque la ausencia de Rosa deja una huella concreta y silenciosa, coherente con su trabajo invisible.",
+      "Porque el narrador olvidó terminar la historia."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Siguió funcionando.",
+      "No volvió.",
+      "",
+      "Es intencional."
+     ]
+    },
+    {
+     "id": "L14-T010-Q16",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué reflexión sobre la vida cotidiana propone el cuento al lector adulto?",
+     "why": "Transferencia ética del relato.",
+     "options": [
+      "Exigir fiestas de despedida en todos los trabajos.",
+      "Valorar y reconocer a las personas cuyo trabajo sostiene nuestra vida diaria sin que lo notemos.",
+      "Jubilarse lo antes posible.",
+      "Evitar trabajar en hospitales."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es literal.",
+      "",
+      "No es el mensaje.",
+      "No es el mensaje."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

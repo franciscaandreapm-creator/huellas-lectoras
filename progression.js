@@ -57,6 +57,13 @@ export const TASKS = {
   relacion: 'Relacionar información',
   discontinuo: 'Texto discontinuo',
   personificacion: 'Personificación',
+  simbolo: 'Símbolos',
+  progresion: 'Progresión del texto',
+  calculo: 'Cálculo con datos',
+  sintesis_textos: 'Síntesis de varios textos',
+  registro: 'Registro de habla',
+  ejemplo: 'Función de los ejemplos',
+  inferencia: 'Inferencia',
 };
 
 // q = preguntas por texto (mín → máx dentro del nivel)

@@ -592,6 +592,2433 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L10-T003",
+   "n": 3,
+   "title": "«Miré los muros de la patria mía», de Francisco de Quevedo",
+   "type": "Fragmento del Siglo de Oro",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Francisco de Quevedo (1580-1645) fue uno de los grandes escritores del Siglo de Oro español, período de esplendor de la literatura y el arte en España (siglos XVI y XVII). Su poesía, de estilo conceptista, juega con ideas ingeniosas y aborda con frecuencia el paso del tiempo y la muerte. Este soneto pertenece a su obra lírica.",
+    {
+     "type": "verse",
+     "text": "Miré los muros de la patria mía,\nsi un tiempo fuertes, ya desmoronados,\nde la carrera de la edad cansados,\npor quien caduca ya su valentía."
+    },
+    {
+     "type": "verse",
+     "text": "Salime al campo, vi que el sol bebía\nlos arroyos del hielo desatados,\ny del monte quejosos los ganados,\nque con sombras hurtó su luz al día."
+    },
+    {
+     "type": "verse",
+     "text": "Entré en mi casa; vi que, amancillada,\nde anciana habitación era despojos;\nmi báculo, más corvo y menos fuerte;"
+    },
+    {
+     "type": "verse",
+     "text": "vencida de la edad sentí mi espada,\ny no hallé cosa en que poner los ojos\nque no fuese recuerdo de la muerte."
+    }
+   ],
+   "glossary": [
+    [
+     "soneto",
+     "poema de catorce versos endecasílabos, organizados en dos cuartetos y dos tercetos"
+    ],
+    [
+     "caducar",
+     "perder fuerza o vigencia con el tiempo"
+    ],
+    [
+     "amancillado",
+     "manchado, deteriorado"
+    ],
+    [
+     "despojos",
+     "restos de algo que se ha destruido o envejecido"
+    ],
+    [
+     "báculo",
+     "bastón para apoyarse al caminar"
+    ],
+    [
+     "conceptismo",
+     "estilo del Barroco que busca expresar ideas ingeniosas con pocas palabras"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A qué período literario pertenece Quevedo?",
+     "why": "La introducción lo indica.",
+     "options": [
+      "Al Modernismo hispanoamericano.",
+      "Al Siglo de Oro español.",
+      "Al Romanticismo.",
+      "A la literatura medieval."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es del siglo XIX-XX.",
+      "",
+      "Es posterior.",
+      "Es anterior."
+     ]
+    },
+    {
+     "id": "L10-T003-Q2",
+     "skill": "localizar",
+     "task": "estructura",
+     "stem": "¿Cómo está organizado el poema?",
+     "why": "Es la forma clásica del soneto.",
+     "options": [
+      "En pareados.",
+      "En dos cuartetos y dos tercetos.",
+      "En cuatro cuartetos.",
+      "En una sola estrofa de diez versos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es un soneto.",
+      "",
+      "Los dos últimos grupos tienen tres versos.",
+      "Son catorce versos."
+     ]
+    },
+    {
+     "id": "L10-T003-Q3",
+     "skill": "localizar",
+     "task": "secuencia",
+     "stem": "¿Qué recorrido realiza el hablante a lo largo del poema?",
+     "why": "Muros → campo → casa → objetos personales.",
+     "options": [
+      "Mira los muros de la patria, sale al campo y luego entra en su casa.",
+      "Viaja de su casa a otra ciudad.",
+      "Solo observa desde su ventana.",
+      "Parte del campo y termina en el mar."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Recorre su entorno.",
+      "Se desplaza.",
+      "No hay mar."
+     ]
+    },
+    {
+     "id": "L10-T003-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué significa que los muros estén «de la carrera de la edad cansados»?",
+     "why": "Se personifican los muros, desgastados por los años.",
+     "options": [
+      "Que necesitan descansar del sol.",
+      "Que fueron destruidos en una guerra.",
+      "Que el paso del tiempo los ha deteriorado.",
+      "Que los muros participaron en una carrera."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "Habla del tiempo.",
+      "",
+      "Es una personificación."
+     ]
+    },
+    {
+     "id": "L10-T003-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué imagen presenta «vi que el sol bebía / los arroyos del hielo desatados»?",
+     "why": "Personificación del sol: también la naturaleza cambia y se consume.",
+     "options": [
+      "El sol se apaga lentamente.",
+      "El sol derrite el hielo y evapora el agua, como si la bebiera.",
+      "Los arroyos se congelan.",
+      "Llueve sobre el campo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es lo contrario.",
+      "",
+      "El hielo se desata.",
+      "No hay lluvia."
+     ]
+    },
+    {
+     "id": "L10-T003-Q6",
+     "skill": "interpretar",
+     "task": "progresion",
+     "stem": "¿Cómo se ordenan los espacios del poema según su cercanía con el hablante?",
+     "why": "Patria, campo, casa, báculo, espada: el tiempo se acerca al yo.",
+     "options": [
+      "Sin ningún orden.",
+      "De la noche al día.",
+      "De lo más amplio y lejano (la patria) a lo más íntimo (sus propios objetos).",
+      "De lo íntimo a lo público."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Hay una progresión.",
+      "No se organiza así.",
+      "",
+      "Es al revés."
+     ]
+    },
+    {
+     "id": "L10-T003-Q7",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 5,
+     "stem": "¿Qué simbolizan el báculo «más corvo» y la espada «vencida de la edad»?",
+     "why": "Ambos objetos personales muestran su decadencia.",
+     "options": [
+      "El envejecimiento y la pérdida de fuerza del propio hablante.",
+      "Su deseo de ir a la guerra.",
+      "La riqueza de su familia.",
+      "Su oficio de carpintero."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "No es el sentido.",
+      "No hay indicios."
+     ]
+    },
+    {
+     "id": "L10-T003-Q8",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "para": 5,
+     "stem": "¿Qué estado de ánimo expresa el hablante lírico?",
+     "why": "El cierre lo confirma.",
+     "options": [
+      "Desengaño y melancolía ante el paso del tiempo y la cercanía de la muerte.",
+      "Euforia por la llegada de la primavera.",
+      "Enojo con sus vecinos.",
+      "Curiosidad científica por la naturaleza."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es un tono sombrío.",
+      "No aparece.",
+      "Es reflexión existencial."
+     ]
+    },
+    {
+     "id": "L10-T003-Q9",
+     "skill": "interpretar",
+     "task": "tema",
+     "para": 5,
+     "stem": "¿Cuál es el tema del soneto?",
+     "why": "«no hallé cosa… que no fuese recuerdo de la muerte».",
+     "options": [
+      "El amor no correspondido.",
+      "La guerra entre reinos.",
+      "La conciencia de la fugacidad de la vida y la presencia de la muerte en todo.",
+      "La belleza del campo español."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el tema.",
+      "No se menciona.",
+      "",
+      "Es solo un escenario."
+     ]
+    },
+    {
+     "id": "L10-T003-Q10",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 5,
+     "stem": "¿Por qué los dos últimos versos son especialmente importantes?",
+     "why": "El soneto suele cerrar con una idea contundente.",
+     "options": [
+      "Porque cambian el tema hacia el amor.",
+      "Porque describen el paisaje con colores.",
+      "Porque introducen un nuevo personaje.",
+      "Porque concentran la conclusión del poema: todo le recuerda la muerte."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No cambian el tema.",
+      "Expresan una conclusión.",
+      "No hay personajes nuevos.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T003-Q11",
+     "skill": "evaluar",
+     "task": "genero",
+     "para": 1,
+     "stem": "¿Qué rasgo del Barroco se reconoce en el poema?",
+     "why": "El desengaño barroco es central en Quevedo.",
+     "options": [
+      "El pesimismo y la reflexión sobre el paso del tiempo y la muerte.",
+      "La exaltación del progreso técnico.",
+      "El humor ligero y despreocupado.",
+      "La descripción realista de la ciudad moderna."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No corresponde.",
+      "El tono es grave.",
+      "No corresponde."
+     ]
+    },
+    {
+     "id": "L10-T003-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué interpretación del título-primer verso está mejor fundamentada?",
+     "why": "La progresión hacia lo íntimo permite esa lectura simbólica.",
+     "options": [
+      "Habla de la riqueza de España.",
+      "Se refiere solo a una muralla concreta que necesita reparación.",
+      "La «patria» puede leerse también como el propio cuerpo o la vida del hablante, que decae.",
+      "Indica que el poema trata de turismo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Los muros están desmoronados.",
+      "El poema se vuelve íntimo.",
+      "",
+      "No hay indicios."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10-T004",
+   "n": 4,
+   "title": "La lluvia de Macondito",
+   "type": "Cuento latinoamericano",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En el pueblo de San Rafael de la Quebrada no había llovido en once años. Los niños menores de once no conocían el olor de la tierra mojada, y los viejos lo describían como quien recuerda a un pariente muerto: con los ojos cerrados y la voz baja. Las vacas se habían vuelto flacas y filosóficas, y el río era solo una cicatriz de piedras en medio del valle.",
+    "Doña Eulalia Mardones, la partera, fue la primera en notar que algo había cambiado. Una mañana de octubre, mientras barría el patio, una gota cayó sobre su escoba. La miró largamente, como se mira a un forastero, y luego la probó con la punta del dedo. Era salada.",
+    "Al día siguiente cayeron tres gotas más, también saladas. Al tercer día, una lluvia fina y persistente cubrió el pueblo, y todos descubrieron, al probarla, que tenía el sabor exacto de las lágrimas.",
+    "El cura dijo que era un castigo. El alcalde dijo que era un fenómeno atmosférico y mandó una carta a Santiago pidiendo un meteorólogo, que nunca llegó. El profesor de la escuela, que había leído muchos libros, dijo que era el mar, que se había cansado de esperar a que el pueblo bajara a visitarlo. Nadie le creyó, pero todos lo repitieron.",
+    "La lluvia de lágrimas duró cuarenta días. Las plantas no crecieron, porque la sal quemaba las raíces, pero la gente empezó a comportarse de un modo extraño. Don Ernesto, que no le hablaba a su hermano desde hacía veinte años por una herencia, lo encontró bajo el alero de la iglesia y, sin decir nada, le ofreció su paraguas. La señora Clotilde le devolvió a la vecina una gallina que le había robado en 1987. Los niños, que nunca habían visto llorar a sus padres, los vieron llorar sin vergüenza, porque bajo esa lluvia nadie podía distinguir qué agua venía del cielo y cuál de los ojos.",
+    "El día cuarenta y uno, la lluvia cambió. Primero fue tibia; después, dulce. La tierra la recibió con un ruido de animal sediento. En una semana el valle se volvió verde, el río recuperó su voz y las vacas olvidaron sus pensamientos.",
+    "Años después, cuando los niños de entonces ya eran viejos, contaban que el pueblo había necesitado llorar todo lo que no había llorado antes de poder volver a florecer. Los forasteros se reían de la historia. Pero en San Rafael de la Quebrada, hasta hoy, cuando alguien pelea con un hermano o guarda un rencor demasiado tiempo, los viejos miran el cielo y dicen, muy serios: —Cuidado, que va a llover salado."
+   ],
+   "glossary": [
+    [
+     "partera",
+     "mujer que ayuda a las madres en el parto"
+    ],
+    [
+     "forastero",
+     "persona que viene de otro lugar"
+    ],
+    [
+     "alero",
+     "parte del techo que sobresale de la pared"
+    ],
+    [
+     "rencor",
+     "resentimiento persistente hacia alguien"
+    ],
+    [
+     "realismo mágico",
+     "corriente literaria latinoamericana que presenta hechos extraordinarios como parte natural de la realidad"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuánto tiempo llevaba sin llover en el pueblo?",
+     "why": "Primera oración del cuento.",
+     "options": [
+      "Un año.",
+      "Cuarenta días.",
+      "Veinte años.",
+      "Once años."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto dice once.",
+      "Es lo que dura la lluvia de lágrimas.",
+      "Es el tiempo que no se hablaban los hermanos.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Quién notó primero el cambio?",
+     "why": "El párrafo 2 lo cuenta.",
+     "options": [
+      "Doña Eulalia Mardones, la partera.",
+      "El cura del pueblo.",
+      "El profesor de la escuela.",
+      "El alcalde."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Opinó después.",
+      "Dio su explicación después.",
+      "Envió una carta después."
+     ]
+    },
+    {
+     "id": "L10-T004-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué explicación dio el profesor sobre la lluvia salada?",
+     "why": "El párrafo 4 distingue las tres explicaciones.",
+     "options": [
+      "Que el mar se había cansado de esperar que el pueblo lo visitara.",
+      "Que eran lágrimas de los vecinos.",
+      "Que era un fenómeno atmosférico.",
+      "Que era un castigo divino."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es su explicación.",
+      "Es la del alcalde.",
+      "Es la del cura."
+     ]
+    },
+    {
+     "id": "L10-T004-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué efecto produce la frase «las vacas se habían vuelto flacas y filosóficas»?",
+     "why": "Personificación humorística típica del realismo mágico.",
+     "options": [
+      "Indica que las vacas habían estudiado filosofía.",
+      "Mezcla humor y extrañeza al atribuir a los animales una actitud reflexiva.",
+      "Muestra que el pueblo era rico.",
+      "Informa sobre la raza de las vacas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es literal.",
+      "",
+      "Muestra lo contrario.",
+      "Es una imagen literaria."
+     ]
+    },
+    {
+     "id": "L10-T004-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué sugiere describir el río como «una cicatriz de piedras»?",
+     "why": "Metáfora de la sequía como herida.",
+     "options": [
+      "Que el río estaba lleno de piedras preciosas.",
+      "Que alguien se lastimó en el río.",
+      "Que el río corría con fuerza.",
+      "Que el río seco es la huella de una herida en el paisaje."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el sentido.",
+      "Es una metáfora.",
+      "Estaba seco.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T004-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 5,
+     "stem": "¿Qué consecuencia tuvo la lluvia de lágrimas en las personas?",
+     "why": "Don Ernesto, la señora Clotilde y los niños lo muestran.",
+     "options": [
+      "Se reconciliaron, repararon injusticias y se permitieron llorar.",
+      "Se enfermaron por la sal.",
+      "Se pelearon más entre ellas.",
+      "Abandonaron el pueblo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo que se dañó fueron las plantas.",
+      "Ocurrió lo contrario.",
+      "Se quedaron."
+     ]
+    },
+    {
+     "id": "L10-T004-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Por qué bajo esa lluvia «nadie podía distinguir qué agua venía del cielo y cuál de los ojos»?",
+     "why": "La lluvia «cubre» y legitima el llanto.",
+     "options": [
+      "Porque la lluvia era salada como las lágrimas y permitía llorar sin ser juzgado.",
+      "Porque era de noche.",
+      "Porque la lluvia era de colores.",
+      "Porque todos usaban paraguas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es la razón.",
+      "No se dice.",
+      "No es la razón."
+     ]
+    },
+    {
+     "id": "L10-T004-Q8",
+     "skill": "interpretar",
+     "task": "genero",
+     "para": 5,
+     "stem": "¿Qué rasgo del realismo mágico se observa en el cuento?",
+     "why": "La lluvia de lágrimas se integra a la vida cotidiana.",
+     "options": [
+      "La ausencia total de humor.",
+      "La explicación científica de cada fenómeno.",
+      "Una ciudad futurista con tecnología.",
+      "Un hecho imposible se narra como algo natural y aceptado por la comunidad."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Hay humor.",
+      "El meteorólogo nunca llega.",
+      "Es un pueblo rural.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T004-Q9",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 6,
+     "stem": "¿Qué simboliza el cambio de la lluvia salada a la lluvia dulce?",
+     "why": "Después de llorar, el valle reverdece.",
+     "options": [
+      "El fin del verano y el inicio del invierno.",
+      "La llegada del meteorólogo.",
+      "El enojo del mar con el pueblo.",
+      "El paso del duelo y la reconciliación a la renovación."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es simbólico.",
+      "Nunca llegó.",
+      "El mar no reaparece.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T004-Q10",
+     "skill": "interpretar",
+     "task": "tema",
+     "para": 7,
+     "stem": "¿Cuál es el tema central del cuento?",
+     "why": "«el pueblo había necesitado llorar… antes de poder volver a florecer».",
+     "options": [
+      "La necesidad de expresar el dolor y sanar los rencores para que una comunidad pueda renacer.",
+      "La rivalidad entre el cura y el alcalde.",
+      "La vida de las parteras en el campo.",
+      "Las técnicas para enfrentar la sequía."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es un detalle.",
+      "Es un personaje secundario.",
+      "No es el foco."
+     ]
+    },
+    {
+     "id": "L10-T004-Q11",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 7,
+     "stem": "¿Qué función cumple la expresión de los viejos «va a llover salado»?",
+     "why": "El hecho se transforma en tradición oral.",
+     "options": [
+      "Muestra que el pueblo olvidó lo sucedido.",
+      "Es un pronóstico meteorológico real.",
+      "Convierte el suceso en una advertencia moral transmitida por la comunidad.",
+      "Indica que vuelve la sequía."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Lo recuerda.",
+      "Es figurado.",
+      "",
+      "Advierte sobre rencores."
+     ]
+    },
+    {
+     "id": "L10-T004-Q12",
+     "skill": "evaluar",
+     "task": "narrador",
+     "stem": "¿Qué efecto tiene el narrador que cuenta los hechos con tono de crónica de pueblo?",
+     "why": "Fechas, nombres y testimonios dan aire de historia real.",
+     "options": [
+      "Confunde al lector sobre el lugar.",
+      "Vuelve el relato un informe científico.",
+      "Impide conocer las reacciones de los personajes.",
+      "Hace verosímil lo fantástico al presentarlo como memoria colectiva."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El lugar es claro.",
+      "No es científico.",
+      "Las muestra.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10-T005",
+   "n": 5,
+   "title": "Escena de «La herencia»",
+   "type": "Drama moderno",
+   "genre": "dramático",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Personajes: ROSA (55 años), JORGE (52 años), su hermano; CAMILA (24 años), hija de Rosa.",
+    "(Living de una casa antigua en Valparaíso. Cajas a medio cerrar. Al fondo, una ventana con vista al puerto. Es de tarde. ROSA envuelve platos en papel de diario. Entra JORGE con una carpeta.)",
+    "JORGE: — Hablé con el corredor. Dice que si la vendemos antes de diciembre, nos pagan lo que pedimos.",
+    "ROSA: (sin dejar de envolver) — Tú hablaste con el corredor.",
+    "JORGE: — Alguien tenía que hacerlo. Tú llevas tres meses empacando el mismo juego de platos.",
+    "ROSA: — Son de la mamá.",
+    "JORGE: — Todo aquí es de la mamá, Rosa. Por eso hay que venderla.",
+    "(Silencio. ROSA deja el plato sobre la mesa.)",
+    "ROSA: — ¿Sabes qué recuerdo de esta casa? A ti, con ocho años, escondido debajo de esa mesa porque rompiste el vidrio de la cocina con la pelota. Y a la mamá buscándote por todo el cerro, desesperada, mientras tú comías galletas aquí abajo.",
+    "JORGE: (sonríe a pesar de sí mismo) — Me castigaron una semana.",
+    "ROSA: — Te castigaron un día. Lo demás lo inventaste para dar lástima.",
+    "(Entra CAMILA con una caja.)",
+    "CAMILA: — Encontré esto en el clóset del pasillo. Son cartas.",
+    "JORGE: — Bótalas. Deben ser cuentas viejas.",
+    "CAMILA: (leyendo un sobre) — No son cuentas. Están dirigidas a ustedes. «Para Rosa y Jorge, cuando tengan que decidir qué hacer con la casa». Es la letra de la abuela.",
+    "(ROSA y JORGE se miran. Largo silencio. JORGE estira la mano, pero no toma el sobre.)",
+    "JORGE: — Léela tú, Camila.",
+    "CAMILA: (abre el sobre, lee) — «Hijos: si están leyendo esto, seguramente están peleando. No lo hagan por la casa. Las casas se caen, se venden, se queman. Lo que no quiero que se venda es lo otro. Ustedes saben qué es. Con cariño, la mamá».",
+    "(JORGE se sienta en una caja. ROSA se acerca a la ventana. Se escucha a lo lejos la sirena de un barco.)",
+    "ROSA: (sin darse vuelta) — ¿Y ahora qué hacemos?",
+    "JORGE: — Primero… terminemos de empacar los platos. Juntos.",
+    "(ROSA se da vuelta. Lo mira. Toma un plato y se lo pasa. Él lo envuelve torpemente. Ella se ríe. La luz baja lentamente.)"
+   ],
+   "glossary": [
+    [
+     "corredor",
+     "persona que ayuda a vender o arrendar propiedades"
+    ],
+    [
+     "acotación",
+     "indicación del autor, entre paréntesis, sobre el escenario o las acciones"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Dónde transcurre la escena?",
+     "why": "La primera acotación lo indica.",
+     "options": [
+      "En el living de una casa antigua en Valparaíso.",
+      "En un barco en el puerto.",
+      "En la casa de Camila.",
+      "En una oficina de corredores."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El puerto se ve por la ventana.",
+      "Es la casa de la madre.",
+      "Es en la casa."
+     ]
+    },
+    {
+     "id": "L10-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué propone Jorge al comienzo de la escena?",
+     "why": "«si la vendemos antes de diciembre…».",
+     "options": [
+      "Vender la casa antes de diciembre.",
+      "Quedarse a vivir en la casa.",
+      "Arrendar la casa a turistas.",
+      "Regalar los platos a Camila."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Quiere venderla.",
+      "No lo propone.",
+      "No lo propone."
+     ]
+    },
+    {
+     "id": "L10-T005-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 11,
+     "stem": "Según Rosa, ¿cuánto tiempo duró realmente el castigo de Jorge?",
+     "why": "«Te castigaron un día».",
+     "options": [
+      "Ocho días.",
+      "Una semana.",
+      "Un día.",
+      "Tres meses."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Ocho son los años que tenía.",
+      "Es lo que Jorge dice.",
+      "",
+      "Es lo que Rosa lleva empacando."
+     ]
+    },
+    {
+     "id": "L10-T005-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Qué revela la respuesta de Rosa «Tú hablaste con el corredor»?",
+     "why": "Repite la frase con énfasis, sin mirarlo.",
+     "options": [
+      "Que ella ya había vendido la casa.",
+      "Su alegría por la noticia.",
+      "Su molestia porque Jorge decidió sin consultarle.",
+      "Que ella no conoce al corredor."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es así.",
+      "El tono es de reproche.",
+      "",
+      "No es lo central."
+     ]
+    },
+    {
+     "id": "L10-T005-Q5",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 5,
+     "stem": "¿Por qué Rosa lleva tres meses empacando el mismo juego de platos?",
+     "why": "«Son de la mamá».",
+     "options": [
+      "Porque le cuesta desprenderse de los recuerdos de su madre.",
+      "Porque los platos son muy frágiles.",
+      "Porque quiere venderlos por separado.",
+      "Porque no tiene papel suficiente."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es la razón profunda.",
+      "No se dice.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L10-T005-Q6",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 9,
+     "stem": "¿Qué función cumple el recuerdo de Jorge escondido bajo la mesa?",
+     "why": "Jorge «sonríe a pesar de sí mismo».",
+     "options": [
+      "Explicar por qué se debe vender la casa.",
+      "Demostrar que Jorge era un mal niño.",
+      "Acercar emocionalmente a los hermanos y bajar la tensión.",
+      "Presentar a un nuevo personaje."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el propósito.",
+      "Es un recuerdo tierno.",
+      "",
+      "No hay nuevo personaje."
+     ]
+    },
+    {
+     "id": "L10-T005-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 17,
+     "stem": "¿Por qué Jorge pide a Camila que lea la carta en lugar de leerla él?",
+     "why": "El gesto de no tomar el sobre muestra su vacilación.",
+     "options": [
+      "Porque está emocionado y teme lo que pueda decir.",
+      "Porque la carta es para Camila.",
+      "Porque no le interesa.",
+      "Porque no sabe leer."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Está dirigida a Rosa y Jorge.",
+      "Estira la mano, pero no la toma.",
+      "No hay indicio."
+     ]
+    },
+    {
+     "id": "L10-T005-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 18,
+     "stem": "¿Qué es «lo otro» que la madre no quiere que se venda?",
+     "why": "Pide que no peleen: lo valioso es el vínculo.",
+     "options": [
+      "El terreno de la casa.",
+      "Las cartas del clóset.",
+      "Los platos de la casa.",
+      "La relación y el cariño entre los hermanos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Dice que las casas se venden.",
+      "No es lo que sugiere.",
+      "Ella dice que no es por las cosas.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T005-Q9",
+     "skill": "interpretar",
+     "task": "cambio_personaje",
+     "para": 21,
+     "stem": "¿Qué cambio muestra Jorge al final de la escena?",
+     "why": "«terminemos de empacar los platos. Juntos».",
+     "options": [
+      "Pasa de querer resolver rápido la venta a compartir el proceso con su hermana.",
+      "Se va de la casa.",
+      "Se enoja con Camila por leer la carta.",
+      "Decide quedarse solo con la casa."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Se queda empacando.",
+      "No ocurre.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L10-T005-Q10",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 19,
+     "stem": "¿Qué aporta la acotación de la sirena de un barco a lo lejos?",
+     "why": "El sonido acompaña el silencio de los personajes.",
+     "options": [
+      "Anuncia la llegada de un nuevo personaje.",
+      "Crea una atmósfera de nostalgia y marca un momento de reflexión.",
+      "Interrumpe la escena para cambiar de lugar.",
+      "Indica que hay una emergencia en el puerto."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No llega nadie.",
+      "",
+      "El lugar no cambia.",
+      "Es un detalle ambiental."
+     ]
+    },
+    {
+     "id": "L10-T005-Q11",
+     "skill": "evaluar",
+     "task": "genero",
+     "para": 2,
+     "stem": "¿Qué rasgos del drama moderno presenta la escena?",
+     "why": "Realismo cotidiano y fuerza de las acotaciones.",
+     "options": [
+      "Versos rimados en todos los diálogos.",
+      "Personajes que son dioses y héroes.",
+      "Conflicto familiar cotidiano, diálogos naturales y acotaciones que indican acciones y gestos.",
+      "Un narrador que cuenta lo que sucede."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es prosa.",
+      "Son personas comunes.",
+      "",
+      "En el teatro no hay narrador."
+     ]
+    },
+    {
+     "id": "L10-T005-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 21,
+     "stem": "¿Por qué el final abierto es eficaz en esta escena?",
+     "why": "El conflicto afectivo se resuelve con un gesto.",
+     "options": [
+      "Porque introduce un misterio policial.",
+      "Porque deja claro que la casa se venderá.",
+      "Porque el autor no supo terminar la historia.",
+      "Porque lo importante no es decidir la venta, sino que los hermanos se reencuentran."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hay misterio.",
+      "No lo deja claro.",
+      "Es intencional.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10-T006",
+   "n": 6,
+   "title": "Columna: la tiranía del «me gusta»",
+   "type": "Columna",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Hace unos días, una estudiante me contó que había borrado una foto de sus redes sociales porque, después de una hora, tenía «solo» treinta y dos «me gusta». Lo dijo con naturalidad, como quien comenta el clima. A mí, en cambio, la frase me quedó dando vueltas. ¿En qué momento empezamos a medir el valor de un recuerdo por la cantidad de pulgares que recibe?",
+    "No soy de quienes creen que las redes sociales son el origen de todos los males. Nos permiten mantener el contacto con personas lejanas, organizarnos, descubrir música, arte e ideas. Pero sí me preocupa una de sus lógicas centrales: la de la aprobación cuantificada. Cada publicación viene con un marcador visible, y ese número parece decirnos cuánto valemos.",
+    "El problema no es nuevo. Siempre hemos buscado la aprobación de los demás; es parte de ser animales sociales. Lo novedoso es la frecuencia y la precisión con que hoy la medimos. Antes, la opinión de otros llegaba de vez en cuando y de forma ambigua; ahora llega cada minuto, con cifras exactas y comparables. Diversos especialistas han advertido que esta exposición constante puede afectar la autoestima, especialmente en la adolescencia, cuando la identidad aún se está formando.",
+    "Hay quienes responden que basta con «no tomarlo tan en serio». Pero esa respuesta ignora que las plataformas están diseñadas, precisamente, para que lo tomemos en serio: notificaciones, colores, sonidos y recompensas intermitentes que nos invitan a volver una y otra vez. No es solo una cuestión de fuerza de voluntad individual.",
+    "¿Qué hacer, entonces? Algunas plataformas han ensayado ocultar los contadores de «me gusta», con resultados diversos. Más allá de esas iniciativas, creo que la clave está en conversar abiertamente del tema en casas y colegios, y en recordar algo simple: una foto no vale menos porque pocos la vean. Algunas de las mejores cosas de la vida ocurren sin público.",
+    "Le pregunté a mi estudiante qué mostraba la foto que borró. Me dijo que era su abuela riéndose en un cumpleaños. Ojalá la haya guardado en otro lugar."
+   ],
+   "glossary": [
+    [
+     "cuantificar",
+     "expresar algo con números o cantidades"
+    ],
+    [
+     "ambiguo",
+     "que puede entenderse de varias maneras"
+    ],
+    [
+     "recompensa intermitente",
+     "premio que llega de forma irregular, lo que aumenta el deseo de seguir buscándolo"
+    ],
+    [
+     "autoestima",
+     "valoración que una persona tiene de sí misma"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué la estudiante borró su foto?",
+     "why": "El párrafo 1 lo cuenta.",
+     "options": [
+      "Porque la foto era antigua.",
+      "Porque no le gustaba cómo salía.",
+      "Porque después de una hora tenía solo treinta y dos «me gusta».",
+      "Porque su abuela se lo pidió."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la razón.",
+      "No es la razón dada.",
+      "",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L10-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 6,
+     "stem": "¿Qué mostraba la foto que borró la estudiante?",
+     "why": "El último párrafo lo revela.",
+     "options": [
+      "Su propia cara en un espejo.",
+      "Un paisaje del sur.",
+      "A su abuela riéndose en un cumpleaños.",
+      "A sus amigos en el colegio."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es así.",
+      "No es así.",
+      "",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L10-T006-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué elementos menciona el autor como parte del diseño de las plataformas?",
+     "why": "El párrafo 4 los enumera.",
+     "options": [
+      "Contraseñas, perfiles y mensajes privados.",
+      "Publicidad, precios y descuentos.",
+      "Fotos, filtros y videos.",
+      "Notificaciones, colores, sonidos y recompensas intermitentes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No los menciona.",
+      "No los menciona.",
+      "No los menciona como diseño.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T006-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 2,
+     "stem": "¿Cuál es la principal preocupación del autor?",
+     "why": "«me preocupa… la aprobación cuantificada».",
+     "options": [
+      "Que la aprobación cuantificada de las redes afecte nuestra forma de valorarnos.",
+      "Que las abuelas usen redes sociales.",
+      "Que los adolescentes no saquen fotos.",
+      "Que las redes sociales sean el origen de todos los males."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el tema.",
+      "No es su preocupación.",
+      "Lo descarta."
+     ]
+    },
+    {
+     "id": "L10-T006-Q5",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 3,
+     "stem": "¿Qué diferencia establece el autor entre la búsqueda de aprobación antes y ahora?",
+     "why": "El párrafo 3 compara ambos momentos.",
+     "options": [
+      "Antes era ocasional y ambigua; ahora es constante, exacta y comparable.",
+      "Ahora es menos frecuente que antes.",
+      "Antes no existía la búsqueda de aprobación.",
+      "Antes era más numérica."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es al revés.",
+      "Dice que siempre existió.",
+      "Hoy lo es."
+     ]
+    },
+    {
+     "id": "L10-T006-Q6",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 4,
+     "stem": "¿Qué responde el autor a quienes dicen que basta con «no tomarlo tan en serio»?",
+     "why": "El problema no es solo de voluntad individual.",
+     "options": [
+      "Que los adultos no entienden las redes.",
+      "Que es mejor borrar todas las redes.",
+      "Que tienen toda la razón.",
+      "Que las plataformas están diseñadas para que sí lo tomemos en serio."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es su respuesta.",
+      "No lo propone.",
+      "Rebate la idea.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T006-Q7",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 2,
+     "stem": "¿Para qué el autor reconoce aspectos positivos de las redes sociales?",
+     "why": "Matiza antes de argumentar.",
+     "options": [
+      "Para cambiar de opinión.",
+      "Para contar una anécdota.",
+      "Para mostrar una postura equilibrada y dar credibilidad a su crítica.",
+      "Para recomendar aplicaciones."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Mantiene su crítica.",
+      "No es anécdota.",
+      "",
+      "No recomienda."
+     ]
+    },
+    {
+     "id": "L10-T006-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Qué quiere decir «Algunas de las mejores cosas de la vida ocurren sin público»?",
+     "why": "Separa el valor de una vivencia de su exposición.",
+     "options": [
+      "Que el valor de una experiencia no depende de que otros la vean o aprueben.",
+      "Que es mejor vivir aislado.",
+      "Que no hay que ir a conciertos.",
+      "Que las redes deberían cerrar."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo plantea.",
+      "No es el sentido.",
+      "No lo propone."
+     ]
+    },
+    {
+     "id": "L10-T006-Q9",
+     "skill": "interpretar",
+     "task": "ironia",
+     "para": 1,
+     "stem": "¿Qué efecto tienen las comillas en la palabra «solo»?",
+     "why": "El autor toma distancia de esa valoración.",
+     "options": [
+      "Indican una cita textual de un experto.",
+      "Señalan con cierta ironía que treinta y dos «me gusta» no es realmente poco.",
+      "Muestran un error ortográfico.",
+      "Señalan que es una palabra extranjera."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es un énfasis irónico.",
+      "",
+      "Es intencional.",
+      "No lo es."
+     ]
+    },
+    {
+     "id": "L10-T006-Q10",
+     "skill": "evaluar",
+     "task": "estructura",
+     "stem": "¿Cómo está construida la columna?",
+     "why": "Estructura circular: anécdota, argumentos, propuesta, regreso a la anécdota.",
+     "options": [
+      "Solo presenta datos estadísticos sin opinión.",
+      "Enumera reglas para usar redes sociales.",
+      "Comienza y termina con la anécdota de la estudiante, enmarcando la argumentación.",
+      "Narra una historia ficticia de principio a fin."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Tiene opinión clara.",
+      "Argumenta.",
+      "",
+      "Es una columna de opinión."
+     ]
+    },
+    {
+     "id": "L10-T006-Q11",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Por qué el final de la columna resulta especialmente eficaz?",
+     "why": "El contraste entre treinta y dos «me gusta» y el valor del recuerdo.",
+     "options": [
+      "Porque cambia el tema hacia los cumpleaños.",
+      "Porque demuestra que la estudiante estaba equivocada al sacarla.",
+      "Porque recomienda no tener abuelas en redes.",
+      "Porque revela que la foto borrada tenía un gran valor afectivo, lo que refuerza la tesis."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No cambia de tema.",
+      "No es eso.",
+      "No tiene sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T006-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué propuesta del autor parece más realista según el propio texto?",
+     "why": "Es la propuesta que depende de las personas, no de las plataformas.",
+     "options": [
+      "Pagar por cada «me gusta».",
+      "Eliminar las fotos de las abuelas.",
+      "Conversar abiertamente sobre el tema en casas y colegios.",
+      "Prohibir las redes sociales a todos los jóvenes."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No tiene sentido.",
+      "",
+      "No la propone."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10-T007",
+   "n": 7,
+   "title": "Discurso: «El mar que nos une»",
+   "type": "Discurso",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Discurso pronunciado por una bióloga marina en la inauguración de un área marina protegida en la costa de la región de Coquimbo.",
+    "Autoridades presentes, pescadores y pescadoras de la caleta, vecinos y vecinas, niños y niñas que hoy nos acompañan:",
+    "Hace veinte años, cuando llegué por primera vez a esta caleta como estudiante, un pescador me dijo algo que nunca olvidé: «Señorita, el mar no es una despensa infinita. Es un vecino. Y a los vecinos hay que tratarlos bien». Hoy, después de dos décadas de trabajo conjunto, esa frase se ha convertido en política pública.",
+    "Lo que inauguramos hoy no es una prohibición. Es un acuerdo. Durante años, ustedes, los pescadores artesanales, observaron que las capturas de loco y lapa disminuían. En lugar de culpar a otros, decidieron organizarse, establecer temporadas de descanso, respetar tallas mínimas y llevar registros. Los científicos aportamos datos; ustedes aportaron algo que ningún laboratorio tiene: la memoria de generaciones que conocen cada roca y cada corriente.",
+    "Los resultados están a la vista. En las zonas manejadas por las organizaciones de pescadores, la abundancia de recursos ha aumentado de manera significativa en comparación con las zonas de libre acceso. Y no solo se han recuperado los locos: han vuelto los peces que se alimentan en esas praderas de algas, y con ellos, las aves y los lobos marinos.",
+    "Algunos dirán que proteger el mar significa perder empleos. La experiencia de esta caleta demuestra lo contrario. Un mar sano es la garantía de que habrá trabajo para los hijos y los nietos. Lo que verdaderamente pone en riesgo los empleos es la sobreexplotación, que agota los recursos y deja caletas vacías.",
+    "Esta área protegida es también una promesa para los niños y niñas que hoy nos acompañan. Ellos podrán bucear entre bosques de huiro, ver delfines desde el muelle y, si así lo desean, seguir siendo pescadores, como sus padres y abuelos.",
+    "Termino con la misma frase con que comencé, porque ninguna lo dice mejor: el mar es un vecino. Cuidémoslo como cuidamos a quienes queremos. Muchas gracias."
+   ],
+   "glossary": [
+    [
+     "área marina protegida",
+     "zona del mar donde se regulan las actividades para conservar su biodiversidad"
+    ],
+    [
+     "caleta",
+     "pequeño puerto donde trabajan pescadores artesanales"
+    ],
+    [
+     "sobreexplotación",
+     "uso excesivo de un recurso que impide su recuperación"
+    ],
+    [
+     "huiro",
+     "alga parda de gran tamaño que forma bosques submarinos en la costa chilena"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué le dijo un pescador a la oradora hace veinte años?",
+     "why": "El párrafo 3 cita la frase.",
+     "options": [
+      "Que había que prohibir la pesca.",
+      "Que el mar era peligroso para los estudiantes.",
+      "Que el mar no es una despensa infinita, sino un vecino al que hay que tratar bien.",
+      "Que los locos se habían extinguido."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo dijo.",
+      "No es la frase.",
+      "",
+      "No es la frase."
+     ]
+    },
+    {
+     "id": "L10-T007-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué medidas tomaron los pescadores para cuidar los recursos?",
+     "why": "El párrafo 4 las enumera.",
+     "options": [
+      "Importaron locos de otro país.",
+      "Temporadas de descanso, tallas mínimas y registros.",
+      "Prohibieron toda la pesca.",
+      "Construyeron un acuario."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No es una prohibición total.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L10-T007-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "Además de los locos, ¿qué otras especies volvieron?",
+     "why": "El párrafo 5 lo indica.",
+     "options": [
+      "Peces, aves y lobos marinos.",
+      "Solo lapas.",
+      "Pingüinos y focas.",
+      "Ballenas y tiburones."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Se mencionan más especies.",
+      "No se mencionan.",
+      "No se mencionan."
+     ]
+    },
+    {
+     "id": "L10-T007-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 4,
+     "stem": "¿Cuál es la idea central del discurso?",
+     "why": "Acuerdo, resultados y futuro compartido.",
+     "options": [
+      "La pesca debe terminar en Chile.",
+      "Los niños deben ser biólogos marinos.",
+      "Los científicos saben más que los pescadores.",
+      "El cuidado del mar, construido entre comunidad y ciencia, beneficia a la naturaleza y al trabajo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la idea.",
+      "No lo plantea.",
+      "Valora a ambos.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T007-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué implica la metáfora del mar como «vecino» frente a «despensa infinita»?",
+     "why": "Cambia la relación de explotación por una de respeto.",
+     "options": [
+      "Que el mar vive en una casa al lado.",
+      "Pasar de ver el mar como recurso inagotable a verlo como alguien con quien se convive y se cuida.",
+      "Que el mar es propiedad de los pescadores.",
+      "Que hay que guardar alimentos del mar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es una metáfora.",
+      "",
+      "No es el sentido.",
+      "Es al revés."
+     ]
+    },
+    {
+     "id": "L10-T007-Q6",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 4,
+     "stem": "¿Por qué la oradora valora el conocimiento de los pescadores?",
+     "why": "Integra saber local y saber científico.",
+     "options": [
+      "Porque son autoridades del gobierno.",
+      "Porque financian la investigación.",
+      "Porque tienen títulos universitarios.",
+      "Porque aportan una memoria de generaciones sobre el territorio que ningún laboratorio tiene."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo son.",
+      "No se menciona.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T007-Q7",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 6,
+     "stem": "¿Cómo responde la oradora a quienes dicen que proteger el mar significa perder empleos?",
+     "why": "Invierte el argumento con la experiencia de la caleta.",
+     "options": [
+      "Afirma que un mar sano garantiza trabajo futuro y que la sobreexplotación es el verdadero riesgo.",
+      "Reconoce que se perderán todos los empleos.",
+      "No responde a esa objeción.",
+      "Propone que los pescadores cambien de oficio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Dice lo contrario.",
+      "La responde.",
+      "No lo propone."
+     ]
+    },
+    {
+     "id": "L10-T007-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 4,
+     "stem": "¿Por qué insiste en que lo inaugurado «no es una prohibición. Es un acuerdo»?",
+     "why": "Enfatiza la legitimidad y el protagonismo local.",
+     "options": [
+      "Para criticar a los pescadores.",
+      "Para anunciar nuevas multas.",
+      "Para destacar que la medida nació de la participación de la comunidad.",
+      "Para ocultar que se prohibirá pescar."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Los reconoce.",
+      "No es el propósito.",
+      "",
+      "No hay indicios."
+     ]
+    },
+    {
+     "id": "L10-T007-Q9",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 7,
+     "stem": "¿Por qué menciona a los niños en el párrafo 7?",
+     "why": "«es también una promesa para los niños y niñas».",
+     "options": [
+      "Para presentar un concurso escolar.",
+      "Para mostrar que la protección del mar es una inversión en el futuro de las próximas generaciones.",
+      "Para pedirles que no vayan a la playa.",
+      "Para que dejen de ser pescadores."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "No es el sentido.",
+      "Dice que podrán seguir siéndolo."
+     ]
+    },
+    {
+     "id": "L10-T007-Q10",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 8,
+     "stem": "¿Qué efecto tiene cerrar el discurso con la misma frase del comienzo?",
+     "why": "Estructura circular con frase memorable.",
+     "options": [
+      "Muestra que la oradora no tenía más que decir.",
+      "Introduce un nuevo tema.",
+      "Confunde al público.",
+      "Da unidad al discurso y deja una idea fácil de recordar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es intencional.",
+      "Recupera el inicial.",
+      "Lo refuerza.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T007-Q11",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito comunicativo del discurso?",
+     "why": "Reconoce, argumenta y llama a la acción.",
+     "options": [
+      "Celebrar un logro colectivo y comprometer a la comunidad a seguir cuidando el mar.",
+      "Vender productos del mar.",
+      "Criticar a las autoridades presentes.",
+      "Explicar técnicas de buceo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es comercial.",
+      "No hay crítica.",
+      "No es el propósito."
+     ]
+    },
+    {
+     "id": "L10-T007-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué debilidad podría señalarse en el argumento del párrafo 5?",
+     "why": "Una evaluación crítica nota la falta de datos precisos.",
+     "options": [
+      "Que contradice la tesis.",
+      "Que es demasiado largo.",
+      "No entrega cifras concretas que respalden el aumento «significativo» de recursos.",
+      "Que no tiene ninguna relación con el tema."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La apoya.",
+      "No es una debilidad argumentativa.",
+      "",
+      "Sí la tiene."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10-T008",
+   "n": 8,
+   "title": "Informe: hábitos de sueño de estudiantes de enseñanza media",
+   "type": "Texto discontinuo",
+   "genre": "no literario",
+   "format": "discontinuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Resultados de una encuesta escolar"
+    },
+    "Un grupo de estudiantes de II° medio aplicó una encuesta a 240 compañeros y compañeras de su liceo, de I° a IV° medio, para conocer sus hábitos de sueño durante la semana de clases. A continuación se presentan los principales resultados.",
+    {
+     "type": "table",
+     "caption": "Horas de sueño promedio en noches de semana",
+     "headers": [
+      "Curso",
+      "Horas promedio",
+      "Usa pantallas en la cama (%)"
+     ],
+     "rows": [
+      [
+       "|I° medio",
+       "7,4",
+       "68 %"
+      ],
+      [
+       "II° medio",
+       "7,0",
+       "74 %"
+      ],
+      [
+       "III° medio",
+       "6,6",
+       "81 %"
+      ],
+      [
+       "IV° medio",
+       "6,1",
+       "86 %|Encuesta del curso (n = 240)"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "table",
+     "caption": "Principal razón para acostarse tarde",
+     "headers": [
+      "Razón",
+      "Porcentaje"
+     ],
+     "rows": [
+      [
+       "|Redes sociales y videos",
+       "46 %"
+      ],
+      [
+       "Tareas y estudio",
+       "27 %"
+      ],
+      [
+       "Videojuegos",
+       "15 %"
+      ],
+      [
+       "Trabajo o responsabilidades familiares",
+       "7 %"
+      ],
+      [
+       "Otra",
+       "5 %|Encuesta del curso (n = 240)"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "boxes",
+     "caption": "Para interpretar",
+     "items": [
+      {
+       "icon": "🛏️",
+       "title": "Recomendación",
+       "text": "Los especialistas recomiendan entre 8 y 10 horas de sueño para adolescentes de 13 a 18 años."
+      },
+      {
+       "icon": "⚠️",
+       "title": "Cuidado",
+       "text": "Una encuesta muestra relaciones entre datos, pero no prueba que uno cause el otro."
+      },
+      {
+       "icon": "🔍",
+       "title": "Muestra",
+       "text": "Los resultados representan a este liceo; no pueden generalizarse a todo el país."
+      }
+     ]
+    },
+    "Conclusión del equipo: En todos los cursos, el promedio de sueño está por debajo de lo recomendado. Además, a medida que aumenta el curso, disminuyen las horas de sueño y aumenta el uso de pantallas en la cama. Proponemos realizar una campaña sobre higiene del sueño y estudiar si una mejor distribución de las tareas podría ayudar."
+   ],
+   "glossary": [
+    [
+     "encuesta",
+     "conjunto de preguntas aplicadas a un grupo de personas para obtener información"
+    ],
+    [
+     "muestra",
+     "parte de una población que se estudia para conocer sus características"
+    ],
+    [
+     "higiene del sueño",
+     "hábitos que favorecen un buen descanso"
+    ],
+    [
+     "correlación",
+     "relación entre dos variables que cambian juntas"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿A cuántas personas se aplicó la encuesta?",
+     "why": "El párrafo 1 y la fuente de las tablas lo indican.",
+     "options": [
+      "A 86 estudiantes.",
+      "A 46 estudiantes.",
+      "A todo el país.",
+      "A 240 estudiantes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "86 es un porcentaje.",
+      "46 es un porcentaje.",
+      "Solo a un liceo.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cuántas horas duermen en promedio los estudiantes de IV° medio?",
+     "why": "Primera tabla, fila IV° medio.",
+     "options": [
+      "6,1 horas.",
+      "7,4 horas.",
+      "86 horas.",
+      "8 horas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es el promedio de I° medio.",
+      "86 % es el uso de pantallas.",
+      "Es el mínimo recomendado."
+     ]
+    },
+    {
+     "id": "L10-T008-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Cuál es la principal razón para acostarse tarde?",
+     "why": "Segunda tabla: 46 %.",
+     "options": [
+      "Redes sociales y videos.",
+      "Trabajo o responsabilidades familiares.",
+      "Videojuegos.",
+      "Tareas y estudio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es la cuarta.",
+      "Es la tercera.",
+      "Es la segunda razón."
+     ]
+    },
+    {
+     "id": "L10-T008-Q4",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 2,
+     "stem": "¿Qué tendencia muestra la primera tabla?",
+     "why": "Los valores cambian en direcciones opuestas.",
+     "options": [
+      "El uso de pantallas es igual en todos los cursos.",
+      "A mayor curso, menos horas de sueño y más uso de pantallas en la cama.",
+      "A mayor curso, más horas de sueño.",
+      "I° medio duerme menos que IV° medio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Aumenta.",
+      "",
+      "Disminuyen.",
+      "Es al revés."
+     ]
+    },
+    {
+     "id": "L10-T008-Q5",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 2,
+     "stem": "¿Cuánto menos duerme, en promedio, un estudiante de IV° medio que uno de I° medio?",
+     "why": "7,4 − 6,1 = 1,3 horas.",
+     "options": [
+      "18 horas.",
+      "2 horas.",
+      "0,4 horas.",
+      "1,3 horas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "18 es la diferencia de porcentajes.",
+      "La diferencia es 1,3.",
+      "Es la diferencia entre I° y II°.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T008-Q6",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 4,
+     "stem": "¿Algún curso cumple con la recomendación de horas de sueño?",
+     "why": "Se compara la tabla con la caja «Recomendación».",
+     "options": [
+      "No, todos están por debajo de 8 horas.",
+      "Solo IV° medio.",
+      "Sí, todos los cursos.",
+      "Sí, I° medio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es el que menos duerme.",
+      "Ninguno llega a 8.",
+      "7,4 es menor que 8."
+     ]
+    },
+    {
+     "id": "L10-T008-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "Según la caja «Cuidado», ¿qué NO se puede afirmar con estos datos?",
+     "why": "Correlación no implica causalidad.",
+     "options": [
+      "Que usar pantallas en la cama es la causa comprobada de dormir menos.",
+      "Que el uso de pantallas aumenta con el curso.",
+      "Que la principal razón declarada son las redes sociales.",
+      "Que las horas de sueño disminuyen con el curso."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso sí muestran los datos.",
+      "Eso sí muestran.",
+      "Eso sí muestran los datos."
+     ]
+    },
+    {
+     "id": "L10-T008-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué los resultados no pueden generalizarse a todo Chile?",
+     "why": "La caja «Muestra» lo advierte.",
+     "options": [
+      "Porque la encuesta tiene errores de cálculo.",
+      "Porque solo respondieron estudiantes de IV° medio.",
+      "Porque la muestra corresponde a un solo liceo.",
+      "Porque los estudiantes mintieron."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se dice.",
+      "Respondieron de I° a IV°.",
+      "",
+      "No hay evidencia."
+     ]
+    },
+    {
+     "id": "L10-T008-Q9",
+     "skill": "interpretar",
+     "task": "sintesis",
+     "para": 5,
+     "stem": "¿Qué resumen es fiel a la conclusión del equipo?",
+     "why": "La conclusión integra ambas tablas.",
+     "options": [
+      "Los estudiantes duermen lo suficiente.",
+      "Los videojuegos son el principal problema.",
+      "Todos los cursos duermen menos de lo recomendado y la situación empeora en los cursos mayores.",
+      "Las tareas son la única causa del problema."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Duermen menos.",
+      "Son la tercera razón.",
+      "",
+      "Son la segunda razón."
+     ]
+    },
+    {
+     "id": "L10-T008-Q10",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 5,
+     "stem": "¿Por qué el equipo propone «estudiar» la distribución de tareas en vez de afirmar que las tareas causan el problema?",
+     "why": "Coherente con la advertencia metodológica.",
+     "options": [
+      "Porque no les importan las tareas.",
+      "Porque quieren eliminar las tareas.",
+      "Porque sus datos muestran relaciones, pero no prueban causas.",
+      "Porque las tareas son el 46 %."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Las consideran.",
+      "No lo proponen.",
+      "",
+      "Es el 27 %."
+     ]
+    },
+    {
+     "id": "L10-T008-Q11",
+     "skill": "evaluar",
+     "task": "discontinuo",
+     "stem": "¿Qué ventaja tiene presentar esta información en tablas y cajas?",
+     "why": "El formato discontinuo facilita la comparación.",
+     "options": [
+      "Hace que el texto sea más literario.",
+      "Permite comparar datos con rapidez y destacar advertencias importantes.",
+      "Oculta la información más importante.",
+      "Evita tener que leer la conclusión."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es informativo.",
+      "",
+      "La organiza.",
+      "Se complementan."
+     ]
+    },
+    {
+     "id": "L10-T008-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 4,
+     "stem": "¿Qué aspecto hace más confiable este informe?",
+     "why": "Reconocer límites es señal de rigor.",
+     "options": [
+      "Que fue hecho por adultos expertos.",
+      "Que usa muchos colores.",
+      "Que explicita sus limitaciones: la muestra y la diferencia entre relación y causa.",
+      "Que no incluye conclusiones."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Lo hicieron estudiantes.",
+      "No es un criterio de confiabilidad.",
+      "",
+      "Sí las incluye."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10-T009",
+   "n": 9,
+   "title": "Textos múltiples: ¿uniforme escolar obligatorio?",
+   "type": "Textos múltiples",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Texto 1: Carta de un apoderado"
+    },
+    "Señor director: Como padre de tres hijos, defiendo el uso del uniforme escolar. En primer lugar, reduce los gastos familiares: comprar dos o tres prendas iguales es más económico que renovar ropa de moda constantemente. En segundo lugar, disminuye la presión social: con el uniforme, nadie es juzgado por la marca de su polerón. Finalmente, refuerza el sentido de pertenencia a la comunidad escolar. Eliminarlo sería abrir la puerta a la competencia por las apariencias.",
+    {
+     "type": "heading",
+     "text": "Texto 2: Columna de una estudiante"
+    },
+    "Cada mañana me pongo una falda que no elegí, aunque en invierno hace frío y prefiero usar pantalón. Respeto que algunos valoren el uniforme, pero creo que el colegio debería ser un lugar donde aprendamos a tomar decisiones, también sobre cómo nos vestimos. Además, el argumento económico no siempre es cierto: muchas familias igual compran ropa para el fin de semana, y los uniformes con insignia son caros. No pido eliminar todas las normas, sino que podamos elegir entre opciones razonables, como un buzo o prendas de un mismo color.",
+    {
+     "type": "heading",
+     "text": "Texto 3: Datos de la normativa"
+    },
+    "En Chile, la Superintendencia de Educación ha señalado que los establecimientos pueden exigir uniforme si así lo establece su reglamento interno, acordado con la comunidad. Sin embargo, no se puede impedir la asistencia a clases ni sancionar a un estudiante por no usarlo cuando hay razones económicas justificadas. Además, las normas sobre vestimenta no pueden ser discriminatorias, por lo que hoy muchos reglamentos permiten a las estudiantes optar entre falda y pantalón."
+   ],
+   "glossary": [
+    [
+     "reglamento interno",
+     "conjunto de normas que regulan la convivencia en un establecimiento"
+    ],
+    [
+     "insignia",
+     "emblema o distintivo de una institución"
+    ],
+    [
+     "Superintendencia de Educación",
+     "organismo del Estado que fiscaliza el cumplimiento de las normas en los establecimientos"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuántos argumentos presenta el apoderado a favor del uniforme?",
+     "why": "Gastos, presión social y pertenencia.",
+     "options": [
+      "Tres.",
+      "Uno.",
+      "Cinco.",
+      "Dos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Presenta tres.",
+      "Presenta tres.",
+      "Presenta tres."
+     ]
+    },
+    {
+     "id": "L10-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué propone la estudiante?",
+     "why": "El final del texto 2 lo propone.",
+     "options": [
+      "Poder elegir entre opciones razonables, como buzo o prendas de un mismo color.",
+      "Usar ropa de marca.",
+      "Eliminar todas las normas de vestimenta.",
+      "Prohibir la falda."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo propone.",
+      "Dice que no pide eso.",
+      "Pide poder elegir."
+     ]
+    },
+    {
+     "id": "L10-T009-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "Según el texto 3, ¿qué NO puede hacer un establecimiento?",
+     "why": "El texto 3 establece ese límite.",
+     "options": [
+      "Acordar normas con la comunidad.",
+      "Tener un reglamento interno.",
+      "Exigir uniforme si está en su reglamento.",
+      "Impedir la asistencia a clases por no usar uniforme cuando hay razones económicas justificadas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Sí puede.",
+      "Sí puede.",
+      "Sí puede.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T009-Q4",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 2,
+     "stem": "¿Qué argumento del apoderado discute directamente la estudiante?",
+     "why": "«el argumento económico no siempre es cierto».",
+     "options": [
+      "El sentido de pertenencia.",
+      "La presión social por las marcas.",
+      "El rol del director.",
+      "El argumento económico."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo discute directamente.",
+      "No lo discute.",
+      "No es un argumento.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T009-Q5",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 2,
+     "stem": "¿Cuál es la postura de la estudiante?",
+     "why": "Propone flexibilidad, no ausencia de normas.",
+     "options": [
+      "Las normas de vestimenta deberían permitir elegir entre opciones razonables.",
+      "El uniforme debe ser obligatorio y único.",
+      "El uniforme debe eliminarse sin reglas.",
+      "Hay que vestirse a la moda."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es la postura del apoderado.",
+      "No pide eliminar todas las normas.",
+      "No lo plantea."
+     ]
+    },
+    {
+     "id": "L10-T009-Q6",
+     "skill": "interpretar",
+     "task": "comparar",
+     "stem": "¿En qué se diferencia el texto 3 de los textos 1 y 2?",
+     "why": "Los textos 1 y 2 argumentan; el 3 informa.",
+     "options": [
+      "Defiende con fuerza el uniforme.",
+      "Es una narración ficticia.",
+      "Critica a los apoderados.",
+      "Informa sobre la normativa sin defender una postura personal."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es informativo.",
+      "Es informativo.",
+      "No critica.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T009-Q7",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 3,
+     "stem": "¿Qué información del texto 3 apoya parcialmente la postura de la estudiante?",
+     "why": "Coincide con su queja sobre la falda en invierno.",
+     "options": [
+      "Que el reglamento se acuerda con la comunidad.",
+      "Que las normas no pueden ser discriminatorias y muchos reglamentos permiten optar entre falda y pantalón.",
+      "Que los colegios pueden exigir uniforme.",
+      "Que la Superintendencia fiscaliza."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es lo más directo.",
+      "",
+      "Eso apoya más al apoderado.",
+      "No apoya una postura."
+     ]
+    },
+    {
+     "id": "L10-T009-Q8",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 3,
+     "stem": "¿Qué información del texto 3 es compatible con la postura del apoderado?",
+     "why": "Valida la existencia del uniforme.",
+     "options": [
+      "Que el uniforme está prohibido.",
+      "Que no se puede sancionar por razones económicas.",
+      "Que las normas no pueden ser discriminatorias.",
+      "Que los establecimientos pueden exigir uniforme si lo establece su reglamento."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo dice.",
+      "Limita la exigencia.",
+      "Apoya más a la estudiante.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T009-Q9",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 1,
+     "stem": "¿Qué quiere decir el apoderado con «competencia por las apariencias»?",
+     "why": "Retoma el argumento de la presión social.",
+     "options": [
+      "Que sin uniforme los estudiantes se compararían por su ropa y marcas.",
+      "Que los profesores evaluarían la ropa.",
+      "Que habría concursos de belleza en el colegio.",
+      "Que el colegio vendería ropa."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Es figurado.",
+      "No se plantea."
+     ]
+    },
+    {
+     "id": "L10-T009-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Cuál de estas conclusiones integra mejor los tres textos?",
+     "why": "Integra normativa y argumentos de ambas partes.",
+     "options": [
+      "El uniforme está prohibido por ley.",
+      "El uniforme siempre es más barato.",
+      "La opinión de los estudiantes no importa.",
+      "Un uniforme puede exigirse, pero con flexibilidad, sin normas discriminatorias y considerando la situación económica de las familias."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El texto 3 dice lo contrario.",
+      "El texto 2 lo cuestiona.",
+      "El texto 3 habla de acuerdos con la comunidad.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T009-Q11",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 2,
+     "stem": "¿Qué estrategia usa la estudiante para que su postura parezca razonable?",
+     "why": "«Respeto que algunos valoren el uniforme…».",
+     "options": [
+      "Exige eliminar todas las reglas.",
+      "Insulta a quienes piensan distinto.",
+      "Reconoce la opinión contraria y propone una alternativa intermedia.",
+      "Cita estudios científicos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Dice que no lo pide.",
+      "No lo hace.",
+      "",
+      "No cita estudios."
+     ]
+    },
+    {
+     "id": "L10-T009-Q12",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "stem": "Si tu curso tuviera que proponer un cambio al reglamento de vestimenta, ¿qué acción sería más coherente con los tres textos?",
+     "why": "Participación dentro del marco normativo.",
+     "options": [
+      "Exigir que todos usen ropa de marca.",
+      "Dejar de usar uniforme sin avisar.",
+      "Pedir que se sancione a quien no use uniforme.",
+      "Presentar una propuesta argumentada al consejo escolar que respete la normativa vigente."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Contradice los argumentos.",
+      "No respeta el reglamento.",
+      "Contradice la normativa.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10-T010",
+   "n": 10,
+   "title": "El último librero de la calle San Diego",
+   "type": "Cuento latinoamericano",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Don Abraham Riquelme vendía libros usados en la calle San Diego desde 1974. Su local era tan estrecho que había que entrar de lado, y tan alto que los libros de las repisas superiores solo se alcanzaban con una escalera que crujía como un barco viejo. Nadie sabía cuántos libros había. Él decía que exactamente los necesarios.",
+    "Los domingos, cuando el resto de las librerías estaba cerrado, don Abraham abría igual. No esperaba clientes; esperaba a Ignacio, un niño de diez años que llegaba a las once en punto, se sentaba en un piso de madera junto a la entrada y leía durante dos horas sin comprar nada. Don Abraham nunca le cobró ni le preguntó por qué venía. Solo le dejaba, cada domingo, un libro distinto sobre el piso.",
+    "Así pasaron los años. Ignacio leyó a Salgari, a Verne, a Marta Brunet, a Manuel Rojas. A los catorce discutió con el viejo sobre si Ulises había hecho bien en volver a Ítaca. A los dieciséis llegó con los ojos rojos y no quiso hablar; don Abraham le dejó un libro de poemas y una taza de té, y no dijo nada. A los dieciocho le contó que había quedado en la universidad para estudiar Pedagogía en Castellano.",
+    "—¿Profesor? —dijo don Abraham—. Pésimo negocio. Vas a ganar poco y trabajar mucho.",
+    "—Usted vendía libros usados un domingo sin clientes —respondió Ignacio—. No me venga a hablar de negocios.",
+    "El viejo se rió como hacía años no se reía.",
+    "Ignacio se fue a estudiar a Valparaíso, y las visitas se espaciaron. Una carta en marzo, una llamada en septiembre. Un invierno, al volver a Santiago, encontró la cortina metálica de la librería abajo y un cartel escrito a mano: «Cerrado por fallecimiento del dueño».",
+    "Una semana después lo llamó un abogado. Don Abraham había dejado un testamento breve, con una sola cláusula que no se refería a dinero ni a propiedades: «Los libros que el niño de los domingos no alcanzó a leer quedan para él. Él sabrá cuáles son».",
+    "Ignacio tardó tres meses en revisar el local. Al final, se llevó casi cuatrocientos libros a la escuela pública de Quilicura donde había comenzado a trabajar. Armó con ellos una pequeña biblioteca en un rincón de la sala y puso, junto a la entrada, un piso de madera.",
+    "Los domingos no abre. Pero los viernes, cuando termina la jornada, siempre se queda una hora más. Nunca falta algún niño que se sienta en el piso a leer sin decir nada. Ignacio, sin preguntarle por qué viene, le deja un libro distinto cada semana."
+   ],
+   "glossary": [
+    [
+     "librero",
+     "persona que vende libros"
+    ],
+    [
+     "testamento",
+     "documento en que una persona dispone qué hacer con sus bienes después de su muerte"
+    ],
+    [
+     "cláusula",
+     "cada una de las disposiciones de un documento legal"
+    ],
+    [
+     "espaciarse",
+     "ocurrir con mayor separación en el tiempo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L10-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Desde qué año vendía libros don Abraham en la calle San Diego?",
+     "why": "Primera oración del cuento.",
+     "options": [
+      "Desde que Ignacio tenía diez años.",
+      "Desde 1947.",
+      "Desde el año en que murió.",
+      "Desde 1974."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Empezó mucho antes.",
+      "El texto dice 1974.",
+      "No tiene sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué decidió estudiar Ignacio a los dieciocho años?",
+     "why": "El párrafo 3 lo indica.",
+     "options": [
+      "Literatura en el extranjero.",
+      "Pedagogía en Castellano.",
+      "Derecho.",
+      "Bibliotecología."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Estudió en Valparaíso.",
+      "",
+      "El abogado es otro personaje.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L10-T010-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 8,
+     "stem": "¿Qué decía la cláusula del testamento?",
+     "why": "«Los libros que el niño de los domingos no alcanzó a leer quedan para él».",
+     "options": [
+      "Que la librería debía abrir los domingos.",
+      "Que el dinero era para la escuela de Quilicura.",
+      "Que los libros que Ignacio no alcanzó a leer quedaban para él.",
+      "Que el local debía venderse."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo dice.",
+      "No habla de dinero.",
+      "",
+      "No se refiere a propiedades."
+     ]
+    },
+    {
+     "id": "L10-T010-Q4",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Qué revela de don Abraham que nunca le cobrara ni le preguntara nada a Ignacio?",
+     "why": "Acompaña sin invadir.",
+     "options": [
+      "Su enojo con el niño.",
+      "Su mala memoria.",
+      "Su generosidad discreta y su respeto por el espacio del niño.",
+      "Su desinterés por las ventas y por Ignacio."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No hay enojo.",
+      "No es el sentido.",
+      "",
+      "Le dejaba un libro distinto cada domingo."
+     ]
+    },
+    {
+     "id": "L10-T010-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué sugiere el episodio en que Ignacio llega «con los ojos rojos»?",
+     "why": "El viejo responde con un poema, té y silencio.",
+     "options": [
+      "Que Ignacio estaba enfermo de los ojos.",
+      "Que había leído un libro de terror.",
+      "Que se había peleado con don Abraham.",
+      "Que la librería y don Abraham eran un refugio emocional para él."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es un indicio de tristeza.",
+      "No se dice.",
+      "Don Abraham lo acoge.",
+      ""
+     ]
+    },
+    {
+     "id": "L10-T010-Q6",
+     "skill": "interpretar",
+     "task": "ironia",
+     "para": 5,
+     "stem": "¿Qué hay de irónico en la respuesta de Ignacio sobre los negocios?",
+     "why": "El viejo se ríe porque reconoce la verdad.",
+     "options": [
+      "Que don Abraham critica la profesión poco rentable, cuando él mismo hacía algo sin buscar ganancia.",
+      "Que la librería era muy rentable.",
+      "Que Ignacio quiere ser empresario.",
+      "Que don Abraham no sabía leer."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Abría sin clientes.",
+      "Quiere ser profesor.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L10-T010-Q7",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué efecto tiene comparar la escalera con «un barco viejo»?",
+     "why": "Comparación que crea atmósfera.",
+     "options": [
+      "Muestra que el local se inundaba.",
+      "Señala que la escalera era nueva.",
+      "Transmite la antigüedad del lugar y sugiere la lectura como viaje.",
+      "Indica que la librería estaba en un puerto."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "Era vieja.",
+      "",
+      "Está en San Diego."
+     ]
+    },
+    {
+     "id": "L10-T010-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 8,
+     "stem": "¿Por qué el testamento dice «Él sabrá cuáles son»?",
+     "why": "Reconoce a Ignacio como heredero de su oficio.",
+     "options": [
+      "Porque don Abraham no recordaba qué libros tenía.",
+      "Porque el abogado no sabía leer.",
+      "Porque confía en el conocimiento lector de Ignacio y en su vínculo.",
+      "Porque quería que Ignacio los vendiera."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "No es el sentido.",
+      "",
+      "Los llevó a una escuela."
+     ]
+    },
+    {
+     "id": "L10-T010-Q9",
+     "skill": "interpretar",
+     "task": "estructura",
+     "para": 10,
+     "stem": "¿Qué relación hay entre el comienzo y el final del cuento?",
+     "why": "Piso de madera y libro semanal: el ciclo continúa.",
+     "options": [
+      "Ignacio repite con un niño el gesto que don Abraham tuvo con él.",
+      "El final contradice el comienzo.",
+      "No hay relación entre ambos.",
+      "El final ocurre antes que el comienzo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo continúa.",
+      "Hay un paralelismo.",
+      "Es posterior."
+     ]
+    },
+    {
+     "id": "L10-T010-Q10",
+     "skill": "evaluar",
+     "task": "simbolo",
+     "para": 9,
+     "stem": "¿Qué simboliza el piso de madera junto a la entrada?",
+     "why": "Se repite en ambos espacios.",
+     "options": [
+      "Un castigo para los niños.",
+      "La pobreza de la escuela.",
+      "Un espacio de acogida y libertad para leer que se transmite entre generaciones.",
+      "La falta de sillas en la librería."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es un lugar de lectura.",
+      "Es un gesto elegido.",
+      "",
+      "Es simbólico."
+     ]
+    },
+    {
+     "id": "L10-T010-Q11",
+     "skill": "evaluar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema central del cuento?",
+     "why": "Don Abraham forma a Ignacio, que forma a otros.",
+     "options": [
+      "La transmisión del amor por la lectura y el poder de los mediadores silenciosos.",
+      "Las herencias millonarias.",
+      "La quiebra de las librerías en Chile.",
+      "La vida universitaria en Valparaíso."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La herencia no es dinero.",
+      "Es contexto.",
+      "Es un detalle."
+     ]
+    },
+    {
+     "id": "L10-T010-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 10,
+     "stem": "¿Por qué el final resulta conmovedor sin necesidad de explicaciones?",
+     "why": "Lo no dicho permite que el lector complete el sentido.",
+     "options": [
+      "Porque Ignacio se vuelve rico.",
+      "Porque hay un giro sorpresivo con un crimen.",
+      "Porque el lector reconoce el paralelismo y comprende el legado de don Abraham.",
+      "Porque el narrador explica todo con detalle."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No ocurre.",
+      "No lo hay.",
+      "",
+      "Es sugerente."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

@@ -625,6 +625,2720 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L12-T003",
+   "n": 3,
+   "title": "Reseña: «Machuca», de Andrés Wood",
+   "type": "Reseña",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Estrenada en 2004 y dirigida por Andrés Wood, «Machuca» es una de las películas chilenas más vistas y comentadas de las últimas décadas. Ambientada en Santiago en 1973, narra la amistad entre Gonzalo Infante, un niño de clase alta que estudia en un colegio privado, y Pedro Machuca, un niño de una población cercana que ingresa al mismo colegio gracias a un proyecto de integración impulsado por el director, un sacerdote.",
+    "El gran acierto de la película es su punto de vista. Todo lo vemos a través de los ojos de Gonzalo, un niño de once años que no entiende del todo lo que ocurre a su alrededor, pero percibe las tensiones: las discusiones en su casa, los gritos en las manifestaciones, el desprecio de algunos apoderados. Esta mirada infantil evita el discurso panfletario y permite que el espectador descubra, junto al protagonista, las profundas desigualdades de la sociedad chilena.",
+    "Las actuaciones de Matías Quer y Ariel Mateluna, que interpretan a Gonzalo y Pedro, son notables por su naturalidad. Ninguno de los dos parece estar actuando: sus silencios, sus juegos y sus miradas transmiten más que muchos diálogos. Manuela Martelli, como Silvana, la amiga de Pedro, aporta energía y rebeldía, y protagoniza algunas de las escenas más recordadas, como la de la leche condensada compartida.",
+    "En lo visual, la película recrea con precisión la época, sin caer en la postal nostálgica. La fotografía contrasta los espacios amplios y luminosos del barrio alto con los colores apagados y el barro de la población. Ese contraste visual no es decorativo: refuerza la idea de dos mundos que conviven en la misma ciudad sin tocarse.",
+    "Si hubiera que señalar una debilidad, sería que algunos personajes adultos —en particular ciertos apoderados del colegio— rozan la caricatura, lo que resta matices a un relato que, en general, evita los juicios simplistas. Aun así, esto no empaña el conjunto.",
+    "«Machuca» es, en definitiva, una película sobre la amistad y sobre sus límites. Su final, duro y sin consuelo, no busca dar respuestas, sino dejar una pregunta abierta en el espectador: ¿qué ocurre con los vínculos cuando la historia separa a las personas a la fuerza? Veinte años después de su estreno, sigue siendo una obra imprescindible para comprender el Chile de ayer y, quizás, el de hoy."
+   ],
+   "glossary": [
+    [
+     "reseña",
+     "texto que describe y evalúa críticamente una obra"
+    ],
+    [
+     "panfletario",
+     "que defiende una idea de manera exagerada y simplificada, como propaganda"
+    ],
+    [
+     "caricatura",
+     "representación exagerada que deforma los rasgos de alguien"
+    ],
+    [
+     "empañar",
+     "disminuir el brillo o el valor de algo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L12-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿En qué año y ciudad está ambientada la película?",
+     "why": "Párrafo 1.",
+     "options": [
+      "En Valparaíso, en 2004.",
+      "En Santiago, en 2004.",
+      "En Concepción, en 1973.",
+      "En Santiago, en 1973."
+     ],
+     "answer": 3,
+     "distractors": [
+      "2004 es el año de estreno.",
+      "Es el año de estreno, no de ambientación.",
+      "Es en Santiago.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T003-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿Qué actor interpreta a Pedro Machuca?",
+     "why": "El párrafo 3 lo indica en orden.",
+     "options": [
+      "Manuela Martelli.",
+      "Matías Quer.",
+      "Andrés Wood.",
+      "Ariel Mateluna."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Interpreta a Silvana.",
+      "Interpreta a Gonzalo.",
+      "Es el director.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T003-Q3",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 2,
+     "stem": "Según el reseñista, ¿cuál es el gran acierto de la película?",
+     "why": "El punto de vista infantil.",
+     "options": [
+      "Usar actores famosos internacionales.",
+      "Narrar desde la mirada de un niño que percibe las tensiones sin entenderlas del todo.",
+      "Explicar con detalle la historia política de Chile.",
+      "Mostrar escenas de acción espectaculares."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se dice.",
+      "",
+      "Evita el discurso explicativo.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L12-T003-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Por qué la mirada infantil «evita el discurso panfletario»?",
+     "why": "La perspectiva limitada impide la propaganda.",
+     "options": [
+      "Porque los niños no hablan de política.",
+      "Porque el director prohibió hablar de 1973.",
+      "Porque el niño no juzga ni explica, solo percibe, y el espectador descubre por sí mismo.",
+      "Porque la película no tiene diálogos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la razón.",
+      "No es así.",
+      "",
+      "Sí los tiene."
+     ]
+    },
+    {
+     "id": "L12-T003-Q5",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 4,
+     "stem": "¿Qué aporta el párrafo 4 a la evaluación de la película?",
+     "why": "Relaciona forma (imagen) y sentido (desigualdad).",
+     "options": [
+      "Presenta la debilidad de la película.",
+      "Critica la mala calidad visual.",
+      "Analiza cómo la fotografía refuerza el contraste social del relato.",
+      "Resume el argumento."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Eso es el párrafo 5.",
+      "Elogia la recreación.",
+      "",
+      "Eso es el párrafo 1."
+     ]
+    },
+    {
+     "id": "L12-T003-Q6",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 4,
+     "stem": "¿Qué significa la expresión «dos mundos que conviven en la misma ciudad sin tocarse»?",
+     "why": "Metáfora de la segregación.",
+     "options": [
+      "Que la ciudad está dividida por un muro físico.",
+      "Que hay dos planetas en la película.",
+      "Que los personajes nunca se conocen.",
+      "Que las clases sociales comparten el espacio urbano pero viven separadas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es figurado.",
+      "No es literal.",
+      "Gonzalo y Pedro se hacen amigos.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T003-Q7",
+     "skill": "interpretar",
+     "task": "postura",
+     "para": 5,
+     "stem": "¿Qué debilidad señala el autor de la reseña?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Que las actuaciones infantiles son malas.",
+      "Que la película es muy corta.",
+      "Que algunos personajes adultos rozan la caricatura.",
+      "Que la música es inadecuada."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Las elogia.",
+      "No lo menciona.",
+      "",
+      "No la menciona."
+     ]
+    },
+    {
+     "id": "L12-T003-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Qué indica la frase «Aun así, esto no empaña el conjunto»?",
+     "why": "Matiza sin anular la valoración.",
+     "options": [
+      "Que la debilidad es lo más importante.",
+      "Que la debilidad no cambia la valoración positiva general.",
+      "Que el autor cambia de opinión.",
+      "Que la película es un fracaso."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Le resta importancia.",
+      "",
+      "Mantiene su juicio.",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L12-T003-Q9",
+     "skill": "interpretar",
+     "task": "tema",
+     "para": 6,
+     "stem": "Según la reseña, ¿sobre qué trata fundamentalmente la película?",
+     "why": "«una película sobre la amistad y sobre sus límites».",
+     "options": [
+      "Sobre la vida de los sacerdotes.",
+      "Sobre el sistema educativo actual.",
+      "Sobre un campeonato escolar de fútbol.",
+      "Sobre la amistad y sus límites en un contexto de profunda desigualdad y quiebre histórico."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El director es secundario.",
+      "Está ambientada en 1973.",
+      "No es el tema.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T003-Q10",
+     "skill": "evaluar",
+     "task": "estructura",
+     "stem": "¿Qué estructura sigue la reseña?",
+     "why": "Estructura típica de la reseña crítica.",
+     "options": [
+      "Una entrevista al director.",
+      "Solo un resumen completo del argumento.",
+      "Presentación de la obra, análisis de aspectos (punto de vista, actuaciones, imagen), debilidad y valoración final.",
+      "Una lista de premios recibidos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No hay entrevista.",
+      "Evalúa.",
+      "",
+      "No los enumera."
+     ]
+    },
+    {
+     "id": "L12-T003-Q11",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué distingue a esta reseña de un simple resumen?",
+     "why": "La reseña combina información y valoración.",
+     "options": [
+      "No da ninguna opinión.",
+      "Evalúa la obra con criterios y fundamenta sus juicios.",
+      "Incluye solo datos técnicos.",
+      "Narra el final con todos los detalles."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Da opiniones fundamentadas.",
+      "",
+      "Incluye juicios.",
+      "Evita revelar el final en detalle."
+     ]
+    },
+    {
+     "id": "L12-T003-Q12",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 6,
+     "stem": "¿Qué efecto tiene que la reseña termine con una pregunta?",
+     "why": "Coherente con un final «sin consuelo».",
+     "options": [
+      "Muestra que el autor no entendió el final.",
+      "Pide al lector que responda por escrito.",
+      "Cambia el tema de la reseña.",
+      "Transmite el carácter abierto de la película e invita al lector a reflexionar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es intencional.",
+      "Es retórica.",
+      "Lo profundiza.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T003-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 6,
+     "stem": "¿Qué sugiere la expresión «el Chile de ayer y, quizás, el de hoy»?",
+     "why": "Proyecta el análisis al presente con prudencia.",
+     "options": [
+      "Que las desigualdades que muestra la película podrían seguir vigentes.",
+      "Que la película se reestrenará.",
+      "Que la película fue filmada en dos épocas.",
+      "Que Chile no ha cambiado en nada."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "No es el sentido.",
+      "«Quizás» matiza."
+     ]
+    },
+    {
+     "id": "L12-T003-Q14",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal de esta reseña?",
+     "why": "Informar y evaluar para orientar.",
+     "options": [
+      "Orientar al lector sobre el valor de la película mediante un análisis fundamentado.",
+      "Explicar cómo se hace una película.",
+      "Vender entradas para el cine.",
+      "Contar la biografía de Andrés Wood."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es instructivo.",
+      "No es publicidad.",
+      "No es una biografía."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12-T004",
+   "n": 4,
+   "title": "La resistencia a los antibióticos",
+   "type": "Artículo científico de divulgación",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Una amenaza silenciosa"
+    },
+    "En 1928, el descubrimiento de la penicilina por Alexander Fleming abrió la era de los antibióticos. Enfermedades que antes eran mortales, como la neumonía bacteriana o las infecciones de heridas, comenzaron a curarse con un tratamiento de pocos días. Casi un siglo después, sin embargo, la Organización Mundial de la Salud considera la resistencia a los antimicrobianos una de las principales amenazas para la salud pública mundial.",
+    {
+     "type": "heading",
+     "text": "¿Cómo se vuelven resistentes las bacterias?"
+    },
+    "Las bacterias se reproducen muy rápido, y en cada generación aparecen pequeñas mutaciones al azar. Algunas de ellas permiten a ciertas bacterias sobrevivir al efecto de un antibiótico. Cuando se usa ese antibiótico, las bacterias sensibles mueren, pero las resistentes sobreviven y se multiplican. Con el tiempo, la población bacteriana pasa a estar formada principalmente por bacterias resistentes. Es un ejemplo de selección natural que ocurre ante nuestros ojos. Además, las bacterias pueden intercambiar genes de resistencia entre sí, lo que acelera el proceso.",
+    {
+     "type": "heading",
+     "text": "Un problema agravado por el ser humano"
+    },
+    "La resistencia es un fenómeno natural, pero el uso inadecuado de antibióticos la acelera. Entre las prácticas más problemáticas están: usar antibióticos para infecciones virales, como el resfrío común, contra las cuales no tienen efecto; interrumpir el tratamiento antes de tiempo cuando los síntomas mejoran; automedicarse; y el uso masivo de antibióticos en la producción animal para promover el crecimiento o prevenir enfermedades.",
+    {
+     "type": "table",
+     "caption": "Uso adecuado e inadecuado de antibióticos",
+     "headers": [
+      "Situación",
+      "¿Es adecuado usar antibióticos?",
+      "Motivo"
+     ],
+     "rows": [
+      [
+       "|Resfrío común",
+       "No",
+       "Es causado por virus"
+      ],
+      [
+       "Infección urinaria bacteriana diagnosticada",
+       "Sí, con receta",
+       "Es causada por bacterias"
+      ],
+      [
+       "Dejar el tratamiento al tercer día porque se siente mejor",
+       "No",
+       "Sobreviven las bacterias más resistentes"
+      ],
+      [
+       "Usar antibióticos sobrantes de un familiar",
+       "No",
+       "Puede no ser el adecuado ni la dosis correcta|Elaboración propia a partir de recomendaciones de salud pública"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "heading",
+     "text": "¿Qué podemos hacer?"
+    },
+    "Enfrentar este problema requiere acciones a distintos niveles. Los gobiernos pueden regular la venta de antibióticos y su uso en la agricultura; la comunidad científica investiga nuevos fármacos y alternativas, como los virus que atacan bacterias, llamados bacteriófagos; los profesionales de la salud pueden recetarlos solo cuando es necesario. Y cada persona puede contribuir siguiendo las indicaciones médicas, completando los tratamientos y evitando la automedicación. Como resumen los especialistas, los antibióticos son un recurso compartido: cada uso innecesario debilita su eficacia para todos."
+   ],
+   "glossary": [
+    [
+     "antimicrobiano",
+     "sustancia que elimina o inhibe microorganismos como bacterias, virus u hongos"
+    ],
+    [
+     "mutación",
+     "cambio en el material genético de un ser vivo"
+    ],
+    [
+     "selección natural",
+     "proceso por el cual los individuos mejor adaptados sobreviven y se reproducen más"
+    ],
+    [
+     "bacteriófago",
+     "virus que infecta y destruye bacterias"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L12-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué hecho marcó el inicio de la era de los antibióticos según el texto?",
+     "why": "Párrafo 1.",
+     "options": [
+      "El descubrimiento de los bacteriófagos.",
+      "La invención de las vacunas.",
+      "La creación de la OMS.",
+      "El descubrimiento de la penicilina por Fleming en 1928."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una alternativa actual.",
+      "No se menciona.",
+      "No es el hito mencionado.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según la tabla, ¿por qué no se deben usar antibióticos para el resfrío común?",
+     "why": "Primera fila de la tabla.",
+     "options": [
+      "Porque es causado por bacterias resistentes.",
+      "Porque es causado por virus.",
+      "Porque los antibióticos son caros.",
+      "Porque se cura solo en un día."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Lo causan virus.",
+      "",
+      "No es el motivo.",
+      "No es el motivo indicado."
+     ]
+    },
+    {
+     "id": "L12-T004-Q3",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "para": 2,
+     "stem": "¿Qué ocurre, en orden, cuando se usa un antibiótico sobre una población con bacterias resistentes?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Mueren todas las bacterias al mismo tiempo.",
+      "Mueren las sensibles, sobreviven las resistentes y luego estas se multiplican.",
+      "El antibiótico crea nuevas bacterias.",
+      "Las bacterias resistentes se vuelven sensibles."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Las resistentes sobreviven.",
+      "",
+      "No las crea.",
+      "Es al revés."
+     ]
+    },
+    {
+     "id": "L12-T004-Q4",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 2,
+     "stem": "¿Por qué el texto llama a este proceso «selección natural que ocurre ante nuestros ojos»?",
+     "why": "Aplica el concepto de selección a la evolución rápida de bacterias.",
+     "options": [
+      "Porque los científicos eligen qué bacterias viven.",
+      "Porque las bacterias se ven a simple vista.",
+      "Porque sobreviven y se reproducen las bacterias mejor adaptadas al antibiótico, en poco tiempo.",
+      "Porque la resistencia ocurre solo en laboratorios."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es un proceso natural.",
+      "Es figurado.",
+      "",
+      "Ocurre en todas partes."
+     ]
+    },
+    {
+     "id": "L12-T004-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "¿Por qué interrumpir el tratamiento antes de tiempo favorece la resistencia?",
+     "why": "La tabla y el párrafo 3 lo explican.",
+     "options": [
+      "Porque elimina los virus.",
+      "Porque los síntomas empeoran de inmediato.",
+      "Porque el antibiótico se vuelve tóxico.",
+      "Porque las bacterias que sobreviven suelen ser las más resistentes y pueden multiplicarse."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Los antibióticos no actúan sobre virus.",
+      "No necesariamente.",
+      "No es la razón dada.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T004-Q6",
+     "skill": "interpretar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿Cuál de estas prácticas NO aparece en el texto como problemática?",
+     "why": "La tabla la señala como uso adecuado.",
+     "options": [
+      "Usar antibióticos con receta para una infección bacteriana diagnosticada.",
+      "Usar antibióticos masivamente en animales para crecer.",
+      "Automedicarse.",
+      "Usar antibióticos para el resfrío común."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es problemática.",
+      "Es problemática.",
+      "Es problemática."
+     ]
+    },
+    {
+     "id": "L12-T004-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "Según la tabla, ¿por qué es riesgoso usar antibióticos sobrantes de un familiar?",
+     "why": "Última fila de la tabla.",
+     "options": [
+      "Porque está prohibido compartir remedios por ley.",
+      "Porque los antibióticos se vencen al día siguiente.",
+      "Porque puede no ser el antibiótico ni la dosis correcta para la infección.",
+      "Porque siempre provocan alergia."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el motivo indicado.",
+      "No es lo que dice.",
+      "",
+      "No es lo que dice."
+     ]
+    },
+    {
+     "id": "L12-T004-Q8",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 5,
+     "stem": "¿Qué son los bacteriófagos, según el texto?",
+     "why": "Párrafo 5 y glosario.",
+     "options": [
+      "Un tipo de antibiótico natural de los hongos.",
+      "Virus que atacan bacterias, estudiados como alternativa a los antibióticos.",
+      "Animales que se alimentan de bacterias.",
+      "Bacterias resistentes a todos los fármacos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es la definición.",
+      "",
+      "Son virus.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L12-T004-Q9",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué implica decir que los antibióticos son «un recurso compartido»?",
+     "why": "Responsabilidad colectiva.",
+     "options": [
+      "Que el mal uso individual afecta la eficacia de los antibióticos para toda la sociedad.",
+      "Que los antibióticos son gratuitos.",
+      "Que hay que compartir los remedios con la familia.",
+      "Que solo los gobiernos pueden usarlos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "La tabla lo desaconseja.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L12-T004-Q10",
+     "skill": "interpretar",
+     "task": "sintesis",
+     "stem": "¿Qué resumen es fiel al artículo?",
+     "why": "Integra causas, mecanismo y respuestas.",
+     "options": [
+      "Los antibióticos ya no sirven para nada.",
+      "La resistencia bacteriana es un proceso natural acelerado por el mal uso de antibióticos, que exige acciones coordinadas.",
+      "Fleming descubrió la resistencia bacteriana.",
+      "La resistencia la causan solo los animales."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Siguen siendo útiles.",
+      "",
+      "Descubrió la penicilina.",
+      "Es una de varias causas."
+     ]
+    },
+    {
+     "id": "L12-T004-Q11",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "stem": "¿Cómo contribuyen los subtítulos a la comprensión del artículo?",
+     "why": "Progresión lógica del artículo.",
+     "options": [
+      "Indican la bibliografía.",
+      "Narran una historia con personajes.",
+      "Presentan opiniones contrarias al autor.",
+      "Organizan el texto en problema, mecanismo, causas humanas y soluciones."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No son referencias.",
+      "Es divulgación.",
+      "No es así.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T004-Q12",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 1,
+     "stem": "¿Por qué el artículo comienza con la historia de la penicilina?",
+     "why": "Contexto histórico que dimensiona el problema.",
+     "options": [
+      "Para afirmar que los antibióticos son peligrosos.",
+      "Para promocionar la penicilina.",
+      "Para contrastar el éxito inicial de los antibióticos con la amenaza actual.",
+      "Para contar la vida completa de Fleming."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la intención.",
+      "No es publicidad.",
+      "",
+      "Es solo una mención."
+     ]
+    },
+    {
+     "id": "L12-T004-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué aspecto hace que el artículo sea útil para el lector común?",
+     "why": "La tabla y el último párrafo orientan la acción.",
+     "options": [
+      "Evita mencionar soluciones.",
+      "Usa solo lenguaje técnico sin explicaciones.",
+      "Traduce un problema científico en recomendaciones concretas y aplicables.",
+      "No incluye ejemplos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Las menciona.",
+      "Explica conceptos.",
+      "",
+      "Incluye una tabla de casos."
+     ]
+    },
+    {
+     "id": "L12-T004-Q14",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 4,
+     "stem": "Un amigo tiene fiebre y tos por un resfrío y quiere tomar un antibiótico que le sobró a su hermana. ¿Qué respuesta es coherente con el artículo?",
+     "why": "Combina dos filas de la tabla.",
+     "options": [
+      "Que lo tome porque los antibióticos curan todo.",
+      "Que lo tome con más dosis para curarse rápido.",
+      "Que no debería hacerlo, porque el resfrío es viral y ese antibiótico puede no ser adecuado.",
+      "Que lo tome solo la mitad del tiempo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No actúan sobre virus.",
+      "Es automedicación.",
+      "",
+      "Interrumpir el tratamiento también es dañino."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12-T005",
+   "n": 5,
+   "title": "Documento del Estado: la Ley contra la discriminación arbitraria",
+   "type": "Ley o documento del Estado",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "La Ley N° 20.609, que establece medidas contra la discriminación, fue promulgada en Chile en julio de 2012. Es conocida públicamente como «Ley Zamudio», en recuerdo de Daniel Zamudio, un joven que murió ese año tras ser brutalmente agredido en Santiago por su orientación sexual. Su caso generó una amplia conmoción y aceleró la tramitación de un proyecto que llevaba años en el Congreso.",
+    "El propósito de la ley es instaurar un mecanismo judicial que permita restablecer eficazmente el imperio del derecho cada vez que se cometa un acto de discriminación arbitraria. Para ello, define qué se entiende por discriminación arbitraria: toda distinción, exclusión o restricción que carezca de justificación razonable, efectuada por agentes del Estado o particulares, y que cause privación, perturbación o amenaza en el ejercicio legítimo de los derechos fundamentales.",
+    "La ley enumera, a modo de ejemplo, distintos motivos de discriminación, entre ellos la raza o etnia, la nacionalidad, la situación socioeconómica, el idioma, la ideología u opinión política, la religión o creencia, el sexo, la orientación sexual, la identidad de género, la edad, la apariencia personal y la enfermedad o discapacidad.",
+    "El instrumento central de la ley es la «acción de no discriminación arbitraria»: un procedimiento que permite a la persona afectada recurrir a un juez de letras para que este determine si hubo discriminación y, en ese caso, deje sin efecto el acto, ordene que no se repita y aplique una multa a los responsables. La ley también modificó el Código Penal para establecer como circunstancia agravante de un delito el haberlo cometido por motivos discriminatorios.",
+    "La ley contiene, además, una precisión importante: no toda distinción es discriminación arbitraria. Se consideran razonables las distinciones que, aunque se basen en alguno de los criterios mencionados, se justifiquen en el ejercicio legítimo de otro derecho fundamental u otra causa constitucionalmente legítima.",
+    "Diversas organizaciones han valorado la ley como un avance simbólico y jurídico, aunque también han señalado limitaciones: por ejemplo, que impone a la víctima la carga de iniciar el proceso y que las multas se destinan al Estado y no a reparar directamente a la persona afectada. Desde su promulgación se han presentado propuestas para reformarla y fortalecerla."
+   ],
+   "glossary": [
+    [
+     "promulgar",
+     "publicar oficialmente una ley para que entre en vigencia"
+    ],
+    [
+     "arbitrario",
+     "que no se basa en razones justas, sino en el capricho"
+    ],
+    [
+     "agravante",
+     "circunstancia que aumenta la responsabilidad o la pena en un delito"
+    ],
+    [
+     "juez de letras",
+     "juez de primera instancia en el sistema judicial chileno"
+    ],
+    [
+     "imperio del derecho",
+     "vigencia efectiva de las leyes y los derechos"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L12-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿En qué año fue promulgada la Ley N° 20.609?",
+     "why": "Párrafo 1.",
+     "options": [
+      "En 2012.",
+      "En 2020.",
+      "En 2002.",
+      "En 1990."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El texto dice 2012.",
+      "El texto dice 2012.",
+      "El texto dice 2012."
+     ]
+    },
+    {
+     "id": "L12-T005-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Ante quién se presenta la acción de no discriminación arbitraria?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Ante el Congreso.",
+      "Ante la Superintendencia de Educación.",
+      "Ante el SERNAC.",
+      "Ante un juez de letras."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El Congreso tramita leyes.",
+      "No es el organismo indicado.",
+      "No corresponde.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T005-Q3",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 2,
+     "stem": "Según la ley, ¿qué elementos debe tener una conducta para ser discriminación arbitraria?",
+     "why": "Definición del párrafo 2.",
+     "options": [
+      "Solo los actos cometidos por funcionarios públicos.",
+      "Solo las agresiones físicas.",
+      "Una distinción, exclusión o restricción sin justificación razonable que afecte derechos fundamentales.",
+      "Cualquier diferencia de trato, aunque esté justificada."
+     ],
+     "answer": 2,
+     "distractors": [
+      "También por particulares.",
+      "Es más amplio.",
+      "",
+      "La ley excluye las razonables."
+     ]
+    },
+    {
+     "id": "L12-T005-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué indica la expresión «a modo de ejemplo» en el párrafo 3?",
+     "why": "Enumeración no taxativa.",
+     "options": [
+      "Que la ley solo protege esos casos.",
+      "Que los motivos mencionados no son importantes.",
+      "Que los ejemplos son inventados.",
+      "Que la lista de motivos no es cerrada y puede haber otros."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Indica lo contrario.",
+      "No es el sentido.",
+      "Son parte de la ley.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T005-Q5",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 1,
+     "stem": "¿Qué relación tuvo el caso de Daniel Zamudio con la ley?",
+     "why": "Párrafo 1.",
+     "options": [
+      "Generó conmoción y aceleró la tramitación de un proyecto que llevaba años en el Congreso.",
+      "La ley se creó antes del caso.",
+      "Daniel Zamudio redactó la ley.",
+      "El caso no tuvo relación con la ley."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Se promulgó después.",
+      "No es así.",
+      "La ley lleva su nombre por ese motivo."
+     ]
+    },
+    {
+     "id": "L12-T005-Q6",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "para": 4,
+     "stem": "¿Qué puede hacer el juez si determina que hubo discriminación?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Encarcelar directamente a la víctima.",
+      "Entregar una indemnización obligatoria a la víctima.",
+      "Dejar sin efecto el acto, ordenar que no se repita y aplicar una multa.",
+      "Modificar la Constitución."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No tiene sentido.",
+      "El texto señala que las multas van al Estado.",
+      "",
+      "No es su atribución."
+     ]
+    },
+    {
+     "id": "L12-T005-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Qué efecto tiene la modificación al Código Penal mencionada?",
+     "why": "«circunstancia agravante».",
+     "options": [
+      "Que se crean nuevas cárceles.",
+      "Que discriminar deja de ser delito.",
+      "Que cometer un delito por motivos discriminatorios aumenta la responsabilidad penal.",
+      "Que la víctima debe pagar una multa."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "Es al revés.",
+      "",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L12-T005-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 5,
+     "stem": "¿Qué función cumple el párrafo 5?",
+     "why": "Delimitación conceptual.",
+     "options": [
+      "Precisar el alcance de la ley, distinguiendo entre distinciones razonables y arbitrarias.",
+      "Narrar el caso de Daniel Zamudio.",
+      "Enumerar los motivos de discriminación.",
+      "Criticar la ley."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso es el párrafo 1.",
+      "Eso es el párrafo 3.",
+      "Eso es el párrafo 6."
+     ]
+    },
+    {
+     "id": "L12-T005-Q9",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "¿Cuál de estos casos podría considerarse una distinción razonable según el párrafo 5?",
+     "why": "Se justifica en el ejercicio legítimo de otro derecho (libertad religiosa).",
+     "options": [
+      "Una empresa que despide a alguien por su orientación sexual.",
+      "Un establecimiento religioso que exige pertenecer a esa religión para ser su ministro de culto.",
+      "Un colegio que rechaza a un estudiante por su nacionalidad.",
+      "Un local que niega la entrada a una persona por su color de piel."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es arbitraria.",
+      "",
+      "Es arbitraria.",
+      "Es discriminación arbitraria."
+     ]
+    },
+    {
+     "id": "L12-T005-Q10",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 6,
+     "stem": "¿Qué limitaciones de la ley señalan algunas organizaciones?",
+     "why": "Párrafo 6.",
+     "options": [
+      "Que la ley es demasiado severa con la víctima.",
+      "Que no define la discriminación.",
+      "Que solo protege a los extranjeros.",
+      "Que la víctima debe iniciar el proceso y las multas no la reparan directamente."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la crítica.",
+      "Sí la define.",
+      "Es amplia.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T005-Q11",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué características muestran que este texto explica un documento del Estado?",
+     "why": "Lenguaje preciso y referencia normativa.",
+     "options": [
+      "Cita el número de la ley, reproduce definiciones jurídicas y explica procedimientos y efectos.",
+      "Narra una ficción con personajes.",
+      "Defiende una postura personal sin datos.",
+      "Usa lenguaje poético para conmover."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Los hechos son reales.",
+      "Expone y luego recoge evaluaciones.",
+      "Es expositivo-jurídico."
+     ]
+    },
+    {
+     "id": "L12-T005-Q12",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 6,
+     "stem": "¿Cuál es la actitud del texto hacia la ley?",
+     "why": "Estructura informativa con balance final.",
+     "options": [
+      "Indiferente, sin información relevante.",
+      "Expositiva y equilibrada: presenta su contenido, valoraciones positivas y críticas.",
+      "Totalmente en contra de la ley.",
+      "Propagandística, sin mencionar críticas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es informativa.",
+      "",
+      "Reconoce su avance.",
+      "Menciona limitaciones."
+     ]
+    },
+    {
+     "id": "L12-T005-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 2,
+     "stem": "¿Por qué es importante que la definición incluya tanto a «agentes del Estado» como a «particulares»?",
+     "why": "Amplía el ámbito de protección.",
+     "options": [
+      "Porque así la ley se aplica solo a funcionarios.",
+      "Porque solo el Estado puede discriminar.",
+      "Porque los particulares no tienen derechos.",
+      "Porque la discriminación puede provenir de instituciones públicas y también de personas o empresas privadas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es más amplia.",
+      "Incluye a particulares.",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T005-Q14",
+     "skill": "evaluar",
+     "task": "sintesis",
+     "stem": "¿Qué síntesis representa mejor el texto?",
+     "why": "Integra origen, contenido, mecanismo y evaluación.",
+     "options": [
+      "La ley fue redactada por Daniel Zamudio.",
+      "La ley elimina la necesidad de los jueces.",
+      "La ley prohíbe toda distinción entre personas.",
+      "La Ley 20.609 define la discriminación arbitraria, crea una acción judicial para enfrentarla y ha sido valorada, aunque con críticas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es así.",
+      "Los requiere.",
+      "Admite distinciones razonables.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12-T006",
+   "n": 6,
+   "title": "Crítica literaria: el silencio en los cuentos de Juan Rulfo",
+   "type": "Crítica literaria",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Pocas obras en la historia de la literatura latinoamericana han tenido un impacto tan desproporcionado respecto de su extensión como la de Juan Rulfo. Un libro de cuentos, «El Llano en llamas» (1953), y una novela breve, «Pedro Páramo» (1955), bastaron para que el escritor mexicano fuera considerado uno de los grandes renovadores de la narrativa del siglo XX. Gabriel García Márquez llegó a afirmar que conocía «Pedro Páramo» de memoria. ¿Qué hay en esos textos tan breves que los vuelve inagotables?",
+    "Una posible respuesta está en el silencio. Los personajes de Rulfo hablan poco, y cuando hablan, lo hacen con frases cortas, repetitivas, que parecen esconder más de lo que dicen. En «No oyes ladrar los perros», un padre carga a su hijo herido sobre los hombros durante toda la noche, en busca de un pueblo donde lo atiendan. El diálogo entre ambos es mínimo, pero en las pausas y en las preguntas sin respuesta se adivina una historia completa de decepción, culpa y amor que el padre no sabe expresar de otro modo.",
+    "Ese laconismo no es pobreza expresiva, sino un recurso deliberado. Rulfo elimina explicaciones, omite transiciones y deja que el lector complete los vacíos. La violencia, la miseria y el abandono del campo mexicano tras la Revolución no se describen con discursos, sino que se sienten en el paisaje árido, en los pueblos vacíos, en las voces que parecen venir de muy lejos. El escritor no denuncia: muestra. Y por eso su denuncia es más poderosa.",
+    "El lenguaje es otro de sus grandes logros. Rulfo no imita el habla campesina de manera folclórica, sino que la recrea, la depura y la convierte en una lengua literaria de enorme intensidad poética. Sus frases, aparentemente sencillas, tienen un ritmo cuidadosamente trabajado. Esto explica por qué sus textos se leen con facilidad y, al mismo tiempo, se resisten a una interpretación única.",
+    "Podría objetarse que esta escritura exige demasiado del lector, que la fragmentación y los silencios vuelven ciertos pasajes oscuros o confusos. Es una objeción comprensible, sobre todo en una primera lectura de «Pedro Páramo», donde las voces de vivos y muertos se mezclan sin aviso. Pero esa dificultad es parte de la experiencia: obliga a leer con atención, a volver atrás, a escuchar. Rulfo no ofrece un relato cómodo, porque la realidad que narra tampoco lo es.",
+    "Setenta años después de su publicación, la obra de Rulfo sigue siendo leída, estudiada y traducida en todo el mundo. Su lección para los lectores y escritores de hoy es tan simple como difícil: a veces, lo que no se dice es lo que más significa."
+   ],
+   "glossary": [
+    [
+     "laconismo",
+     "forma de expresarse con muy pocas palabras"
+    ],
+    [
+     "árido",
+     "seco, sin vegetación; también, poco fértil"
+    ],
+    [
+     "folclórico",
+     "relativo a las tradiciones populares, a veces de manera superficial o pintoresca"
+    ],
+    [
+     "depurar",
+     "limpiar, quitar lo innecesario"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L12-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué dos obras de Rulfo menciona el texto?",
+     "why": "Párrafo 1.",
+     "options": [
+      "«El Llano en llamas» y «La Revolución».",
+      "«No oyes ladrar los perros» y «Macondo».",
+      "«El Llano en llamas» y «Pedro Páramo».",
+      "«Pedro Páramo» y «Cien años de soledad»."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es un título de Rulfo.",
+      "Macondo no es una obra de Rulfo.",
+      "",
+      "La segunda es de García Márquez."
+     ]
+    },
+    {
+     "id": "L12-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué hace el padre en «No oyes ladrar los perros»?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Abandona a su hijo en el camino.",
+      "Escribe una carta a su hijo.",
+      "Busca a su esposa perdida.",
+      "Carga a su hijo herido sobre los hombros en busca de un pueblo donde lo atiendan."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo carga toda la noche.",
+      "No es lo que dice.",
+      "No es lo que dice el texto.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T006-Q3",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 2,
+     "stem": "¿Cuál es la tesis principal del crítico?",
+     "why": "«Una posible respuesta está en el silencio».",
+     "options": [
+      "La obra de Rulfo es demasiado oscura para leerse.",
+      "Rulfo escribió poco porque no tenía talento.",
+      "García Márquez es mejor escritor que Rulfo.",
+      "El silencio y la omisión son recursos centrales que explican la fuerza de la obra de Rulfo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo plantea como objeción.",
+      "Es contrario a la tesis.",
+      "No se compara así.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T006-Q4",
+     "skill": "interpretar",
+     "task": "ejemplo",
+     "para": 2,
+     "stem": "¿Para qué se menciona el cuento «No oyes ladrar los perros»?",
+     "why": "Ejemplo que respalda la tesis.",
+     "options": [
+      "Para ejemplificar cómo las pausas y el diálogo mínimo sugieren una historia completa.",
+      "Para criticar el final del cuento.",
+      "Para resumir toda la obra de Rulfo.",
+      "Para demostrar que Rulfo escribía sobre animales."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo critica.",
+      "Es un ejemplo puntual.",
+      "El título es simbólico."
+     ]
+    },
+    {
+     "id": "L12-T006-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué quiere decir que «el escritor no denuncia: muestra»?",
+     "why": "Contraste entre explicitar y sugerir.",
+     "options": [
+      "Que usaba fotografías en sus libros.",
+      "Que expone la realidad sin discursos explícitos, dejando que el lector la perciba.",
+      "Que no hay crítica social en su obra.",
+      "Que Rulfo apoyaba la violencia."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es literal.",
+      "",
+      "La hay, pero implícita.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L12-T006-Q6",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 4,
+     "stem": "¿Qué diferencia establece el crítico entre imitar el habla campesina y recrearla?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Recrear significa traducirla a otro idioma.",
+      "Imitar sería copiarla de modo pintoresco; recrearla es transformarla en lengua literaria intensa.",
+      "No hay diferencia entre ambas.",
+      "Imitar es más difícil que recrear."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es eso.",
+      "",
+      "El texto las distingue.",
+      "No es el planteamiento."
+     ]
+    },
+    {
+     "id": "L12-T006-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué los textos de Rulfo «se leen con facilidad y, al mismo tiempo, se resisten a una interpretación única»?",
+     "why": "Sencillez superficial y profundidad.",
+     "options": [
+      "Porque su lenguaje es sencillo en apariencia, pero cargado de sentidos y vacíos.",
+      "Porque están escritos en dialecto incomprensible.",
+      "Porque cada edición tiene un final distinto.",
+      "Porque son textos muy cortos y sin contenido."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Se leen con facilidad.",
+      "No es así.",
+      "Son inagotables."
+     ]
+    },
+    {
+     "id": "L12-T006-Q8",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 5,
+     "stem": "¿Cómo responde el crítico a la objeción de que la obra de Rulfo es oscura?",
+     "why": "«esa dificultad es parte de la experiencia».",
+     "options": [
+      "Reconoce la dificultad, pero la considera parte necesaria de la experiencia de lectura.",
+      "Niega que exista dificultad alguna.",
+      "Recomienda no leer «Pedro Páramo».",
+      "Afirma que la dificultad es un error de traducción."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La reconoce.",
+      "No lo recomienda.",
+      "No lo afirma."
+     ]
+    },
+    {
+     "id": "L12-T006-Q9",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 5,
+     "stem": "¿Qué relación establece el crítico entre la forma de la escritura y la realidad narrada?",
+     "why": "«Rulfo no ofrece un relato cómodo, porque la realidad que narra tampoco lo es».",
+     "options": [
+      "La realidad narrada es cómoda.",
+      "La forma es alegre para compensar la tristeza.",
+      "No existe relación entre forma y contenido.",
+      "La incomodidad de la forma corresponde a la dureza de la realidad que se narra."
+     ],
+     "answer": 3,
+     "distractors": [
+      "«tampoco lo es».",
+      "No es así.",
+      "El crítico la establece.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T006-Q10",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos de la crítica literaria presenta este texto?",
+     "why": "Análisis, interpretación y evaluación.",
+     "options": [
+      "Analiza recursos de una obra, interpreta su sentido y evalúa su valor con argumentos.",
+      "Narra la vida privada del autor.",
+      "Resume los argumentos de todas sus obras.",
+      "Presenta solo opiniones sin ejemplos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es una biografía.",
+      "No resume.",
+      "Usa ejemplos."
+     ]
+    },
+    {
+     "id": "L12-T006-Q11",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 1,
+     "stem": "¿Qué efecto tiene la cita de García Márquez en el primer párrafo?",
+     "why": "Argumento de autoridad.",
+     "options": [
+      "Demuestra que García Márquez escribió «Pedro Páramo».",
+      "Critica la extensión de la obra de Rulfo.",
+      "Cambia el tema hacia García Márquez.",
+      "Refuerza la importancia de Rulfo mediante el testimonio de otro gran escritor."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo escribió.",
+      "La elogia.",
+      "Sirve de apoyo.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T006-Q12",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Qué paradoja contiene la lección final del texto?",
+     "why": "Conclusión que retoma la tesis.",
+     "options": [
+      "Que el silencio es aburrido.",
+      "Que las obras breves no tienen valor.",
+      "Que lo no dicho puede tener más significado que lo dicho.",
+      "Que escribir mucho es siempre mejor."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la idea.",
+      "Es lo contrario.",
+      "",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L12-T006-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Qué criterio de valor literario utiliza principalmente el crítico?",
+     "why": "Valora la economía expresiva y la apertura interpretativa.",
+     "options": [
+      "El número de premios obtenidos.",
+      "La facilidad absoluta de comprensión.",
+      "La cantidad de páginas publicadas.",
+      "La capacidad de la obra para sugerir sentidos y exigir la participación activa del lector."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No los menciona.",
+      "Valora su complejidad.",
+      "Destaca su brevedad.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T006-Q14",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "Si un lector quisiera aplicar las ideas de este texto a otro cuento, ¿qué debería observar?",
+     "why": "Transferir el análisis del silencio.",
+     "options": [
+      "Qué información omite el narrador y cómo esos vacíos generan sentido.",
+      "Cuántas palabras difíciles tiene.",
+      "Si el cuento tiene un final feliz.",
+      "Si el autor ganó premios."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el foco.",
+      "No es el criterio propuesto.",
+      "No es el foco."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12-T007",
+   "n": 7,
+   "title": "Cuento: «La mudanza»",
+   "type": "Narrativa",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Mi padre empacó su vida en once cajas. Lo sé porque las conté mientras él las cerraba con cinta adhesiva en el living, y porque me pareció un número absurdamente pequeño para cuarenta y ocho años. Once cajas, una maleta y la guitarra que nunca supo tocar del todo, pero que tampoco quiso dejar.",
+    "Mi madre no salió de la pieza en toda la mañana. Mi hermano menor se fue donde un amigo con una excusa que nadie le pidió. Yo me quedé, no porque fuera valiente, sino porque alguien tenía que ayudarlo a bajar las cajas por la escalera del block, y porque a los diecisiete años una todavía cree que puede arreglar las cosas estando presente.",
+    "Él no habló mucho. Me preguntó si quería quedarme con sus discos de Silvio Rodríguez; le dije que sí, aunque no los escucho. Me pidió que regara el cardenal del balcón, «porque tu mamá se olvida». Le dije que sí también. Hablábamos como dos funcionarios que se traspasan un cargo: datos, instrucciones, nada más.",
+    "Cuando bajamos la última caja, el camión ya estaba esperando. Era de un amigo suyo, un hombre gordo y amable que me saludó con demasiado entusiasmo, como si estuviéramos celebrando algo. Mi padre subió las cajas con él y luego se quedó parado junto a la puerta del copiloto, mirando hacia el cuarto piso. La ventana de la pieza de mi madre tenía la cortina cerrada.",
+    "—Ella no va a salir —le dije.",
+    "—Ya sé —respondió—. No estaba mirando por ella.",
+    "No le pregunté por quién estaba mirando. Tal vez por la casa, por los diecinueve años vividos ahí, por la versión de sí mismo que se quedaba arriba. Tal vez por nada. A veces la gente mira hacia arriba solo para no mirar a quien tiene al frente.",
+    "Me abrazó. Fue un abrazo corto y torpe, como todos los suyos. Olía a cinta adhesiva y a cigarro, aunque había dejado de fumar hacía cinco años. Después se subió al camión y el camión arrancó, y yo me quedé en la vereda con la sensación de que algo debía pasar a continuación, algo definitivo, una música de película. No pasó nada. Un perro cruzó la calle. Una vecina sacudió un mantel.",
+    "Subí. Mi madre había salido de la pieza y estaba en la cocina, preparando té. Puso dos tazas sobre la mesa sin preguntarme si quería. Nos sentamos. Ninguna dijo nada durante mucho rato. Luego ella miró el balcón y dijo, casi para sí misma: «Hay que regar el cardenal».",
+    "—Yo lo riego —le dije.",
+    "Y lo regué. Todavía lo riego."
+   ],
+   "glossary": [
+    [
+     "block",
+     "edificio de departamentos de pocos pisos, típico de conjuntos habitacionales chilenos"
+    ],
+    [
+     "cardenal",
+     "planta de flores rojas común en balcones y jardines chilenos"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L12-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿En cuántas cajas empacó el padre sus cosas?",
+     "why": "Párrafo 1.",
+     "options": [
+      "En cuarenta y ocho cajas.",
+      "En diecinueve cajas.",
+      "En cinco cajas.",
+      "En once cajas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Cuarenta y ocho es su edad.",
+      "Diecinueve son los años en la casa.",
+      "Cinco son los años sin fumar.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T007-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿Qué le pidió el padre a la narradora antes de irse?",
+     "why": "Párrafo 3.",
+     "options": [
+      "Que regara el cardenal del balcón.",
+      "Que hablara con su mamá.",
+      "Que cuidara la guitarra.",
+      "Que vendiera sus discos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se lo pidió.",
+      "Se la llevó.",
+      "Le ofreció quedárselos."
+     ]
+    },
+    {
+     "id": "L12-T007-Q3",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 1,
+     "stem": "¿Qué sugiere la narradora al decir que once cajas le parecieron un número «absurdamente pequeño para cuarenta y ocho años»?",
+     "why": "Contraste entre lo material y lo vivido.",
+     "options": [
+      "Que le sorprende y le duele lo poco que parece quedar materialmente de una vida.",
+      "Que su padre era muy joven.",
+      "Que faltaban cajas por comprar.",
+      "Que su padre era muy desordenado."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Tiene 48 años.",
+      "No es literal.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L12-T007-Q4",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Por qué la narradora se queda a ayudar a su padre?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Porque su madre se lo ordenó.",
+      "Porque quería irse con él.",
+      "Porque alguien debía ayudar y porque aún cree que estar presente puede arreglar algo.",
+      "Porque le pagaron."
+     ],
+     "answer": 2,
+     "distractors": [
+      "La madre no salió de la pieza.",
+      "No se dice.",
+      "",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L12-T007-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué expresa la comparación con «dos funcionarios que se traspasan un cargo»?",
+     "why": "Hablan de datos para no hablar de sentimientos.",
+     "options": [
+      "Que el padre es jefe de la narradora.",
+      "Que ambos trabajan en la misma oficina.",
+      "Que están felices con la mudanza.",
+      "La frialdad aparente de una conversación que evita las emociones."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es literal.",
+      "Es una comparación.",
+      "No hay alegría.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T007-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 6,
+     "stem": "¿Qué revela la respuesta del padre «No estaba mirando por ella»?",
+     "why": "La narradora propone varias posibilidades.",
+     "options": [
+      "Que su despedida tiene que ver con algo más amplio que su relación con la madre.",
+      "Que estaba mirando a un vecino.",
+      "Que se arrepintió de irse.",
+      "Que no le importa la madre."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "No se dice.",
+      "No es necesariamente así."
+     ]
+    },
+    {
+     "id": "L12-T007-Q7",
+     "skill": "interpretar",
+     "task": "recursos",
+     "para": 7,
+     "stem": "¿Qué aporta la reflexión «A veces la gente mira hacia arriba solo para no mirar a quien tiene al frente»?",
+     "why": "Generaliza una intuición sobre el comportamiento humano.",
+     "options": [
+      "Un dato sobre la arquitectura del block.",
+      "Una crítica al amigo del camión.",
+      "Una observación que sugiere que el padre evita enfrentar emocionalmente a su hija.",
+      "Una explicación científica de la vista."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es una reflexión.",
+      "No se refiere a él.",
+      "",
+      "Es interpretativa."
+     ]
+    },
+    {
+     "id": "L12-T007-Q8",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 8,
+     "stem": "¿Qué contraste se produce cuando la narradora espera «una música de película»?",
+     "why": "«No pasó nada. Un perro cruzó la calle».",
+     "options": [
+      "Entre el día y la noche.",
+      "Entre la expectativa de un momento dramático y la banalidad de la vida cotidiana que continúa.",
+      "Entre la ciudad y el campo.",
+      "Entre la música de Silvio y la de su madre."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No aparece.",
+      "",
+      "No es el contraste.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L12-T007-Q9",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 9,
+     "stem": "¿Qué simboliza el cardenal del balcón?",
+     "why": "Une al padre, la madre y la hija en un mismo gesto de cuidado.",
+     "options": [
+      "El enojo de la madre.",
+      "La riqueza de la familia.",
+      "El regreso del padre.",
+      "El cuidado y la continuidad de la vida familiar después de la separación."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el sentido.",
+      "No es el sentido.",
+      "No vuelve.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T007-Q10",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 9,
+     "stem": "¿Qué sugiere que la madre ponga dos tazas «sin preguntarme si quería»?",
+     "why": "Comunicación sin palabras.",
+     "options": [
+      "Que esperaba al padre de vuelta.",
+      "Que la madre es autoritaria.",
+      "Un gesto de cercanía silenciosa entre madre e hija tras la partida.",
+      "Que no le gusta el té."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Son para ella y su hija.",
+      "Es un gesto de acompañamiento.",
+      "",
+      "No tiene sentido."
+     ]
+    },
+    {
+     "id": "L12-T007-Q11",
+     "skill": "evaluar",
+     "task": "narrador",
+     "stem": "¿Qué efecto tiene la narración en primera persona por la hija?",
+     "why": "Narradora protagonista que interpreta.",
+     "options": [
+      "Hace que el relato sea objetivo y frío.",
+      "Permite conocer el futuro de todos los personajes.",
+      "Permite acceder a su mirada contenida, que observa detalles para no desbordarse.",
+      "Muestra los pensamientos del padre."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es subjetivo, aunque contenido.",
+      "No es omnisciente.",
+      "",
+      "Solo puede suponerlos."
+     ]
+    },
+    {
+     "id": "L12-T007-Q12",
+     "skill": "evaluar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema del cuento?",
+     "why": "Pérdida, silencio y continuidad.",
+     "options": [
+      "La mudanza como trámite logístico.",
+      "La vida en los blocks de Santiago.",
+      "La música de Silvio Rodríguez.",
+      "La separación familiar vista desde la contención emocional y los pequeños gestos de cuidado."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es más profundo.",
+      "Es el escenario.",
+      "Es un detalle.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T007-Q13",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 11,
+     "stem": "¿Qué significa el cierre «Y lo regué. Todavía lo riego»?",
+     "why": "El presente «todavía» muestra la permanencia del gesto.",
+     "options": [
+      "Que su padre volvió a casa.",
+      "Que la narradora asumió el cuidado como forma de sostener lo que queda de la familia, hasta hoy.",
+      "Que la narradora se mudó.",
+      "Que el cardenal se secó."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se dice.",
+      "",
+      "No se dice.",
+      "Lo sigue regando."
+     ]
+    },
+    {
+     "id": "L12-T007-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 8,
+     "stem": "¿Por qué el estilo sobrio del cuento resulta eficaz?",
+     "why": "La contención intensifica el efecto.",
+     "options": [
+      "Porque evita completamente las emociones.",
+      "Porque la emoción se transmite a través de detalles y silencios, sin explicaciones sentimentales.",
+      "Porque explica cada sentimiento con detalle.",
+      "Porque usa muchas exclamaciones."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Están presentes, pero contenidas.",
+      "",
+      "Es al revés.",
+      "No las usa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12-T008",
+   "n": 8,
+   "title": "Ensayo: ¿Somos dueños de nuestra atención?",
+   "type": "Ensayo",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Durante siglos, la atención fue un asunto privado. Cada persona decidía, dentro de los límites de su vida, en qué fijaba la mirada y el pensamiento. Hoy, en cambio, la atención se ha convertido en una mercancía. Muchas de las empresas más valiosas del mundo no venden productos a sus usuarios, sino el tiempo y la atención de esos usuarios a quienes quieren mostrarles publicidad. Si un servicio es gratuito, dice una frase muy repetida, es porque el producto eres tú. La expresión simplifica, pero apunta a algo real.",
+    "Esta «economía de la atención», como la denominó el economista Herbert Simon ya en 1971, parte de una premisa sencilla: en un mundo saturado de información, lo escaso no es la información, sino la atención necesaria para procesarla. Las plataformas digitales compiten por esa atención con herramientas cada vez más sofisticadas: algoritmos que aprenden qué contenido nos mantiene conectados, desplazamiento infinito que elimina los puntos naturales de detención, notificaciones diseñadas para generar una pequeña urgencia constante.",
+    "Frente a esto, la respuesta habitual es individual: desactivar notificaciones, usar aplicaciones que limitan el tiempo de pantalla, practicar la «desconexión digital». Estas estrategias pueden ser útiles, pero tienen un límite evidente. Ponen toda la responsabilidad en el usuario, como si se tratara de una pelea pareja entre la fuerza de voluntad de una persona y los equipos de ingenieros, psicólogos y analistas de datos dedicados a captar su atención. No lo es.",
+    "Por eso, la pregunta por la atención no es solo personal, sino también ética y política. ¿Es aceptable diseñar productos que exploten deliberadamente vulnerabilidades psicológicas, especialmente en niños y adolescentes? ¿Debería regularse el diseño adictivo, del mismo modo que se regula la publicidad de alimentos poco saludables? Algunos países ya discuten normas en esa dirección, aunque el debate está lejos de resolverse, y hay quienes advierten sobre los riesgos de que los Estados intervengan en exceso en la vida digital.",
+    "Nada de esto implica demonizar la tecnología. Las mismas herramientas que fragmentan nuestra atención permiten aprender, crear y conectar con otros de maneras antes impensables. El problema no es la existencia de estas plataformas, sino un modelo de negocio que mide su éxito en minutos capturados y no en el bienestar de quienes las usan.",
+    "Recuperar la soberanía sobre nuestra atención requiere, entonces, una combinación de hábitos personales, educación crítica y reglas colectivas. Porque aquello a lo que prestamos atención termina, en buena medida, dando forma a lo que somos. Y esa decisión es demasiado importante como para dejarla, sin más, en manos de un algoritmo."
+   ],
+   "glossary": [
+    [
+     "mercancía",
+     "cosa que se compra y se vende"
+    ],
+    [
+     "premisa",
+     "idea de la que se parte para llegar a una conclusión"
+    ],
+    [
+     "soberanía",
+     "poder de decidir por uno mismo sin depender de otros"
+    ],
+    [
+     "demonizar",
+     "presentar algo como completamente malo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L12-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Quién denominó por primera vez la «economía de la atención», según el texto?",
+     "why": "Párrafo 2.",
+     "options": [
+      "El economista Herbert Simon, en 1971.",
+      "El autor del ensayo.",
+      "Byung-Chul Han, en 2010.",
+      "Un grupo de ingenieros de plataformas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Cita a Simon.",
+      "No se menciona aquí.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L12-T008-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Qué herramientas usan las plataformas para captar la atención, según el ensayo?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Contraseñas y perfiles privados.",
+      "Publicidad impresa y carteles.",
+      "Algoritmos, desplazamiento infinito y notificaciones diseñadas para generar urgencia.",
+      "Aplicaciones que limitan el tiempo de pantalla."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se mencionan.",
+      "No se mencionan.",
+      "",
+      "Son respuestas individuales."
+     ]
+    },
+    {
+     "id": "L12-T008-Q3",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 1,
+     "stem": "¿Qué quiere decir la frase «si un servicio es gratuito, es porque el producto eres tú»?",
+     "why": "El autor aclara que «simplifica, pero apunta a algo real».",
+     "options": [
+      "Que lo que se vende en realidad es la atención y los datos del usuario a los anunciantes.",
+      "Que todos los servicios gratuitos son ilegales.",
+      "Que los usuarios cobran por usar las plataformas.",
+      "Que los usuarios son fabricados por las empresas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "Es al revés.",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L12-T008-Q4",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 2,
+     "stem": "¿Cuál es la premisa de la economía de la atención?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Que las personas prestan atención a todo por igual.",
+      "Que la información es cada vez más escasa.",
+      "Que la atención no tiene ningún valor.",
+      "Que en un mundo saturado de información, lo escaso es la atención."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la premisa.",
+      "Es abundante.",
+      "Tiene valor económico.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T008-Q5",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 3,
+     "stem": "¿Por qué el autor considera insuficientes las respuestas individuales?",
+     "why": "«No lo es».",
+     "options": [
+      "Porque cargan toda la responsabilidad en el usuario, en una lucha desigual contra equipos especializados.",
+      "Porque las notificaciones no se pueden desactivar.",
+      "Porque son muy caras.",
+      "Porque no funcionan en ningún caso."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Sí se pueden.",
+      "No lo menciona.",
+      "Dice que pueden ser útiles."
+     ]
+    },
+    {
+     "id": "L12-T008-Q6",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué efecto tiene la imagen de una «pelea pareja» negada por el autor?",
+     "why": "Metáfora de un enfrentamiento desigual.",
+     "options": [
+      "Muestra la desigualdad de fuerzas entre el individuo y las empresas tecnológicas.",
+      "Muestra que los ingenieros son débiles.",
+      "Indica que los usuarios ganan siempre.",
+      "Describe una competencia deportiva real."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son poderosos.",
+      "Es lo contrario.",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L12-T008-Q7",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 4,
+     "stem": "¿Cómo amplía el autor el problema en el párrafo 4?",
+     "why": "«la pregunta por la atención no es solo personal, sino también ética y política».",
+     "options": [
+      "Lo reduce a un problema de fuerza de voluntad.",
+      "Concluye que la tecnología debe prohibirse.",
+      "Lo plantea como una cuestión ética y política, no solo personal.",
+      "Afirma que ya está resuelto por ley."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es lo contrario.",
+      "No lo propone.",
+      "",
+      "Dice que el debate sigue abierto."
+     ]
+    },
+    {
+     "id": "L12-T008-Q8",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 4,
+     "stem": "¿Qué postura contraria a la regulación menciona el autor?",
+     "why": "El autor reconoce una objeción posible.",
+     "options": [
+      "La de quienes dicen que la atención no existe.",
+      "La de quienes creen que la publicidad debe prohibirse.",
+      "La de quienes advierten sobre los riesgos de una intervención excesiva del Estado en la vida digital.",
+      "La de los niños que piden más pantallas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No aparece.",
+      "No es esa.",
+      "",
+      "No aparece."
+     ]
+    },
+    {
+     "id": "L12-T008-Q9",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 5,
+     "stem": "¿Qué función cumple el párrafo 5?",
+     "why": "«Nada de esto implica demonizar la tecnología».",
+     "options": [
+      "Evitar una postura extrema aclarando que el problema es el modelo de negocio, no la tecnología.",
+      "Concluir el ensayo con una propuesta.",
+      "Presentar datos sobre adicción.",
+      "Defender que la tecnología es mala."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso hace el párrafo 6.",
+      "No presenta datos.",
+      "Lo niega."
+     ]
+    },
+    {
+     "id": "L12-T008-Q10",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Por qué el autor afirma que lo que atendemos «termina dando forma a lo que somos»?",
+     "why": "Fundamenta la importancia del tema.",
+     "options": [
+      "Porque los algoritmos deciden quiénes somos legalmente.",
+      "Porque la atención cambia nuestro aspecto físico.",
+      "Porque la atención orienta nuestras experiencias, pensamientos y elecciones, construyendo identidad.",
+      "Porque no importa a qué prestemos atención."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "No es literal.",
+      "",
+      "Dice lo contrario."
+     ]
+    },
+    {
+     "id": "L12-T008-Q11",
+     "skill": "evaluar",
+     "task": "postura",
+     "stem": "¿Qué propone el autor como solución?",
+     "why": "Párrafo 6.",
+     "options": [
+      "Abandonar todas las redes sociales.",
+      "Dejar que las empresas se regulen solas.",
+      "Confiar solo en la fuerza de voluntad.",
+      "Combinar hábitos personales, educación crítica y reglas colectivas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo propone.",
+      "No es su propuesta.",
+      "Lo considera insuficiente.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T008-Q12",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 4,
+     "stem": "¿Qué efecto produce comparar el diseño adictivo con la publicidad de alimentos poco saludables?",
+     "why": "Argumento por analogía.",
+     "options": [
+      "Critica a la industria de alimentos.",
+      "Legitima la idea de regulación al vincularla con un precedente ya aceptado.",
+      "Confunde dos temas sin relación.",
+      "Demuestra que las pantallas engordan."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el foco.",
+      "",
+      "Es una analogía argumentativa.",
+      "No es literal."
+     ]
+    },
+    {
+     "id": "L12-T008-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 1,
+     "stem": "¿Por qué es valioso que el autor reconozca que la frase del producto «simplifica»?",
+     "why": "Matizar fortalece la credibilidad.",
+     "options": [
+      "Porque no tiene importancia.",
+      "Porque muestra rigor al usar una idea popular sin presentarla como verdad absoluta.",
+      "Porque demuestra que la frase es falsa.",
+      "Porque cambia su tesis."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Muestra honestidad intelectual.",
+      "",
+      "Dice que apunta a algo real.",
+      "La mantiene."
+     ]
+    },
+    {
+     "id": "L12-T008-Q14",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos del ensayo argumentativo presenta el texto?",
+     "why": "Reflexión argumentada y abierta.",
+     "options": [
+      "Narración ficticia con personajes.",
+      "Solo datos sin postura.",
+      "Instrucciones técnicas para usar aplicaciones.",
+      "Tesis personal, conceptos de autoridad, preguntas retóricas, objeciones y conclusión propositiva."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es narrativo.",
+      "Tiene postura.",
+      "No es instructivo.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12-T009",
+   "n": 9,
+   "title": "Textos múltiples: la inteligencia artificial en la sala de clases",
+   "type": "Textos múltiples",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Texto A: Una oportunidad pedagógica (columna de una profesora)"
+    },
+    "Prohibir la inteligencia artificial generativa en los colegios es como haber prohibido la calculadora o internet: una batalla perdida que, además, deja a los estudiantes sin orientación frente a herramientas que usarán toda su vida. En mi experiencia, cuando enseñamos a usar estos sistemas de manera crítica —pidiéndoles explicaciones, comparando sus respuestas con fuentes confiables, detectando sus errores—, los estudiantes aprenden más, no menos. La IA puede funcionar como un tutor disponible a toda hora para quienes no pueden pagar clases particulares. El desafío es rediseñar las evaluaciones: menos tareas que se resuelven copiando y más procesos, conversaciones y trabajos que exijan pensamiento propio.",
+    {
+     "type": "heading",
+     "text": "Texto B: Un riesgo para el aprendizaje (carta de un académico)"
+    },
+    "El entusiasmo por la inteligencia artificial en educación olvida algo básico: aprender requiere esfuerzo cognitivo. Cuando un estudiante delega la redacción de un ensayo en una máquina, se salta precisamente el proceso que lo haría pensar mejor: organizar ideas, buscar palabras, revisar argumentos. Además, estos sistemas pueden producir información incorrecta con gran seguridad, y muchos estudiantes no tienen aún las herramientas para detectarlo. No propongo una prohibición absoluta, pero sí límites claros: la IA no debe reemplazar la escritura ni la lectura en las etapas en que esas habilidades se están formando.",
+    {
+     "type": "heading",
+     "text": "Texto C: Datos de una encuesta (ficticia) a estudiantes de enseñanza media"
+    },
+    {
+     "type": "table",
+     "caption": "Uso declarado de IA generativa para tareas escolares",
+     "headers": [
+      "Respuesta",
+      "Porcentaje"
+     ],
+     "rows": [
+      [
+       "|La uso para entender temas difíciles",
+       "41 %"
+      ],
+      [
+       "La uso para hacer tareas completas",
+       "23 %"
+      ],
+      [
+       "La uso para revisar redacción y ortografía",
+       "19 %"
+      ],
+      [
+       "No la uso",
+       "17 %|Encuesta ficticia elaborada para este ejercicio (n = 500)"
+      ]
+     ],
+     "source": ""
+    },
+    "Nota: Además, un 62 % de los encuestados declaró no haber recibido orientación de sus profesores sobre cómo usar la IA de manera responsable."
+   ],
+   "glossary": [
+    [
+     "inteligencia artificial generativa",
+     "sistemas informáticos que producen textos, imágenes u otros contenidos a partir de instrucciones"
+    ],
+    [
+     "esfuerzo cognitivo",
+     "trabajo mental necesario para comprender, razonar o recordar"
+    ],
+    [
+     "delegar",
+     "encargar a otro una tarea propia"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L12-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Con qué compara la profesora la prohibición de la IA?",
+     "why": "Texto A.",
+     "options": [
+      "Con haber prohibido la calculadora o internet.",
+      "Con prohibir los celulares en clases.",
+      "Con prohibir los libros.",
+      "Con prohibir las clases particulares."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es la comparación.",
+      "No es la comparación.",
+      "No es la comparación."
+     ]
+    },
+    {
+     "id": "L12-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según la encuesta, ¿qué porcentaje usa la IA para hacer tareas completas?",
+     "why": "Segunda fila de la tabla.",
+     "options": [
+      "62 %.",
+      "19 %.",
+      "41 %.",
+      "23 %."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es el porcentaje sin orientación.",
+      "Es para revisar redacción.",
+      "Es para entender temas difíciles.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T009-Q3",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 1,
+     "stem": "¿Cuál es la postura central del texto A?",
+     "why": "Propone uso crítico y nuevas evaluaciones.",
+     "options": [
+      "La IA reemplazará a los profesores.",
+      "La IA no sirve para aprender.",
+      "La IA debe integrarse críticamente en la enseñanza, rediseñando las evaluaciones.",
+      "La IA debe prohibirse en los colegios."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo dice.",
+      "Afirma que sí sirve.",
+      "",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L12-T009-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 2,
+     "stem": "¿Cuál es la postura central del texto B?",
+     "why": "Advierte riesgos y propone límites.",
+     "options": [
+      "La IA puede perjudicar el aprendizaje y debe tener límites claros en las etapas de formación.",
+      "La IA es perfecta y nunca se equivoca.",
+      "La IA debe prohibirse absolutamente.",
+      "Los estudiantes no necesitan escribir."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Advierte sus errores.",
+      "Dice que no propone eso.",
+      "Defiende la escritura."
+     ]
+    },
+    {
+     "id": "L12-T009-Q5",
+     "skill": "interpretar",
+     "task": "comparar",
+     "stem": "¿En qué coinciden los textos A y B?",
+     "why": "Ambos rechazan la prohibición absoluta y valoran el esfuerzo del estudiante.",
+     "options": [
+      "En que no proponen una prohibición total y en que se debe cuidar el pensamiento propio del estudiante.",
+      "En que la IA debe usarse sin ninguna regla.",
+      "En que la IA es inútil.",
+      "En que las evaluaciones no deben cambiar."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "B pide límites.",
+      "A la valora.",
+      "A propone cambiarlas."
+     ]
+    },
+    {
+     "id": "L12-T009-Q6",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 3,
+     "stem": "¿Qué dato de la encuesta podría usar el autor del texto B para apoyar su preocupación?",
+     "why": "Delegar tareas completas evita el esfuerzo cognitivo.",
+     "options": [
+      "Que el 41 % la usa para entender temas difíciles.",
+      "Que el 17 % no la usa.",
+      "Que la muestra es de 500 estudiantes.",
+      "Que el 23 % declara usar la IA para hacer tareas completas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Apoya más al texto A.",
+      "No apoya directamente.",
+      "No es un argumento.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T009-Q7",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 3,
+     "stem": "¿Qué dato apoya mejor el argumento del «tutor disponible» del texto A?",
+     "why": "Usar la IA para comprender coincide con la idea del tutor.",
+     "options": [
+      "Que el 17 % no la usa.",
+      "Que el 62 % no recibió orientación.",
+      "Que el 41 % la usa para entender temas difíciles.",
+      "Que el 23 % hace tareas completas."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No apoya directamente.",
+      "Apoya otra idea.",
+      "",
+      "Apoya al texto B."
+     ]
+    },
+    {
+     "id": "L12-T009-Q8",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 4,
+     "stem": "¿Qué consecuencia se puede extraer del dato de que el 62 % no ha recibido orientación?",
+     "why": "El dato fortalece la idea de orientar el uso.",
+     "options": [
+      "Que los estudiantes no usan IA.",
+      "Que existe una necesidad de formación que respalda la propuesta de enseñar un uso crítico.",
+      "Que los profesores prohibieron la IA en todos los colegios.",
+      "Que la IA no comete errores."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La mayoría la usa.",
+      "",
+      "No se deduce.",
+      "No se relaciona."
+     ]
+    },
+    {
+     "id": "L12-T009-Q9",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 2,
+     "stem": "¿Qué argumento del texto B responde implícitamente a la idea del tutor del texto A?",
+     "why": "Un tutor que se equivoca sin advertirlo es un riesgo.",
+     "options": [
+      "Que las clases particulares son caras.",
+      "Que la IA puede dar información incorrecta con seguridad y los estudiantes no siempre lo detectan.",
+      "Que la IA es muy lenta.",
+      "Que la calculadora también es peligrosa."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es un argumento de A.",
+      "",
+      "No lo dice.",
+      "No lo dice."
+     ]
+    },
+    {
+     "id": "L12-T009-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Por qué es importante la aclaración de que la encuesta es «ficticia»?",
+     "why": "Lectura crítica de fuentes.",
+     "options": [
+      "Porque los datos son exactamente los de Chile.",
+      "Porque los porcentajes no suman 100.",
+      "Porque así la tabla es más confiable.",
+      "Porque el lector no debe usar esos datos como evidencia real fuera del ejercicio."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Son ficticios.",
+      "Sí suman 100.",
+      "Es una advertencia.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T009-Q11",
+     "skill": "evaluar",
+     "task": "sintesis_textos",
+     "stem": "¿Qué conclusión integra de manera más equilibrada los tres textos?",
+     "why": "Integra posturas y datos.",
+     "options": [
+      "La IA debe prohibirse porque todos la usan para copiar.",
+      "La IA puede apoyar el aprendizaje si se enseña su uso crítico y se protegen los procesos de pensamiento propio.",
+      "Los profesores no deben intervenir.",
+      "La IA reemplaza la escritura sin problemas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Solo el 23 % lo declara y nadie propone prohibir.",
+      "",
+      "Los datos muestran necesidad de orientación.",
+      "B lo rechaza."
+     ]
+    },
+    {
+     "id": "L12-T009-Q12",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 1,
+     "stem": "¿Qué tipo de argumento usa la profesora al decir «En mi experiencia»?",
+     "why": "Valida su postura desde la práctica docente.",
+     "options": [
+      "Un argumento de autoridad científica.",
+      "Una cita literaria.",
+      "Un argumento basado en la experiencia personal.",
+      "Un argumento estadístico."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Habla desde su práctica.",
+      "No cita.",
+      "",
+      "No usa cifras."
+     ]
+    },
+    {
+     "id": "L12-T009-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 2,
+     "stem": "¿Qué fortaleza tiene el argumento del texto B?",
+     "why": "Fundamento en cómo se aprende.",
+     "options": [
+      "Propone una prohibición fácil de aplicar.",
+      "Presenta muchos datos estadísticos.",
+      "Se apoya en una idea central del aprendizaje: el esfuerzo cognitivo es necesario para desarrollar habilidades.",
+      "Ignora los posibles beneficios de la IA."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No propone prohibir.",
+      "No presenta datos.",
+      "",
+      "No es una fortaleza."
+     ]
+    },
+    {
+     "id": "L12-T009-Q14",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "stem": "Si tu liceo debiera definir una política sobre IA, ¿qué medida sería más coherente con los tres textos?",
+     "why": "Medida integradora.",
+     "options": [
+      "Prohibir el uso de computadores.",
+      "No hacer nada y esperar.",
+      "Permitir que la IA haga todas las tareas.",
+      "Permitir usos para comprender y revisar, enseñar a verificar información y diseñar evaluaciones con procesos visibles."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Ningún texto lo propone.",
+      "El 62 % sin orientación lo desaconseja.",
+      "B y los datos lo desaconsejan.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L12-T010",
+   "n": 10,
+   "title": "Fragmento de novela: «El año de los terremotos»",
+   "type": "Narrativa",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "El 27 de febrero de 2010, a las 3:34 de la madrugada, mi abuela estaba despierta. Lo supe años después, cuando ella misma me lo contó, sentada en el mismo sillón donde la encontró el terremoto: no podía dormir porque al día siguiente cumplía ochenta años y nadie, salvo ella, parecía recordarlo.",
+    "El ruido llegó antes que el movimiento. «Como un tren que viene desde abajo», me dijo. Después la casa de adobe de Talca empezó a crujir, primero suave, luego con una furia que no tenía nada de humana. Mi abuela no se movió. Tenía la costumbre, heredada de su madre, de no correr durante los temblores: «Si la casa se cae, que me encuentre sentada», decía. La casa no se cayó entera. Se cayó la pared del comedor, la que tenía las fotos de sus padres, y el techo de la cocina.",
+    "Cuando el movimiento terminó, la ciudad quedó en un silencio que ella describió como «el más ruidoso de mi vida»: perros, alarmas, gritos lejanos, una radio a pilas en la casa del lado que repetía la misma frase sin información. Mi abuela encendió una vela, buscó sus anteojos entre los escombros y lo primero que hizo fue rescatar las fotos. Estaban todas, sucias de tierra, pero intactas.",
+    "Mi madre y yo vivíamos en Santiago. Durante dos días no supimos nada de ella. No había señal, no había luz, las carreteras estaban cortadas. Recuerdo a mi madre llamando una y otra vez a un número que no contestaba, con una calma tan rígida que daba más miedo que el llanto. Yo tenía diez años y no entendía la magnitud de lo que pasaba, pero entendía el silencio de mi madre.",
+    "Al tercer día llegó un mensaje de texto desde un número desconocido: «Estoy bien. Se cayó el comedor. Las fotos están a salvo. Feliz cumpleaños para mí». Mi madre se rió y lloró al mismo tiempo, un sonido que nunca había escuchado y que nunca he vuelto a escuchar.",
+    "Viajamos a Talca una semana después. La ciudad parecía una boca a la que le hubieran arrancado dientes: casas enteras junto a otras que ya no estaban. Mi abuela nos esperaba en la vereda, con un vestido de domingo, como si fuéramos a una fiesta. Detrás de ella, la casa tenía una herida abierta donde antes estaba el comedor, y por esa herida se veía el patio, el limonero, el cielo.",
+    "—Ahora entra más luz —dijo, y nos hizo pasar.",
+    "Esa noche celebramos su cumpleaños con una semana de atraso, alumbrados por velas, en la cocina sin techo. Comimos pan con palta y un queque que una vecina había hecho en un horno de barro. Mi abuela sopló las velas y mi madre le preguntó qué había pedido. Ella miró el hueco del comedor, después a nosotras, y dijo: «Ya me lo concedieron».",
+    "Muchos años después, cuando decidí estudiar Ingeniería Civil para dedicarme a construcciones sismorresistentes, mis compañeros pensaron que era por el miedo. No era por el miedo. Era por esa frase. Por la idea de que una casa puede caerse y, aun así, seguir siendo un lugar donde alguien te espera con un vestido de domingo."
+   ],
+   "glossary": [
+    [
+     "adobe",
+     "ladrillo de barro secado al sol, usado en construcciones antiguas"
+    ],
+    [
+     "escombros",
+     "restos de una construcción derribada"
+    ],
+    [
+     "sismorresistente",
+     "construido para soportar terremotos"
+    ],
+    [
+     "magnitud",
+     "tamaño o importancia de algo; en sismología, medida de la energía de un sismo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L12-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Por qué la abuela estaba despierta a la hora del terremoto?",
+     "why": "Párrafo 1.",
+     "options": [
+      "Porque sintió un temblor previo.",
+      "Porque al día siguiente cumplía ochenta años y nadie parecía recordarlo.",
+      "Porque estaba cuidando a su nieta.",
+      "Porque escuchaba la radio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se menciona.",
+      "",
+      "La nieta vivía en Santiago.",
+      "La radio era del vecino."
+     ]
+    },
+    {
+     "id": "L12-T010-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Qué partes de la casa se cayeron?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Toda la casa.",
+      "La pared del dormitorio.",
+      "La pared del comedor y el techo de la cocina.",
+      "Solo el techo del living."
+     ],
+     "answer": 2,
+     "distractors": [
+      "«La casa no se cayó entera».",
+      "Fue la del comedor.",
+      "",
+      "No es lo que dice."
+     ]
+    },
+    {
+     "id": "L12-T010-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué efecto tiene la comparación del terremoto con «un tren que viene desde abajo»?",
+     "why": "Comparación auditiva.",
+     "options": [
+      "Muestra que la abuela viajaba en tren.",
+      "Indica que pasaba un tren bajo la casa.",
+      "Describe un sonido suave y tranquilo.",
+      "Transmite el estruendo y la fuerza amenazante del sismo desde la experiencia sensorial."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es literal.",
+      "Es una comparación.",
+      "Es un estruendo.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T010-Q4",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Qué revela de la abuela la frase «Si la casa se cae, que me encuentre sentada»?",
+     "why": "Costumbre heredada que expresa temple.",
+     "options": [
+      "Su deseo de que la casa se cayera.",
+      "Su incapacidad para caminar.",
+      "Su miedo paralizante.",
+      "Su serenidad y dignidad frente al peligro."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el sentido.",
+      "No se dice.",
+      "Es una decisión consciente.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T010-Q5",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 3,
+     "stem": "¿Por qué la abuela habla del silencio «más ruidoso de mi vida»?",
+     "why": "Oxímoron que expresa la experiencia del desastre.",
+     "options": [
+      "Porque, sin las voces normales de la ciudad, se oían sonidos de alarma y angustia por todas partes.",
+      "Porque la radio daba muchas noticias.",
+      "Porque había una fiesta en el barrio.",
+      "Porque no se escuchaba absolutamente nada."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Repetía una frase sin información.",
+      "No es así.",
+      "Se escuchaban perros y alarmas."
+     ]
+    },
+    {
+     "id": "L12-T010-Q6",
+     "skill": "interpretar",
+     "task": "motivacion",
+     "para": 3,
+     "stem": "¿Por qué lo primero que hizo la abuela fue rescatar las fotos?",
+     "why": "Prioriza el vínculo afectivo.",
+     "options": [
+      "Porque quería venderlas.",
+      "Porque necesitaba luz.",
+      "Porque representaban la memoria de sus padres, más valiosa que los objetos materiales.",
+      "Porque eran muy caras."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No tiene sentido.",
+      "Encendió una vela antes.",
+      "",
+      "No es lo central."
+     ]
+    },
+    {
+     "id": "L12-T010-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué la calma de la madre «daba más miedo que el llanto»?",
+     "why": "La contención revela la gravedad.",
+     "options": [
+      "Porque la madre estaba dormida.",
+      "Porque la madre estaba enojada con la narradora.",
+      "Porque mostraba una angustia contenida y extrema que no se permitía expresar.",
+      "Porque la madre no quería a la abuela."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Llamaba una y otra vez.",
+      "No es el sentido.",
+      "",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L12-T010-Q8",
+     "skill": "interpretar",
+     "task": "ironia",
+     "para": 5,
+     "stem": "¿Qué tono tiene el mensaje «Feliz cumpleaños para mí»?",
+     "why": "Retoma el olvido del cumpleaños con humor.",
+     "options": [
+      "Indiferente a lo ocurrido.",
+      "De reproche severo contra su familia.",
+      "Completamente triste y desesperado.",
+      "Humorístico y algo irónico, que alivia la angustia y muestra la fortaleza de la abuela."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Informa lo esencial.",
+      "No es severo.",
+      "Tiene humor.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T010-Q9",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 6,
+     "stem": "¿Qué expresa la imagen de la ciudad como «una boca a la que le hubieran arrancado dientes»?",
+     "why": "Metáfora visual del daño.",
+     "options": [
+      "La destrucción irregular de Talca, con casas en pie junto a espacios vacíos.",
+      "Que la ciudad estaba intacta.",
+      "Que la ciudad tenía muchos dentistas.",
+      "Que los habitantes gritaban."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es lo contrario.",
+      "Es figurado.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L12-T010-Q10",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 7,
+     "stem": "¿Qué sentido tiene la frase «Ahora entra más luz»?",
+     "why": "Resignificación del daño.",
+     "options": [
+      "Es una queja por el frío.",
+      "Es una explicación técnica sobre ventanas.",
+      "Transforma la pérdida en una nueva posibilidad, mostrando la resiliencia de la abuela.",
+      "Indica que la abuela no vio el daño."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es una queja.",
+      "Es figurada.",
+      "",
+      "Lo ve y lo resignifica."
+     ]
+    },
+    {
+     "id": "L12-T010-Q11",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 8,
+     "stem": "¿Qué quiere decir la abuela con «Ya me lo concedieron»?",
+     "why": "Mira «a nosotras» al responder.",
+     "options": [
+      "Que ganó un premio.",
+      "Que no pidió nada.",
+      "Que su deseo era que su familia estuviera con ella, y eso ya ocurrió.",
+      "Que pidió una casa nueva."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "Sugiere un deseo cumplido.",
+      "",
+      "No es lo que sugiere."
+     ]
+    },
+    {
+     "id": "L12-T010-Q12",
+     "skill": "evaluar",
+     "task": "estructura",
+     "para": 9,
+     "stem": "¿Qué relación tiene el último párrafo con el resto del fragmento?",
+     "why": "Proyección del pasado en el presente.",
+     "options": [
+      "Narra otro terremoto distinto.",
+      "Introduce un nuevo personaje sin relación.",
+      "Contradice todo lo anterior.",
+      "Explica cómo la experiencia del terremoto y la frase de la abuela definieron la vocación de la narradora."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Retoma el mismo.",
+      "No hay nuevo personaje.",
+      "Lo resignifica.",
+      ""
+     ]
+    },
+    {
+     "id": "L12-T010-Q13",
+     "skill": "evaluar",
+     "task": "narrador",
+     "stem": "¿Qué efecto tiene que la narradora reconstruya hechos que vivió de niña y otros que le contaron después?",
+     "why": "«Lo supe años después, cuando ella misma me lo contó».",
+     "options": [
+      "Combina memoria personal y testimonio familiar, mostrando cómo se construyen los recuerdos.",
+      "Hace que el relato sea totalmente objetivo.",
+      "Impide conocer a la abuela.",
+      "Transforma el relato en una noticia."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es subjetivo.",
+      "La retrata con detalle.",
+      "Es literario."
+     ]
+    },
+    {
+     "id": "L12-T010-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 9,
+     "stem": "¿Por qué el final evita que la vocación se explique por «el miedo»?",
+     "why": "Convierte la catástrofe en proyecto de cuidado.",
+     "options": [
+      "Porque quiere impresionar a sus compañeros.",
+      "Porque la narradora asocia la construcción no al temor, sino al cuidado y al hogar como lugar de encuentro.",
+      "Porque nunca tuvo miedo de los terremotos.",
+      "Porque estudió por obligación."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es la razón.",
+      "",
+      "No es la razón.",
+      "Lo decidió."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

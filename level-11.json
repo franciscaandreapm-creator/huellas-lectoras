@@ -539,6 +539,2460 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L11-T003",
+   "n": 3,
+   "title": "«Caminante, no hay camino», de Antonio Machado",
+   "type": "Poesía",
+   "genre": "lírico",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Antonio Machado (Sevilla, 1875 - Colliure, 1939) es uno de los poetas más importantes de la llamada Generación del 98. Este poema forma parte de «Proverbios y cantares», incluido en su libro «Campos de Castilla» (edición de 1917). Es breve, pero se ha convertido en uno de los textos más citados de la poesía en español.",
+    {
+     "type": "verse",
+     "text": "Caminante, son tus huellas\nel camino y nada más;\ncaminante, no hay camino,\nse hace camino al andar."
+    },
+    {
+     "type": "verse",
+     "text": "Al andar se hace camino,\ny al volver la vista atrás\nse ve la senda que nunca\nse ha de volver a pisar."
+    },
+    {
+     "type": "verse",
+     "text": "Caminante, no hay camino,\nsino estelas en la mar."
+    }
+   ],
+   "glossary": [
+    [
+     "senda",
+     "camino estrecho"
+    ],
+    [
+     "estela",
+     "rastro que deja una embarcación en el agua y que desaparece pronto"
+    ],
+    [
+     "proverbio",
+     "frase breve que expresa una enseñanza"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L11-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿En qué libro se incluye este poema?",
+     "why": "La introducción lo indica.",
+     "options": [
+      "En «Rimas».",
+      "En «Desolación».",
+      "En «Proverbios de Sevilla».",
+      "En «Campos de Castilla»."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es de Bécquer.",
+      "Es de Gabriela Mistral.",
+      "El texto no lo nombra así.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T003-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "Según la primera estrofa, ¿qué es el camino?",
+     "why": "«son tus huellas / el camino y nada más».",
+     "options": [
+      "El mar.",
+      "Una ruta trazada de antemano.",
+      "Las huellas del caminante y nada más.",
+      "Una senda que se recorre dos veces."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El mar aparece al final como imagen.",
+      "El poema dice que no hay camino previo.",
+      "",
+      "Dice que nunca se vuelve a pisar."
+     ]
+    },
+    {
+     "id": "L11-T003-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Qué representa el «camino» en el poema?",
+     "why": "El camino como metáfora de la existencia.",
+     "options": [
+      "La vida, que cada persona construye con sus propias acciones.",
+      "Una carretera de Castilla.",
+      "El mapa de un viaje turístico.",
+      "El recorrido de un tren."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una metáfora.",
+      "No es el sentido.",
+      "No es literal."
+     ]
+    },
+    {
+     "id": "L11-T003-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué significa que «no hay camino»?",
+     "why": "La vida no está predeterminada.",
+     "options": [
+      "Que el caminante está perdido para siempre.",
+      "Que no existe un destino ya trazado: el camino se crea al vivir.",
+      "Que los caminos fueron destruidos.",
+      "Que es mejor quedarse quieto."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es pesimista en ese sentido.",
+      "",
+      "No es literal.",
+      "Dice «se hace camino al andar»."
+     ]
+    },
+    {
+     "id": "L11-T003-Q5",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Por qué la senda vista hacia atrás «nunca / se ha de volver a pisar»?",
+     "why": "Irreversibilidad del tiempo.",
+     "options": [
+      "Porque está prohibido regresar.",
+      "Porque el caminante perdió el mapa.",
+      "Porque el tiempo vivido no se repite.",
+      "Porque el camino se derrumbó."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se dice.",
+      "No es el sentido.",
+      "",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L11-T003-Q6",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 4,
+     "stem": "¿Qué aporta la imagen final de las «estelas en la mar»?",
+     "why": "La estela es un rastro efímero.",
+     "options": [
+      "Indica que el caminante se hizo marinero.",
+      "Describe un paisaje concreto de Castilla.",
+      "Refuerza la fugacidad: lo recorrido deja un rastro que pronto desaparece.",
+      "Muestra que el mar es más importante que la tierra."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es una imagen simbólica.",
+      "Castilla no tiene mar.",
+      "",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L11-T003-Q7",
+     "skill": "interpretar",
+     "task": "recursos",
+     "stem": "¿Qué efecto tiene la repetición de «caminante» y «camino»?",
+     "why": "Repetición y quiasmo («se hace camino al andar / Al andar se hace camino»).",
+     "options": [
+      "Da musicalidad y concentra la reflexión en una sola imagen central.",
+      "Muestra falta de vocabulario del poeta.",
+      "Cuenta una historia con varios personajes.",
+      "Introduce un diálogo entre dos voces."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es intencional.",
+      "Hay un solo destinatario.",
+      "Habla un solo hablante."
+     ]
+    },
+    {
+     "id": "L11-T003-Q8",
+     "skill": "interpretar",
+     "task": "hablante_lirico",
+     "para": 2,
+     "stem": "¿A quién se dirige el hablante lírico?",
+     "why": "El vocativo generaliza el mensaje.",
+     "options": [
+      "A un «caminante», que puede representar a cualquier persona.",
+      "A los habitantes de Sevilla.",
+      "A Dios.",
+      "A un amigo llamado Antonio."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el destinatario.",
+      "No es el destinatario.",
+      "No se nombra."
+     ]
+    },
+    {
+     "id": "L11-T003-Q9",
+     "skill": "evaluar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema del poema?",
+     "why": "Libertad, acción y fugacidad.",
+     "options": [
+      "La nostalgia por un amor perdido.",
+      "La belleza del mar.",
+      "El turismo en España.",
+      "La vida como un recorrido que se construye al vivir y que no se repite."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No aparece el amor.",
+      "Es solo una imagen.",
+      "No es el tema.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T003-Q10",
+     "skill": "evaluar",
+     "task": "genero",
+     "para": 1,
+     "stem": "¿Por qué este poema se relaciona con la forma del «proverbio»?",
+     "why": "Sentencia breve y universal.",
+     "options": [
+      "Porque cita datos históricos.",
+      "Porque está escrito en prosa.",
+      "Porque expresa una enseñanza profunda en pocos versos y de forma memorable.",
+      "Porque narra una larga historia con diálogo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No los cita.",
+      "Está en verso.",
+      "",
+      "Es breve."
+     ]
+    },
+    {
+     "id": "L11-T003-Q11",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "stem": "¿Qué interpretación contemporánea del poema está mejor fundamentada?",
+     "why": "«se hace camino al andar».",
+     "options": [
+      "Afirma que el pasado no tiene ningún valor.",
+      "Prohíbe mirar hacia atrás.",
+      "Recomienda no planificar nada nunca.",
+      "Invita a asumir la responsabilidad de construir el propio proyecto de vida."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se «ve la senda», el pasado existe.",
+      "Habla de mirar atrás.",
+      "Es una lectura extrema no sostenida.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T003-Q12",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "stem": "¿En qué situación un estudiante podría citar adecuadamente este poema?",
+     "why": "El poema habla de decisiones vitales.",
+     "options": [
+      "Al reflexionar sobre la elección de un camino profesional sin certezas.",
+      "Al dar instrucciones para llegar a un lugar.",
+      "Al describir una receta de cocina.",
+      "Al informar sobre el tráfico de una carretera."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una lectura literal.",
+      "No corresponde.",
+      "No corresponde."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11-T004",
+   "n": 4,
+   "title": "Crónica: la línea 1 a las 7:40",
+   "type": "Crónica",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "A las 7:40 de un martes, la estación Las Rejas no es una estación: es un río. La gente baja por las escaleras como agua por una quebrada, sin decidir hacia dónde va, empujada por la corriente de los que vienen detrás. Nadie corre, porque no hay espacio para correr; todos avanzan con la urgencia contenida de quien sabe que el próximo tren también vendrá lleno.",
+    "Me ubico junto a una columna con la libreta en la mano. Una señora con delantal de enfermera mira el reloj cada diez segundos, como si así pudiera adelantarlo. Un estudiante de liceo repasa fórmulas en un cuaderno arrugado, moviendo los labios en silencio. Un hombre de terno duerme de pie, la cabeza apoyada en el vidrio, con una habilidad que solo da la costumbre.",
+    "Llega el tren. Las puertas se abren y ocurre algo que he visto cientos de veces y que aún me sorprende: personas que no se conocen se acomodan unas contra otras con una precisión casi coreográfica. Nadie habla, pero todos negocian. Un codo cede, una mochila se mueve al pecho, alguien se pone de lado. Durante unos minutos, desconocidos comparten un metro cuadrado con más intimidad que muchas familias en una cena de domingo.",
+    "En Universidad de Santiago sube un vendedor de chocolates. Recita su discurso con voz de locutor: «Buenos días, damas y caballeros, disculpen la molestia». Nadie compra, pero una niña lo mira con fascinación, como si hubiera llegado un mago. Él le guiña un ojo antes de bajarse en la siguiente estación.",
+    "Según datos del propio Metro, la línea 1 transporta cada día laboral a cientos de miles de personas, y en hora punta los trenes superan con frecuencia su capacidad. Las cifras explican el problema, pero no lo cuentan. No cuentan, por ejemplo, que la enfermera trabaja de noche y viaja dormida al revés de todos; me lo dice cuando por fin encontramos un asiento en Los Leones. Ni que el estudiante tiene prueba de química a las ocho y cuarto y que, si llega tarde, no lo dejan entrar.",
+    "En Tobalaba el vagón respira. La mitad de los pasajeros baja y el resto se estira como quien sale de una caja. El hombre de terno despierta exactamente un segundo antes de que se abran las puertas, como si tuviera una alarma interna, y sale sin mirar atrás.",
+    "Bajo en Escuela Militar. Arriba, el sol ya pega en los edificios de vidrio. Pienso en todas las historias que viajan cada mañana bajo la ciudad, apretadas, invisibles, a cuarenta kilómetros por hora. Santiago se mueve sobre ellas sin saberlo."
+   ],
+   "glossary": [
+    [
+     "crónica",
+     "texto que relata hechos de actualidad desde la mirada personal del autor, combinando información y estilo literario"
+    ],
+    [
+     "coreográfico",
+     "parecido a los movimientos coordinados de un baile"
+    ],
+    [
+     "hora punta",
+     "horario de mayor movimiento de personas y vehículos"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L11-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿En qué estación comienza la crónica?",
+     "why": "El primer párrafo lo indica.",
+     "options": [
+      "En Escuela Militar.",
+      "En Universidad de Santiago.",
+      "En Tobalaba.",
+      "En Las Rejas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Allí se baja el cronista.",
+      "Allí sube el vendedor.",
+      "Allí se vacía el vagón.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T004-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "¿Por qué el estudiante estaba apurado?",
+     "why": "El párrafo 5 lo cuenta.",
+     "options": [
+      "Porque se había quedado dormido.",
+      "Porque tenía prueba de química a las ocho y cuarto y si llegaba tarde no lo dejaban entrar.",
+      "Porque trabajaba de noche.",
+      "Porque debía vender chocolates."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es el hombre de terno quien duerme.",
+      "",
+      "Es la enfermera.",
+      "Es el vendedor."
+     ]
+    },
+    {
+     "id": "L11-T004-Q3",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 1,
+     "stem": "¿Qué efecto produce la metáfora «no es una estación: es un río»?",
+     "why": "Desarrolla la imagen con «corriente», «quebrada».",
+     "options": [
+      "Indica que el metro pasa bajo un río.",
+      "Transmite la idea de un flujo masivo y continuo de personas que se mueven sin control individual.",
+      "Describe la tranquilidad del lugar.",
+      "Informa que la estación se inunda."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el sentido.",
+      "",
+      "Describe aglomeración.",
+      "Es figurado."
+     ]
+    },
+    {
+     "id": "L11-T004-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 3,
+     "stem": "¿Qué quiere decir que en el vagón «nadie habla, pero todos negocian»?",
+     "why": "Codos, mochilas y posturas se ajustan sin palabras.",
+     "options": [
+      "Que hacen negocios por teléfono.",
+      "Que los pasajeros se coordinan con gestos para compartir el espacio.",
+      "Que compran a los vendedores.",
+      "Que discuten entre ellos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es literal.",
+      "",
+      "Nadie compra.",
+      "No hablan."
+     ]
+    },
+    {
+     "id": "L11-T004-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué contraste se plantea al comparar el vagón con «una cena de domingo»?",
+     "why": "Paradoja de la intimidad forzada.",
+     "options": [
+      "Que los domingos el metro está vacío.",
+      "Que en el metro se come mucho.",
+      "Que las familias viajan juntas en metro.",
+      "Que extraños comparten más cercanía física que algunas familias en su vida cotidiana."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el contraste.",
+      "No es el sentido.",
+      "No es la idea.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T004-Q6",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 5,
+     "stem": "¿Qué función cumple el párrafo 5 en la crónica?",
+     "why": "«Las cifras explican el problema, pero no lo cuentan».",
+     "options": [
+      "Contrastar los datos estadísticos con las historias personales que estos no muestran.",
+      "Despedirse del lector.",
+      "Presentar la opinión del Metro sobre el cronista.",
+      "Explicar la historia de la línea 1."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso ocurre al final.",
+      "No es eso.",
+      "No la explica."
+     ]
+    },
+    {
+     "id": "L11-T004-Q7",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Qué técnica usa el cronista para describir a los pasajeros?",
+     "why": "Mirar el reloj, repasar fórmulas, dormir de pie.",
+     "options": [
+      "Descripción física detallada de cada rostro.",
+      "Retratos breves a partir de gestos concretos y significativos.",
+      "Fichas con edad y profesión de cada uno.",
+      "Entrevistas largas con preguntas y respuestas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Se enfoca en gestos.",
+      "",
+      "Usa detalles observados.",
+      "Solo hay un breve diálogo."
+     ]
+    },
+    {
+     "id": "L11-T004-Q8",
+     "skill": "interpretar",
+     "task": "narrador",
+     "para": 2,
+     "stem": "¿Desde qué perspectiva se narra la crónica?",
+     "why": "«Me ubico junto a una columna con la libreta».",
+     "options": [
+      "Desde un narrador omnisciente que no está presente.",
+      "Desde la perspectiva de un tren.",
+      "Desde la primera persona de un cronista que observa y participa.",
+      "Desde la voz del vendedor de chocolates."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El cronista dice «me ubico».",
+      "No es así.",
+      "",
+      "No es él."
+     ]
+    },
+    {
+     "id": "L11-T004-Q9",
+     "skill": "evaluar",
+     "task": "genero",
+     "para": 5,
+     "stem": "¿Qué rasgos de la crónica se reconocen en el texto?",
+     "why": "La crónica une periodismo y literatura.",
+     "options": [
+      "Un argumento con tesis y contraargumentos.",
+      "Solo datos objetivos sin presencia del autor.",
+      "Personajes ficticios en un mundo imaginario.",
+      "Mezcla de hechos reales, datos, observación personal y lenguaje literario."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es su estructura principal.",
+      "El autor está presente.",
+      "Es realidad observada.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T004-Q10",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 7,
+     "stem": "¿Qué idea transmite el cierre «Santiago se mueve sobre ellas sin saberlo»?",
+     "why": "Pone en valor lo invisible de la vida urbana.",
+     "options": [
+      "Que nadie usa el metro.",
+      "Que Santiago está construida sobre ruinas.",
+      "Que el metro es peligroso.",
+      "Que la ciudad funciona gracias a vidas anónimas que pasan inadvertidas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es al revés.",
+      "Es figurado.",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T004-Q11",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 4,
+     "stem": "¿Qué aporta la escena del vendedor y la niña?",
+     "why": "Contraste entre la masa apurada y un gesto mínimo.",
+     "options": [
+      "Introduce un momento de humanidad y ternura dentro de la rutina agobiante.",
+      "Explica las normas del Metro.",
+      "Muestra que la venta en el metro es un gran negocio.",
+      "Critica a los vendedores ambulantes."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No las menciona.",
+      "Nadie compra.",
+      "No hay crítica."
+     ]
+    },
+    {
+     "id": "L11-T004-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Por qué el cronista menciona datos del Metro sin dar una cifra exacta?",
+     "why": "El propósito es humanizar la experiencia.",
+     "options": [
+      "Porque desconoce que el Metro existe.",
+      "Porque las cifras son secretas.",
+      "Porque su foco no es la estadística, sino lo que los números no cuentan.",
+      "Porque quiere engañar al lector."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No tiene sentido.",
+      "No se dice.",
+      "",
+      "No hay indicio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11-T005",
+   "n": 5,
+   "title": "¿Por qué olvidamos?",
+   "type": "Artículo de divulgación",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "El olvido no es un error"
+    },
+    "Solemos pensar en el olvido como una falla de la memoria, una especie de agujero por donde se escapan datos valiosos. Sin embargo, la neurociencia ha mostrado en las últimas décadas una idea sorprendente: olvidar es una función activa y necesaria del cerebro. Si recordáramos absolutamente todo, nuestra mente se saturaría de detalles irrelevantes y nos costaría distinguir lo importante.",
+    {
+     "type": "heading",
+     "text": "La curva del olvido"
+    },
+    "A fines del siglo XIX, el psicólogo alemán Hermann Ebbinghaus realizó un experimento consigo mismo: memorizó listas de sílabas sin sentido y midió cuánto recordaba con el paso del tiempo. Descubrió que la pérdida de información es muy rápida al principio y luego se vuelve más lenta. Este patrón se conoce como «curva del olvido». Ebbinghaus también observó que, si repasaba la información a intervalos, la curva se suavizaba: cada repaso hacía que el recuerdo durara más.",
+    {
+     "type": "table",
+     "caption": "Información retenida sin repaso (valores aproximados del experimento de Ebbinghaus)",
+     "headers": [
+      "Tiempo transcurrido",
+      "Porcentaje recordado"
+     ],
+     "rows": [
+      [
+       "|20 minutos",
+       "58 %"
+      ],
+      [
+       "1 hora",
+       "44 %"
+      ],
+      [
+       "1 día",
+       "34 %"
+      ],
+      [
+       "6 días",
+       "25 %"
+      ],
+      [
+       "31 días",
+       "21 %|Adaptado de Ebbinghaus (1885)"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "heading",
+     "text": "¿Cómo decide el cerebro qué olvidar?"
+    },
+    "Varios factores influyen. Las experiencias acompañadas de emociones intensas tienden a recordarse mejor, porque una estructura cerebral llamada amígdala refuerza su registro. También recordamos mejor lo que conectamos con conocimientos previos o lo que usamos con frecuencia. En cambio, la información que no se repasa ni se relaciona con nada suele desvanecerse. Durante el sueño, además, el cerebro consolida algunos recuerdos y debilita otros.",
+    {
+     "type": "heading",
+     "text": "Aprender a recordar"
+    },
+    "Estos hallazgos tienen consecuencias prácticas para el estudio. La «práctica espaciada», que consiste en repasar en varias sesiones separadas en el tiempo, resulta más eficaz que estudiar todo la noche anterior. También ayuda la «práctica de recuperación»: intentar recordar activamente, por ejemplo respondiendo preguntas sin mirar los apuntes, en lugar de solo releer. Olvidar, entonces, no es el enemigo del aprendizaje: es parte de su mecánica. Lo que importa es saber cómo trabajar con él."
+   ],
+   "glossary": [
+    [
+     "neurociencia",
+     "conjunto de ciencias que estudian el sistema nervioso y el cerebro"
+    ],
+    [
+     "consolidar",
+     "afirmar, hacer más estable un recuerdo"
+    ],
+    [
+     "amígdala",
+     "estructura del cerebro relacionada con las emociones"
+    ],
+    [
+     "intervalo",
+     "espacio de tiempo entre dos momentos"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L11-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué memorizó Ebbinghaus en su experimento?",
+     "why": "El párrafo 2 lo indica.",
+     "options": [
+      "Listas de sílabas sin sentido.",
+      "Números de teléfono.",
+      "Fechas históricas.",
+      "Poemas de autores alemanes."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es lo que dice.",
+      "No es lo que dice.",
+      "No es lo que dice."
+     ]
+    },
+    {
+     "id": "L11-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según la tabla, ¿qué porcentaje se recordaba después de un día?",
+     "why": "Fila «1 día» de la tabla.",
+     "options": [
+      "Alrededor del 58 %.",
+      "Alrededor del 34 %.",
+      "Alrededor del 21 %.",
+      "Alrededor del 44 %."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es a los 20 minutos.",
+      "",
+      "Es a los 31 días.",
+      "Es a la hora."
+     ]
+    },
+    {
+     "id": "L11-T005-Q3",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 1,
+     "stem": "¿Cuál es la idea central del artículo?",
+     "why": "Se plantea al inicio y se concluye al final.",
+     "options": [
+      "El olvido es un defecto que hay que eliminar.",
+      "Ebbinghaus descubrió la amígdala.",
+      "Dormir hace que olvidemos todo.",
+      "El olvido es una función activa y necesaria del cerebro, y se puede trabajar con él para aprender."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es lo que el texto cuestiona.",
+      "No lo dice.",
+      "Consolida algunos recuerdos.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T005-Q4",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 3,
+     "stem": "¿Qué muestra la tabla sobre la velocidad del olvido?",
+     "why": "De 100 % a 34 % en un día; de 34 % a 21 % en un mes.",
+     "options": [
+      "Que después de 31 días se olvida todo.",
+      "Que se recuerda más con el paso del tiempo.",
+      "Que se olvida al mismo ritmo todos los días.",
+      "Que se olvida mucho en las primeras horas y luego la pérdida se hace más lenta."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se retiene cerca del 21 %.",
+      "Es al revés.",
+      "No es constante.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T005-Q5",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 3,
+     "stem": "¿Cuántos puntos porcentuales se pierden entre los 20 minutos y el primer día?",
+     "why": "58 − 34 = 24.",
+     "options": [
+      "58 puntos.",
+      "24 puntos.",
+      "13 puntos.",
+      "34 puntos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es el valor a los 20 minutos.",
+      "",
+      "Es la diferencia entre el día 1 y el día 31.",
+      "Es el valor del día 1."
+     ]
+    },
+    {
+     "id": "L11-T005-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué las experiencias emocionales se recuerdan mejor?",
+     "why": "El párrafo 4 lo explica.",
+     "options": [
+      "Porque se escriben en un diario.",
+      "Porque se repiten todos los días.",
+      "Porque la amígdala refuerza su registro.",
+      "Porque ocurren de noche."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "No es la razón dada.",
+      "",
+      "No es la razón."
+     ]
+    },
+    {
+     "id": "L11-T005-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 1,
+     "stem": "¿Qué problema tendríamos si recordáramos absolutamente todo?",
+     "why": "El párrafo 1 lo explica.",
+     "options": [
+      "No necesitaríamos dormir.",
+      "Seríamos más inteligentes sin esfuerzo.",
+      "La mente se saturaría y costaría distinguir lo importante.",
+      "Nunca nos emocionaríamos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se plantea.",
+      "El texto plantea lo contrario.",
+      "",
+      "No se relaciona."
+     ]
+    },
+    {
+     "id": "L11-T005-Q8",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 5,
+     "stem": "¿En qué consiste la «práctica de recuperación»?",
+     "why": "El párrafo 5 la define.",
+     "options": [
+      "En dormir más horas.",
+      "En releer los apuntes muchas veces.",
+      "En estudiar todo la noche anterior.",
+      "En intentar recordar activamente, por ejemplo respondiendo preguntas sin mirar los apuntes."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la definición.",
+      "Es lo que se desaconseja.",
+      "Es lo contrario a la práctica espaciada.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T005-Q9",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 5,
+     "stem": "¿Cómo se relaciona la práctica espaciada con el hallazgo de Ebbinghaus?",
+     "why": "El párrafo 2 anticipa la recomendación del 5.",
+     "options": [
+      "No tienen ninguna relación.",
+      "Ebbinghaus observó que repasar a intervalos suaviza la curva del olvido.",
+      "Ebbinghaus demostró que no hay que repasar.",
+      "Ebbinghaus inventó la práctica de recuperación."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Están conectados.",
+      "",
+      "Es lo contrario.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L11-T005-Q10",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué función cumplen los subtítulos del artículo?",
+     "why": "Concepto, experimento, mecanismos, aplicación.",
+     "options": [
+      "Indicar las referencias bibliográficas.",
+      "Separar textos de distintos autores.",
+      "Guiar la lectura desde una nueva idea del olvido hasta sus aplicaciones prácticas.",
+      "Presentar opiniones contrarias al autor."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No son referencias.",
+      "Es un solo texto.",
+      "",
+      "Organizan el texto."
+     ]
+    },
+    {
+     "id": "L11-T005-Q11",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 5,
+     "stem": "¿Cuál es el propósito del artículo?",
+     "why": "Divulgación con consecuencias prácticas.",
+     "options": [
+      "Criticar a los estudiantes que olvidan.",
+      "Divulgar conocimientos científicos sobre el olvido y su utilidad para aprender.",
+      "Vender un método de estudio pagado.",
+      "Narrar la biografía de Ebbinghaus."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No hay crítica.",
+      "",
+      "No es publicidad.",
+      "Solo menciona su experimento."
+     ]
+    },
+    {
+     "id": "L11-T005-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Qué precaución conviene tener al interpretar la tabla?",
+     "why": "Lectura crítica: el contexto del dato limita su generalización.",
+     "options": [
+      "Que la tabla incluye datos de todo el mundo.",
+      "Que los números están inventados.",
+      "Que la tabla demuestra que el sueño no sirve.",
+      "Los datos provienen de un experimento con sílabas sin sentido, que no siempre representa cómo recordamos información significativa."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es un experimento individual.",
+      "Provienen de Ebbinghaus.",
+      "No habla del sueño.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11-T006",
+   "n": 6,
+   "title": "Hilo en redes: «Lo que aprendí trabajando en una ferretería»",
+   "type": "Discurso digital",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Publicación de una usuaria en una red social, seguida de algunas respuestas. Los nombres de usuario son ficticios.",
+    {
+     "type": "boxes",
+     "caption": "Hilo de @carola_construye",
+     "items": [
+      {
+       "icon": "🧵",
+       "title": "1/6",
+       "text": "Trabajé dos veranos en la ferretería de mi tío en Rancagua mientras estudiaba ingeniería. Aprendí más ahí que en muchos ramos. Les cuento 👇"
+      },
+      {
+       "icon": "🔩",
+       "title": "2/6",
+       "text": "Nadie entra a una ferretería a comprar un taladro. Entra a comprar un hoyo en la pared para colgar la foto de su hija. Si entiendes eso, vendes mejor y ayudas más."
+      },
+      {
+       "icon": "🧰",
+       "title": "3/6",
+       "text": "Los clientes que más saben preguntan más. Los que fingen saber compran lo equivocado y vuelven enojados."
+      },
+      {
+       "icon": "👵",
+       "title": "4/6",
+       "text": "Una señora de 80 años me enseñó a cambiar el empaque de una llave mejor que cualquier tutorial. Respeto total a la experiencia."
+      },
+      {
+       "icon": "📏",
+       "title": "5/6",
+       "text": "«Mide dos veces, corta una». Mi tío lo decía por la madera. Yo lo aplico a los mensajes que escribo enojada."
+      },
+      {
+       "icon": "💡",
+       "title": "6/6",
+       "text": "Moraleja: ningún trabajo es «solo un trabajo de verano» si llegas con ganas de aprender. Fin del hilo."
+      }
+     ]
+    },
+    {
+     "type": "boxes",
+     "caption": "Respuestas",
+     "items": [
+      {
+       "icon": "💬",
+       "title": "@javi_rq",
+       "text": "El punto 2 es oro. Lo voy a usar en mi pega de atención al cliente."
+      },
+      {
+       "icon": "💬",
+       "title": "@nico.84",
+       "text": "Bonito, pero romantizar trabajos mal pagados no ayuda. Tu tío era el dueño; para muchos jóvenes no es una experiencia de aprendizaje, es necesidad."
+      },
+      {
+       "icon": "💬",
+       "title": "@carola_construye",
+       "text": "@nico.84 Tienes toda la razón en que no todos lo viven igual. Yo tuve privilegios y no lo quise ocultar. Solo quería compartir lo que aprendí."
+      },
+      {
+       "icon": "💬",
+       "title": "@mariaje",
+       "text": "El 5 me lo voy a tatuar 😂"
+      }
+     ]
+    },
+    "El hilo recibió más de 12 mil «me gusta» y 800 respuestas en dos días."
+   ],
+   "glossary": [
+    [
+     "hilo",
+     "serie de publicaciones conectadas en una red social, que se leen en orden"
+    ],
+    [
+     "romantizar",
+     "presentar algo de forma idealizada, ocultando sus aspectos negativos"
+    ],
+    [
+     "privilegio",
+     "ventaja que tiene una persona o grupo frente a otros"
+    ],
+    [
+     "pega",
+     "trabajo, en lenguaje coloquial chileno"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L11-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Dónde trabajó la autora del hilo?",
+     "why": "Primera publicación del hilo.",
+     "options": [
+      "En una tienda de tatuajes.",
+      "En la ferretería de su tío en Rancagua.",
+      "En un call center.",
+      "En una empresa de ingeniería."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es así.",
+      "",
+      "Es @javi_rq quien trabaja en atención al cliente.",
+      "Estudiaba ingeniería."
+     ]
+    },
+    {
+     "id": "L11-T006-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Qué crítica hace @nico.84?",
+     "why": "Su respuesta lo plantea.",
+     "options": [
+      "Que la señora de 80 años no sabía nada.",
+      "Que se tatuará el punto 5.",
+      "Que el hilo romantiza trabajos mal pagados y no considera que para muchos es necesidad.",
+      "Que el punto 2 es muy bueno."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo dice.",
+      "Es @mariaje.",
+      "",
+      "Es @javi_rq."
+     ]
+    },
+    {
+     "id": "L11-T006-Q3",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué quiere decir que nadie compra un taladro, sino «un hoyo en la pared»?",
+     "why": "Hay que entender el propósito del cliente.",
+     "options": [
+      "Que los taladros no se venden en ferreterías.",
+      "Que la foto de la hija es más cara que el taladro.",
+      "Que los clientes rompen paredes.",
+      "Que las personas buscan resolver una necesidad, no el objeto en sí."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es figurado.",
+      "No se compara precio.",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T006-Q4",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Cómo aplica la autora la frase «Mide dos veces, corta una» a su vida?",
+     "why": "Traslada un consejo técnico a la comunicación.",
+     "options": [
+      "La usa para estudiar dos veces cada ramo.",
+      "La usa para pensar antes de enviar mensajes cuando está enojada.",
+      "La usa para cortar madera en su casa.",
+      "La usa para medir a los clientes."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se dice.",
+      "",
+      "Ese es el uso de su tío.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L11-T006-Q5",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "para": 2,
+     "stem": "¿Para qué se numeran las publicaciones como «1/6», «2/6», etc.?",
+     "why": "Es una convención del discurso digital.",
+     "options": [
+      "Para indicar el orden y la extensión total del hilo.",
+      "Para indicar la fecha.",
+      "Para dar una nota a cada idea.",
+      "Para contar los «me gusta»."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No son fechas.",
+      "No son notas.",
+      "No son «me gusta»."
+     ]
+    },
+    {
+     "id": "L11-T006-Q6",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 2,
+     "stem": "¿Cómo responde la autora a la crítica de @nico.84?",
+     "why": "Respuesta respetuosa que valida la crítica.",
+     "options": [
+      "Lo insulta y lo bloquea.",
+      "Dice que todos los trabajos son bien pagados.",
+      "Reconoce que tiene razón en que no todos lo viven igual y admite sus privilegios.",
+      "Ignora el comentario."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No lo hace.",
+      "No lo dice.",
+      "",
+      "Responde."
+     ]
+    },
+    {
+     "id": "L11-T006-Q7",
+     "skill": "interpretar",
+     "task": "registro",
+     "para": 2,
+     "stem": "¿Qué rasgo del lenguaje es propio del discurso digital en este texto?",
+     "why": "Brevedad, multimodalidad e interacción.",
+     "options": [
+      "La rima de cada publicación.",
+      "La ausencia de interacción entre usuarios.",
+      "El uso de emojis, menciones con @ y expresiones coloquiales como «pega» u «oro».",
+      "El uso exclusivo de lenguaje técnico."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No riman.",
+      "Hay respuestas.",
+      "",
+      "Es coloquial."
+     ]
+    },
+    {
+     "id": "L11-T006-Q8",
+     "skill": "interpretar",
+     "task": "tema",
+     "para": 2,
+     "stem": "¿Cuál es la idea central del hilo de la autora?",
+     "why": "«ningún trabajo es solo un trabajo de verano si llegas con ganas de aprender».",
+     "options": [
+      "Que se puede aprender mucho de cualquier trabajo si se tiene disposición.",
+      "Que los jóvenes no deben trabajar.",
+      "Que hay que estudiar ingeniería.",
+      "Que las ferreterías son mejores que las universidades."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo dice.",
+      "No es el tema.",
+      "Es una exageración."
+     ]
+    },
+    {
+     "id": "L11-T006-Q9",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Por qué la crítica de @nico.84 aporta a la conversación?",
+     "why": "Amplía el análisis con la desigualdad.",
+     "options": [
+      "Porque contiene errores de ortografía.",
+      "Porque repite lo que dice el hilo.",
+      "Porque introduce una perspectiva social que el hilo original no consideraba.",
+      "Porque es el comentario con más emojis."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es un aporte.",
+      "Lo cuestiona.",
+      "",
+      "No es un criterio."
+     ]
+    },
+    {
+     "id": "L11-T006-Q10",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 3,
+     "stem": "¿Qué demuestra la respuesta de la autora sobre el diálogo en redes?",
+     "why": "Ejemplo de interacción respetuosa.",
+     "options": [
+      "Que no hay que responder a nadie.",
+      "Que es posible discrepar y reconocer argumentos ajenos sin agresividad.",
+      "Que las redes solo sirven para pelear.",
+      "Que siempre hay que borrar las críticas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Ella responde.",
+      "",
+      "Contradice esa idea.",
+      "No las borra."
+     ]
+    },
+    {
+     "id": "L11-T006-Q11",
+     "skill": "evaluar",
+     "task": "discontinuo",
+     "para": 3,
+     "stem": "¿Por qué el texto presenta el hilo y las respuestas en bloques separados?",
+     "why": "El formato replica la lectura en pantalla.",
+     "options": [
+      "Porque es una noticia impresa.",
+      "Para ocultar algunos comentarios.",
+      "Para que se lea como un poema.",
+      "Para reproducir la estructura del discurso digital y mostrar la interacción entre usuarios."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una publicación en red social.",
+      "Los muestra.",
+      "No es poesía.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T006-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 4,
+     "stem": "¿Qué precaución debe tener un lector al interpretar los «12 mil me gusta»?",
+     "why": "Popularidad no equivale a validez.",
+     "options": [
+      "Que significa que todos los lectores estaban de acuerdo.",
+      "Que el hilo era falso.",
+      "Que la autora pagó por ellos.",
+      "Que la popularidad no garantiza que todas las ideas sean correctas o representativas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No necesariamente.",
+      "No se puede concluir eso.",
+      "No hay evidencia.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11-T007",
+   "n": 7,
+   "title": "Documento público: tus derechos como consumidor",
+   "type": "Documento público",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Guía resumida de derechos del consumidor en Chile"
+    },
+    "La Ley N° 19.496, sobre Protección de los Derechos de los Consumidores, regula la relación entre quienes venden productos o prestan servicios y quienes los compran. Su fiscalización está a cargo del Servicio Nacional del Consumidor (SERNAC). Esta guía resume algunos derechos básicos, aunque no reemplaza la lectura de la ley ni la asesoría profesional.",
+    {
+     "type": "boxes",
+     "caption": "Derechos básicos",
+     "items": [
+      {
+       "icon": "📋",
+       "title": "Información veraz",
+       "text": "Tienes derecho a recibir información veraz y oportuna sobre precio, condiciones de contratación y características del producto o servicio."
+      },
+      {
+       "icon": "⚖️",
+       "title": "No discriminación",
+       "text": "El proveedor no puede negarse injustificadamente a vender ni discriminar arbitrariamente a los consumidores."
+      },
+      {
+       "icon": "🔧",
+       "title": "Garantía legal",
+       "text": "Si un producto nuevo presenta fallas, puedes elegir entre su reparación gratuita, el cambio o la devolución del dinero, dentro de los seis meses siguientes a la compra."
+      },
+      {
+       "icon": "🖱️",
+       "title": "Retracto",
+       "text": "En compras realizadas a distancia, como por internet, en general puedes arrepentirte dentro de un plazo de diez días, salvo que el proveedor haya informado de manera clara que no lo permite."
+      }
+     ]
+    },
+    {
+     "type": "boxes",
+     "caption": "Antes de reclamar",
+     "items": [
+      {
+       "icon": "🧾",
+       "title": "Guarda la boleta",
+       "text": "La boleta o factura es el principal respaldo de tu compra."
+      },
+      {
+       "icon": "🗣️",
+       "title": "Habla con el proveedor",
+       "text": "Primero intenta resolver el problema directamente con la empresa."
+      },
+      {
+       "icon": "📨",
+       "title": "Reclama al SERNAC",
+       "text": "Si no hay solución, puedes ingresar un reclamo en el sitio web del SERNAC, que lo enviará al proveedor para que responda."
+      }
+     ]
+    },
+    "Importante: la garantía legal no cubre los daños causados por mal uso del producto. Además, la garantía legal es distinta de la garantía voluntaria que algunos fabricantes ofrecen, la cual puede tener plazos y condiciones adicionales."
+   ],
+   "glossary": [
+    [
+     "proveedor",
+     "persona o empresa que vende productos o presta servicios"
+    ],
+    [
+     "retracto",
+     "derecho a dejar sin efecto una compra dentro de un plazo"
+    ],
+    [
+     "veraz",
+     "que dice la verdad"
+    ],
+    [
+     "fiscalizar",
+     "vigilar que se cumplan las normas"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L11-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué institución fiscaliza el cumplimiento de la ley del consumidor?",
+     "why": "El párrafo 1 lo indica.",
+     "options": [
+      "La Superintendencia de Educación.",
+      "El Servicio Nacional del Consumidor (SERNAC).",
+      "El Banco Central.",
+      "Las propias empresas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Fiscaliza otro ámbito.",
+      "",
+      "No corresponde.",
+      "No fiscalizan."
+     ]
+    },
+    {
+     "id": "L11-T007-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cuál es el plazo de la garantía legal según la guía?",
+     "why": "Caja «Garantía legal».",
+     "options": [
+      "Un año.",
+      "Diez días.",
+      "Treinta días.",
+      "Seis meses desde la compra."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es lo indicado.",
+      "Es el plazo del retracto.",
+      "No es lo indicado.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T007-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Qué opciones tiene un consumidor si un producto nuevo falla dentro del plazo?",
+     "why": "Caja «Garantía legal».",
+     "options": [
+      "Elegir entre reparación gratuita, cambio o devolución del dinero.",
+      "Esperar la garantía voluntaria.",
+      "Solo pedir la reparación pagada.",
+      "Solo pedir un descuento en la próxima compra."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es distinta de la legal.",
+      "Es gratuita y hay más opciones.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L11-T007-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "Si compras unas zapatillas por internet y al recibirlas te arrepientes, sin que el vendedor haya excluido ese derecho, ¿qué puedes hacer?",
+     "why": "Aplicación del derecho de retracto.",
+     "options": [
+      "Nada, porque las compras por internet no tienen derechos.",
+      "Exigir la garantía legal aunque no tengan fallas.",
+      "Ejercer el retracto dentro de los diez días.",
+      "Reclamar después de un año."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Sí los tienen.",
+      "La garantía es por fallas.",
+      "",
+      "El plazo es de diez días."
+     ]
+    },
+    {
+     "id": "L11-T007-Q5",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 4,
+     "stem": "Un celular nuevo se rompe porque se cayó al agua. ¿Aplica la garantía legal?",
+     "why": "El párrafo final aclara la exclusión.",
+     "options": [
+      "Sí, pero solo si se compró por internet.",
+      "No, porque la garantía dura diez días.",
+      "No, porque la garantía no cubre daños por mal uso.",
+      "Sí, siempre se aplica sin importar la causa."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la condición.",
+      "Dura seis meses.",
+      "",
+      "El texto dice lo contrario."
+     ]
+    },
+    {
+     "id": "L11-T007-Q6",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "para": 3,
+     "stem": "¿Cuál es el orden recomendado para reclamar?",
+     "why": "Caja «Antes de reclamar».",
+     "options": [
+      "Botar la boleta y reclamar en redes sociales.",
+      "Reclamar al SERNAC antes de hablar con el proveedor.",
+      "Ir directamente a tribunales.",
+      "Guardar la boleta, hablar con el proveedor y, si no hay solución, reclamar al SERNAC."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es lo recomendado.",
+      "Se recomienda hablar primero con la empresa.",
+      "No es lo que indica la guía.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T007-Q7",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 4,
+     "stem": "¿En qué se diferencian la garantía legal y la garantía voluntaria?",
+     "why": "Párrafo final.",
+     "options": [
+      "Son exactamente lo mismo.",
+      "La legal la establece la ley; la voluntaria la ofrece el fabricante con condiciones adicionales.",
+      "La voluntaria es obligatoria por ley.",
+      "La legal solo cubre el mal uso."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El texto las distingue.",
+      "",
+      "Es voluntaria.",
+      "No lo cubre."
+     ]
+    },
+    {
+     "id": "L11-T007-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 1,
+     "stem": "¿Por qué la guía aclara que «no reemplaza la lectura de la ley ni la asesoría profesional»?",
+     "why": "Delimita el alcance del documento.",
+     "options": [
+      "Porque el SERNAC no la aprueba.",
+      "Porque es un resumen y puede omitir detalles o excepciones importantes.",
+      "Porque está escrita para abogados.",
+      "Porque la ley no existe."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se dice.",
+      "",
+      "Es para el público general.",
+      "Se nombra la ley."
+     ]
+    },
+    {
+     "id": "L11-T007-Q9",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos muestran que es un documento público de carácter informativo?",
+     "why": "Finalidad orientadora para los ciudadanos.",
+     "options": [
+      "Expresa la opinión personal del autor.",
+      "Usa lenguaje poético y rima.",
+      "Cita una ley, usa lenguaje claro y organiza derechos y procedimientos para la ciudadanía.",
+      "Narra la historia de un consumidor."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es informativo.",
+      "No es literario.",
+      "",
+      "No narra."
+     ]
+    },
+    {
+     "id": "L11-T007-Q10",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 2,
+     "stem": "¿Por qué es importante la expresión «en general» en el derecho de retracto?",
+     "why": "Matizadores en textos legales cambian el alcance.",
+     "options": [
+      "Porque indica que es solo una recomendación.",
+      "Porque significa que el derecho no existe.",
+      "Porque se refiere a los generales del Ejército.",
+      "Porque indica que existen excepciones y el derecho no se aplica en todos los casos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es un derecho.",
+      "Existe, con excepciones.",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T007-Q11",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal del documento?",
+     "why": "Divulgación ciudadana de derechos.",
+     "options": [
+      "Criticar al SERNAC.",
+      "Explicar cómo fabricar productos.",
+      "Promocionar una tienda.",
+      "Orientar a los consumidores sobre sus derechos y cómo ejercerlos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No hay crítica.",
+      "No es el tema.",
+      "No es publicidad.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T007-Q12",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "Si un amigo pierde la boleta de un producto con fallas, ¿qué parte de la guía le advierte de una dificultad?",
+     "why": "Conectar un caso con la información pertinente.",
+     "options": [
+      "La caja «Antes de reclamar», que señala la boleta como principal respaldo de la compra.",
+      "La caja «No discriminación».",
+      "La caja «Retracto».",
+      "El párrafo sobre el SERNAC como fiscalizador."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se relaciona.",
+      "No se refiere a la boleta.",
+      "No se refiere a la boleta."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11-T008",
+   "n": 8,
+   "title": "Ensayo: elogio de la lentitud",
+   "type": "Ensayo",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Vivimos en la cultura de la prisa. Comemos de pie, respondemos mensajes mientras caminamos, aceleramos los audios al doble de velocidad y medimos la productividad de un día por la cantidad de tareas tachadas. Incluso el descanso se ha vuelto una actividad que hay que optimizar: aplicaciones que miden el sueño, rutinas de meditación de cinco minutos, vacaciones planificadas al minuto. En este contexto, proponer la lentitud parece casi una provocación. Sin embargo, creo que necesitamos recuperarla, no como nostalgia de un pasado idealizado, sino como una forma de prestar atención.",
+    "La prisa no es solo una cuestión de velocidad; es una manera de relacionarse con el tiempo. Cuando vivimos apurados, el presente se convierte en un obstáculo entre nosotros y lo que viene. Lo que hacemos importa menos que haberlo terminado. El filósofo surcoreano Byung-Chul Han ha descrito nuestra época como una «sociedad del cansancio», en la que el exceso de estímulos y la exigencia de rendimiento terminan agotando a las personas, no porque alguien las obligue desde afuera, sino porque se exigen a sí mismas sin descanso.",
+    "La lentitud, en cambio, permite que las cosas adquieran densidad. Un libro leído despacio deja huellas que un resumen no deja. Una conversación sin mirar el celular puede revelar algo que un intercambio de mensajes jamás mostraría. En el aprendizaje, los errores que se analizan con calma enseñan más que los aciertos obtenidos de prisa. Hay procesos —el pan que fermenta, la herida que cicatriza, la amistad que se construye— que simplemente no pueden acelerarse sin echarse a perder.",
+    "Alguien podría objetar que la lentitud es un lujo de quienes pueden permitírsela. Es una objeción seria. Quien trabaja en turnos largos o depende de un transporte público saturado no elige su ritmo. Por eso, el elogio de la lentitud no puede ser solo un consejo individual de bienestar; también es una pregunta política sobre cómo organizamos el trabajo, las ciudades y la educación. ¿Por qué aceptamos jornadas que no dejan tiempo para pensar? ¿Por qué los colegios llenan el día de contenidos y dejan poco espacio para la conversación?",
+    "No se trata de hacer todo lento. Hay situaciones que exigen rapidez, y está bien. Se trata de recuperar la capacidad de elegir el ritmo adecuado para cada cosa, en lugar de vivir siempre en el mismo modo acelerado. La lentitud no es pereza: es una forma de cuidado. Y en una época que corre hacia todas partes, detenerse a mirar puede ser, paradójicamente, la manera más profunda de avanzar."
+   ],
+   "glossary": [
+    [
+     "optimizar",
+     "buscar la mejor manera de hacer algo, con el máximo rendimiento"
+    ],
+    [
+     "densidad",
+     "aquí, profundidad o riqueza de significado"
+    ],
+    [
+     "paradójicamente",
+     "de un modo que parece contradictorio pero encierra una verdad"
+    ],
+    [
+     "rendimiento",
+     "resultado que se obtiene en relación con el esfuerzo"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L11-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cómo describe Byung-Chul Han nuestra época, según el ensayo?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Como una «sociedad de consumo».",
+      "Como una «sociedad de la lentitud».",
+      "Como una «era de la información».",
+      "Como una «sociedad del cansancio»."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la expresión citada.",
+      "Es lo que propone el autor.",
+      "No es la expresión citada.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T008-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Qué ejemplos de procesos que no pueden acelerarse menciona el autor?",
+     "why": "Párrafo 3.",
+     "options": [
+      "Los audios y los mensajes.",
+      "El metro, el tráfico y las filas del banco.",
+      "Las vacaciones y la meditación.",
+      "El pan que fermenta, la herida que cicatriza y la amistad que se construye."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Son ejemplos de prisa.",
+      "No se mencionan.",
+      "Son ejemplos de prisa.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T008-Q3",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 1,
+     "stem": "¿Cuál es la tesis del ensayo?",
+     "why": "Se formula al final del párrafo 1.",
+     "options": [
+      "Necesitamos recuperar la lentitud como una forma de prestar atención y de cuidado.",
+      "La tecnología debe prohibirse.",
+      "La rapidez siempre es dañina.",
+      "Hay que volver a vivir como en el pasado."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo plantea.",
+      "Dice que a veces es necesaria.",
+      "Rechaza la nostalgia."
+     ]
+    },
+    {
+     "id": "L11-T008-Q4",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 2,
+     "stem": "Según el autor, ¿qué ocurre con el presente cuando vivimos apurados?",
+     "why": "«el presente se convierte en un obstáculo».",
+     "options": [
+      "Se detiene por completo.",
+      "Se vuelve más interesante.",
+      "Se convierte en un obstáculo entre nosotros y lo que viene.",
+      "Se parece al pasado."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la idea.",
+      "Es lo contrario.",
+      "",
+      "No se plantea."
+     ]
+    },
+    {
+     "id": "L11-T008-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué quiere decir que el cansancio se produce «no porque alguien las obligue desde afuera, sino porque se exigen a sí mismas»?",
+     "why": "Autoexigencia como característica de la época.",
+     "options": [
+      "Que el cansancio es imaginario.",
+      "Que nadie trabaja demasiado.",
+      "Que los jefes no existen.",
+      "Que la presión por rendir ha sido interiorizada por las personas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es real.",
+      "No es el sentido.",
+      "No es literal.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T008-Q6",
+     "skill": "interpretar",
+     "task": "ejemplo",
+     "para": 3,
+     "stem": "¿Qué función cumplen los ejemplos del libro, la conversación y los errores en el párrafo 3?",
+     "why": "Ilustran el concepto de «densidad».",
+     "options": [
+      "Narrar la vida del autor.",
+      "Mostrar concretamente cómo la lentitud da profundidad a las experiencias.",
+      "Contradecir la tesis.",
+      "Presentar datos estadísticos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No son autobiográficos.",
+      "",
+      "La apoyan.",
+      "Son ejemplos cotidianos."
+     ]
+    },
+    {
+     "id": "L11-T008-Q7",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 4,
+     "stem": "¿Cómo enfrenta el autor la objeción de que la lentitud es un lujo?",
+     "why": "Integra la crítica y profundiza el argumento.",
+     "options": [
+      "La reconoce como seria y amplía su tesis a una pregunta política sobre cómo organizamos la sociedad.",
+      "La descarta como absurda.",
+      "Abandona su tesis.",
+      "Responde que todos pueden elegir su ritmo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La llama «objeción seria».",
+      "La reformula, no la abandona.",
+      "Reconoce que no todos pueden."
+     ]
+    },
+    {
+     "id": "L11-T008-Q8",
+     "skill": "interpretar",
+     "task": "recursos",
+     "para": 4,
+     "stem": "¿Qué efecto tienen las preguntas del final del párrafo 4?",
+     "why": "Preguntas retóricas con función crítica.",
+     "options": [
+      "Piden datos que el autor desconoce.",
+      "Muestran que el autor está confundido.",
+      "Invitan al lector a cuestionar estructuras sociales que normalmente acepta.",
+      "Cambian el tema hacia el transporte."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Son retóricas.",
+      "Son intencionales.",
+      "",
+      "Amplían la reflexión."
+     ]
+    },
+    {
+     "id": "L11-T008-Q9",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 5,
+     "stem": "¿Qué paradoja plantea el cierre del ensayo?",
+     "why": "«detenerse a mirar puede ser… la manera más profunda de avanzar».",
+     "options": [
+      "Que nadie puede detenerse.",
+      "Que la lentitud es lo mismo que la pereza.",
+      "Que correr es la única manera de llegar.",
+      "Que detenerse puede ser la manera más profunda de avanzar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la paradoja.",
+      "Lo niega.",
+      "Es lo contrario.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T008-Q10",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 5,
+     "stem": "¿Cómo matiza el autor su propia propuesta en el último párrafo?",
+     "why": "Evita una postura extrema.",
+     "options": [
+      "Reconoce que la lentitud no tiene beneficios.",
+      "Afirma que la rapidez es siempre mala.",
+      "Dice que la lentitud debe ser obligatoria.",
+      "Aclara que no se trata de hacer todo lento, sino de elegir el ritmo adecuado."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Mantiene los beneficios.",
+      "Dice que a veces es necesaria.",
+      "No lo dice.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T008-Q11",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 2,
+     "stem": "¿Qué aporta a la argumentación la referencia a Byung-Chul Han?",
+     "why": "Cita de autoridad.",
+     "options": [
+      "Un ejemplo de persona lenta.",
+      "Un respaldo de autoridad filosófica que conecta la experiencia cotidiana con un diagnóstico de época.",
+      "Un contraargumento a la tesis.",
+      "Una prueba estadística del cansancio."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se lo presenta así.",
+      "",
+      "Apoya la tesis.",
+      "No es estadística."
+     ]
+    },
+    {
+     "id": "L11-T008-Q12",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué características del ensayo se observan en el texto?",
+     "why": "Subjetividad, argumentación y apertura.",
+     "options": [
+      "Narración de una historia con personajes.",
+      "Reflexión personal argumentada, uso de ejemplos, citas y consideración de objeciones.",
+      "Datos neutrales sin opinión.",
+      "Instrucciones para ser más lento."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es narrativo.",
+      "",
+      "Tiene una tesis.",
+      "No es instructivo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11-T009",
+   "n": 9,
+   "title": "Cuento: «Las palabras de la abuela Ana»",
+   "type": "Cuento y novela contemporánea",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Cuando a la abuela Ana le diagnosticaron Alzheimer, lo primero que empezó a perder fueron los sustantivos. Decía «la cosa para el pelo» en lugar de peineta, «el que hace frío» en lugar de refrigerador. Mi mamá se angustiaba y la corregía, pero yo, que tenía catorce años y estaba aprendiendo en el liceo que el lenguaje es un sistema de signos arbitrarios, encontraba en esas frases una forma secreta de poesía.",
+    "Empecé a anotarlas en un cuaderno. «El reloj que llora» era la llave de la cocina que goteaba. «La ventana que habla» era la radio. «El perro de los domingos» era mi tío Ramón, que solo la visitaba ese día y siempre llegaba ladrando quejas. Cuando le leí ese último a mi mamá, se rió por primera vez en meses.",
+    "Con el tiempo, la abuela fue perdiendo también los verbos, después los nombres de las personas, y finalmente el mío. Una tarde me miró largo rato y me dijo: «Tú eres la niña que escribe». No supe si alegrarme o llorar. Hice las dos cosas, en ese orden, cuando ella ya se había dormido.",
+    "Hay un libro de neurología en la biblioteca del liceo que dice que la memoria semántica se deteriora de manera progresiva en estos casos. Lo leí entero buscando algo que no encontré. No había ninguna página que explicara por qué, cuando ya no recordaba cómo me llamaba, la abuela seguía tarareando la canción de cuna que me cantaba de guagua. Ni por qué, cuando le tomaba la mano, sonreía como si supiera exactamente quién era yo, aunque no supiera decirlo.",
+    "La abuela murió en invierno. En el funeral, mi tío Ramón leyó un texto formal sobre su vida: fechas, hijos, el almacén que tuvo en Independencia. Todo era cierto y nada se parecía a ella. Después, en la casa, mi mamá me pidió el cuaderno. Lo leyó en silencio, sentada en la cama de la abuela, y al terminar me dijo: «Aquí está. Aquí está ella».",
+    "Ahora estudio Fonoaudiología. Mis compañeros me preguntan por qué elegí trabajar con personas que pierden el lenguaje. Les digo que es por la abuela, y es verdad, pero no es toda la verdad. La verdad completa es que ella me enseñó que cuando se pierden las palabras, todavía queda algo. Y que alguien tiene que aprender a escucharlo."
+   ],
+   "glossary": [
+    [
+     "Alzheimer",
+     "enfermedad que afecta progresivamente la memoria y otras funciones mentales"
+    ],
+    [
+     "memoria semántica",
+     "memoria de los significados, conceptos y conocimientos generales"
+    ],
+    [
+     "arbitrario",
+     "que no depende de una razón natural, sino de una convención"
+    ],
+    [
+     "tararear",
+     "cantar una melodía sin pronunciar las palabras"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L11-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué fue lo primero que empezó a perder la abuela Ana?",
+     "why": "Primera oración del cuento.",
+     "options": [
+      "La melodía de la canción de cuna.",
+      "Los sustantivos.",
+      "El nombre de su nieta.",
+      "Los verbos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La siguió tarareando.",
+      "",
+      "Fue lo último.",
+      "Los perdió después."
+     ]
+    },
+    {
+     "id": "L11-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿A quién se refería la abuela con «el perro de los domingos»?",
+     "why": "Párrafo 2.",
+     "options": [
+      "A la radio.",
+      "Al tío Ramón.",
+      "A su perro mascota.",
+      "A la llave de la cocina."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es «la ventana que habla».",
+      "",
+      "Es una expresión para el tío.",
+      "Es «el reloj que llora»."
+     ]
+    },
+    {
+     "id": "L11-T009-Q3",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 1,
+     "stem": "¿Por qué la narradora encontraba poesía en las frases de la abuela?",
+     "why": "Relaciona lo aprendido en el liceo con las metáforas de la abuela.",
+     "options": [
+      "Porque la abuela había sido poeta.",
+      "Porque eran frases rimadas.",
+      "Porque eran nombres nuevos y creativos que mostraban otra forma de ver las cosas.",
+      "Porque las copiaba de libros."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se dice.",
+      "No riman.",
+      "",
+      "Las inventaba la abuela."
+     ]
+    },
+    {
+     "id": "L11-T009-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué revela que la mamá se riera «por primera vez en meses»?",
+     "why": "La nieta transforma el dolor en algo compartible.",
+     "options": [
+      "Que el tío Ramón era muy gracioso.",
+      "Que la abuela se había curado.",
+      "Que la mamá se burlaba de la abuela.",
+      "Que el cuaderno le permitió ver la enfermedad desde otro lugar, con humor y ternura."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se ríe de la expresión.",
+      "No se cura.",
+      "No es burla.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T009-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué la narradora no supo «si alegrarme o llorar» al oír «Tú eres la niña que escribe»?",
+     "why": "Pérdida y reconocimiento al mismo tiempo.",
+     "options": [
+      "Porque la abuela había olvidado su nombre, pero la reconocía por lo que hacía por ella.",
+      "Porque la abuela estaba enojada.",
+      "Porque no le gustaba escribir.",
+      "Porque la abuela la confundió con otra persona."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No hay enojo.",
+      "Sí le gustaba.",
+      "La reconoce de otro modo."
+     ]
+    },
+    {
+     "id": "L11-T009-Q6",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 4,
+     "stem": "¿Qué contraste plantea el párrafo 4?",
+     "why": "«No había ninguna página que explicara…».",
+     "options": [
+      "Entre el liceo y la universidad.",
+      "Entre la abuela y el tío Ramón.",
+      "Entre la explicación científica del deterioro y aquello afectivo que la ciencia no explica.",
+      "Entre el invierno y el verano."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el contraste.",
+      "No es el foco.",
+      "",
+      "No aparece."
+     ]
+    },
+    {
+     "id": "L11-T009-Q7",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 5,
+     "stem": "¿Por qué el texto del tío Ramón «no se parecía a ella»?",
+     "why": "Datos frente a memoria afectiva.",
+     "options": [
+      "Porque lo escribió otra persona.",
+      "Porque era demasiado largo.",
+      "Porque tenía datos falsos.",
+      "Porque solo enumeraba datos, sin captar la personalidad ni los vínculos de la abuela."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se dice.",
+      "No es la razón.",
+      "«Todo era cierto».",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T009-Q8",
+     "skill": "interpretar",
+     "task": "simbolo",
+     "para": 5,
+     "stem": "¿Qué representa el cuaderno de la narradora?",
+     "why": "«Aquí está ella».",
+     "options": [
+      "Un registro médico de síntomas.",
+      "Un diario de tareas del liceo.",
+      "Un regalo del tío Ramón.",
+      "Una forma de preservar la identidad de la abuela más allá de su enfermedad."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es afectivo.",
+      "No es su función.",
+      "Es de la narradora.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T009-Q9",
+     "skill": "evaluar",
+     "task": "narrador",
+     "stem": "¿Qué efecto tiene que la historia sea narrada por la nieta en primera persona, años después?",
+     "why": "Narradora protagonista retrospectiva.",
+     "options": [
+      "Impide conocer sus emociones.",
+      "Combina la vivencia íntima con una mirada reflexiva y madura sobre lo ocurrido.",
+      "Permite conocer los pensamientos de todos los personajes.",
+      "Hace que el relato sea objetivo y distante."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Las expresa.",
+      "",
+      "Solo conoce los propios.",
+      "Es íntimo."
+     ]
+    },
+    {
+     "id": "L11-T009-Q10",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Qué significa la idea final de que «alguien tiene que aprender a escucharlo»?",
+     "why": "Conecta la experiencia con su vocación.",
+     "options": [
+      "Que más allá del lenguaje perdido persiste algo humano que requiere atención y cuidado.",
+      "Que la narradora quiere ser cantante.",
+      "Que hay que hablar más fuerte a los enfermos.",
+      "Que la abuela seguía hablando normalmente."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Estudia Fonoaudiología.",
+      "No es literal.",
+      "Había perdido el lenguaje."
+     ]
+    },
+    {
+     "id": "L11-T009-Q11",
+     "skill": "evaluar",
+     "task": "tema",
+     "stem": "¿Cuál es el tema central del cuento?",
+     "why": "Memoria, lenguaje y amor.",
+     "options": [
+      "Los conflictos con el tío Ramón.",
+      "El vínculo afectivo y la identidad que permanecen a pesar de la pérdida del lenguaje y la memoria.",
+      "La historia del almacén de Independencia.",
+      "Las técnicas de la neurología."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es secundario.",
+      "",
+      "Es un detalle.",
+      "Es un contraste."
+     ]
+    },
+    {
+     "id": "L11-T009-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 1,
+     "stem": "¿Por qué es significativo que la narradora estuviera aprendiendo que el lenguaje es «un sistema de signos arbitrarios»?",
+     "why": "El conocimiento escolar se resignifica en la vida.",
+     "options": [
+      "Porque demuestra que la abuela no sabía hablar.",
+      "Porque explica la causa médica del Alzheimer.",
+      "Porque la narradora odiaba la clase de Lenguaje.",
+      "Porque esa idea le permite comprender los nuevos nombres de la abuela como otra forma válida de significar."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es lo contrario.",
+      "No es médica.",
+      "No se dice.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L11-T010",
+   "n": 10,
+   "title": "Fragmento de novela: «La isla de las voces» (capítulo 1)",
+   "type": "Cuento y novela contemporánea",
+   "genre": "narrativo",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "El día que llegué a la isla, la radio del ferry anunció que se cerraba el puerto por mal tiempo hasta nuevo aviso. Nadie en cubierta pareció sorprenderse. Una mujer que tejía junto a mí levantó la vista, me examinó de pies a cabeza, y dijo sin dejar de mover las agujas: «Usted es la profesora nueva. No se preocupe, aquí \"hasta nuevo aviso\" quiere decir hasta que el mar quiera».",
+    "Me llamo Elisa Garcés y tenía veintiséis años. Había aceptado el cargo en la escuela de la isla Lemuy, en el archipiélago de Chiloé, después de quedarme sin trabajo en Santiago. Les dije a mis amigos que era una decisión vocacional; la verdad es que era la única oferta que había recibido en seis meses. Llevaba una maleta con ropa inadecuada, tres cajas de libros y una idea romántica del sur que me duró exactamente hasta el muelle.",
+    "Allí me esperaba don Gerardo, el auxiliar de la escuela, con una camioneta que tenía más óxido que pintura. Me ayudó a subir las cajas sin hacer preguntas, y durante el trayecto por un camino de ripio me fue señalando las casas: «Ahí viven los Millalonco, que tienen tres niños en la escuela. Ahí vivía la profesora anterior». Lo dijo con un tono que no supe interpretar.",
+    "—¿Por qué se fue? —pregunté.",
+    "Don Gerardo tardó en responder. Afuera la lluvia caía de lado, empujada por un viento que parecía tener prisa.",
+    "—No se fue —dijo al fin—. Se quedó.",
+    "No entendí, y él no explicó. Llegamos a la casa de los profesores, una construcción de tejuelas de alerce con una estufa a leña que alguien había encendido antes de mi llegada. Sobre la mesa había un pan amasado todavía tibio y una nota escrita con letra cuidadosa: «Bienvenida. Los niños la están esperando. No le crea todo a Gerardo».",
+    "Esa noche no pude dormir. El viento golpeaba las ventanas con un ritmo irregular, casi humano, y desde algún lugar llegaba el sonido del mar, más cerca de lo que debería. A las tres de la mañana, me pareció escuchar a alguien recitando una lista de nombres. Me levanté, recorrí la casa con la linterna del celular y no encontré a nadie. Solo, en la sala, sobre la estufa ya apagada, un cuaderno escolar que no estaba ahí cuando me acosté. En la portada, con la misma letra cuidadosa de la nota, decía: «Lista de curso. Escuela de Lemuy. Año 1987».",
+    "Lo abrí. Había once nombres. Al lado de cada uno, una fecha, y al lado de la última fecha, una sola palabra que alguien había escrito con mucha fuerza, casi rompiendo el papel: «Pendiente»."
+   ],
+   "glossary": [
+    [
+     "ferry",
+     "embarcación que transporta pasajeros y vehículos entre dos puntos"
+    ],
+    [
+     "ripio",
+     "piedra pequeña que se usa para cubrir caminos sin pavimentar"
+    ],
+    [
+     "tejuela",
+     "tabla delgada de madera usada para cubrir techos y paredes, típica de Chiloé"
+    ],
+    [
+     "alerce",
+     "árbol nativo del sur de Chile, de madera muy durable"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L11-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Por qué Elisa aceptó el trabajo en la isla, según ella misma confiesa?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Porque era la única oferta que había recibido en seis meses.",
+      "Porque era una decisión vocacional.",
+      "Porque su familia vivía en Lemuy.",
+      "Porque quería escribir una novela."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es lo que les dijo a sus amigos.",
+      "No se dice.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L11-T010-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 7,
+     "stem": "¿Qué decía la nota que encontró sobre la mesa?",
+     "why": "Párrafo 7.",
+     "options": [
+      "«Lista de curso. Escuela de Lemuy. Año 1987».",
+      "«Bienvenida. Los niños la están esperando. No le crea todo a Gerardo».",
+      "«Pendiente».",
+      "«Hasta que el mar quiera»."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es la portada del cuaderno.",
+      "",
+      "Es la palabra del cuaderno.",
+      "Lo dice la mujer del ferry."
+     ]
+    },
+    {
+     "id": "L11-T010-Q3",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 1,
+     "stem": "¿Qué revela la frase de la mujer del ferry sobre la vida en la isla?",
+     "why": "El mar impone sus tiempos.",
+     "options": [
+      "Que la profesora no podrá llegar nunca.",
+      "Que la vida depende de la naturaleza y no de los horarios oficiales.",
+      "Que el puerto nunca se cierra.",
+      "Que la mujer es la capitana del ferry."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Llega.",
+      "",
+      "Se acaba de cerrar.",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L11-T010-Q4",
+     "skill": "interpretar",
+     "task": "personaje",
+     "para": 2,
+     "stem": "¿Qué rasgo de Elisa se observa en el párrafo 2?",
+     "why": "Reconoce con humor la distancia entre lo que dijo y la verdad.",
+     "options": [
+      "Seguridad absoluta en su vocación.",
+      "Experiencia previa en el sur.",
+      "Desconfianza hacia los niños.",
+      "Honestidad irónica consigo misma sobre sus motivos y expectativas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Confiesa otra cosa.",
+      "Su idea del sur era romántica.",
+      "No se menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T010-Q5",
+     "skill": "interpretar",
+     "task": "ironia",
+     "para": 2,
+     "stem": "¿Qué efecto tiene decir que la idea romántica del sur «duró exactamente hasta el muelle»?",
+     "why": "Ironía de la narradora.",
+     "options": [
+      "Indica que el muelle estaba en mal estado.",
+      "Produce humor al mostrar el choque inmediato entre expectativa y realidad.",
+      "Muestra que Elisa ya conocía el lugar.",
+      "Anuncia que se irá pronto."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es una ironía.",
+      "",
+      "No lo conocía.",
+      "No lo anuncia."
+     ]
+    },
+    {
+     "id": "L11-T010-Q6",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 6,
+     "stem": "¿Qué ambigüedad crea la respuesta de don Gerardo «No se fue. Se quedó»?",
+     "why": "Genera intriga y suspenso.",
+     "options": [
+      "Sugiere que algo misterioso le ocurrió a la profesora anterior sin explicarlo.",
+      "Indica que la profesora es Elisa.",
+      "Muestra que don Gerardo no sabe hablar.",
+      "Informa claramente que la profesora vive en otra casa."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es así.",
+      "Elige callar.",
+      "No lo aclara."
+     ]
+    },
+    {
+     "id": "L11-T010-Q7",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 7,
+     "stem": "¿Qué función cumple la descripción de la casa con estufa encendida y pan tibio?",
+     "why": "Calidez frente a inquietud.",
+     "options": [
+      "Presentar al antagonista.",
+      "Explicar cómo se construyen las casas en Chiloé.",
+      "Mostrar la acogida de la comunidad, que contrasta con el misterio creciente.",
+      "Probar que la casa estaba abandonada."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No hay antagonista explícito.",
+      "No es su función.",
+      "",
+      "Alguien preparó todo."
+     ]
+    },
+    {
+     "id": "L11-T010-Q8",
+     "skill": "interpretar",
+     "task": "recursos",
+     "para": 8,
+     "stem": "¿Qué recursos crean una atmósfera de misterio en el párrafo 8?",
+     "why": "Recursos propios del relato de misterio.",
+     "options": [
+      "La descripción de un día soleado.",
+      "La presencia de muchos personajes conversando.",
+      "El viento con ritmo «casi humano», las voces nocturnas y el cuaderno que aparece de la nada.",
+      "El uso de datos estadísticos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es de noche y hay viento.",
+      "Elisa está sola.",
+      "",
+      "No los hay."
+     ]
+    },
+    {
+     "id": "L11-T010-Q9",
+     "skill": "evaluar",
+     "task": "estructura",
+     "para": 9,
+     "stem": "¿Por qué este fragmento funciona como primer capítulo de una novela?",
+     "why": "El final «Pendiente» funciona como gancho narrativo.",
+     "options": [
+      "Presenta a la protagonista, el espacio y un enigma que impulsa a seguir leyendo.",
+      "Resume toda la historia de la isla.",
+      "Termina con una moraleja explícita.",
+      "Resuelve todos los conflictos planteados."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Solo la sugiere.",
+      "Termina con un enigma.",
+      "Los deja abiertos."
+     ]
+    },
+    {
+     "id": "L11-T010-Q10",
+     "skill": "evaluar",
+     "task": "narrador",
+     "para": 2,
+     "stem": "¿Qué tipo de narrador tiene el fragmento y qué efecto produce?",
+     "why": "El lector sabe tanto como Elisa.",
+     "options": [
+      "Un diálogo teatral sin narrador.",
+      "Narrador omnisciente que explica el misterio.",
+      "Narradora protagonista en primera persona, que transmite su desconcierto y genera cercanía.",
+      "Narrador testigo que no participa."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Hay narración.",
+      "No lo explica.",
+      "",
+      "Ella es la protagonista."
+     ]
+    },
+    {
+     "id": "L11-T010-Q11",
+     "skill": "evaluar",
+     "task": "inferencia_global",
+     "para": 9,
+     "stem": "¿Qué hipótesis de lectura está mejor apoyada por el texto?",
+     "why": "Las pistas apuntan a un enigma del pasado.",
+     "options": [
+      "El cuaderno lo dejó Elisa por error.",
+      "La novela será una comedia romántica.",
+      "Don Gerardo es el autor de la nota.",
+      "La lista de 1987 y la palabra «Pendiente» se relacionan con algo no resuelto en la escuela que Elisa deberá descubrir."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No estaba cuando se acostó.",
+      "El tono es de misterio.",
+      "La nota dice «No le crea todo a Gerardo».",
+      ""
+     ]
+    },
+    {
+     "id": "L11-T010-Q12",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 7,
+     "stem": "¿Por qué resulta inquietante que la nota y el cuaderno tengan la «misma letra cuidadosa»?",
+     "why": "Une calidez y misterio en una misma figura desconocida.",
+     "options": [
+      "Porque indica que el cuaderno es nuevo.",
+      "Porque demuestra que la escribió Elisa.",
+      "Porque conecta a quien la recibió amablemente con el misterio de 1987.",
+      "Porque prueba que don Gerardo mentía."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es de 1987.",
+      "No es así.",
+      "",
+      "No lo prueba."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [

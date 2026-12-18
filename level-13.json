@@ -763,6 +763,3108 @@
      ]
     }
    ]
+  },
+  {
+   "id": "L13-T003",
+   "n": 3,
+   "title": "El microbioma: los habitantes invisibles del cuerpo",
+   "type": "Divulgación científica",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Durante gran parte del siglo XX, la relación entre los seres humanos y los microorganismos se pensó en términos bélicos: las bacterias eran enemigas a las que había que exterminar con jabones, desinfectantes y antibióticos. Esa visión, aunque permitió avances médicos extraordinarios, resultó incompleta. Hoy sabemos que nuestro cuerpo alberga billones de microorganismos —bacterias, virus, hongos y arqueas— que no solo conviven con nosotros, sino que participan activamente en funciones esenciales. Al conjunto de estos microorganismos y sus genes se le denomina microbioma.",
+    "La mayor parte del microbioma humano se encuentra en el intestino grueso. Allí, las bacterias descomponen fibras vegetales que nuestro organismo no puede digerir por sí solo, y producen compuestos, como los ácidos grasos de cadena corta, que nutren las células del intestino y contribuyen a regular la inflamación. Además, el microbioma participa en la síntesis de algunas vitaminas y ayuda a «entrenar» al sistema inmunológico para distinguir entre amenazas reales y sustancias inofensivas.",
+    "Uno de los hallazgos más llamativos de la última década es la existencia de una comunicación bidireccional entre el intestino y el cerebro, conocida como eje intestino-cerebro. Estudios en animales han mostrado que alterar el microbioma puede modificar conductas asociadas a la ansiedad o al estrés. Sin embargo, conviene ser cautelosos: gran parte de esta evidencia proviene de experimentos con ratones, y extrapolar esos resultados a los seres humanos no es directo. En personas, la investigación ha encontrado asociaciones entre ciertos perfiles de microbioma y algunas condiciones de salud, pero establecer relaciones de causa y efecto sigue siendo uno de los grandes desafíos del campo.",
+    "El microbioma no es estático. Se forma en los primeros años de vida, influido por el tipo de parto, la lactancia y el entorno, y cambia a lo largo de la existencia según la alimentación, el uso de medicamentos y el estilo de vida. Una dieta rica en fibras y alimentos variados se asocia, en general, con una mayor diversidad microbiana, que los investigadores consideran un indicador de un ecosistema intestinal más resiliente. Los antibióticos, en cambio, aunque indispensables en muchos casos, pueden reducir temporalmente esa diversidad.",
+    "El creciente interés público por el microbioma ha dado lugar también a un mercado de productos —probióticos, suplementos, pruebas de microbioma de venta directa— cuyas promesas a menudo exceden lo que la evidencia respalda. Algunos probióticos tienen beneficios comprobados para condiciones específicas, pero no existe todavía un «microbioma ideal» universal ni una fórmula que sirva para todas las personas.",
+    "Comprender el microbioma implica, en definitiva, abandonar la metáfora de la guerra y adoptar la de un ecosistema: un sistema complejo, dinámico y diverso, cuyo equilibrio depende de múltiples factores. No somos individuos aislados, sino, en cierto sentido, comunidades biológicas."
+   ],
+   "glossary": [
+    [
+     "microbioma",
+     "conjunto de microorganismos que habitan un entorno, como el cuerpo humano, y sus genes"
+    ],
+    [
+     "arquea",
+     "tipo de microorganismo unicelular distinto de las bacterias"
+    ],
+    [
+     "bidireccional",
+     "que funciona en dos sentidos"
+    ],
+    [
+     "extrapolar",
+     "aplicar conclusiones obtenidas en un ámbito a otro distinto"
+    ],
+    [
+     "probiótico",
+     "microorganismo vivo que, en cantidades adecuadas, puede aportar beneficios a la salud"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T003-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Dónde se encuentra la mayor parte del microbioma humano?",
+     "why": "Párrafo 2.",
+     "options": [
+      "En la piel.",
+      "En la boca.",
+      "En el cerebro.",
+      "En el intestino grueso."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es lo que indica el texto.",
+      "No es lo que indica el texto.",
+      "Hay comunicación, pero no es su ubicación.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T003-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué factores influyen en la formación del microbioma en los primeros años, según el texto?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Los probióticos y suplementos.",
+      "El tipo de parto, la lactancia y el entorno.",
+      "Solo la genética de los padres.",
+      "El nivel educacional y el ingreso familiar."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Se mencionan en otro contexto.",
+      "",
+      "No es lo que dice.",
+      "No se mencionan."
+     ]
+    },
+    {
+     "id": "L13-T003-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "¿Cómo se denomina la comunicación entre el intestino y el cerebro?",
+     "why": "Párrafo 3.",
+     "options": [
+      "Diversidad microbiana.",
+      "Eje intestino-cerebro.",
+      "Sistema inmunológico.",
+      "Ácidos grasos de cadena corta."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es otra noción.",
+      "",
+      "Es otro sistema.",
+      "Son compuestos producidos por bacterias."
+     ]
+    },
+    {
+     "id": "L13-T003-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 1,
+     "stem": "¿Cuál es la idea central del texto?",
+     "why": "Inicio y cierre del texto.",
+     "options": [
+      "Todas las bacterias deben eliminarse.",
+      "Los probióticos curan todas las enfermedades.",
+      "El microbioma es un ecosistema que participa en funciones esenciales y obliga a superar la visión de las bacterias como enemigas.",
+      "El cerebro controla totalmente el intestino."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es la visión que se critica.",
+      "Se cuestiona esa promesa.",
+      "",
+      "La comunicación es bidireccional."
+     ]
+    },
+    {
+     "id": "L13-T003-Q5",
+     "skill": "interpretar",
+     "task": "contraste",
+     "para": 1,
+     "stem": "¿Qué cambio de paradigma describe el texto?",
+     "why": "Metáfora de la guerra frente a la del ecosistema.",
+     "options": [
+      "De la observación de ratones a la de plantas.",
+      "Del uso de vitaminas al de antibióticos.",
+      "De la medicina científica a la medicina tradicional.",
+      "Del modelo bélico contra los microbios a una comprensión ecológica de la convivencia con ellos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el cambio.",
+      "No es el cambio.",
+      "No es el cambio.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T003-Q6",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 2,
+     "stem": "¿Qué función cumple el párrafo 2?",
+     "why": "Digestión de fibras, ácidos grasos, vitaminas, inmunidad.",
+     "options": [
+      "Describir funciones concretas del microbioma intestinal.",
+      "Advertir sobre el mercado de suplementos.",
+      "Concluir el texto.",
+      "Presentar las limitaciones de los estudios en ratones."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eso es el párrafo 5.",
+      "Eso es el párrafo 6.",
+      "Eso es el párrafo 3."
+     ]
+    },
+    {
+     "id": "L13-T003-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué el autor advierte que «conviene ser cautelosos»?",
+     "why": "Rigor ante la extrapolación.",
+     "options": [
+      "Porque la ansiedad no tiene relación con la biología.",
+      "Porque gran parte de la evidencia proviene de ratones y no se ha establecido causalidad en humanos.",
+      "Porque los ratones tienen otro tipo de cerebro y no sirven para nada.",
+      "Porque el eje intestino-cerebro no existe."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No lo afirma.",
+      "",
+      "No es la postura.",
+      "Existe; el problema es la evidencia."
+     ]
+    },
+    {
+     "id": "L13-T003-Q8",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 3,
+     "stem": "¿Qué diferencia hay entre una asociación y una relación causal, según el uso del texto?",
+     "why": "Distinción metodológica clave.",
+     "options": [
+      "La asociación es siempre más importante.",
+      "La causalidad solo se estudia en animales.",
+      "Una asociación indica que dos fenómenos aparecen juntos; una relación causal implica que uno produce el otro.",
+      "Son sinónimos en el lenguaje científico."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la diferencia.",
+      "No es así.",
+      "",
+      "El texto las distingue."
+     ]
+    },
+    {
+     "id": "L13-T003-Q9",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "Según el texto, ¿qué efecto pueden tener los antibióticos en el microbioma?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Aumentar su diversidad.",
+      "Eliminarlo para siempre.",
+      "No tener ningún efecto.",
+      "Reducir temporalmente su diversidad."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es al revés.",
+      "Dice «temporalmente».",
+      "Sí lo tienen.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T003-Q10",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué la diversidad microbiana se considera un indicador positivo?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Porque se asocia a un ecosistema intestinal más resiliente.",
+      "Porque garantiza no enfermarse nunca.",
+      "Porque elimina todas las bacterias dañinas.",
+      "Porque impide el uso de antibióticos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una exageración.",
+      "No es lo que dice.",
+      "No es la relación."
+     ]
+    },
+    {
+     "id": "L13-T003-Q11",
+     "skill": "interpretar",
+     "task": "postura",
+     "para": 5,
+     "stem": "¿Qué postura tiene el autor sobre los productos relacionados con el microbioma?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Totalmente negativa: ninguno sirve.",
+      "Entusiasta: recomienda comprarlos todos.",
+      "Indiferente: no los menciona.",
+      "Crítica prudente: algunos tienen beneficios específicos, pero muchas promesas exceden la evidencia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Reconoce beneficios específicos.",
+      "No es así.",
+      "Los menciona.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T003-Q12",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 2,
+     "stem": "¿Por qué la palabra «entrenar» aparece entre comillas?",
+     "why": "Comillas de distanciamiento.",
+     "options": [
+      "Porque es una cita textual de un científico.",
+      "Porque se refiere al ejercicio físico.",
+      "Porque se usa en sentido figurado para describir cómo el microbioma ayuda a regular la respuesta inmune.",
+      "Porque es un error ortográfico."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Marca uso figurado.",
+      "No es literal.",
+      "",
+      "Es intencional."
+     ]
+    },
+    {
+     "id": "L13-T003-Q13",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 6,
+     "stem": "¿Qué efecto tiene la oposición entre la metáfora de la guerra y la del ecosistema?",
+     "why": "Las metáforas estructuran el conocimiento científico.",
+     "options": [
+      "Demuestra que las bacterias son soldados.",
+      "Confunde al lector con dos temas distintos.",
+      "Introduce un tema militar.",
+      "Sintetiza el cambio conceptual y orienta al lector hacia una nueva forma de pensar el cuerpo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es figurado.",
+      "Los articula.",
+      "Es metafórico.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T003-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Qué rasgo hace confiable este texto de divulgación?",
+     "why": "Gradación de la certeza.",
+     "options": [
+      "Evita mencionar limitaciones.",
+      "Promete soluciones definitivas para la salud.",
+      "Distingue entre lo comprobado, lo asociado y lo que aún se investiga.",
+      "Usa exclusivamente opiniones personales."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Las menciona.",
+      "Lo evita.",
+      "",
+      "Se basa en evidencia."
+     ]
+    },
+    {
+     "id": "L13-T003-Q15",
+     "skill": "evaluar",
+     "task": "sentido_final",
+     "para": 6,
+     "stem": "¿Qué implica la afirmación «No somos individuos aislados, sino… comunidades biológicas»?",
+     "why": "Reformulación de la noción de individuo.",
+     "options": [
+      "Que la sociedad depende de la biología.",
+      "Que vivimos siempre en grupo.",
+      "Que la identidad biológica humana incluye a los microorganismos con los que convivimos.",
+      "Que los seres humanos son bacterias."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "Es una lectura social, no biológica.",
+      "",
+      "Es una exageración."
+     ]
+    },
+    {
+     "id": "L13-T003-Q16",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "Si una tienda vende una prueba que promete identificar «tu microbioma ideal», ¿cómo debería evaluarla un lector de este texto?",
+     "why": "Transferencia del juicio crítico del texto.",
+     "options": [
+      "Usándola en lugar de consultar a un médico.",
+      "Con total confianza, porque es ciencia.",
+      "Comprándola para conocer su cerebro.",
+      "Con escepticismo, porque no existe aún un microbioma ideal universal respaldado por la evidencia."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es coherente.",
+      "El texto advierte sobre esas promesas.",
+      "No corresponde.",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13-T004",
+   "n": 4,
+   "title": "Ensayo filosófico: dos ideas de libertad",
+   "type": "Ensayo filosófico",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Pocas palabras se usan con tanta frecuencia y con tan poca precisión como «libertad». Se invoca en discursos políticos de signos opuestos, en publicidad de autos y en debates sobre educación, salud o economía. Sin embargo, quienes la defienden no siempre se refieren a lo mismo. En 1958, el filósofo Isaiah Berlin propuso en su conferencia «Dos conceptos de libertad» una distinción que todavía resulta útil para ordenar estas discusiones: la libertad negativa y la libertad positiva.",
+    "La libertad negativa responde a la pregunta: ¿en qué ámbito puedo actuar sin interferencia de otros? Una persona es libre en este sentido en la medida en que nadie —ni el Estado ni otros individuos— le impide hacer lo que desea. Esta idea, central en la tradición liberal clásica, protege un espacio privado en el que cada uno decide cómo vivir. Desde esta perspectiva, las leyes que prohíben la censura o garantizan la libertad de culto amplían la libertad.",
+    "La libertad positiva, en cambio, responde a otra pregunta: ¿quién o qué determina lo que hago? Aquí ser libre significa ser dueño de uno mismo, actuar según la propia razón y no por impulsos, presiones o carencias que limitan la capacidad de decidir. Desde esta perspectiva, alguien a quien nadie le prohíbe estudiar, pero que no tiene recursos para hacerlo, no es plenamente libre. Por eso, políticas como la educación pública o la salud universal pueden verse como condiciones que amplían la libertad, y no como restricciones.",
+    "Berlin no se limitó a describir estas ideas; también advirtió sobre sus riesgos. Le preocupaba especialmente que la libertad positiva pudiera ser usada para justificar el autoritarismo: si ser libre es actuar según la «verdadera» razón, alguien podría arrogarse el derecho de imponer a otros lo que «realmente» desean, en nombre de su propia libertad. La historia del siglo XX, marcada por regímenes que oprimían en nombre de la emancipación, daba fundamento a esa inquietud.",
+    "Sin embargo, la libertad negativa también tiene límites. Una concepción puramente negativa puede volverse indiferente frente a desigualdades profundas: declarar que todos son libres de comprar una casa o acceder a la universidad tiene poco sentido si, en la práctica, solo algunos pueden hacerlo. Autores posteriores, como el economista Amartya Sen, han propuesto pensar la libertad en términos de «capacidades»: lo que las personas pueden efectivamente ser y hacer.",
+    "La distinción de Berlin no resuelve los debates contemporáneos, pero los aclara. Cuando dos personas discuten si una política «aumenta» o «disminuye» la libertad, a menudo no están en desacuerdo sobre los hechos, sino sobre el concepto. Reconocerlo no elimina el conflicto, pero permite discutir con mayor honestidad. Tal vez la tarea no sea elegir entre una libertad y otra, sino buscar un equilibrio en que la protección frente a la interferencia y las condiciones para la autonomía se refuercen mutuamente."
+   ],
+   "glossary": [
+    [
+     "interferencia",
+     "intervención que obstaculiza o modifica una acción"
+    ],
+    [
+     "autoritarismo",
+     "forma de ejercer el poder que impone la obediencia y limita las libertades"
+    ],
+    [
+     "arrogarse",
+     "atribuirse un derecho o facultad sin tenerla legítimamente"
+    ],
+    [
+     "emancipación",
+     "liberación de una dependencia o sometimiento"
+    ],
+    [
+     "autonomía",
+     "capacidad de una persona para decidir por sí misma"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T004-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿En qué año y en qué contexto propuso Berlin su distinción?",
+     "why": "Párrafo 1.",
+     "options": [
+      "En 1958, en la conferencia «Dos conceptos de libertad».",
+      "En 1998, en un libro de economía.",
+      "En el siglo XIX, en una novela.",
+      "En 1958, en un discurso político de campaña."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es lo que indica el texto.",
+      "No es así.",
+      "Fue una conferencia."
+     ]
+    },
+    {
+     "id": "L13-T004-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "¿Qué propone Amartya Sen para pensar la libertad?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Pensarla en términos de «capacidades»: lo que las personas pueden efectivamente ser y hacer.",
+      "Eliminar el concepto de libertad.",
+      "Pensarla como obediencia a la razón del Estado.",
+      "Pensarla solo como ausencia de leyes."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo propone.",
+      "Es el riesgo que advierte Berlin.",
+      "Es la visión negativa pura."
+     ]
+    },
+    {
+     "id": "L13-T004-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿Qué pregunta define la libertad positiva?",
+     "why": "Párrafo 3.",
+     "options": [
+      "¿Cuántas leyes existen en un país?",
+      "¿Quién o qué determina lo que hago?",
+      "¿En qué ámbito puedo actuar sin interferencia?",
+      "¿Qué capacidades tengo?"
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es la pregunta.",
+      "",
+      "Define la negativa.",
+      "Es el enfoque de Sen."
+     ]
+    },
+    {
+     "id": "L13-T004-Q4",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 2,
+     "stem": "¿Cuál es la diferencia esencial entre libertad negativa y positiva?",
+     "why": "Párrafos 2 y 3.",
+     "options": [
+      "La negativa es mala y la positiva es buena.",
+      "La negativa es individual y la positiva solo colectiva.",
+      "La negativa se centra en la ausencia de interferencias; la positiva, en el autogobierno y las condiciones para decidir.",
+      "No hay diferencia real."
+     ],
+     "answer": 2,
+     "distractors": [
+      "El texto no las juzga así.",
+      "No es la distinción planteada.",
+      "",
+      "El texto las distingue."
+     ]
+    },
+    {
+     "id": "L13-T004-Q5",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "Según la libertad positiva, ¿por qué alguien sin recursos para estudiar no es plenamente libre?",
+     "why": "Ejemplo del párrafo 3.",
+     "options": [
+      "Porque, aunque nadie se lo prohíba, carece de las condiciones para ejercer esa opción.",
+      "Porque no quiere estudiar.",
+      "Porque el Estado le prohíbe estudiar.",
+      "Porque estudiar es una obligación."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el ejemplo.",
+      "No hay prohibición.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L13-T004-Q6",
+     "skill": "interpretar",
+     "task": "aplicacion",
+     "para": 2,
+     "stem": "¿Qué medida amplía la libertad desde una perspectiva negativa?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Un sistema de salud universal.",
+      "Una ley que prohíbe la censura.",
+      "Un subsidio habitacional.",
+      "Un programa de becas universitarias."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es más afín a la positiva.",
+      "",
+      "Es más afín a la positiva.",
+      "Corresponde más a la perspectiva positiva."
+     ]
+    },
+    {
+     "id": "L13-T004-Q7",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Por qué Berlin temía que la libertad positiva justificara el autoritarismo?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Porque la libertad positiva prohíbe pensar.",
+      "Porque alguien podría imponer a otros lo que «realmente» desean en nombre de su libertad.",
+      "Porque elimina las leyes.",
+      "Porque favorece a los mercados."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el argumento.",
+      "",
+      "No es el argumento.",
+      "No es el argumento."
+     ]
+    },
+    {
+     "id": "L13-T004-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Qué función tienen las comillas en «verdadera» razón y lo que «realmente» desean?",
+     "why": "Uso irónico de comillas.",
+     "options": [
+      "Enfatizan que el autor está de acuerdo.",
+      "Indican citas textuales de Berlin.",
+      "Marcan distancia irónica frente a quienes se atribuyen saber lo que otros quieren.",
+      "Señalan palabras extranjeras."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Muestran desconfianza.",
+      "Marcan ironía.",
+      "",
+      "Son palabras españolas."
+     ]
+    },
+    {
+     "id": "L13-T004-Q9",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 5,
+     "stem": "¿Qué función cumple el párrafo 5 en la estructura del ensayo?",
+     "why": "Contrapeso argumentativo.",
+     "options": [
+      "Equilibrar la discusión mostrando también los límites de la libertad negativa.",
+      "Repetir el contenido del párrafo 2.",
+      "Defender exclusivamente la libertad negativa.",
+      "Concluir el ensayo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Agrega una crítica.",
+      "Muestra sus límites.",
+      "Eso hace el párrafo 6."
+     ]
+    },
+    {
+     "id": "L13-T004-Q10",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 4,
+     "stem": "¿Qué papel cumple la referencia a la historia del siglo XX?",
+     "why": "Contexto que respalda el argumento.",
+     "options": [
+      "Indica que Berlin vivió en el siglo XIX.",
+      "Cambia el tema hacia la historia económica.",
+      "Da fundamento histórico a la advertencia de Berlin sobre el autoritarismo.",
+      "Demuestra que la libertad negativa fracasó."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es el sentido.",
+      "Sigue en filosofía política.",
+      "",
+      "No es lo que plantea."
+     ]
+    },
+    {
+     "id": "L13-T004-Q11",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 6,
+     "stem": "¿Cuál es la conclusión del autor?",
+     "why": "Párrafo 6.",
+     "options": [
+      "La distinción de Berlin ya no sirve.",
+      "Hay que elegir la libertad positiva y abandonar la negativa.",
+      "Los debates sobre libertad son inútiles.",
+      "La distinción aclara los debates y sugiere buscar un equilibrio entre ambas libertades."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Dice que sigue siendo útil.",
+      "Propone equilibrio.",
+      "Propone discutir con honestidad.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T004-Q12",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 6,
+     "stem": "Según el texto, ¿por qué dos personas pueden discutir sin ponerse de acuerdo sobre si una política aumenta la libertad?",
+     "why": "«no están en desacuerdo sobre los hechos, sino sobre el concepto».",
+     "options": [
+      "Porque una de ellas siempre miente.",
+      "Porque desconocen los hechos.",
+      "Porque la libertad no existe.",
+      "Porque pueden estar usando conceptos distintos de libertad."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el planteamiento.",
+      "Dice que no discrepan sobre hechos.",
+      "No lo afirma.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T004-Q13",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos del ensayo filosófico presenta el texto?",
+     "why": "Reflexión conceptual argumentada.",
+     "options": [
+      "Análisis conceptual, presentación de autores, evaluación de argumentos y apertura a la discusión.",
+      "Datos estadísticos sin interpretación.",
+      "Narración de una historia con conflicto.",
+      "Instrucciones prácticas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es conceptual.",
+      "No es narrativo.",
+      "No es instructivo."
+     ]
+    },
+    {
+     "id": "L13-T004-Q14",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 6,
+     "stem": "¿Cómo caracterizarías la postura del autor?",
+     "why": "Equilibrio argumentado.",
+     "options": [
+      "Agresiva contra Berlin.",
+      "Dogmática: defiende una sola visión sin matices.",
+      "Indiferente: no toma postura.",
+      "Conciliadora y analítica: reconoce virtudes y riesgos de ambas concepciones."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Lo valora.",
+      "Matiza.",
+      "Propone un equilibrio.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T004-Q15",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 1,
+     "stem": "¿Por qué el autor comienza señalando el uso impreciso de la palabra «libertad»?",
+     "why": "Planteamiento del problema.",
+     "options": [
+      "Para cambiar de tema.",
+      "Para justificar la necesidad de una distinción conceptual que ordene los debates.",
+      "Para afirmar que la palabra no debería usarse.",
+      "Para criticar la publicidad de autos."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Introduce el tema.",
+      "",
+      "No lo propone.",
+      "Es un ejemplo."
+     ]
+    },
+    {
+     "id": "L13-T004-Q16",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "En un debate sobre el acceso gratuito a la educación superior, ¿cómo podría usarse la distinción de Berlin?",
+     "why": "Aplicación del marco conceptual.",
+     "options": [
+      "Para mostrar que quienes discrepan pueden entender la libertad como ausencia de interferencia o como condiciones reales para elegir.",
+      "Para afirmar que Berlin estaba a favor de la gratuidad.",
+      "Para demostrar que la educación no tiene relación con la libertad.",
+      "Para cerrar el debate con una única respuesta correcta."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "El texto no lo dice.",
+      "El texto la relaciona.",
+      "El texto dice que no resuelve los debates."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13-T005",
+   "n": 5,
+   "title": "Informe técnico: calidad del aire y calefacción a leña en una ciudad del sur",
+   "type": "Informe técnico",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Resumen ejecutivo"
+    },
+    "El presente informe analiza la calidad del aire en una ciudad del sur de Chile (ficticia, basada en situaciones reales) durante el período de mayo a agosto, con énfasis en la concentración de material particulado fino (MP2,5). Se concluye que la combustión de leña residencial es la principal fuente de emisiones en invierno y se proponen medidas de corto y mediano plazo.",
+    {
+     "type": "heading",
+     "text": "1. Antecedentes"
+    },
+    "El MP2,5 corresponde a partículas de diámetro inferior a 2,5 micrómetros, capaces de ingresar profundamente en los pulmones e incluso en el torrente sanguíneo. La exposición prolongada se asocia a enfermedades respiratorias y cardiovasculares. La norma chilena establece un valor límite diario de 50 microgramos por metro cúbico (µg/m³). En ciudades del centro-sur del país, el uso de leña para calefacción, especialmente húmeda, sumado a condiciones meteorológicas de baja ventilación, provoca episodios críticos durante el invierno.",
+    {
+     "type": "heading",
+     "text": "2. Resultados"
+    },
+    {
+     "type": "table",
+     "caption": "Días por categoría de episodio (mayo a agosto)",
+     "headers": [
+      "Categoría",
+      "Rango MP2,5 diario (µg/m³)",
+      "Número de días"
+     ],
+     "rows": [
+      [
+       "|Bueno o regular",
+       "0 a 50",
+       "61"
+      ],
+      [
+       "Alerta",
+       "80 a 109",
+       "24"
+      ],
+      [
+       "Preemergencia",
+       "110 a 169",
+       "23"
+      ],
+      [
+       "Emergencia",
+       "170 o más",
+       "15|Elaboración propia con datos de estación de monitoreo (ficticios)"
+      ]
+     ],
+     "source": ""
+    },
+    "Del total de 123 días analizados, 62 superaron la norma diaria. Los valores más altos se registraron entre las 20:00 y las 02:00 horas, coincidiendo con el uso intensivo de calefactores. El inventario de emisiones estimó que el 85 % del MP2,5 provenía de la combustión residencial de leña, el 9 % del transporte y el 6 % de fuentes industriales y otras.",
+    {
+     "type": "heading",
+     "text": "3. Discusión"
+    },
+    "Los resultados confirman que el problema es estructural y no meramente episódico. La leña es un combustible accesible y culturalmente arraigado en la zona; además, muchas viviendas presentan una aislación térmica deficiente, lo que aumenta la demanda de calefacción. Por ello, medidas centradas solo en prohibiciones durante episodios críticos tienen efectividad limitada si no se acompañan de alternativas viables para los hogares.",
+    {
+     "type": "heading",
+     "text": "4. Recomendaciones"
+    },
+    "a) Ampliar los programas de recambio de calefactores por equipos más eficientes y menos contaminantes. b) Fortalecer la fiscalización de la venta de leña seca certificada. c) Aumentar los subsidios de acondicionamiento térmico de viviendas. d) Mantener campañas educativas sobre el uso adecuado de calefactores. e) Evaluar anualmente el impacto de las medidas mediante indicadores comparables."
+   ],
+   "glossary": [
+    [
+     "material particulado fino (MP2,5)",
+     "partículas en el aire de diámetro menor a 2,5 micrómetros, dañinas para la salud"
+    ],
+    [
+     "micrómetro",
+     "millonésima parte de un metro"
+    ],
+    [
+     "inventario de emisiones",
+     "estimación de cuánto contamina cada fuente en un área"
+    ],
+    [
+     "aislación térmica",
+     "materiales y técnicas que evitan la pérdida de calor de una vivienda"
+    ],
+    [
+     "episodio crítico",
+     "período en que la contaminación supera ciertos niveles y se activan medidas de emergencia"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T005-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Cuál es el valor límite diario de MP2,5 según la norma chilena citada?",
+     "why": "Párrafo 2 (Antecedentes).",
+     "options": [
+      "80 µg/m³.",
+      "50 µg/m³.",
+      "2,5 µg/m³.",
+      "170 µg/m³."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es el inicio de la categoría «Alerta».",
+      "",
+      "2,5 es el diámetro de las partículas en micrómetros.",
+      "Es el inicio de «Emergencia»."
+     ]
+    },
+    {
+     "id": "L13-T005-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 3,
+     "stem": "Según la tabla, ¿cuántos días se registraron en categoría de emergencia?",
+     "why": "Última fila de la tabla.",
+     "options": [
+      "61 días.",
+      "23 días.",
+      "15 días.",
+      "24 días."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Son los buenos o regulares.",
+      "Son los de preemergencia.",
+      "",
+      "Son los de alerta."
+     ]
+    },
+    {
+     "id": "L13-T005-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué porcentaje del MP2,5 proviene del transporte?",
+     "why": "Párrafo 4.",
+     "options": [
+      "6 %.",
+      "62 %.",
+      "85 %.",
+      "9 %."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es industria y otras fuentes.",
+      "Son días sobre la norma, no un porcentaje de emisiones.",
+      "Es la leña residencial.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T005-Q4",
+     "skill": "interpretar",
+     "task": "calculo",
+     "para": 3,
+     "stem": "¿Cómo se obtiene el número de 62 días que superaron la norma?",
+     "why": "24 + 23 + 15 = 62.",
+     "options": [
+      "Sumando todos los días de la tabla.",
+      "Sumando los días de alerta, preemergencia y emergencia: 24 + 23 + 15.",
+      "Multiplicando 15 por 4.",
+      "Restando 61 a 123 sin considerar las categorías."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Daría 123.",
+      "",
+      "No corresponde.",
+      "Da 62, pero no explica la composición."
+     ]
+    },
+    {
+     "id": "L13-T005-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué observación puede hacerse sobre los rangos de la tabla?",
+     "why": "Lectura atenta de datos: lo que la tabla no muestra.",
+     "options": [
+      "Todos los rangos son continuos y sin vacíos.",
+      "Las categorías no tienen relación con la norma.",
+      "Hay un rango entre 51 y 79 µg/m³ que no aparece explícitamente, aunque supera la norma.",
+      "La norma es de 80 µg/m³."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Falta 51-79.",
+      "Sí la tienen.",
+      "",
+      "Es de 50."
+     ]
+    },
+    {
+     "id": "L13-T005-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 2,
+     "stem": "Según los antecedentes, ¿qué factores provocan los episodios críticos en invierno?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Las industrias del centro del país.",
+      "El uso de leña, especialmente húmeda, sumado a condiciones meteorológicas de baja ventilación.",
+      "Solo el aumento del transporte.",
+      "Las lluvias intensas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es lo que se indica.",
+      "",
+      "Es un factor menor.",
+      "No se mencionan."
+     ]
+    },
+    {
+     "id": "L13-T005-Q7",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 4,
+     "stem": "¿Qué relación hay entre el horario de los valores más altos y la fuente principal de emisiones?",
+     "why": "Párrafo 4.",
+     "options": [
+      "No hay relación.",
+      "Coinciden con las horas punta del transporte.",
+      "Coinciden con el horario industrial.",
+      "Coinciden con el uso intensivo de calefactores a leña en las noches."
+     ],
+     "answer": 3,
+     "distractors": [
+      "El informe la establece.",
+      "Son nocturnos.",
+      "No es lo que se indica.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T005-Q8",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 5,
+     "stem": "¿Por qué el informe afirma que el problema es «estructural y no meramente episódico»?",
+     "why": "Párrafo 5 (Discusión).",
+     "options": [
+      "Porque las industrias contaminan todo el año.",
+      "Porque se relaciona con factores permanentes como el acceso a la leña, la cultura local y la mala aislación de las viviendas.",
+      "Porque solo ocurre en algunos días aislados.",
+      "Porque los datos son ficticios."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es el foco.",
+      "",
+      "Es lo contrario.",
+      "No es la razón."
+     ]
+    },
+    {
+     "id": "L13-T005-Q9",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 5,
+     "stem": "¿Por qué las prohibiciones durante episodios críticos tienen «efectividad limitada»?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Porque la leña no contamina.",
+      "Porque, sin alternativas viables, los hogares siguen necesitando calefacción.",
+      "Porque nadie conoce las prohibiciones.",
+      "Porque son demasiado caras para el Estado."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es la principal fuente.",
+      "",
+      "No es el argumento.",
+      "No es el argumento."
+     ]
+    },
+    {
+     "id": "L13-T005-Q10",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 6,
+     "stem": "¿Qué recomendación responde directamente al problema de la aislación deficiente?",
+     "why": "Recomendación c).",
+     "options": [
+      "Mantener campañas educativas.",
+      "Evaluar anualmente el impacto.",
+      "Fiscalizar la venta de leña seca.",
+      "Aumentar los subsidios de acondicionamiento térmico de viviendas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es complementaria.",
+      "Es de seguimiento.",
+      "Responde a la leña húmeda.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T005-Q11",
+     "skill": "interpretar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué función cumple el «Resumen ejecutivo»?",
+     "why": "Convención del informe técnico.",
+     "options": [
+      "Presentar los datos completos.",
+      "Expresar la opinión personal del autor.",
+      "Narrar la historia de la ciudad.",
+      "Sintetizar el objetivo, la conclusión principal y el tipo de propuestas para lectores que necesitan una visión rápida."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Eso está en Resultados.",
+      "Es técnico.",
+      "No es su función.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T005-Q12",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos del informe técnico se observan en el texto?",
+     "why": "Estructura estandarizada y orientada a decisiones.",
+     "options": [
+      "Lenguaje poético y metáforas.",
+      "Argumentación sin datos.",
+      "Secciones numeradas, datos cuantitativos, análisis de causas y recomendaciones concretas.",
+      "Narración en primera persona de una experiencia."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es técnico.",
+      "Tiene datos.",
+      "",
+      "Es impersonal."
+     ]
+    },
+    {
+     "id": "L13-T005-Q13",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 3,
+     "stem": "¿Por qué es importante que el informe declare que los datos son ficticios aunque basados en situaciones reales?",
+     "why": "Transparencia sobre la fuente.",
+     "options": [
+      "Porque los informes técnicos siempre usan datos falsos.",
+      "Porque permite usarlo con fines educativos sin presentarlo como evidencia de una ciudad concreta.",
+      "Porque así los datos son más exactos.",
+      "Porque así se evita leer las recomendaciones."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es así.",
+      "",
+      "No es así.",
+      "No tiene sentido."
+     ]
+    },
+    {
+     "id": "L13-T005-Q14",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 6,
+     "stem": "¿Cuál es el propósito principal del informe?",
+     "why": "Informe orientado a la toma de decisiones.",
+     "options": [
+      "Vender calefactores eléctricos.",
+      "Prohibir el uso de leña de inmediato.",
+      "Entretener al lector con una historia.",
+      "Diagnosticar el problema y orientar decisiones de política pública con recomendaciones."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es publicidad.",
+      "Propone alternativas.",
+      "Es técnico.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T005-Q15",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 6,
+     "stem": "¿Qué recomendación permitiría verificar si las demás medidas funcionan?",
+     "why": "Recomendación e).",
+     "options": [
+      "Evaluar anualmente el impacto mediante indicadores comparables.",
+      "Fiscalizar la leña seca.",
+      "Mantener campañas educativas.",
+      "Ampliar el recambio de calefactores."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es una medida.",
+      "Es una medida.",
+      "Es una medida, no una evaluación."
+     ]
+    },
+    {
+     "id": "L13-T005-Q16",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "Una autoridad propone solo prohibir la leña los días de emergencia. ¿Qué objeción podría formularse con este informe?",
+     "why": "Uso del informe para evaluar una propuesta.",
+     "options": [
+      "Que sin alternativas viables y mejoras en las viviendas la medida tendrá un efecto limitado.",
+      "Que los días de emergencia no existen.",
+      "Que el transporte es la causa principal.",
+      "Que la leña no es una fuente relevante."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Hubo 15.",
+      "Es secundaria.",
+      "Es la principal."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13-T006",
+   "n": 6,
+   "title": "Texto jurídico: la reducción de la jornada laboral a 40 horas",
+   "type": "Texto jurídico",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "En abril de 2023 se publicó en Chile la Ley N° 21.561, que modifica el Código del Trabajo con el objeto de reducir la jornada ordinaria máxima de trabajo de 45 a 40 horas semanales. La ley, conocida popularmente como «Ley de 40 horas», establece una implementación gradual: la jornada se redujo a 44 horas en abril de 2024, a 42 horas en abril de 2026 y llegará a 40 horas en abril de 2028.",
+    "La norma no solo reduce el número de horas. También introduce mecanismos de flexibilidad. Por ejemplo, permite que, mediante acuerdo entre las partes, la jornada se distribuya en cuatro días de trabajo con tres de descanso, siempre que no se excedan ciertos límites diarios. Asimismo, contempla la posibilidad de pactar jornadas en las que el límite de 40 horas se calcule como promedio en un período de varias semanas, dentro de los márgenes que la ley establece.",
+    "La ley incorpora además disposiciones orientadas a la conciliación entre trabajo y vida familiar. Entre ellas, la posibilidad de que trabajadores y trabajadoras con responsabilidades de cuidado de niños menores de cierta edad puedan acordar bandas horarias para la entrada y salida, y la opción de compensar horas extraordinarias con días adicionales de feriado, en las condiciones que la norma precisa.",
+    "Es importante distinguir entre «jornada ordinaria» y «horas extraordinarias». La reducción afecta la jornada ordinaria, es decir, el tiempo de trabajo pactado en el contrato. Las horas extraordinarias, que se realizan por sobre esa jornada, siguen sujetas a sus propias reglas y deben pagarse con el recargo legal correspondiente.",
+    "Durante la tramitación, el proyecto generó debate. Sus defensores sostuvieron que una menor jornada mejora la calidad de vida, la salud y la productividad, y acerca a Chile a los estándares de países de la OCDE. Algunos gremios empresariales, especialmente de pequeñas y medianas empresas, manifestaron preocupación por el aumento de costos y pidieron gradualidad y flexibilidad, elementos que finalmente fueron incorporados en el texto legal.",
+    "Como toda norma laboral, la aplicación concreta de la ley depende de su interpretación por parte de la Dirección del Trabajo y, en caso de conflicto, de los tribunales. Por ello, ante situaciones específicas, se recomienda consultar el texto oficial de la ley y los dictámenes de la autoridad competente."
+   ],
+   "glossary": [
+    [
+     "jornada ordinaria",
+     "tiempo de trabajo pactado en el contrato, sin contar horas extraordinarias"
+    ],
+    [
+     "horas extraordinarias",
+     "horas trabajadas por sobre la jornada ordinaria, pagadas con recargo"
+    ],
+    [
+     "conciliación",
+     "equilibrio entre el trabajo y la vida personal o familiar"
+    ],
+    [
+     "dictamen",
+     "opinión o interpretación oficial de un organismo sobre la aplicación de una norma"
+    ],
+    [
+     "gremio",
+     "asociación de personas o empresas de un mismo sector"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T006-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué número tiene la ley que reduce la jornada a 40 horas?",
+     "why": "Párrafo 1.",
+     "options": [
+      "Ley N° 19.496.",
+      "Ley N° 21.040.",
+      "Ley N° 21.561.",
+      "Ley N° 20.609."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es la ley del consumidor.",
+      "No corresponde.",
+      "",
+      "Es la ley antidiscriminación."
+     ]
+    },
+    {
+     "id": "L13-T006-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Cuál es el calendario de reducción de la jornada?",
+     "why": "Párrafo 1.",
+     "options": [
+      "40 horas desde 2023.",
+      "44 horas en 2028.",
+      "42 horas en 2024 y 40 en 2025.",
+      "44 horas en 2024, 42 en 2026 y 40 en 2028."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es gradual.",
+      "Es al revés.",
+      "No es el calendario.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T006-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 2,
+     "stem": "¿Qué modalidad de distribución menciona la ley como posible mediante acuerdo?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Cuatro días de trabajo con tres de descanso, dentro de ciertos límites.",
+      "Tres días de trabajo con cuatro de descanso sin límites.",
+      "Jornada libre sin horario.",
+      "Trabajo solo los fines de semana."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es lo que dice.",
+      "No se menciona.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L13-T006-Q4",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 4,
+     "stem": "¿Qué diferencia hay entre jornada ordinaria y horas extraordinarias?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Las extraordinarias son obligatorias.",
+      "La ordinaria es la pactada en el contrato; las extraordinarias se realizan por sobre ella y se pagan con recargo.",
+      "La ordinaria se paga con recargo.",
+      "Son lo mismo."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No se dice.",
+      "",
+      "Es al revés.",
+      "El texto las distingue."
+     ]
+    },
+    {
+     "id": "L13-T006-Q5",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "Si un trabajador tiene contrato de 40 horas y trabaja 43 en una semana, ¿qué ocurre con las 3 horas adicionales según el texto?",
+     "why": "Aplicación del párrafo 4.",
+     "options": [
+      "Se descuentan del sueldo.",
+      "Se convierten en jornada ordinaria.",
+      "Se pierden sin pago.",
+      "Son horas extraordinarias sujetas a sus propias reglas y deben pagarse con recargo."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No tiene sentido.",
+      "No es así.",
+      "No es lo que indica.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T006-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 5,
+     "stem": "¿Por qué la ley incorporó gradualidad y flexibilidad?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Porque la OCDE lo exigió.",
+      "Porque la Dirección del Trabajo lo ordenó.",
+      "En parte como respuesta a la preocupación de gremios empresariales por los costos.",
+      "Porque los trabajadores pidieron trabajar más."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se dice.",
+      "No es lo que dice.",
+      "",
+      "No es lo que dice."
+     ]
+    },
+    {
+     "id": "L13-T006-Q7",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 3,
+     "stem": "¿Qué aspecto de la ley destaca el párrafo 3?",
+     "why": "Bandas horarias y compensación de horas.",
+     "options": [
+      "Medidas orientadas a la conciliación entre trabajo y vida familiar.",
+      "El debate durante la tramitación.",
+      "La interpretación de la Dirección del Trabajo.",
+      "El calendario de reducción."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es el párrafo 5.",
+      "Es el párrafo 6.",
+      "Es el párrafo 1."
+     ]
+    },
+    {
+     "id": "L13-T006-Q8",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 5,
+     "stem": "¿Qué argumentos dieron los defensores de la ley?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Mejora de la calidad de vida, la salud y la productividad, y acercamiento a estándares de la OCDE.",
+      "Aumento de costos para las empresas.",
+      "Eliminación de las horas extraordinarias.",
+      "Reducción de los sueldos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es la preocupación contraria.",
+      "No es así.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L13-T006-Q9",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 2,
+     "stem": "¿Qué indica la expresión «dentro de los márgenes que la ley establece»?",
+     "why": "Lenguaje jurídico que acota.",
+     "options": [
+      "Que no hay ningún límite.",
+      "Que los márgenes son decisión exclusiva del empleador.",
+      "Que la flexibilidad existe, pero con límites legales precisos.",
+      "Que la ley es opcional."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es lo contrario.",
+      "Los fija la ley.",
+      "",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L13-T006-Q10",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 6,
+     "stem": "¿Por qué el texto recomienda consultar los dictámenes de la Dirección del Trabajo?",
+     "why": "Párrafo 6.",
+     "options": [
+      "Porque los tribunales no existen.",
+      "Porque la Dirección del Trabajo redactó la ley.",
+      "Porque la ley no está publicada.",
+      "Porque la aplicación concreta depende de cómo la autoridad interpreta la norma."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se mencionan.",
+      "La aprueba el Congreso.",
+      "Sí lo está.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T006-Q11",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "stem": "¿Qué síntesis representa mejor el texto?",
+     "why": "Integra contenido, debate y aplicación.",
+     "options": [
+      "La ley reduce gradualmente la jornada ordinaria a 40 horas, introduce flexibilidad y conciliación, y su aplicación requiere interpretación oficial.",
+      "La ley elimina las horas extraordinarias.",
+      "La ley entró en vigencia completa en 2023.",
+      "La ley obliga a trabajar cuatro días en todos los casos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo hace.",
+      "Es gradual.",
+      "Es una opción por acuerdo."
+     ]
+    },
+    {
+     "id": "L13-T006-Q12",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos del texto jurídico divulgativo se observan?",
+     "why": "Precisión y referencia normativa.",
+     "options": [
+      "Uso de rima y lenguaje figurado.",
+      "Postura política explícita del autor.",
+      "Narración en primera persona.",
+      "Referencia a la ley y al código, uso de términos técnicos definidos y precisión en plazos y condiciones."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es literario.",
+      "Es expositivo.",
+      "Es impersonal.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T006-Q13",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 5,
+     "stem": "¿Cómo presenta el texto el debate en torno a la ley?",
+     "why": "Párrafo 5.",
+     "options": [
+      "De manera equilibrada, exponiendo argumentos a favor y preocupaciones en contra.",
+      "Solo con los argumentos de los gremios.",
+      "Sin mencionar ningún debate.",
+      "Solo con los argumentos de los defensores."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Incluye a los defensores.",
+      "Lo menciona.",
+      "Incluye a los gremios."
+     ]
+    },
+    {
+     "id": "L13-T006-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 6,
+     "stem": "¿Por qué el último párrafo es importante en un texto que explica una norma?",
+     "why": "Responsabilidad informativa.",
+     "options": [
+      "Porque advierte que un resumen no reemplaza el texto oficial ni la interpretación de la autoridad competente.",
+      "Porque contradice todo lo anterior.",
+      "Porque presenta la opinión del autor.",
+      "Porque anuncia una nueva ley."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Lo complementa.",
+      "Es una advertencia.",
+      "No lo hace."
+     ]
+    },
+    {
+     "id": "L13-T006-Q15",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "Una madre con un hijo pequeño quiere ingresar más tarde al trabajo. ¿Qué parte de la ley sería pertinente revisar?",
+     "why": "Párrafo 3.",
+     "options": [
+      "Las disposiciones sobre bandas horarias para personas con responsabilidades de cuidado.",
+      "El pago de horas extraordinarias.",
+      "El debate de la OCDE.",
+      "El calendario de reducción a 44 horas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es su caso.",
+      "No es pertinente.",
+      "No responde a su necesidad."
+     ]
+    },
+    {
+     "id": "L13-T006-Q16",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 1,
+     "stem": "¿Por qué el texto aclara que la ley es «conocida popularmente» como «Ley de 40 horas»?",
+     "why": "Puente entre registro técnico y cotidiano.",
+     "options": [
+      "Para criticar a quienes la llaman así.",
+      "Para conectar la denominación oficial con la forma en que se nombra en el uso cotidiano.",
+      "Porque la ley solo trata de horas extra.",
+      "Porque ese es su nombre oficial."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No hay crítica.",
+      "",
+      "No es así.",
+      "El nombre oficial es su número."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13-T007",
+   "n": 7,
+   "title": "Artículo académico: ¿Leemos igual en papel que en pantalla?",
+   "type": "Artículo académico",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Resumen. Este artículo revisa la evidencia reciente sobre las diferencias en comprensión lectora entre textos leídos en papel y en pantallas digitales. A partir de estudios experimentales y metaanálisis publicados en la última década, se observa una ventaja moderada pero consistente de la lectura en papel para textos informativos extensos, especialmente cuando los lectores tienen tiempo limitado. Se discuten las posibles explicaciones de este fenómeno y sus implicancias para la educación. Palabras clave: comprensión lectora, lectura digital, metaanálisis, educación.",
+    "1. Introducción. La rápida digitalización de la educación ha llevado a que una proporción creciente de la lectura escolar y universitaria se realice en pantallas. Esta transformación plantea una pregunta relevante: ¿se comprende un texto de igual modo en ambos soportes? Lejos de ser un debate nostálgico, la cuestión tiene consecuencias prácticas para el diseño de materiales, evaluaciones y políticas educativas.",
+    "2. Evidencia. Un metaanálisis publicado en 2018, que integró decenas de estudios con miles de participantes, encontró que la comprensión era, en promedio, algo mayor cuando se leía en papel. La ventaja fue más marcada en textos informativos que en narrativos y cuando los participantes debían leer con límite de tiempo. Curiosamente, el efecto no disminuyó en los estudios más recientes, lo que contradice la expectativa de que las nuevas generaciones, familiarizadas con lo digital, superarían esa diferencia. Otros trabajos han mostrado, además, que los lectores tienden a sobreestimar su comprensión cuando leen en pantalla.",
+    "3. Discusión. Entre las explicaciones propuestas destaca la «hipótesis de la superficialidad»: el entorno digital, asociado a actividades rápidas como revisar redes o mensajes, induciría un modo de lectura más veloz y menos profundo, aun cuando la tarea exija lo contrario. También se ha señalado que el papel ofrece referencias espaciales —la ubicación de una idea en la página o en el libro— que facilitan la construcción de una representación mental del texto. Es importante subrayar que estas explicaciones no son excluyentes y que la evidencia sobre cada una es todavía parcial.",
+    "4. Implicancias. Los resultados no implican que la lectura digital deba evitarse. Las pantallas ofrecen ventajas evidentes en acceso, costo y recursos multimedia. Sin embargo, sugieren que la elección del soporte no es neutral. Para lecturas que exigen comprensión profunda, podría ser recomendable ofrecer versiones impresas o, alternativamente, enseñar estrategias explícitas de lectura digital lenta: subrayar, tomar notas, autoevaluarse y reducir distracciones.",
+    "5. Limitaciones. La mayoría de los estudios se han realizado en contextos de laboratorio, con textos breves y tareas de comprensión estandarizadas. Su generalización a situaciones reales de estudio, con textos largos y lecturas distribuidas en varios días, requiere investigación adicional. Asimismo, los dispositivos y las interfaces cambian con rapidez, lo que obliga a actualizar constantemente la evidencia.",
+    "6. Conclusión. La evidencia disponible sugiere que el soporte influye en la comprensión, especialmente en textos informativos y bajo presión de tiempo. Más que oponer papel y pantalla, el desafío consiste en desarrollar lectores capaces de ajustar su modo de lectura a las exigencias de la tarea, cualquiera sea el soporte."
+   ],
+   "glossary": [
+    [
+     "metaanálisis",
+     "estudio que combina estadísticamente los resultados de muchas investigaciones sobre un mismo tema"
+    ],
+    [
+     "soporte",
+     "medio material en que se presenta un texto, como papel o pantalla"
+    ],
+    [
+     "sobreestimar",
+     "considerar algo mayor o mejor de lo que es"
+    ],
+    [
+     "representación mental",
+     "imagen o modelo que el lector construye en su mente sobre el contenido de un texto"
+    ],
+    [
+     "excluyente",
+     "que deja fuera a otra posibilidad"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T007-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué ventaja se observa según el resumen del artículo?",
+     "why": "Resumen.",
+     "options": [
+      "Una ventaja enorme de la lectura en pantalla.",
+      "Una ventaja del papel solo en poesía.",
+      "Ninguna diferencia entre soportes.",
+      "Una ventaja moderada pero consistente de la lectura en papel para textos informativos extensos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es al revés.",
+      "No se menciona.",
+      "Hay diferencias.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T007-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿En qué condiciones fue más marcada la ventaja del papel?",
+     "why": "Párrafo 3 (Evidencia).",
+     "options": [
+      "En textos informativos y con límite de tiempo.",
+      "En lectores mayores de 60 años.",
+      "En textos narrativos sin límite de tiempo.",
+      "En estudios realizados antes del año 2000."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "Fue menos marcada.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L13-T007-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué palabras clave presenta el artículo?",
+     "why": "Final del resumen.",
+     "options": [
+      "Tecnología, redes sociales, publicidad, consumo.",
+      "Literatura, poesía, novela, cuento.",
+      "Comprensión lectora, lectura digital, metaanálisis, educación.",
+      "Papel, tinta, imprenta, libros."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No son las indicadas.",
+      "No son las indicadas.",
+      "",
+      "No son las indicadas."
+     ]
+    },
+    {
+     "id": "L13-T007-Q4",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué resulta «curioso» que el efecto no disminuyera en estudios recientes?",
+     "why": "Contradice una expectativa.",
+     "options": [
+      "Porque los estudios recientes usaron solo papel.",
+      "Porque el papel dejó de existir.",
+      "Porque se esperaba que las generaciones más familiarizadas con lo digital redujeran la diferencia.",
+      "Porque los estudios recientes fueron falsos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es así.",
+      "No es así.",
+      "",
+      "No se dice."
+     ]
+    },
+    {
+     "id": "L13-T007-Q5",
+     "skill": "interpretar",
+     "task": "definicion",
+     "para": 4,
+     "stem": "¿Qué plantea la «hipótesis de la superficialidad»?",
+     "why": "Párrafo 4 (Discusión).",
+     "options": [
+      "Que las pantallas dañan la vista.",
+      "Que el papel es superficial y la pantalla profunda.",
+      "Que los lectores leen solo títulos en papel.",
+      "Que el entorno digital induce una lectura más rápida y menos profunda."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la hipótesis.",
+      "Es al revés.",
+      "No es la hipótesis.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T007-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 4,
+     "stem": "¿Cómo podrían las referencias espaciales del papel favorecer la comprensión?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Eliminando las distracciones digitales.",
+      "Ayudando a construir una representación mental del texto al ubicar las ideas en la página.",
+      "Haciendo que el texto sea más corto.",
+      "Aumentando el tamaño de la letra."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es otra explicación.",
+      "",
+      "No es así.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L13-T007-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué es relevante que los lectores sobreestimen su comprensión en pantalla?",
+     "why": "Implicancia metacognitiva.",
+     "options": [
+      "Porque así leen más lento.",
+      "Porque mejora su rendimiento.",
+      "Porque prueba que la pantalla es mejor.",
+      "Porque pueden creer que entendieron bien y no volver a revisar lo leído."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es lo contrario.",
+      "No lo mejora.",
+      "No lo prueba.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T007-Q8",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 4,
+     "stem": "¿Por qué el autor subraya que las explicaciones «no son excluyentes»?",
+     "why": "Cautela académica.",
+     "options": [
+      "Porque solo una es verdadera.",
+      "Porque no hay explicaciones.",
+      "Porque las explicaciones se contradicen totalmente.",
+      "Porque varios factores podrían actuar al mismo tiempo y ninguno está completamente comprobado."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Dice lo contrario.",
+      "Hay al menos dos.",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T007-Q9",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 5,
+     "stem": "¿Qué recomendaciones propone el artículo?",
+     "why": "Párrafo 5 (Implicancias).",
+     "options": [
+      "Usar solo videos en lugar de textos.",
+      "Prohibir la lectura digital.",
+      "Leer más rápido en pantalla.",
+      "Ofrecer versiones impresas para lecturas profundas o enseñar estrategias de lectura digital lenta."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo propone.",
+      "Dice que no debe evitarse.",
+      "Propone lectura lenta.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T007-Q10",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 6,
+     "stem": "¿Qué limitación afecta la generalización de los resultados?",
+     "why": "Párrafo 6 (Limitaciones).",
+     "options": [
+      "Que la mayoría de los estudios se hicieron en laboratorio con textos breves.",
+      "Que los textos eran literarios.",
+      "Que todos los estudios fueron en papel.",
+      "Que no se usó ningún dispositivo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Eran principalmente informativos.",
+      "No es así.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L13-T007-Q11",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 7,
+     "stem": "¿Cuál es la conclusión del artículo?",
+     "why": "Párrafo 7.",
+     "options": [
+      "El papel siempre es mejor y debe reemplazar a las pantallas.",
+      "El soporte influye en la comprensión, y el desafío es formar lectores capaces de ajustar su modo de lectura a la tarea.",
+      "La pantalla siempre es mejor.",
+      "El soporte no tiene ninguna influencia."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Rechaza oponerlos.",
+      "",
+      "No es la conclusión.",
+      "Dice que sí influye."
+     ]
+    },
+    {
+     "id": "L13-T007-Q12",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué características muestran que este texto es un artículo académico?",
+     "why": "Estructura IMRyD adaptada a una revisión.",
+     "options": [
+      "Narración de una experiencia personal sin fuentes.",
+      "Lenguaje publicitario.",
+      "Estructura de cuento con personajes.",
+      "Resumen, palabras clave, secciones numeradas, referencia a evidencia, discusión de limitaciones."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Se basa en evidencia.",
+      "Es académico.",
+      "No es narrativo.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T007-Q13",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 5,
+     "stem": "¿Cómo evita el autor caer en una postura nostálgica o tecnofóbica?",
+     "why": "Párrafos 2 y 5.",
+     "options": [
+      "Ignorando los estudios sobre el papel.",
+      "Defendiendo que los libros impresos son superiores en todo.",
+      "Atacando a quienes leen en pantalla.",
+      "Reconociendo las ventajas de las pantallas y proponiendo estrategias en vez de prohibiciones."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Los presenta.",
+      "No lo hace.",
+      "No hay ataques.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T007-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 6,
+     "stem": "¿Por qué la sección de limitaciones fortalece la credibilidad del artículo?",
+     "why": "Rigor y honestidad científica.",
+     "options": [
+      "Porque contradice las conclusiones.",
+      "Porque demuestra que el estudio está mal hecho.",
+      "Porque muestra conciencia de los alcances de la evidencia y evita conclusiones excesivas.",
+      "Porque elimina la necesidad de investigar más."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Las acota.",
+      "No es así.",
+      "",
+      "Pide más investigación."
+     ]
+    },
+    {
+     "id": "L13-T007-Q15",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "Un estudiante debe leer un informe técnico largo en una hora en su computador. ¿Qué estrategia sería coherente con el artículo?",
+     "why": "Estrategias de lectura digital lenta.",
+     "options": [
+      "Leer solo el título.",
+      "Confiar en que entendió sin revisar.",
+      "Leer con pausas, tomar notas, autoevaluarse y reducir distracciones.",
+      "Leerlo rápido como si fuera una red social."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No permite comprender.",
+      "Se tiende a sobreestimar.",
+      "",
+      "Es lo que se desaconseja."
+     ]
+    },
+    {
+     "id": "L13-T007-Q16",
+     "skill": "evaluar",
+     "task": "proposito",
+     "para": 1,
+     "stem": "¿Qué función cumple el resumen al inicio de un artículo académico?",
+     "why": "Convención académica.",
+     "options": [
+      "Sustituir la lectura de las conclusiones.",
+      "Contar una anécdota que motive la lectura.",
+      "Permitir al lector conocer rápidamente el objetivo, los hallazgos y la relevancia del trabajo.",
+      "Presentar todos los datos de los estudios."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Las anticipa, no las reemplaza.",
+      "Es técnico.",
+      "",
+      "Es breve."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13-T008",
+   "n": 8,
+   "title": "Crítica cultural: el auge del «true crime»",
+   "type": "Crítica cultural",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Basta recorrer las plataformas de streaming o los rankings de pódcasts para comprobarlo: el «true crime», el género que narra crímenes reales, vive un auge sin precedentes. Documentales sobre asesinos seriales, reconstrucciones de casos sin resolver y programas en que aficionados analizan pistas como si fueran detectives acumulan millones de reproducciones. ¿Qué explica esta fascinación colectiva por el horror real?",
+    "Las explicaciones habituales apelan a la psicología. Algunos investigadores sugieren que el «true crime» permite experimentar el miedo desde un lugar seguro, a la manera de una montaña rusa emocional. Otros proponen que funciona como una forma de preparación: conocer cómo ocurren los crímenes daría a los espectadores, especialmente a las mujeres —que constituyen buena parte de la audiencia—, la sensación de poder anticipar y evitar peligros. Ambas hipótesis tienen cierto sustento, pero dejan fuera una dimensión fundamental: la forma narrativa.",
+    "El «true crime» contemporáneo no es una simple crónica policial. Utiliza recursos de la ficción —suspenso, giros, música, episodios que terminan en un momento crítico— para transformar sucesos reales en relatos adictivos. Esa operación tiene consecuencias. Al convertir un crimen en entretenimiento serial, la víctima tiende a quedar en segundo plano, mientras el victimario se vuelve un personaje enigmático, a veces incluso carismático. Las familias de las víctimas, que no fueron consultadas, pueden ver su tragedia convertida en contenido para el consumo masivo.",
+    "Sería injusto, sin embargo, reducir el género a una forma de explotación. Algunas producciones han contribuido a reabrir casos mal investigados, a evidenciar fallas del sistema judicial o a visibilizar la violencia contra grupos históricamente desatendidos. En esos casos, la narración cumple una función de denuncia y memoria. El problema, entonces, no es el género en sí, sino la ética con que se produce y se consume.",
+    "Propongo tres preguntas para orientar una mirada crítica: ¿a quién le da voz el relato: a las víctimas o al victimario?, ¿qué aporta la reconstrucción del crimen más allá del morbo?, y ¿qué ocurre con las personas reales involucradas una vez que la serie termina? Responderlas no requiere renunciar al género, sino consumirlo con conciencia de que detrás de cada episodio hay vidas que no eligieron ser contenido.",
+    "En última instancia, el auge del «true crime» dice tanto sobre los crímenes que narra como sobre la sociedad que lo consume: una cultura que convierte casi todo —incluido el dolor ajeno— en narrativa de entretenimiento. Reconocerlo es el primer paso para decidir qué tipo de espectadores queremos ser."
+   ],
+   "glossary": [
+    [
+     "true crime",
+     "género de no ficción que narra crímenes reales"
+    ],
+    [
+     "victimario",
+     "persona que causa daño a otra"
+    ],
+    [
+     "morbo",
+     "interés malsano por lo desagradable, cruel o prohibido"
+    ],
+    [
+     "serial",
+     "que se presenta en episodios sucesivos"
+    ],
+    [
+     "visibilizar",
+     "hacer visible algo que permanecía oculto o ignorado"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T008-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿Qué comparación usan algunos investigadores para explicar el atractivo del «true crime»?",
+     "why": "Párrafo 2.",
+     "options": [
+      "La de una montaña rusa emocional que permite sentir miedo desde un lugar seguro.",
+      "La de un noticiero diario.",
+      "La de un juego de ajedrez.",
+      "La de una clase de historia."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es la comparación.",
+      "No se menciona.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L13-T008-Q2",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 4,
+     "stem": "¿Qué aportes positivos de algunas producciones reconoce el autor?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Reabrir casos, evidenciar fallas judiciales y visibilizar violencia contra grupos desatendidos.",
+      "Reemplazar a la policía.",
+      "Enseñar técnicas de investigación criminal a niños.",
+      "Aumentar la recaudación de impuestos."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No lo dice.",
+      "No se menciona.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L13-T008-Q3",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 5,
+     "stem": "¿Cuántas preguntas propone el autor para una mirada crítica?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Cuatro.",
+      "Tres.",
+      "Dos.",
+      "Cinco."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Son tres.",
+      "",
+      "Son tres.",
+      "Son tres."
+     ]
+    },
+    {
+     "id": "L13-T008-Q4",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 4,
+     "stem": "¿Cuál es la tesis del texto?",
+     "why": "Párrafo 4.",
+     "options": [
+      "El «true crime» debe prohibirse.",
+      "El «true crime» es siempre explotación.",
+      "El «true crime» es solo entretenimiento inofensivo.",
+      "El problema del «true crime» no es el género en sí, sino la ética con que se produce y se consume."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo propone.",
+      "Lo considera injusto.",
+      "Señala consecuencias.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T008-Q5",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 2,
+     "stem": "¿Qué critica el autor de las explicaciones psicológicas habituales?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Que dejan fuera la dimensión de la forma narrativa.",
+      "Que no existen investigaciones.",
+      "Que se basan solo en hombres.",
+      "Que son completamente falsas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Las menciona.",
+      "No lo dice.",
+      "Les reconoce sustento."
+     ]
+    },
+    {
+     "id": "L13-T008-Q6",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 3,
+     "stem": "Según el autor, ¿qué consecuencia tiene convertir un crimen en entretenimiento serial?",
+     "why": "Párrafo 3.",
+     "options": [
+      "La víctima queda en segundo plano y el victimario puede volverse un personaje carismático.",
+      "Los crímenes disminuyen.",
+      "Las víctimas reciben siempre una compensación.",
+      "Los espectadores se vuelven policías."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se afirma.",
+      "No se menciona.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L13-T008-Q7",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 3,
+     "stem": "¿Qué relación establece el autor entre ficción y «true crime»?",
+     "why": "Párrafo 3.",
+     "options": [
+      "La ficción imita al «true crime» sin influencia inversa.",
+      "El «true crime» es pura ficción inventada.",
+      "El género toma recursos de la ficción para transformar hechos reales en relatos adictivos.",
+      "No hay relación entre ambos."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es lo que plantea.",
+      "Narra hechos reales.",
+      "",
+      "La establece."
+     ]
+    },
+    {
+     "id": "L13-T008-Q8",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 4,
+     "stem": "¿Qué estrategia argumentativa usa el autor en el párrafo 4?",
+     "why": "«Sería injusto, sin embargo…».",
+     "options": [
+      "Repite los argumentos psicológicos.",
+      "Ataca a las familias de las víctimas.",
+      "Concede valor al género para evitar una crítica simplista y precisar su tesis.",
+      "Cambia completamente de opinión."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Aporta otra dimensión.",
+      "No lo hace.",
+      "",
+      "Mantiene su crítica."
+     ]
+    },
+    {
+     "id": "L13-T008-Q9",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué sugiere la observación de que las familias de las víctimas «no fueron consultadas»?",
+     "why": "Crítica ética implícita.",
+     "options": [
+      "Un problema ético de consentimiento y respeto en la producción de estos contenidos.",
+      "Que las familias no existen.",
+      "Que las familias aprueban todas las series.",
+      "Que las familias producen las series."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es el sentido.",
+      "No se dice.",
+      "No es así."
+     ]
+    },
+    {
+     "id": "L13-T008-Q10",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 6,
+     "stem": "¿Qué amplía el último párrafo respecto del resto del texto?",
+     "why": "«dice tanto sobre los crímenes… como sobre la sociedad que lo consume».",
+     "options": [
+      "Contradice la tesis.",
+      "Desplaza la crítica del género a la cultura que lo consume.",
+      "Explica cómo producir un pódcast.",
+      "Resume la historia de un crimen."
+     ],
+     "answer": 1,
+     "distractors": [
+      "La amplía.",
+      "",
+      "No es instructivo.",
+      "No narra un caso."
+     ]
+    },
+    {
+     "id": "L13-T008-Q11",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué quiere decir que hay «vidas que no eligieron ser contenido»?",
+     "why": "Crítica a la mercantilización del dolor.",
+     "options": [
+      "Que las series no tienen contenido.",
+      "Que los actores no quisieron participar.",
+      "Que los espectadores son obligados a ver.",
+      "Que personas reales son transformadas en material de entretenimiento sin su decisión."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es figurado.",
+      "Se refiere a personas reales.",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T008-Q12",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos de la crítica cultural presenta el texto?",
+     "why": "Análisis cultural argumentado.",
+     "options": [
+      "Da instrucciones técnicas.",
+      "Informa datos sin interpretación.",
+      "Narra un crimen real con detalle.",
+      "Analiza un fenómeno de la cultura contemporánea, sus formas y efectos, y propone criterios de valoración."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es instructivo.",
+      "Interpreta.",
+      "No narra.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T008-Q13",
+     "skill": "evaluar",
+     "task": "recursos",
+     "para": 5,
+     "stem": "¿Por qué el autor formula sus criterios como preguntas?",
+     "why": "Preguntas como guía crítica.",
+     "options": [
+      "Para entregar herramientas de reflexión al lector sin imponerle conclusiones cerradas.",
+      "Para hacer una encuesta.",
+      "Porque no tiene opinión.",
+      "Para cambiar de tema."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son preguntas reflexivas.",
+      "Sí tiene postura.",
+      "Concretan la tesis."
+     ]
+    },
+    {
+     "id": "L13-T008-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 2,
+     "stem": "¿Qué debilidad podría señalarse en el párrafo 2?",
+     "why": "Lectura crítica del uso de fuentes.",
+     "options": [
+      "Que es demasiado narrativo.",
+      "Que no presenta ninguna explicación.",
+      "Que defiende el morbo.",
+      "Que menciona hipótesis de investigadores sin identificar fuentes específicas."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No lo es.",
+      "Presenta dos.",
+      "No lo hace.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T008-Q15",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 5,
+     "stem": "Al ver una serie documental sobre un caso real, ¿qué acción sería coherente con la propuesta del autor?",
+     "why": "Aplicar las preguntas del párrafo 5.",
+     "options": [
+      "Buscar más detalles violentos del caso.",
+      "Contactar al victimario.",
+      "Observar si la serie da voz a las víctimas y qué aporta más allá del morbo.",
+      "Verla en el menor tiempo posible."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Sería alimentar el morbo.",
+      "No tiene sentido.",
+      "",
+      "No es el criterio."
+     ]
+    },
+    {
+     "id": "L13-T008-Q16",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 6,
+     "stem": "¿Cómo definirías el tono de la conclusión?",
+     "why": "«decidir qué tipo de espectadores queremos ser».",
+     "options": [
+      "Reflexivo e interpelador: invita al lector a revisar su rol como espectador.",
+      "Indiferente.",
+      "Agresivo contra el público.",
+      "Humorístico y despreocupado."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Interpela.",
+      "Invita, no ataca.",
+      "Es serio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13-T009",
+   "n": 9,
+   "title": "El litio en Chile: oportunidades y tensiones",
+   "type": "Divulgación científica",
+   "genre": "no literario",
+   "format": "mixto",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    {
+     "type": "heading",
+     "text": "Un metal estratégico"
+    },
+    "El litio es el metal más liviano de la tabla periódica y un componente clave de las baterías recargables que alimentan celulares, computadores y, cada vez más, vehículos eléctricos. La transición energética mundial, que busca reemplazar los combustibles fósiles por fuentes renovables, ha disparado su demanda. Chile, que posee algunas de las mayores reservas del mundo, se encuentra en el centro de esta transformación.",
+    {
+     "type": "heading",
+     "text": "¿Cómo se obtiene en Chile?"
+    },
+    "En Chile, la mayor parte del litio proviene de salmueras del Salar de Atacama, en la región de Antofagasta. La salmuera, un agua subterránea muy concentrada en sales, se bombea hacia grandes piscinas de evaporación. Allí, la energía del sol evapora el agua durante meses, concentrando progresivamente el litio, que luego se procesa en plantas químicas para obtener carbonato o hidróxido de litio. Este método es más barato que la minería en roca, practicada en otros países, pero tiene impactos particulares.",
+    {
+     "type": "heading",
+     "text": "Las tensiones"
+    },
+    "El principal punto de debate es el agua. El Salar de Atacama se ubica en una de las zonas más áridas del planeta, y la extracción de salmuera, junto al uso de agua dulce en los procesos, puede alterar el equilibrio hídrico del ecosistema. Comunidades indígenas atacameñas (lickanantay), que habitan el territorio desde hace milenios, han expresado su preocupación por los efectos sobre las lagunas, la flora, la fauna —como los flamencos— y sus propias formas de vida. Las empresas y el Estado, por su parte, han señalado la existencia de sistemas de monitoreo y compromisos ambientales, aunque organizaciones científicas advierten que el conocimiento sobre la hidrogeología de los salares es aún incompleto.",
+    {
+     "type": "table",
+     "caption": "Comparación de métodos de extracción (valores referenciales)",
+     "headers": [
+      "Aspecto",
+      "Evaporación de salmuera",
+      "Extracción directa de litio (EDL)"
+     ],
+     "rows": [
+      [
+       "|Tiempo de proceso",
+       "12 a 24 meses",
+       "Horas o días"
+      ],
+      [
+       "Uso de agua de la cuenca",
+       "Alto (evaporación)",
+       "Potencialmente menor (reinyección)"
+      ],
+      [
+       "Desarrollo tecnológico",
+       "Maduro",
+       "En etapa de pruebas a escala industrial"
+      ],
+      [
+       "Costo",
+       "Relativamente bajo",
+       "Aún incierto|Elaboración propia a partir de literatura técnica"
+      ]
+     ],
+     "source": ""
+    },
+    {
+     "type": "heading",
+     "text": "Hacia dónde ir"
+    },
+    "En 2023, el gobierno chileno presentó una Estrategia Nacional del Litio que propone un rol más activo del Estado en la explotación de los salares y la protección de una parte de ellos. Al mismo tiempo, se estudian nuevas tecnologías, como la extracción directa de litio, que podrían reducir el impacto sobre el agua, aunque todavía deben demostrar su viabilidad a gran escala. El desafío es complejo: aprovechar una oportunidad económica histórica sin repetir los errores de ciclos extractivos anteriores, como el del salitre, y respetando los derechos de las comunidades que habitan los territorios."
+   ],
+   "glossary": [
+    [
+     "salmuera",
+     "agua con alta concentración de sales disueltas"
+    ],
+    [
+     "transición energética",
+     "cambio de un sistema basado en combustibles fósiles a uno basado en energías renovables"
+    ],
+    [
+     "hidrogeología",
+     "ciencia que estudia las aguas subterráneas"
+    ],
+    [
+     "extractivismo",
+     "modelo económico basado en la extracción intensiva de recursos naturales para su exportación"
+    ],
+    [
+     "reinyección",
+     "devolver al subsuelo un fluido extraído"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T009-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 2,
+     "stem": "¿De dónde proviene la mayor parte del litio producido en Chile?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Del salitre.",
+      "Del agua de mar.",
+      "De salmueras del Salar de Atacama.",
+      "De minas en roca de la cordillera."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es otro recurso histórico.",
+      "No se menciona.",
+      "",
+      "Es el método de otros países."
+     ]
+    },
+    {
+     "id": "L13-T009-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según la tabla, ¿cuánto demora el proceso de evaporación?",
+     "why": "Tabla.",
+     "options": [
+      "Horas o días.",
+      "Cinco años.",
+      "Entre 12 y 24 meses.",
+      "Una semana."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es la EDL.",
+      "No es lo indicado.",
+      "",
+      "No es lo indicado."
+     ]
+    },
+    {
+     "id": "L13-T009-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 3,
+     "stem": "¿Qué comunidad indígena ha expresado preocupación por la extracción de litio?",
+     "why": "Párrafo 3.",
+     "options": [
+      "La comunidad rapanui.",
+      "La comunidad mapuche.",
+      "La comunidad atacameña (lickanantay).",
+      "La comunidad aymara."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la mencionada.",
+      "No es la mencionada.",
+      "",
+      "No es la mencionada."
+     ]
+    },
+    {
+     "id": "L13-T009-Q4",
+     "skill": "interpretar",
+     "task": "causa_efecto",
+     "para": 1,
+     "stem": "¿Por qué ha aumentado la demanda de litio?",
+     "why": "Párrafo 1.",
+     "options": [
+      "Por la transición energética y el uso en baterías de vehículos eléctricos y dispositivos.",
+      "Por la prohibición de las baterías de plomo.",
+      "Por la disminución de las reservas de salitre.",
+      "Por su uso en la construcción de viviendas."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No se menciona.",
+      "No es la razón.",
+      "No se menciona."
+     ]
+    },
+    {
+     "id": "L13-T009-Q5",
+     "skill": "interpretar",
+     "task": "secuencia",
+     "para": 2,
+     "stem": "¿Cuál es el orden del proceso de obtención en Chile?",
+     "why": "Párrafo 2.",
+     "options": [
+      "Excavación de roca, molienda y fundición.",
+      "Procesamiento químico, bombeo y evaporación.",
+      "Bombeo de salmuera, evaporación en piscinas y procesamiento químico.",
+      "Evaporación del mar y filtrado."
+     ],
+     "answer": 2,
+     "distractors": [
+      "Es minería en roca.",
+      "El orden es otro.",
+      "",
+      "No es el proceso."
+     ]
+    },
+    {
+     "id": "L13-T009-Q6",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 4,
+     "stem": "¿Qué ventaja potencial tiene la extracción directa de litio frente a la evaporación?",
+     "why": "Comparación en la tabla.",
+     "options": [
+      "Mayor tiempo de proceso.",
+      "Menor uso de agua de la cuenca y procesos mucho más rápidos.",
+      "Un desarrollo tecnológico más maduro.",
+      "Un costo comprobadamente menor."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es más rápido.",
+      "",
+      "Está en pruebas.",
+      "El costo es aún incierto."
+     ]
+    },
+    {
+     "id": "L13-T009-Q7",
+     "skill": "interpretar",
+     "task": "comparar",
+     "para": 4,
+     "stem": "¿Qué desventaja actual tiene la extracción directa?",
+     "why": "Tabla y párrafo 4.",
+     "options": [
+      "Es más lenta.",
+      "No permite obtener litio.",
+      "Usa más agua que la evaporación.",
+      "Su tecnología está en etapa de pruebas y su costo es incierto."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es más rápida.",
+      "Sí lo permite.",
+      "Usaría menos.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T009-Q8",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Por qué el agua es el principal punto de debate?",
+     "why": "Párrafo 3.",
+     "options": [
+      "Porque el litio contamina el mar.",
+      "Porque el salar está en una zona muy árida y la extracción puede alterar su equilibrio hídrico.",
+      "Porque el agua del salar es potable.",
+      "Porque el proceso requiere lluvia constante."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es lo planteado.",
+      "",
+      "Es salmuera.",
+      "Requiere sol."
+     ]
+    },
+    {
+     "id": "L13-T009-Q9",
+     "skill": "interpretar",
+     "task": "postura",
+     "para": 3,
+     "stem": "¿Cómo presenta el texto las posiciones en conflicto?",
+     "why": "Pluralidad de voces.",
+     "options": [
+      "Solo presenta la postura de las comunidades.",
+      "Expone las preocupaciones de las comunidades, la respuesta de empresas y Estado, y las advertencias científicas.",
+      "No presenta posiciones.",
+      "Solo presenta la postura de las empresas."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Incluye otras.",
+      "",
+      "Las presenta.",
+      "Incluye otras."
+     ]
+    },
+    {
+     "id": "L13-T009-Q10",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 5,
+     "stem": "¿Por qué el texto menciona el ciclo del salitre?",
+     "why": "Analogía histórica.",
+     "options": [
+      "Para promover la minería del salitre.",
+      "Porque el salitre se usa en baterías.",
+      "Porque el litio se extrae del salitre.",
+      "Como ejemplo histórico de un ciclo extractivo cuyos errores no deberían repetirse."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el propósito.",
+      "No se dice.",
+      "No es así.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T009-Q11",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 3,
+     "stem": "¿Qué implica que el conocimiento sobre la hidrogeología de los salares sea «aún incompleto»?",
+     "why": "Incertidumbre científica.",
+     "options": [
+      "Que la extracción no tiene ningún impacto.",
+      "Que no existen estudios sobre salares.",
+      "Que los salares no tienen agua.",
+      "Que no se pueden predecir con certeza todos los impactos de la extracción."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No se puede afirmar.",
+      "Hay estudios, pero incompletos.",
+      "Tienen salmuera.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T009-Q12",
+     "skill": "evaluar",
+     "task": "funcion_paratexto",
+     "stem": "¿Qué aporta la tabla comparativa al texto?",
+     "why": "Síntesis visual.",
+     "options": [
+      "Presenta la opinión del autor sobre las comunidades.",
+      "Permite contrastar de forma rápida ventajas y limitaciones de ambos métodos.",
+      "Resume la historia del salitre.",
+      "Reemplaza todo el texto."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Es técnica.",
+      "",
+      "No es su contenido.",
+      "Lo complementa."
+     ]
+    },
+    {
+     "id": "L13-T009-Q13",
+     "skill": "evaluar",
+     "task": "proposito",
+     "stem": "¿Cuál es el propósito principal del texto?",
+     "why": "Divulgación con mirada crítica.",
+     "options": [
+      "Vender baterías eléctricas.",
+      "Informar sobre la importancia del litio y las tensiones que genera su extracción en Chile.",
+      "Convencer de detener la minería de litio.",
+      "Narrar la historia de una familia atacameña."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es publicidad.",
+      "",
+      "No lo propone.",
+      "No es narrativo."
+     ]
+    },
+    {
+     "id": "L13-T009-Q14",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 5,
+     "stem": "¿Qué expresión del último párrafo muestra prudencia ante las nuevas tecnologías?",
+     "why": "Matización ante la promesa tecnológica.",
+     "options": [
+      "«rol más activo del Estado».",
+      "«protección de una parte de ellos».",
+      "«oportunidad económica histórica».",
+      "«todavía deben demostrar su viabilidad a gran escala»."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Describe una política.",
+      "Describe una medida.",
+      "Es una valoración, no prudencia.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T009-Q15",
+     "skill": "evaluar",
+     "task": "sintesis",
+     "stem": "¿Qué síntesis es más fiel al texto?",
+     "why": "Integra oportunidad y tensiones.",
+     "options": [
+      "El litio ofrece una gran oportunidad para Chile, pero su extracción plantea desafíos hídricos, sociales y tecnológicos que requieren decisiones cuidadosas.",
+      "La extracción directa ya resolvió todos los problemas.",
+      "Chile debe dejar de producir litio.",
+      "El litio es un recurso sin impactos y debe extraerse al máximo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Está en pruebas.",
+      "No lo propone.",
+      "Ignora las tensiones."
+     ]
+    },
+    {
+     "id": "L13-T009-Q16",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 3,
+     "stem": "Si un estudiante debe escribir un ensayo sobre el litio, ¿qué enfoque sería más coherente con la información del texto?",
+     "why": "Abordaje multidimensional.",
+     "options": [
+      "Uno que considere beneficios económicos, impactos ambientales y derechos de las comunidades.",
+      "Uno que ignore a las comunidades.",
+      "Uno que solo describa la tabla periódica.",
+      "Uno que hable solo de baterías de celulares."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Son parte central del debate.",
+      "Es insuficiente.",
+      "Es parcial."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L13-T010",
+   "n": 10,
+   "title": "Ensayo filosófico: el barco de Teseo y la identidad personal",
+   "type": "Ensayo filosófico",
+   "genre": "no literario",
+   "format": "continuo",
+   "author": "Texto original · Huellas Lectoras",
+   "paragraphs": [
+    "Plutarco cuenta que los atenienses conservaron durante siglos el barco en que el héroe Teseo había regresado de Creta. A medida que las tablas se pudrían, eran reemplazadas por otras nuevas, hasta que llegó un momento en que ninguna de las piezas originales permanecía. Los filósofos, dice Plutarco, discutían si se trataba del mismo barco o de otro. Siglos más tarde, Thomas Hobbes añadió una complicación: ¿qué pasaría si alguien recogiera todas las tablas viejas y armara con ellas un segundo barco? ¿Cuál de los dos sería el verdadero barco de Teseo?",
+    "Este acertijo, aparentemente trivial, toca uno de los problemas más profundos de la filosofía: el de la identidad a través del tiempo. Y su interés aumenta cuando lo aplicamos a nosotros mismos. Las células de nuestro cuerpo se renuevan constantemente; nuestros recuerdos se transforman, se pierden o se reconstruyen; nuestras creencias y valores cambian a lo largo de la vida. ¿En qué sentido, entonces, la persona que soy hoy es la misma que la niña o el niño que fui hace veinte años?",
+    "Una primera respuesta apela a la continuidad física: soy el mismo porque mi cuerpo, aunque cambie, sigue una trayectoria continua en el espacio y el tiempo. Pero esta respuesta enfrenta dificultades. Si imaginamos un caso en que los recuerdos, el carácter y la personalidad de alguien se trasladaran a otro cuerpo, muchos dirían que la persona «viajó» con su mente, no que se quedó con su cuerpo.",
+    "John Locke propuso, en el siglo XVII, una respuesta alternativa: la identidad personal depende de la conciencia y la memoria. Soy la misma persona que hizo algo en el pasado si puedo recordarlo como algo que yo hice. Esta teoría tiene una gran intuición a su favor, pero también un problema: olvidamos la mayor parte de lo que vivimos. Thomas Reid ofreció un contraejemplo famoso: un general recuerda haber sido un joven oficial, y ese oficial recordaba haber sido un niño castigado; pero el general ya no recuerda al niño. Según Locke, el general sería el mismo que el oficial y el oficial el mismo que el niño, pero el general no sería el mismo que el niño, lo cual parece absurdo.",
+    "Filósofos contemporáneos, como Derek Parfit, propusieron un giro radical: quizás la pregunta por la identidad no tenga siempre una respuesta determinada, y lo que realmente importa no es la identidad estricta, sino las relaciones de continuidad y conexión psicológica, que pueden darse en grados. Desde esta perspectiva, somos menos una sustancia fija que un proceso, más parecidos a un río que a una piedra.",
+    "¿Por qué importa todo esto fuera de las aulas de filosofía? Porque nuestras prácticas sociales dependen de alguna noción de identidad. Responsabilizamos a las personas por actos pasados, cumplimos promesas hechas años atrás, nos preocupamos por nuestro futuro como si fuera nuestro. Casos como el de las personas con demencia avanzada, cuyas memorias se han desvanecido, nos obligan a preguntar qué conservamos de alguien cuando su relato de sí mismo se pierde. Quizás, como el barco de Teseo, lo que da continuidad a una persona no está solo en sus piezas, sino también en la comunidad que la sigue reconociendo y cuidando."
+   ],
+   "glossary": [
+    [
+     "identidad personal",
+     "aquello que hace que una persona sea la misma a lo largo del tiempo"
+    ],
+    [
+     "contraejemplo",
+     "caso que demuestra que una afirmación general no es siempre válida"
+    ],
+    [
+     "sustancia",
+     "en filosofía, aquello que permanece a través de los cambios"
+    ],
+    [
+     "trivial",
+     "sin importancia, demasiado sencillo"
+    ],
+    [
+     "demencia",
+     "deterioro progresivo de las capacidades mentales, como la memoria"
+    ]
+   ],
+   "questions": [
+    {
+     "id": "L13-T010-Q1",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 1,
+     "stem": "¿Qué complicación añadió Thomas Hobbes al problema del barco de Teseo?",
+     "why": "Párrafo 1.",
+     "options": [
+      "La pregunta sobre si el barco podía navegar.",
+      "La sustitución de las velas.",
+      "La posibilidad de armar un segundo barco con todas las tablas viejas.",
+      "La idea de que el barco nunca existió."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es esa.",
+      "No es esa.",
+      "",
+      "No la plantea."
+     ]
+    },
+    {
+     "id": "L13-T010-Q2",
+     "skill": "localizar",
+     "task": "dato_explicito",
+     "para": 4,
+     "stem": "Según Locke, ¿de qué depende la identidad personal?",
+     "why": "Párrafo 4.",
+     "options": [
+      "Del nombre propio.",
+      "De la comunidad.",
+      "De la conciencia y la memoria.",
+      "Del cuerpo físico."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se menciona.",
+      "Es una sugerencia final del autor.",
+      "",
+      "Es otra teoría."
+     ]
+    },
+    {
+     "id": "L13-T010-Q3",
+     "skill": "localizar",
+     "task": "info_compite",
+     "para": 5,
+     "stem": "¿Con qué imagen describe el texto la visión de Parfit sobre las personas?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Como un barco que nunca cambia.",
+      "Como un general y un niño.",
+      "Como una sustancia fija.",
+      "Más parecidos a un río que a una piedra."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es la imagen.",
+      "Es el contraejemplo de Reid.",
+      "Es lo contrario.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T010-Q4",
+     "skill": "interpretar",
+     "task": "relacion",
+     "para": 2,
+     "stem": "¿Qué relación establece el autor entre el barco de Teseo y la identidad humana?",
+     "why": "Analogía central del ensayo.",
+     "options": [
+      "Los seres humanos son barcos.",
+      "El barco tenía identidad personal.",
+      "No existe ninguna relación.",
+      "Ambos cambian todas sus «piezas» con el tiempo, lo que plantea si siguen siendo los mismos."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Es una analogía.",
+      "No es el planteamiento.",
+      "El texto la establece.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T010-Q5",
+     "skill": "interpretar",
+     "task": "argumentos",
+     "para": 3,
+     "stem": "¿Qué objeción enfrenta la teoría de la continuidad física?",
+     "why": "Experimento mental del párrafo 3.",
+     "options": [
+      "Que, si la mente se trasladara a otro cuerpo, muchos dirían que la persona se fue con su mente.",
+      "Que la memoria es perfecta.",
+      "Que los barcos no tienen cuerpo.",
+      "Que el cuerpo no cambia nunca."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "No es la objeción.",
+      "No tiene sentido.",
+      "El cuerpo cambia."
+     ]
+    },
+    {
+     "id": "L13-T010-Q6",
+     "skill": "interpretar",
+     "task": "contraargumento",
+     "para": 4,
+     "stem": "¿Qué demuestra el contraejemplo del general?",
+     "why": "Problema de la transitividad.",
+     "options": [
+      "Que el niño no existió.",
+      "Que los generales tienen mala memoria.",
+      "Que la teoría de la memoria lleva a una conclusión contradictoria sobre la identidad.",
+      "Que Locke tenía razón en todo."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es la conclusión.",
+      "Es un ejemplo filosófico.",
+      "",
+      "Muestra un problema."
+     ]
+    },
+    {
+     "id": "L13-T010-Q7",
+     "skill": "interpretar",
+     "task": "inferencia_local",
+     "para": 4,
+     "stem": "¿Por qué la conclusión de Locke en el caso del general «parece absurda»?",
+     "why": "Lógica de la identidad.",
+     "options": [
+      "Porque el general miente.",
+      "Porque Reid no entendió a Locke.",
+      "Porque los niños no pueden ser castigados.",
+      "Porque si A es B y B es C, debería seguirse que A es C, pero la teoría niega esa conclusión."
+     ],
+     "answer": 3,
+     "distractors": [
+      "No es el problema.",
+      "No se plantea.",
+      "No es el sentido.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T010-Q8",
+     "skill": "interpretar",
+     "task": "tesis",
+     "para": 5,
+     "stem": "¿Qué giro propone Parfit?",
+     "why": "Párrafo 5.",
+     "options": [
+      "Que lo que importa no es la identidad estricta, sino grados de continuidad y conexión psicológica.",
+      "Que nunca cambiamos.",
+      "Que la memoria es irrelevante.",
+      "Que la identidad depende solo del cuerpo."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "Es lo contrario.",
+      "Importa la conexión psicológica.",
+      "No es su propuesta."
+     ]
+    },
+    {
+     "id": "L13-T010-Q9",
+     "skill": "interpretar",
+     "task": "lenguaje_figurado",
+     "para": 5,
+     "stem": "¿Qué expresa la metáfora del río frente a la piedra?",
+     "why": "Proceso frente a sustancia.",
+     "options": [
+      "Que hay que vivir cerca de ríos.",
+      "Que la persona es un proceso en cambio continuo más que una entidad fija.",
+      "Que las piedras piensan.",
+      "Que las personas son frágiles como el agua."
+     ],
+     "answer": 1,
+     "distractors": [
+      "No es literal.",
+      "",
+      "Es figurado.",
+      "No es el sentido."
+     ]
+    },
+    {
+     "id": "L13-T010-Q10",
+     "skill": "interpretar",
+     "task": "funcion_parrafo",
+     "para": 6,
+     "stem": "¿Qué función cumple el último párrafo?",
+     "why": "Responsabilidad, promesas, demencia.",
+     "options": [
+      "Narrar la historia de Teseo.",
+      "Mostrar la relevancia práctica y ética del problema filosófico.",
+      "Presentar una nueva teoría de un filósofo.",
+      "Contradecir a Parfit."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Eso está en el párrafo 1.",
+      "",
+      "Reflexiona sobre implicancias.",
+      "Amplía la reflexión."
+     ]
+    },
+    {
+     "id": "L13-T010-Q11",
+     "skill": "interpretar",
+     "task": "inferencia_global",
+     "para": 6,
+     "stem": "¿Qué sugiere el autor al final sobre la identidad de una persona con demencia?",
+     "why": "Dimensión relacional de la identidad.",
+     "options": [
+      "Que deja de ser una persona.",
+      "Que su continuidad puede sostenerse también en la comunidad que la reconoce y cuida.",
+      "Que su identidad depende solo de su cuerpo.",
+      "Que no tiene sentido cuidarla."
+     ],
+     "answer": 1,
+     "distractors": [
+      "El autor sugiere lo contrario.",
+      "",
+      "Agrega la comunidad.",
+      "Es lo contrario."
+     ]
+    },
+    {
+     "id": "L13-T010-Q12",
+     "skill": "interpretar",
+     "task": "progresion",
+     "stem": "¿Cómo progresa la argumentación del ensayo?",
+     "why": "Estructura dialéctica.",
+     "options": [
+      "Narra cronológicamente la vida de Teseo.",
+      "Solo enumera teorías sin evaluarlas.",
+      "Del acertijo antiguo a la identidad humana, pasando por teorías y objeciones hasta sus implicancias éticas.",
+      "De lo personal a lo histórico sin conexión."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No es narrativo.",
+      "Las evalúa.",
+      "",
+      "Hay conexión."
+     ]
+    },
+    {
+     "id": "L13-T010-Q13",
+     "skill": "evaluar",
+     "task": "genero",
+     "stem": "¿Qué rasgos del ensayo filosófico se observan?",
+     "why": "Método filosófico.",
+     "options": [
+      "Narración ficticia sin argumentos.",
+      "Datos estadísticos y gráficos.",
+      "Instrucciones prácticas.",
+      "Planteamiento de un problema, uso de experimentos mentales, contraejemplos y diálogo con distintos autores."
+     ],
+     "answer": 3,
+     "distractors": [
+      "Argumenta.",
+      "No los tiene.",
+      "No es instructivo.",
+      ""
+     ]
+    },
+    {
+     "id": "L13-T010-Q14",
+     "skill": "evaluar",
+     "task": "postura",
+     "para": 6,
+     "stem": "¿Qué postura asume el autor al final?",
+     "why": "Prudencia filosófica.",
+     "options": [
+      "Una postura abierta y matizada, que sugiere una dimensión relacional de la identidad con un «quizás».",
+      "Un rechazo total de la filosofía.",
+      "Una defensa absoluta de Locke.",
+      "Una postura dogmática que cierra el debate."
+     ],
+     "answer": 0,
+     "distractors": [
+      "",
+      "La valora.",
+      "Señala sus problemas.",
+      "Usa «quizás»."
+     ]
+    },
+    {
+     "id": "L13-T010-Q15",
+     "skill": "evaluar",
+     "task": "valoracion",
+     "para": 1,
+     "stem": "¿Por qué es eficaz comenzar con el relato de Plutarco?",
+     "why": "Estrategia retórica de apertura.",
+     "options": [
+      "Porque el texto trata de navegación.",
+      "Porque presenta un problema abstracto mediante una imagen concreta y memorable.",
+      "Porque así se evita argumentar.",
+      "Porque Plutarco resolvió el problema."
+     ],
+     "answer": 1,
+     "distractors": [
+      "Trata de identidad.",
+      "",
+      "Prepara la argumentación.",
+      "No lo resolvió."
+     ]
+    },
+    {
+     "id": "L13-T010-Q16",
+     "skill": "evaluar",
+     "task": "aplicacion",
+     "para": 6,
+     "stem": "¿En qué debate actual podría aplicarse la reflexión de este ensayo?",
+     "why": "Responsabilidad e identidad en el tiempo.",
+     "options": [
+      "En la elección de una carrera técnica.",
+      "En el precio de los barcos de madera.",
+      "En la discusión sobre si una persona debe responder por actos cometidos muchos años atrás.",
+      "En la receta de un plato típico."
+     ],
+     "answer": 2,
+     "distractors": [
+      "No se relaciona directamente.",
+      "No corresponde.",
+      "",
+      "No corresponde."
+     ]
+    }
+   ]
   }
  ],
  "vocab": [
