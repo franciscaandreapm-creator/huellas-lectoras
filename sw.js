@@ -3,12 +3,12 @@
 //  Guarda el juego y los textos en el dispositivo la primera vez.
 //  Si cambias archivos del juego, sube el número de VERSION.
 // ============================================================
-const VERSION = 'hl-v1.2.2';
+const VERSION = 'hl-v1.3.0';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './styles.css',
   './app.js', './config.js', './backend.js', './store.js', './avatar.js', './audio.js',
   './progression.js', './ui.js', './reader.js', './dashboard.js',
-  './games.js', './trials.js', './group.js', './wordgym.js', './viewer.js', './saber.js', './pauta.js', './ranking.js', './contenidos.js', './palabras.js', './diccionario.json',
+  './games.js', './trials.js', './group.js', './wordgym.js', './evaluaciones.js', './viewer.js', './saber.js', './pauta.js', './ranking.js', './contenidos.js', './palabras.js', './diccionario.json',
   './icon.svg', './icon-192.png', './icon-512.png',
   './ona.jpg', './mafalda.jpg', './vader.jpg', './haruko.jpg', './rize.jpg', './isolina.jpg',
   './index.json',

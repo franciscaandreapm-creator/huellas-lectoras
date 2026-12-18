@@ -66,7 +66,7 @@ export function ctxBlank(sentence, w) {
 }
 
 // ---------------- construcción de ítems ----------------
-function vocabQ(type, it, bank, R) {
+export function vocabQ(type, it, bank, R) {
   const [w, def, syn, ex, ant] = it;
   const others = shuffle(bank.filter((x) => x !== it), R);
   const mk = (stem, correct, pool, why, context) => {
@@ -84,7 +84,7 @@ function vocabQ(type, it, bank, R) {
   return mk(`En esta oración, ¿qué significa «${w}»?`, def, others.map((x) => x[1]), `«${w}»: ${def}${syn ? ` (sinónimo: ${syn})` : ''}.`, enCtx);
 }
 
-function orthoQ(type, it, R) {
+export function orthoQ(type, it, R) {
   const [ok, bad, rule, stem, ctx] = it;
   const options = shuffle([ok, ...bad], R);
   const blank = ctx ? ctxBlank(ctx, ok) : '';

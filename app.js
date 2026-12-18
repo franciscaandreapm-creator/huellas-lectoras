@@ -19,6 +19,7 @@ import { renderPalabras, wordPopup } from './palabras.js';
 import { PLAYERS, FORMATS, challengeFormat, stars as starsFor } from './games.js';
 import { groupLobby, GROUP_NAMES } from './group.js';
 import { renderDashboard } from './dashboard.js';
+import { EVALS, PASS, buildEval, evalSpec, notaChilena } from './evaluaciones.js';
 import { GYM_GAMES, gymGameInfo, buildGym, playGym } from './wordgym.js';
 
 const app = document.getElementById('app');
@@ -70,6 +71,7 @@ function topbarHTML() {
     <button class="icon-btn" data-nav="contenidos" title="Contenidos por curso, habilidades, estrategias y glosario">📘 <span class="lbl">Contenidos</span></button>
     <button class="icon-btn" data-nav="nivel" title="Cambiar nivel">🎓 <span>${esc(L.short)}</span></button>
     <button class="icon-btn" data-nav="progreso" title="Mapa de progreso">🗺️ <span class="lbl">Progreso</span> ⭐${s.points} 🔥${s.streak.count}</button>
+    <button class="icon-btn" data-nav="evaluaciones" title="Evaluaciones: 20 por nivel para probar lo que sabes">📝 <span class="lbl">Evaluaciones</span></button>
     <button class="icon-btn" data-nav="palabras" title="Mis palabras: significado, sinónimos y antónimos">📒 <span class="lbl">Mis palabras</span></button>
     <button class="icon-btn" data-nav="ranking" title="Ranking: todo el juego, por nivel y por curso">🏆 <span class="lbl">Ranking</span></button>
     <button class="icon-btn" data-nav="tienda" title="Tienda de premios">🎁 <span class="lbl">Tienda</span></button>
@@ -102,6 +104,7 @@ async function nav(to) {
   if (to === 'contenidos') return contenidosScreen();
   if (to === 'ranking') return rankingScreen();
   if (to === 'palabras') return palabrasScreen();
+  if (to === 'evaluaciones') return evalsScreen();
   if (to === 'nivel') return levelPicker();
   if (to === 'progreso') return progressModal();
   if (to === 'tienda') return shopScreen();
@@ -292,6 +295,7 @@ async function home() {
       <button class="mode card lila" data-go="desafios"><span class="em">🗝️</span><h3>Desafíos individuales</h3><span class="small">Sala de escape, tablero y laberinto de zanahorias. ${Object.keys(s.challenges).filter((k) => k.startsWith(s.level)).length}/10 jugados.</span></button>
       <button class="mode card verde" data-go="grupo"><span class="em">🤝</span><h3>Desafíos en equipo</h3><span class="small">De 2 a 10 jugadores al mismo tiempo.</span></button>
       <button class="mode card rosa" data-go="gimnasio"><span class="em">🏋️</span><h3>Gimnasio de palabras</h3><span class="small">100 juegos de vocabulario y 100 de ortografía: sinónimos, antónimos, contexto, letras difíciles y más.</span></button>
+      <button class="mode card lila" data-go="evaluaciones"><span class="em">📝</span><h3>Evaluaciones</h3><span class="small">20 pruebas de ${esc(L.short)} que suben de dificultad: comprensión, vocabulario, ortografía y contenidos. ${Object.keys(s.evals || {}).filter((k) => k.startsWith(s.level)).length}/${EVALS} rendidas.</span></button>
       ${staff() ? '<button class="mode card amarillo" data-go="revisar"><span class="em">👀</span><h3>Revisar contenido y pautas</h3><span class="small">Todos los textos, preguntas, desafíos y juegos con sus respuestas correctas, tal como los ven tus estudiantes.</span></button>' : ''}
       <button class="mode card celeste" data-go="contenidos"><span class="em">📘</span><h3>Contenidos</h3><span class="small">Lo que se aprende en cada curso (red de contenidos), habilidades, estrategias, SIMCE y PAES, y un glosario por tipo de texto.</span></button>
       <button class="mode card amarillo" data-go="palabras"><span class="em">📒</span><h3>Mis palabras</h3><span class="small">Las palabras que guardaste al leer, con su significado, 3 sinónimos y 3 antónimos.</span></button>
@@ -299,7 +303,7 @@ async function home() {
       <button class="mode card amarillo" data-go="tienda"><span class="em">🎁</span><h3>Tienda de premios</h3><span class="small">Canjea tus puntos por cosas para tu avatar.</span></button>
     </div>
     ${user.role === 'student' && !user.class_code ? `<div class="card" style="margin-top:16px"><b>¿Tu docente te dio un código de curso?</b><div class="row" style="margin-top:6px"><input data-cc placeholder="Código de curso" style="max-width:220px;text-transform:uppercase"><button class="btn peq azul" data-join>Unirme</button></div></div>` : ''}`);
-  $$('[data-go]', main).forEach((b) => (b.onclick = () => ({ textos: textsMap, desafios: challengesScreen, grupo: groupScreen, tienda: shopScreen, gimnasio: () => gymScreen('vocab'), revisar: viewerScreen, saber: () => saberScreen(), contenidos: () => contenidosScreen(), ranking: () => rankingScreen(), palabras: () => palabrasScreen() }[b.dataset.go]())));
+  $$('[data-go]', main).forEach((b) => (b.onclick = () => ({ textos: textsMap, desafios: challengesScreen, grupo: groupScreen, tienda: shopScreen, gimnasio: () => gymScreen('vocab'), revisar: viewerScreen, saber: () => saberScreen(), contenidos: () => contenidosScreen(), ranking: () => rankingScreen(), palabras: () => palabrasScreen(), evaluaciones: () => evalsScreen() }[b.dataset.go]())));
   const j = $('[data-join]', main);
   if (j) j.onclick = async () => { try { const n = await backend.joinClass(user.id, $('[data-cc]', main).value.trim()); user.class_code = $('[data-cc]', main).value.trim().toUpperCase(); toast(`¡Te uniste al curso ${esc(n.name || n)}!`); home(); } catch (e) { toast(esc(e.message)); } };
   if (kudos.length) {
@@ -609,6 +613,88 @@ function rankingScreen() {
   renderRanking($('[data-rank]', main), { me: user, backend, levelId: store.state.level });
 }
 
+// ---------------- evaluaciones (20 por nivel) ----------------
+const EVAL_TYPE = { texto: '📚 Comprensión lectora', vocab: '📖 Vocabulario en contexto', orto: '✏️ Ortografía', concepto: '📘 Contenidos de Lengua' };
+const evalId = (lv, n) => `${lv}-E${String(n).padStart(2, '0')}`;
+async function evalsScreen() {
+  const s = store.state; s.evals = s.evals || {}; const L = levelById(s.level);
+  const groups = [['Inicial', 1, 5, 'verde'], ['Intermedia', 6, 10, 'celeste'], ['Avanzada', 11, 15, 'lila'], ['Experta', 16, 20, 'rosa']];
+  const tile = (n) => {
+    const r = s.evals[evalId(s.level, n)]; const prev = s.evals[evalId(s.level, n - 1)];
+    const unlocked = staff() || n === 1 || (prev && prev.passed);
+    const cls = r ? (r.best === r.total ? 'perfect' : r.passed ? 'done' : 'next') : unlocked ? 'next' : 'locked';
+    return `<button class="node ${cls}" data-e="${n}" ${unlocked || r ? '' : 'disabled'} title="Evaluación ${n}">${r ? (r.passed ? '✓' : '↻') : unlocked ? '📝' : '🔒'}<small>${n}${r ? ` · ${String(r.nota).replace('.', ',')}` : ''}</small></button>`;
+  };
+  const main = screen(`<div class="card lila"><h2>📝 Evaluaciones · ${esc(L.name)}</h2>${staff() ? STAFF_NOTE : ''}
+    <p>20 evaluaciones que suben de dificultad. Cada una mezcla <b>comprensión lectora</b>, <b>vocabulario en contexto</b>, <b>ortografía</b> y <b>contenidos de Lengua</b>. Se aprueban con el <b>60 %</b> (nota 4,0) y así se abre la siguiente.</p>
+    <p class="small">🟢 1-5 Inicial: un texto, más preguntas de localizar y ayuda para tachar. 🔵 6-10 Intermedia: más preguntas de interpretar. 🟣 11-15 Avanzada: ${levelIndex(s.level) <= 2 ? 'preguntas más difíciles' : 'dos textos'} y reloj. 🌸 16-20 Experta: más preguntas de reflexionar y menos tiempo.</p></div>
+    ${groups.map(([name, a, b, color]) => `<div class="card ${color}" style="margin-top:12px"><h3 style="margin:0 0 8px">${name} (${a} a ${b})</h3><div class="path">${Array.from({ length: b - a + 1 }, (_, i) => tile(a + i)).join('')}</div></div>`).join('')}`);
+  $$('[data-e]', main).forEach((b) => (b.onclick = () => playEval(+b.dataset.e)));
+}
+function evalPautaModal(ev, n) {
+  const L = levelById(store.state.level);
+  modal(`<h2>🔑 Pauta · Evaluación ${n} · ${esc(L.short)}</h2><p class="small muted">Solo la ven docentes y la creadora. ${ev.items.length} preguntas · textos: ${ev.texts.map((t) => `«${esc(t.title)}»`).join(' y ')}.</p>
+    <div class="row" style="margin:6px 0 10px">${ev.items.map((it, i) => `<span class="pill"><b>${i + 1}</b> → ${'ABCDE'[it.q.answer]}</span>`).join(' ')}</div>
+    ${ev.items.map((it, i) => `<div class="card" style="margin-top:10px"><div class="small muted">${EVAL_TYPE[it.type]}${it.type === 'texto' ? ` · «${esc(ev.texts[it.textIdx].title)}»` : ''}</div><b>${i + 1}. ${esc(it.q.stem)}</b>${it.q.context ? `<div class="box-info small">${esc(it.q.context)}</div>` : ''}${pautaHTML(it.q, it.type === 'texto' ? ev.texts[it.textIdx] : null)}</div>`).join('')}`, { wide: true });
+}
+async function playEval(n) {
+  const s = store.state; s.evals = s.evals || {}; const content = await store.level(s.level); const L = levelById(s.level);
+  const ev = buildEval(content, s.level, n); const sp = ev.spec; const id = evalId(s.level, n);
+  const main = screen(`<div class="row" style="margin-bottom:10px"><button class="btn suave peq" data-back>⬅ Evaluaciones</button><span class="pill lila">📝 Evaluación ${n} de ${EVALS} · ${esc(sp.label)}</span><div class="grow"></div><div data-mascot data-size="70">${avatarSVG(av(), 'neutral', 70)}</div></div><div class="card" data-play></div>`);
+  $('[data-back]', main).onclick = () => evalsScreen();
+  const box = $('[data-play]', main);
+  if (!ev.items.length) { box.innerHTML = 'Este nivel aún no tiene contenido suficiente para evaluar.'; return; }
+  const count = (t) => ev.items.filter((x) => x.type === t).length;
+  const prev = s.evals[id];
+  box.innerHTML = `<h2>📝 Evaluación ${n} · ${esc(L.short)}</h2>
+    <p>Tiene <b>${ev.items.length} preguntas</b>:</p><ul>${Object.keys(EVAL_TYPE).filter(count).map((t) => `<li>${EVAL_TYPE[t]}: ${count(t)}</li>`).join('')}</ul>
+    <p>📖 Texto${ev.texts.length > 1 ? 's' : ''}: ${ev.texts.map((t) => `<b>${esc(t.title)}</b>`).join(' y ')}. Puedes volver a leerlo${ev.texts.length > 1 ? 's' : ''} en cada pregunta.</p>
+    ${sp.seconds ? `<p>⏱️ Tienes <b>${sp.seconds} segundos</b> por pregunta. Si se acaba el tiempo puedes responder igual, pero sin puntos extra.</p>` : '<p>Sin reloj: tómate tu tiempo.</p>'}
+    <p class="small muted">Se aprueba con el 60 % (nota 4,0).${prev ? ` Tu mejor resultado: ${prev.best} de ${prev.total} (nota ${String(prev.nota).replace('.', ',')}).` : ''}</p>
+    <div class="row"><button class="btn verde" data-start>¡Comenzar! ✏️</button>${staff() ? '<button class="btn amarillo" data-pauta>🔑 Ver pauta completa</button>' : ''}</div>`;
+  const pb = $('[data-pauta]', box); if (pb) pb.onclick = () => evalPautaModal(ev, n);
+  await new Promise((r) => ($('[data-start]', box).onclick = r));
+  const t0 = Date.now(); let ok = 0, bonus = 0; const byType = {}; const skillsAcc = {};
+  let lastText = -1;
+  for (let i = 0; i < ev.items.length; i++) {
+    const it = ev.items[i]; const q = it.q;
+    let extraTop = '';
+    if (it.type === 'texto') {
+      const t = ev.texts[it.textIdx]; const first = lastText !== it.textIdx; lastText = it.textIdx;
+      extraTop += `<details class="card" style="margin-bottom:10px" ${first ? 'open' : ''}><summary style="cursor:pointer;font-weight:800">📖 ${esc(t.title)} (toca para ${first ? 'ocultar' : 'leer'})</summary><div class="text-card" data-wordable="${esc(t.title)}" style="margin-top:10px">${metaHTML(t)}${textHTML(t)}</div></details>`;
+    } else extraTop += `<div class="pill" style="margin-bottom:8px">${EVAL_TYPE[it.type]}</div>`;
+    if (sp.seconds) extraTop += `<div class="pill amarillo" data-clock>⏱️ ${sp.seconds}s</div>`;
+    const p = askQuestion(box, q, { index: i, total: ev.items.length, hint: sp.hints, onReact: react, extraTop, text: it.type === 'texto' ? ev.texts[it.textIdx] : null });
+    let left = sp.seconds, late = false, timer = null;
+    if (sp.seconds) timer = setInterval(() => { left--; const c = $('[data-clock]', box); if (c) c.textContent = left > 0 ? `⏱️ ${left}s` : '⏱️ ¡Tiempo! Responde igual, sin puntos extra.'; if (left <= 0) { late = true; clearInterval(timer); } }, 1000);
+    const res = await p; clearInterval(timer);
+    const bt = byType[it.type] || (byType[it.type] = { ok: 0, n: 0 }); bt.n++;
+    const sk = it.type === 'vocab' ? 'vocabulario' : it.type === 'orto' ? 'ortografia' : (q.skill || 'interpretar');
+    const sa = skillsAcc[sk] || (skillsAcc[sk] = { ok: 0, n: 0 }); sa.n++;
+    if (res.ok) { ok++; bt.ok++; sa.ok++; if (sp.seconds && !late) bonus++; }
+    if (res.tachadosOk) s.tachados = (s.tachados || 0) + res.tachadosOk;
+  }
+  const total = ev.items.length; const nota = notaChilena(ok, total); const passed = ok / total >= PASS;
+  for (const [k, v] of Object.entries(skillsAcc)) { const g = s.skills[k] || (s.skills[k] = { ok: 0, n: 0 }); g.ok += v.ok; g.n += v.n; }
+  let pts = Math.round(ok * 8 * (1 + n / 20) + bonus * 2 + (ok === total ? 25 : 0) + (passed ? 15 : 0));
+  if (prev && prev.best >= ok) pts = Math.round(pts * 0.25);
+  store.addPoints(pts);
+  s.evals[id] = { best: Math.max(ok, prev ? prev.best : 0), total, nota: Math.max(nota, prev ? prev.nota : 1), passed: passed || !!(prev && prev.passed), date: new Date().toISOString() };
+  store.logAttempt({ kind: 'evaluacion', level: s.level, item_id: id, score: ok, total, points: pts, skills: skillsAcc, duration_s: (Date.now() - t0) / 1000 });
+  store.persist();
+  react(ok === total ? 'celebra' : passed ? 'feliz' : 'triste'); audio.sfx(passed ? 'win' : 'coin');
+  box.innerHTML = `<div class="center"><h2>${ok === total ? '¡Perfecto! 🌟' : passed ? '¡Aprobaste! 🎉' : '¡Casi! Vuelve a intentarlo 💪'}</h2>
+    <p>Respondiste bien <b>${ok} de ${total}</b> (${Math.round((ok / total) * 100)} %).</p>
+    <p class="pill ${passed ? 'verde' : 'rosa'}" style="font-size:1.4rem">Nota ${nota.toFixed(1).replace('.', ',')}</p>
+    <p class="pill amarillo" style="font-size:1.1rem">+${pts} ⭐</p></div>
+    <table class="disc" style="margin:10px auto"><tr><th>Parte</th><th>Correctas</th></tr>${Object.entries(byType).map(([t, v]) => `<tr><td>${EVAL_TYPE[t]}</td><td>${v.ok} de ${v.n}</td></tr>`).join('')}</table>
+    ${passed ? '' : '<p class="small center">Tip: vuelve a leer el texto con calma, subraya las ideas importantes y tacha las alternativas que el texto contradice.</p>'}
+    <div class="row" style="justify-content:center">${passed && n < EVALS ? '<button class="btn verde" data-nx>Siguiente evaluación ➜</button>' : ''}<button class="btn suave" data-again>Repetir</button><button class="btn suave" data-list>Ver evaluaciones</button>${staff() ? '<button class="btn amarillo" data-pauta>🔑 Pauta</button>' : ''}</div>`;
+  const nx = $('[data-nx]', box); if (nx) nx.onclick = () => playEval(n + 1);
+  $('[data-again]', box).onclick = () => playEval(n); $('[data-list]', box).onclick = () => evalsScreen();
+  const pp = $('[data-pauta]', box); if (pp) pp.onclick = () => evalPautaModal(ev, n);
+}
+
 // ---------------- botón «Volver» (historial de pantallas) ----------------
 const HIST = [];
 function tracked(fn, name) {
@@ -643,6 +729,8 @@ saberScreen = tracked(saberScreen, 'saber');
 contenidosScreen = tracked(contenidosScreen, 'contenidos');
 rankingScreen = tracked(rankingScreen, 'ranking');
 palabrasScreen = tracked(palabrasScreen, 'palabras');
+evalsScreen = tracked(evalsScreen, 'evaluaciones');
+playEval = tracked(playEval, 'evaluacion');
 
 // doble toque sobre una palabra en textos de desafíos → ficha de la palabra
 document.addEventListener('dblclick', (e) => {

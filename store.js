@@ -21,6 +21,7 @@ export const BADGES = [
   { id: 'tres-estrellas', icon: '⭐', name: 'Tres estrellas', desc: 'Lograste 3 estrellas en un desafío.', test: (s) => Object.values(s.challenges).some((c) => c.stars >= 3) },
   { id: 'equipo', icon: '🤝', name: 'Lectura en equipo', desc: 'Completaste un desafío grupal.', test: (s) => Object.keys(s.groups).length >= 1 },
   { id: 'gimnasio', icon: '🏋️', name: 'Atleta de las palabras', desc: 'Completaste 10 juegos del gimnasio de palabras.', test: (s) => Object.keys(s.gym || {}).length >= 10 },
+  { id: 'evaluador', icon: '📝', name: 'Lista/o para la prueba', desc: 'Aprobaste 5 evaluaciones.', test: (s) => Object.values(s.evals || {}).filter((e) => e.passed).length >= 5 },
   { id: 'compras', icon: '🎁', name: 'Coleccionista', desc: 'Canjeaste 5 premios.', test: (s) => s.inventory.length >= 5 },
   { id: 'mil', icon: '💎', name: 'Mil puntos', desc: 'Ganaste 1.000 puntos en total.', test: (s) => s.earned >= 1000 },
 ];
@@ -29,7 +30,7 @@ export function emptyState() {
   return {
     v: 1, rev: 0, updatedAt: null, onboarded: false,
     avatar: null, level: 'L01', points: 0, earned: 0,
-    texts: {}, challenges: {}, groups: {}, gym: {},
+    texts: {}, challenges: {}, groups: {}, gym: {}, evals: {},
     skills: { localizar: { ok: 0, n: 0 }, interpretar: { ok: 0, n: 0 }, evaluar: { ok: 0, n: 0 }, vocabulario: { ok: 0, n: 0 }, ortografia: { ok: 0, n: 0 } },
     tachados: 0, highlights: {}, inventory: [], badges: [], palabras: [],
     streak: { count: 0, last: null, best: 0 }, days: {}, minutes: 0,
@@ -62,6 +63,7 @@ export function mergeStates(local, remote) {
   base.challenges = bestMap(base.challenges, other.challenges, 'stars');
   base.groups = bestMap(base.groups, other.groups, 'stars');
   base.gym = bestMap(base.gym, other.gym);
+  base.evals = bestMap(base.evals, other.evals);
   base.badges = [...new Set([...(base.badges || []), ...(other.badges || [])])];
   base.inventory = [...new Set([...(base.inventory || []), ...(other.inventory || [])])];
   base.rev = Math.max(local.rev || 0, remote.rev || 0) + 1;
